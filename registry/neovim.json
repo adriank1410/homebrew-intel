@@ -1,79 +1,79 @@
 {
   "arch": "x86_64",
-  "brew_commit": "84ace426c2fe028183ce1092f1d673d91cb29938",
+  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "93dc702fa9650b31d393a6ae6014d20504b296b8",
+  "core_commit": "2ecad2755b1cf8935ccdd90de1d57aef38981328",
   "filename": "neovim--0.12.6.sequoia.bottle.tar.gz",
-  "formula_sha256": "b68df2775b98e7b808c52da05128d6dd5685f6dafc044958d22aee53525aaf7a",
+  "formula_sha256": "958bc19ce9f21fed71665f2606d5a8a5a994d1601054f75e2dc48cb6cba5b172",
   "license": "Apache-2.0",
   "name": "neovim",
   "pkg_version": "0.12.6",
   "recipe_sha256": "7fb489c302be031b6ab60fbd7380898e99f7d758392f6ccdf28af2c0cc88577f",
-  "release": "intel-45312177023-1-neovim",
+  "release": "intel-46184691989-1-neovim",
   "revision": 0,
-  "run_id": "45312177023",
+  "run_id": "46184691989",
   "runtime_dependencies": [
     {
-      "formula_sha256": "9c90f7cf5a45c828e2a66d9339b25b781302cf49316e939d029e6079e1b9d916",
+      "formula_sha256": "8a73e85d8ff0a88024b482ccbe8332e323459cfb95702c926d07b1a1188e88e5",
       "name": "gettext",
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "e03b308ea392958d3d9d71fd196bebf64f39be569283dc93010ffa07504ccda8",
+      "formula_sha256": "f61243b94980d609475e48ad3c9bd2c2a308125acc8fdbb031fa28163c8b4c48",
       "name": "json-c",
       "pkg_version": "0.19"
     },
     {
-      "formula_sha256": "e19b8847465634aa2ab365c7fa641216450ad26cc02bddfce08c8d17342d21dc",
+      "formula_sha256": "a5f9474431a9422be5a7fe744dde97f0ccd4eac10092aa17562265be2e956b5f",
       "name": "libunistring",
       "pkg_version": "1.5"
     },
     {
-      "formula_sha256": "ce98fd5a27fe5e0d9114f0d31507c6735a5784974b4aa0f5a6fa59bece96bf84",
+      "formula_sha256": "1f434a29891ef89b8b8bdb6e29009156d6a795540f7006d346da20a7a5e97eff",
       "name": "libuv",
       "pkg_version": "1.53.0"
     },
     {
-      "formula_sha256": "875b739d1909a112fd8e8bbfbdcb0981fadd355494b26f788b192e97070737ce",
+      "formula_sha256": "7ae3ac35c9e8f99fd8069816cf51a402da72770ce71b36c5ca2bc5316bb2cbac",
       "name": "lpeg",
       "pkg_version": "1.1.0_2"
     },
     {
-      "formula_sha256": "b5a72046e80df140d0272542984d1e99524a816becb686b93a758cca3a4b356a",
+      "formula_sha256": "615a9a00810e8e2f7fe02c7b62443b148ab9bd900dbca4314cb6685acb11ff80",
       "name": "luajit",
-      "pkg_version": "2.1.1795119671"
+      "pkg_version": "2.1.1795687819"
     },
     {
-      "formula_sha256": "524b1f58d41e8420a8244644a78755fd43fc073625af873843669c159e23e1fc",
+      "formula_sha256": "a9eecebb8e264c102e5f9e420b62c3d28b57d248f45d6ef4f46070a0a84e718e",
       "name": "luv",
       "pkg_version": "1.53.0-1"
     },
     {
-      "formula_sha256": "51fbaa5b137cfeeb1e04882d7ba341913fe63a1aa6505189e017220a94faf8ce",
+      "formula_sha256": "92899516791782677b07e69bb62f3edb89bd0c1ad821f9af33657f48a5aef29c",
       "name": "tree-sitter",
       "pkg_version": "0.27.2"
     },
     {
-      "formula_sha256": "1f26d690916215f63a0c1b6ea80bde4b535c87cd81d280d5c7aff2584b575d63",
+      "formula_sha256": "9b80f05a70f5f83c24685da8e2b65649b9fa934fde564fcbd62fb3cdba8b04c4",
       "name": "unibilium",
       "pkg_version": "2.1.4"
     },
     {
-      "formula_sha256": "f5d8327be5ad5b71700af9011c1b0066950d524acd49820a4c3f0d24e6f1d1c0",
+      "formula_sha256": "69d881d0cca82ac22fc6906ec9d9824364894eb324024ba776de3f6c72ddf53a",
       "name": "utf8proc",
       "pkg_version": "2.12.0"
     }
   ],
   "schema": 1,
-  "sha256": "2eed81ddad5e0d9b2cc954b1af3a87032ec10f81de49ad2c11f6487d57fd6a59",
-  "size": 8362977,
+  "sha256": "dbe983860414c2dc5a92f1a526697d94c66260fd0d0b50e00cd6e79412addae5",
+  "size": 8363037,
   "source": {
     "filename": "neovim--0.12.6.sources.tar.gz",
-    "sha256": "59013a3f6d6282a53e1fbe3f036c4f44edbbc085a83aa7d411a57b7ddb8e2627",
-    "size": 14989706
+    "sha256": "773b2d95b3c1b5c91180506d68103a90d35a6a6bad0d6a58fe53a23f16312fdf",
+    "size": 14989802
   },
   "tag": "sequoia",
   "version": "0.12.6",
   "version_scheme": 0,
-  "workflow_commit": "587c6680a4b24c47598046650279efd2a24b82a5"
+  "workflow_commit": "04c31975a683130bc3c20378c8125a3d3765afed"
 }
