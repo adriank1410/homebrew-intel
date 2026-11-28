@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "cbb28f390db6b51ba7fab5c4a4fdf2d60f889fd6",
+  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
   "cellar": "any",
-  "core_commit": "67ce6e57120c0b0e1706194c094bb7e6022bdfcd",
-  "filename": "bat--0.26.1.sequoia.bottle.tar.gz",
-  "formula_sha256": "d81001b15670875cc9fe20583e91737c23ba8e38c05968f9a1f2588bb2456668",
+  "core_commit": "2ecad2755b1cf8935ccdd90de1d57aef38981328",
+  "filename": "bat--0.27.0.sequoia.bottle.tar.gz",
+  "formula_sha256": "c9c852a2fcd69d257c3f5fe52ae2d3839a7d1a50a7fdbda98fb0e6d91f4864e6",
   "license": {
     "any_of": [
       "Apache-2.0",
@@ -12,53 +12,28 @@
     ]
   },
   "name": "bat",
-  "pkg_version": "0.26.1",
-  "recipe_sha256": "16b5c646599831826e14c44116e26c4f64f12f92b745fc2539d453cdeebf7cfd",
-  "release": "intel-45424144272-1-bat",
+  "pkg_version": "0.27.0",
+  "recipe_sha256": "f44aca51ce9e253b5d9467242ec64e52354dd7ea404cd9f00d2f59aa45f0868a",
+  "release": "intel-46184691989-1-bat",
   "revision": 0,
-  "run_id": "45424144272",
+  "run_id": "46184691989",
   "runtime_dependencies": [
     {
-      "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
-      "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
-    },
-    {
-      "formula_sha256": "04b7a084d3d8e07560656d34fb818210b165984366ff82cd2352d7a391c1452d",
-      "name": "libgit2",
-      "pkg_version": "1.9.7_2"
-    },
-    {
-      "formula_sha256": "ac287fb92212b06c591c4dcd007190b90987f5904e2ee564a506f0dd94ae7867",
-      "name": "libssh2",
-      "pkg_version": "1.11.1_7"
-    },
-    {
-      "formula_sha256": "3c689c532deef5ec39b23a702e7d51ed09748f338fe163cc8d5fb4b65a7070f8",
-      "name": "llhttp",
-      "pkg_version": "9.4.4"
-    },
-    {
-      "formula_sha256": "9cde5399ef049c1bae8c7c789a792d09074da95d3582d582f34f61b6830bf1fe",
+      "formula_sha256": "b17e3a83b3e364cc83219190610ec9633bb8909c1ebb4a7ad17a8668a25395fa",
       "name": "oniguruma",
       "pkg_version": "6.9.10"
-    },
-    {
-      "formula_sha256": "7b48db33b52344c39aaea06c20b239f3e0c5fab1556adf966d5d129347e91eaa",
-      "name": "openssl@4",
-      "pkg_version": "4.1.0"
     }
   ],
   "schema": 1,
-  "sha256": "c9472b6ab863f4c0123bba3936ea9112e620bb0d52ee69afc3310eb94b010f50",
-  "size": 2854475,
+  "sha256": "ce49292eb988ce6a9cd85ba01c8cba4d9a150fe3060e8a2ad78ac9641291fd6d",
+  "size": 3675555,
   "source": {
-    "filename": "bat--0.26.1.sources.tar.gz",
-    "sha256": "6f8641d295ccc7add5f8d093bde551f3302c175ead27676d713314e0aa310cc6",
-    "size": 21043716
+    "filename": "bat--0.27.0.sources.tar.gz",
+    "sha256": "9bf7a2715fbecffaedaa7eed62e838c92d7c21faf1015c672620fffecd70bc5c",
+    "size": 22189902
   },
   "tag": "sequoia",
-  "version": "0.26.1",
+  "version": "0.27.0",
   "version_scheme": 0,
-  "workflow_commit": "691e747f8107c0d81f80a4bde174e16d01a929b6"
+  "workflow_commit": "04c31975a683130bc3c20378c8125a3d3765afed"
 }
