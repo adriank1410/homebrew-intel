@@ -1,20 +1,20 @@
 {
   "arch": "x86_64",
-  "brew_commit": "754c632229276b7b3a547e5183225fb70f2f110d",
+  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "57c5c2127835f3ee7a52ad31ec5593f3555001d8",
+  "core_commit": "2ecad2755b1cf8935ccdd90de1d57aef38981328",
   "filename": "node--26.13.1_4.sequoia.bottle.tar.gz",
   "formula_sha256": "5e44e0602fc416e8a68b676a9e964ee723de7f3c73c4f6684057a085c0faa5e1",
   "license": "MIT",
   "name": "node",
   "pkg_version": "26.13.1_4",
   "recipe_sha256": "32c64d7b4d2c5511d65b703b18eacd71acff2109f440d32cfb5ddff0c2de7b78",
-  "release": "intel-45889913035-1-node",
+  "release": "intel-46184691989-1-node",
   "revision": 4,
-  "run_id": "45889913035",
+  "run_id": "46184691989",
   "runtime_dependencies": [
     {
-      "formula_sha256": "593fc7901a8949808a470c6b505b095cb0944367e64b2db876ea73661e59b3e7",
+      "formula_sha256": "1bc9615c2ae34ff6021229afc57af7f4fbe0064aad55c4be1abd7c3645c374ea",
       "name": "abseil",
       "pkg_version": "20260817.0"
     },
@@ -24,12 +24,12 @@
       "pkg_version": "4.1.1_1"
     },
     {
-      "formula_sha256": "dd52c7983ad63e4f322a3d44f610dec3ada3448583c3c66e35030ebbaee3433c",
+      "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
       "name": "brotli",
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "48ce8ac98699a8efa890a0198101bd41f93c907cfa11192d1091fd85bd7f725a",
+      "formula_sha256": "45a76b45880b4887fe1331583c0d16be809e7cb9cabe6b7648873c2d40c843cd",
       "name": "c-ares",
       "pkg_version": "1.34.9"
     },
@@ -39,22 +39,22 @@
       "pkg_version": "2026-11-05"
     },
     {
-      "formula_sha256": "7aced41e0896abf5f58833f3112a075b2364ead07735098488dac2f5a1000d6a",
+      "formula_sha256": "c1dc2e5d9900dae26e4da28468a8c857018d773a0b12695b1386798056f160c0",
       "name": "fmt",
       "pkg_version": "12.2.1"
     },
     {
-      "formula_sha256": "fb1802ef660c892dd90fe7ec47a14e38ce6e662703f52a39cb96a5b1774cae6f",
+      "formula_sha256": "1b41ac780d126c72ef5c1cef973007ecd990cf732f830acf485fef20a8779f69",
       "name": "hdrhistogram_c",
       "pkg_version": "0.12.1"
     },
     {
-      "formula_sha256": "4cd06ebd5130b5983d8106f0d51ce97316d8e19dd20cdfd9cf7910932e8ed8d9",
+      "formula_sha256": "726f197dd622b0222a1e43fd88270896bb87fedcf37376813ffaf2d6f648a352",
       "name": "highway",
       "pkg_version": "1.4.0"
     },
     {
-      "formula_sha256": "501b5029e184ab296555618fb394762996c08090b0ad1a44f675d97abf38afa1",
+      "formula_sha256": "a9af6f84f74b1ec3464369bee4ace1f6b6bc843b1acb08e11781da898c32b15b",
       "name": "icu4c@79",
       "pkg_version": "79.1"
     },
@@ -64,17 +64,17 @@
       "pkg_version": "3.8.2"
     },
     {
-      "formula_sha256": "ad7f105d2df6c62cd286220d88428a99cd763933c0880c8e1049fbb858092e17",
+      "formula_sha256": "ba6babc8d541ae73fd185d5cae7757cd4ab46fd47ce4ec87290eca5b8d72f1c9",
       "name": "libnghttp2",
       "pkg_version": "1.71.0"
     },
     {
-      "formula_sha256": "ce98fd5a27fe5e0d9114f0d31507c6735a5784974b4aa0f5a6fa59bece96bf84",
+      "formula_sha256": "1f434a29891ef89b8b8bdb6e29009156d6a795540f7006d346da20a7a5e97eff",
       "name": "libuv",
       "pkg_version": "1.53.0"
     },
     {
-      "formula_sha256": "3c689c532deef5ec39b23a702e7d51ed09748f338fe163cc8d5fb4b65a7070f8",
+      "formula_sha256": "bb604c0d4dfdddf0d9f80b585381db4fa72ce1add9802fdc633ece9596b0434f",
       "name": "llhttp",
       "pkg_version": "9.4.4"
     },
@@ -89,7 +89,7 @@
       "pkg_version": "1.2.2_6"
     },
     {
-      "formula_sha256": "150132cf2b3e69cea6a2f77aa5628f9579c60b9f8ad8c30b5d3c9b211c811d56",
+      "formula_sha256": "67b186f755b99f2c8bc012ecd990355ed71ac185efca344db6dac7efbc6167ee",
       "name": "nbytes",
       "pkg_version": "0.1.5"
     },
@@ -119,7 +119,7 @@
       "pkg_version": "3.54.1"
     },
     {
-      "formula_sha256": "df4e53e6f0ecc9e9e392da1ffbd119fcce1c9bba6ea03f7786757f71a8dbe39f",
+      "formula_sha256": "d98a0f47f33b4d36b004de16d1ae52865d2cbbf531bd276c0647742bf1c75143",
       "name": "uvwasi",
       "pkg_version": "0.0.23"
     },
@@ -135,15 +135,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "e604aac1f76963a37ebb4849bc33ffab92e44e2b5af89499de86287b0cb8877d",
-  "size": 21764089,
+  "sha256": "45653bb6712fd00abeeaeb819b1473c61482320563c6e4888b0e5f9826423208",
+  "size": 21763561,
   "source": {
     "filename": "node--26.13.1_4.sources.tar.gz",
-    "sha256": "d87fd47643397353498eb88a4ba46d6eebaadc80c29f178535c8020e6b34b118",
-    "size": 66618787
+    "sha256": "6b3498542c44788ae5c9efd009f29a46ebe2a642c028804f3897e7b549516734",
+    "size": 66618766
   },
   "tag": "sequoia",
   "version": "26.13.1",
   "version_scheme": 0,
-  "workflow_commit": "2675516b95d883326e827c624e6a6dbae98fdf81"
+  "workflow_commit": "04c31975a683130bc3c20378c8125a3d3765afed"
 }
