@@ -1,84 +1,84 @@
 {
   "arch": "x86_64",
-  "brew_commit": "6973e0be90cdc54a0cd12da71a534ad6db8d5cc7",
+  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
   "cellar": "any_skip_relocation",
-  "core_commit": "74a830e676a67f4da7788f14a12b3877a754e873",
+  "core_commit": "aa9bbabd79c8ede40b9c21e7a2b4e78847d400dc",
   "filename": "neovide--0.17.4.sequoia.bottle.tar.gz",
   "formula_sha256": "0ac133b375161ecba997e54a5c63bfcb12c8519d8cfe61ea0a0fa5b681e58af7",
   "license": "MIT",
   "name": "neovide",
   "pkg_version": "0.17.4",
   "recipe_sha256": "6fe52651db4e4d8d4869e05373e0ae8b45f6052fe8d879ce0a263040b7f9b390",
-  "release": "intel-45520565137-1-neovide",
+  "release": "intel-46227093218-1-neovide",
   "revision": 0,
-  "run_id": "45520565137",
+  "run_id": "46227093218",
   "runtime_dependencies": [
     {
-      "formula_sha256": "9c90f7cf5a45c828e2a66d9339b25b781302cf49316e939d029e6079e1b9d916",
+      "formula_sha256": "8a73e85d8ff0a88024b482ccbe8332e323459cfb95702c926d07b1a1188e88e5",
       "name": "gettext",
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "e03b308ea392958d3d9d71fd196bebf64f39be569283dc93010ffa07504ccda8",
+      "formula_sha256": "f61243b94980d609475e48ad3c9bd2c2a308125acc8fdbb031fa28163c8b4c48",
       "name": "json-c",
       "pkg_version": "0.19"
     },
     {
-      "formula_sha256": "e19b8847465634aa2ab365c7fa641216450ad26cc02bddfce08c8d17342d21dc",
+      "formula_sha256": "a5f9474431a9422be5a7fe744dde97f0ccd4eac10092aa17562265be2e956b5f",
       "name": "libunistring",
       "pkg_version": "1.5"
     },
     {
-      "formula_sha256": "ce98fd5a27fe5e0d9114f0d31507c6735a5784974b4aa0f5a6fa59bece96bf84",
+      "formula_sha256": "1f434a29891ef89b8b8bdb6e29009156d6a795540f7006d346da20a7a5e97eff",
       "name": "libuv",
       "pkg_version": "1.53.0"
     },
     {
-      "formula_sha256": "875b739d1909a112fd8e8bbfbdcb0981fadd355494b26f788b192e97070737ce",
+      "formula_sha256": "7ae3ac35c9e8f99fd8069816cf51a402da72770ce71b36c5ca2bc5316bb2cbac",
       "name": "lpeg",
       "pkg_version": "1.1.0_2"
     },
     {
-      "formula_sha256": "b5a72046e80df140d0272542984d1e99524a816becb686b93a758cca3a4b356a",
+      "formula_sha256": "a560ef105628b74801d043edb1b38ec76fc818c20f60fda47c999c98b9e3c8a3",
       "name": "luajit",
-      "pkg_version": "2.1.1795119671"
+      "pkg_version": "2.1.1795877850"
     },
     {
-      "formula_sha256": "524b1f58d41e8420a8244644a78755fd43fc073625af873843669c159e23e1fc",
+      "formula_sha256": "a9eecebb8e264c102e5f9e420b62c3d28b57d248f45d6ef4f46070a0a84e718e",
       "name": "luv",
       "pkg_version": "1.53.0-1"
     },
     {
-      "formula_sha256": "b68df2775b98e7b808c52da05128d6dd5685f6dafc044958d22aee53525aaf7a",
+      "formula_sha256": "958bc19ce9f21fed71665f2606d5a8a5a994d1601054f75e2dc48cb6cba5b172",
       "name": "neovim",
       "pkg_version": "0.12.6"
     },
     {
-      "formula_sha256": "51fbaa5b137cfeeb1e04882d7ba341913fe63a1aa6505189e017220a94faf8ce",
+      "formula_sha256": "92899516791782677b07e69bb62f3edb89bd0c1ad821f9af33657f48a5aef29c",
       "name": "tree-sitter",
       "pkg_version": "0.27.2"
     },
     {
-      "formula_sha256": "1f26d690916215f63a0c1b6ea80bde4b535c87cd81d280d5c7aff2584b575d63",
+      "formula_sha256": "9b80f05a70f5f83c24685da8e2b65649b9fa934fde564fcbd62fb3cdba8b04c4",
       "name": "unibilium",
       "pkg_version": "2.1.4"
     },
     {
-      "formula_sha256": "f5d8327be5ad5b71700af9011c1b0066950d524acd49820a4c3f0d24e6f1d1c0",
+      "formula_sha256": "69d881d0cca82ac22fc6906ec9d9824364894eb324024ba776de3f6c72ddf53a",
       "name": "utf8proc",
       "pkg_version": "2.12.0"
     }
   ],
   "schema": 1,
-  "sha256": "ae520db7fdfa2585f8ed42b4a9fff293fb6890370114e9c17153fe55f472b6ac",
-  "size": 11202051,
+  "sha256": "85377629d858792a2efaa27ae3159d48b83288e0a70b65c94626ec4c328c2571",
+  "size": 11204417,
   "source": {
     "filename": "neovide--0.17.4.sources.tar.gz",
-    "sha256": "f6da59bf4fcd1047ab6e0111c9ed8bc78af966ab6975f9f25ece0172f4655339",
-    "size": 68593170
+    "sha256": "5081ea1b33a926caa85b8d599541804d6754196614c5c9187f6ac6411ac0f926",
+    "size": 68594575
   },
   "tag": "sequoia",
   "version": "0.17.4",
   "version_scheme": 0,
-  "workflow_commit": "b8a03871b4c8ed73209552205db544669d57ed09"
+  "workflow_commit": "9538294dd954563e46c037a32be812969f8eeb92"
 }
