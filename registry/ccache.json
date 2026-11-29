@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "ac86092f0d4f5e331e1a7d58cd0ba86a29983edc",
+  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "bb8be67efd4cdcea38d7624f148cdbbdf2d8f258",
+  "core_commit": "aa9bbabd79c8ede40b9c21e7a2b4e78847d400dc",
   "filename": "ccache--4.14.3.sequoia.bottle.tar.gz",
-  "formula_sha256": "6e1ce01de1a0065efabd6c12700f7d1957cb985e842f375dc3e9882404705dc4",
+  "formula_sha256": "ab447054091aedd82c3f38906982d81a399057f39808f4664fad5e10b503bd8f",
   "license": "GPL-3.0-or-later",
   "name": "ccache",
   "pkg_version": "4.14.3",
   "recipe_sha256": "cc0f277b686afe06a3759f7ed751afea21d36de2f0d44bdb162ca46b21f376ea",
-  "release": "intel-46003583515-1-ccache",
+  "release": "intel-46214690973-1-ccache",
   "revision": 0,
-  "run_id": "46003583515",
+  "run_id": "46214690973",
   "runtime_dependencies": [
     {
       "formula_sha256": "dd4cc81f6e67b6d9b0d6b9cd01dfd99dfb85bc021e4d557d19f74b0ebc5ba7a3",
@@ -24,12 +24,12 @@
       "pkg_version": "2026-11-05"
     },
     {
-      "formula_sha256": "7aced41e0896abf5f58833f3112a075b2364ead07735098488dac2f5a1000d6a",
+      "formula_sha256": "c1dc2e5d9900dae26e4da28468a8c857018d773a0b12695b1386798056f160c0",
       "name": "fmt",
       "pkg_version": "12.2.1"
     },
     {
-      "formula_sha256": "a593f395c20996a0142dd1732dbbaa64bddc989219b05ea2fbf2a0ce138dd3ec",
+      "formula_sha256": "0d79016fdff994dae833d24b3e5d5e18a4873e3f4fc7504d47338c80aed1a144",
       "name": "hiredis",
       "pkg_version": "1.5.1"
     },
@@ -44,7 +44,7 @@
       "pkg_version": "4.1.0"
     },
     {
-      "formula_sha256": "b0d23e37937384093f3b79a1f953602633ac89865f1b03ca3846c982fcf553ad",
+      "formula_sha256": "9e5b762346bd281e9fc42e53dcdfacb274a7f5509d601340a903f3214cacd347",
       "name": "xxhash",
       "pkg_version": "0.8.4"
     },
@@ -60,15 +60,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "61879bb5b31cacc4527a90af9f1818a9ede99833493625600445270117d76220",
-  "size": 705358,
+  "sha256": "ca81bc1267ddf7cbb250c9981ce8109cc590cce37ad41a17faba98134e4eecd8",
+  "size": 705248,
   "source": {
     "filename": "ccache--4.14.3.sources.tar.gz",
-    "sha256": "3eb2c73f7a44404328e6bf4044019b67bcc7d628d3ad6064c3f4a392348dc295",
-    "size": 582432
+    "sha256": "6fcf87461d5b037915b67796804829651f3636529045e916961349e7a9c22615",
+    "size": 582483
   },
   "tag": "sequoia",
   "version": "4.14.3",
   "version_scheme": 0,
-  "workflow_commit": "d6c2f0503e1d914411636b88cf9ab009f2507097"
+  "workflow_commit": "4abc70ec22e032cc2469b119aa4c404a31eab08e"
 }
