@@ -2,16 +2,16 @@
   "arch": "x86_64",
   "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "2ecad2755b1cf8935ccdd90de1d57aef38981328",
+  "core_commit": "aa9bbabd79c8ede40b9c21e7a2b4e78847d400dc",
   "filename": "neovim--0.12.6.sequoia.bottle.tar.gz",
   "formula_sha256": "958bc19ce9f21fed71665f2606d5a8a5a994d1601054f75e2dc48cb6cba5b172",
   "license": "Apache-2.0",
   "name": "neovim",
   "pkg_version": "0.12.6",
   "recipe_sha256": "7fb489c302be031b6ab60fbd7380898e99f7d758392f6ccdf28af2c0cc88577f",
-  "release": "intel-46184691989-1-neovim",
+  "release": "intel-46220715212-1-neovim",
   "revision": 0,
-  "run_id": "46184691989",
+  "run_id": "46220715212",
   "runtime_dependencies": [
     {
       "formula_sha256": "8a73e85d8ff0a88024b482ccbe8332e323459cfb95702c926d07b1a1188e88e5",
@@ -39,9 +39,9 @@
       "pkg_version": "1.1.0_2"
     },
     {
-      "formula_sha256": "615a9a00810e8e2f7fe02c7b62443b148ab9bd900dbca4314cb6685acb11ff80",
+      "formula_sha256": "a560ef105628b74801d043edb1b38ec76fc818c20f60fda47c999c98b9e3c8a3",
       "name": "luajit",
-      "pkg_version": "2.1.1795687819"
+      "pkg_version": "2.1.1795877850"
     },
     {
       "formula_sha256": "a9eecebb8e264c102e5f9e420b62c3d28b57d248f45d6ef4f46070a0a84e718e",
@@ -65,15 +65,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "dbe983860414c2dc5a92f1a526697d94c66260fd0d0b50e00cd6e79412addae5",
-  "size": 8363037,
+  "sha256": "2a163dc4aab1731b0330b0eb975a277d4593f7cf51f5f3709e16252e5651123f",
+  "size": 8362995,
   "source": {
     "filename": "neovim--0.12.6.sources.tar.gz",
-    "sha256": "773b2d95b3c1b5c91180506d68103a90d35a6a6bad0d6a58fe53a23f16312fdf",
-    "size": 14989802
+    "sha256": "bb25b8efded38b9984c1ffb3051ce943b4f9d1a57d1978dcbace2fb53875e08b",
+    "size": 14989785
   },
   "tag": "sequoia",
   "version": "0.12.6",
   "version_scheme": 0,
-  "workflow_commit": "04c31975a683130bc3c20378c8125a3d3765afed"
+  "workflow_commit": "4943f755fe16d62ebb3bab3bc56d74ff6ee3e5db"
 }
