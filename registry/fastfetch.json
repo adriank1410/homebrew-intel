@@ -1,34 +1,34 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f101d8893c193069012d6a017601baca04ea4c83",
+  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
   "cellar": "any",
-  "core_commit": "ff4b87a68db264867c8c57bfcab702bea3397158",
-  "filename": "fastfetch--2.71.0.sequoia.bottle.tar.gz",
-  "formula_sha256": "37948e3ef80a77ddfc2684e701359cf8080fe3a9f9ce9a357dcc9fc07cd11c22",
+  "core_commit": "941ded336c5487681bbdb34154919122b374f0a6",
+  "filename": "fastfetch--2.72.0.sequoia.bottle.tar.gz",
+  "formula_sha256": "b6b0d8aa15b360e4adbda4175f7c8fcefce78d0785f828641f2e37db58e7a57a",
   "license": "MIT",
   "name": "fastfetch",
-  "pkg_version": "2.71.0",
-  "recipe_sha256": "ed50fdf752d4626b8ac321f594e75cb3641e8d9a49cf0c493f58b16fcd0b8513",
-  "release": "intel-42288846666-1-fastfetch",
+  "pkg_version": "2.72.0",
+  "recipe_sha256": "cdc74a2db80c1a4c52758a5859cb8ed7159c3b0cff1afb26a25fcdd602648c4b",
+  "release": "intel-46291440454-1-fastfetch",
   "revision": 0,
-  "run_id": "42288846666",
+  "run_id": "46291440454",
   "runtime_dependencies": [
     {
-      "formula_sha256": "6ee015de665c24320066398829a1b562759fb94a89645f07e54e6ebc867753be",
+      "formula_sha256": "bbc82a36365ed1192d1d6233fafe86476ffc2599f868ccc3ed56edc40d27583d",
       "name": "yyjson",
       "pkg_version": "0.13.0"
     }
   ],
   "schema": 1,
-  "sha256": "8fbf9a205e745da1239633a25ce597540a0540be83a6a4adcf86483dbd4801c5",
-  "size": 675453,
+  "sha256": "d0a6a7a612628ba765ac6299426f0d8e736602ca0a2d1bc4125cb993a7bfed75",
+  "size": 678437,
   "source": {
-    "filename": "fastfetch--2.71.0.sources.tar.gz",
-    "sha256": "266043d26b91eda9d704c8b2b28b99522c979097906e72947b5d971d3f8911b8",
-    "size": 2015976
+    "filename": "fastfetch--2.72.0.sources.tar.gz",
+    "sha256": "ebadbee0628d972671cd72f3087e5a5f7f8029264d0f7d9c82f04adcd199e413",
+    "size": 2055157
   },
   "tag": "sequoia",
-  "version": "2.71.0",
+  "version": "2.72.0",
   "version_scheme": 0,
-  "workflow_commit": "cbeb04640c9a9dc3dcc68dbfb18d4aec5c0dcdf1"
+  "workflow_commit": "fcb80a77737bf884931553c00dd10c23c1d4784d"
 }
