@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "038f8a18bc3167cf4d6ad2a1c782559781f592cf",
+  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
   "cellar": "any_skip_relocation",
-  "core_commit": "afd0c4b2b880c517d5bcdfd483b303b25df86790",
+  "core_commit": "aa9bbabd79c8ede40b9c21e7a2b4e78847d400dc",
   "filename": "asciidoctor--2.0.26.sequoia.bottle.tar.gz",
-  "formula_sha256": "bc9ed3c96a5802b8f5587c83b61370c520d1397adbe3c547e8987c686cff0c33",
+  "formula_sha256": "7e497bd6d528f5d5293737ff8d69cc4c7225f91c8ed7032edaa25eb9d94e1abe",
   "license": "MIT",
   "name": "asciidoctor",
   "pkg_version": "2.0.26",
   "recipe_sha256": "69fec9dea035baca35a84fd050e571c8dbcad865d3942bfee1b4a2a05116beea",
-  "release": "intel-45764662722-1-ccache",
+  "release": "intel-46214690973-1-git-lfs",
   "revision": 0,
-  "run_id": "45764662722",
+  "run_id": "46214690973",
   "runtime_dependencies": [
     {
       "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
@@ -29,21 +29,21 @@
       "pkg_version": "4.1.0"
     },
     {
-      "formula_sha256": "49d8624feb937c8639a52782e955dc12da8f9e41f12826da3c13963c7738567c",
+      "formula_sha256": "cdac63ac59634fafe3efb359af63a4e0e8b1d1de156d274041c9cd1da0766665",
       "name": "ruby",
       "pkg_version": "4.0.10"
     }
   ],
   "schema": 1,
-  "sha256": "54e46b5bf01cfd59db258558511b9883f0cfeed366b60de51c44e8489c743426",
-  "size": 13809738,
+  "sha256": "fbbbdbce10b91ec502d8a9157d77fcf93a79d494e14b7223c6625ca5bd2ceaa5",
+  "size": 13809901,
   "source": {
     "filename": "asciidoctor--2.0.26.sources.tar.gz",
-    "sha256": "98d5714d306825d3fb319e2d4dac2162ecee5e97a45ea499ef898490656f86d0",
-    "size": 8133125
+    "sha256": "4c48e230e971168acfcf6c63fc6e2efbfac75a6c6f3cb65891dcabcde6bedced",
+    "size": 8133228
   },
   "tag": "sequoia",
   "version": "2.0.26",
   "version_scheme": 0,
-  "workflow_commit": "2cd35567b08db3b89037f74bcea3208b760587f3"
+  "workflow_commit": "4abc70ec22e032cc2469b119aa4c404a31eab08e"
 }
