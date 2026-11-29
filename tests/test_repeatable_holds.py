@@ -50,6 +50,32 @@ def asf_records():
     }
 
 
+OPENJDK_SHA = "bb339d2accb05944" + "0" * 48
+OPENJDK_RUNTIME = ["freetype", "giflib", "harfbuzz", "jpeg-turbo", "libpng", "little-cms2"]
+OPENJDK_BUILD = ["autoconf", "pkgconf"]
+ARM64_LOG = (
+    "intelbrew CI: brew failed (1): ::warning::building from source is not supported!\n"
+    "openjdk: The arm64 architecture is required for this software.\n"
+    "::error::openjdk: An unsatisfied requirement failed this build.\n"
+)
+
+
+def openjdk_plan(root_sha=OPENJDK_SHA):
+    # Run 46291440454 (core 941ded336c54): every direct dependency hash drifted
+    # from the published 27.0.1.0.3 record after homebrew-core added
+    # manifest_sha256 to the bottle blocks, and build deps are never published.
+    nodes = {"openjdk": {"name": "openjdk", "formula_sha256": root_sha,
+                         "runtime": OPENJDK_RUNTIME, "build": OPENJDK_BUILD, "test": []}}
+    for index, name in enumerate(OPENJDK_RUNTIME + OPENJDK_BUILD):
+        nodes[name] = {"name": name, "formula_sha256": format(index + 1, "x") * 64}
+    return {"nodes": nodes}
+
+
+def openjdk_records():
+    return {"openjdk": {"formula_sha256": "9d76c1ee" + "0" * 56, "runtime_dependencies": [
+        {"name": name, "pkg_version": "1", "formula_sha256": "f" * 64} for name in OPENJDK_RUNTIME]}}
+
+
 class FormulaTestEnvTests(unittest.TestCase):
     def test_ci_brew_test_matches_official_github_actions(self):
         with patch.dict(os.environ, {"GITHUB_ACTIONS_HOMEBREW_SELF_HOSTED": "1", "GH_TOKEN": "secret"}, clear=False):
@@ -191,6 +217,51 @@ class RepeatableHoldTests(unittest.TestCase):
                 "error CA1307 plus curl: (28) Timeout",
             )
             self.assertFalse((Path(folder) / "intelbrew-failure" / "intelbrew-failure.json").exists())
+
+    def test_wide_dependency_drift_still_leaves_dependency_sensitive_signatures_unheld(self):
+        self.assertIsNone(hold_descriptor("openjdk", openjdk_plan(), openjdk_records()))
+        self.assertIsNone(hold_descriptor(
+            "openjdk", openjdk_plan(), openjdk_records(), "dotnet_analyzer_CA1307"))
+
+    def test_arm64_requirement_pairs_only_the_root_formula_hash(self):
+        self.assertEqual(classify_build_failure(ARM64_LOG), "arch_arm64_required")
+        descriptor = hold_descriptor("openjdk", openjdk_plan(), openjdk_records(), "arch_arm64_required")
+        self.assertEqual(descriptor, {"name": "openjdk", "formula_sha256": OPENJDK_SHA, "dependencies": []})
+        self.assertIn("formula file only", describe_hold(descriptor, "arch_arm64_required", 2))
+
+    def test_openjdk_first_arm64_failure_writes_evidence_despite_wide_drift(self):
+        with tempfile.TemporaryDirectory() as folder, patch.dict(
+            os.environ, {"INTELBREW_FAILURE_DIR": folder, "GITHUB_ACTIONS": "true"}, clear=False
+        ), patch("intelbrew.ci.load_failure_history", return_value=[]):
+            _maybe_convert_repeatable_hold(
+                "openjdk", openjdk_plan(), openjdk_records(),
+                {"repository": "adriank1410/homebrew-intel"}, ARM64_LOG)
+            record = json.loads((Path(folder) / "intelbrew-failure" / "intelbrew-failure.json").read_text())
+            self.assertEqual(record["signature"], "arch_arm64_required")
+            self.assertEqual(record["formula_sha256"], OPENJDK_SHA)
+            self.assertEqual(record["dependencies"], [])
+
+    def test_openjdk_second_arm64_failure_converts_and_then_skips_the_compile(self):
+        descriptor = hold_descriptor("openjdk", openjdk_plan(), openjdk_records(), "arch_arm64_required")
+        first = make_failure_record(descriptor, "arch_arm64_required", "46244815507")
+        with tempfile.TemporaryDirectory() as folder, patch.dict(
+            os.environ, {"INTELBREW_FAILURE_DIR": folder, "GITHUB_ACTIONS": "true"}, clear=False
+        ), patch("intelbrew.ci.load_failure_history", return_value=[first]):
+            with self.assertRaises(RepeatableHold) as raised:
+                _maybe_convert_repeatable_hold(
+                    "openjdk", openjdk_plan(), openjdk_records(),
+                    {"repository": "adriank1410/homebrew-intel"}, ARM64_LOG)
+            self.assertIn("2 consecutive classified failures", str(raised.exception))
+        history = [make_failure_record(descriptor, "arch_arm64_required", "46291440454"), first]
+        with tempfile.TemporaryDirectory() as folder, patch.dict(
+            os.environ, {"INTELBREW_FAILURE_DIR": folder, "GITHUB_ACTIONS": "true"}, clear=False
+        ), patch("intelbrew.ci.load_failure_history", return_value=history):
+            with self.assertRaises(RepeatableHold):
+                _maybe_raise_prior_hold("openjdk", openjdk_plan(), openjdk_records(),
+                                        {"repository": "adriank1410/homebrew-intel"})
+            # A new openjdk formula file expires the hold and compiles again.
+            _maybe_raise_prior_hold("openjdk", openjdk_plan(root_sha="e" * 64), openjdk_records(),
+                                    {"repository": "adriank1410/homebrew-intel"})
 
     def test_main_returns_zero_for_a_confirmed_hold_and_writes_outputs(self):
         with tempfile.TemporaryDirectory() as folder:
