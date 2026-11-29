@@ -94,6 +94,30 @@ class RepeatableHoldTests(unittest.TestCase):
         self.assertIsNone(classify_build_failure("unrelated compiler error"))
         self.assertIsNone(classify_build_failure(""))
 
+    def test_benign_numbers_and_package_names_do_not_look_transient(self):
+        # Seen on openjdk runs: a dependency pour summary hid the arm64 signature.
+        output = (
+            "/usr/local/Cellar/glib/2.90.2: 502 files, 39.1MB\n"
+            "/usr/local/Cellar/ca-certificates/2026-11-01: 4 files, 230KB\n"
+            "openjdk: The arm64 architecture is required for this software."
+        )
+        self.assertEqual(classify_build_failure(output), "arch_arm64_required")
+
+    def test_real_transient_errors_still_stay_red(self):
+        for noise in (
+            "curl: (22) The requested URL returned error: 502",
+            "HTTP/2 503",
+            "HTTP 429 from ghcr.io",
+            "504 Gateway Timeout",
+            "error: 429",
+            "SSL certificate problem: unable to get local issuer certificate",
+            "TLS handshake failed",
+            "unexpected EOF",
+        ):
+            with self.subTest(noise=noise):
+                self.assertIsNone(classify_build_failure(
+                    "The arm64 architecture is required for this software\n" + noise))
+
     def test_hold_pair_is_the_root_plus_at_most_two_drifted_dependencies(self):
         descriptor = hold_descriptor("archi-steam-farm", asf_plan(), asf_records())
         self.assertEqual(descriptor["name"], "archi-steam-farm")
