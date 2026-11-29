@@ -296,6 +296,9 @@ If the same log also matches a transient pattern (timeout, cancellation, disk,
 TLS, HTTP 5xx, download failure), the failure stays red. The hold pair is the
 root formula hash plus at most two drifted dependency hashes; a wider graph is
 left unheld.
+The arm64 requirement is decided by the root recipe before anything compiles,
+so its pair is the root formula hash alone; a bulk homebrew-core edit that
+drifts many dependency hashes cannot leave it unheld.
 
 The first classified failure stays red and uploads
 `intelbrew-failure-<root>`. The second consecutive matching record on that
