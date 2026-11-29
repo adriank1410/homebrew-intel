@@ -51,12 +51,14 @@ def _notice(message:str)->None:
 
 
 def _maybe_raise_prior_hold(root,plan,records,config)->None:
-    descriptor=hold_descriptor(root,plan,records)
-    if descriptor is None:
+    if not isinstance((plan.get("nodes") or {}).get(root),dict):
         return
     history=load_failure_history(config["repository"],root) if os.environ.get("GITHUB_ACTIONS") else []
     # Without a signature we only skip when two records already agree on this pair.
     if len(history)<2 or history[0].get("signature")!=history[1].get("signature"):
+        return
+    descriptor=hold_descriptor(root,plan,records,history[0]["signature"])
+    if descriptor is None:
         return
     if consecutive_matches(history,descriptor,history[0]["signature"])<2:
         return
@@ -67,8 +69,10 @@ def _maybe_raise_prior_hold(root,plan,records,config)->None:
 
 def _maybe_convert_repeatable_hold(root,plan,records,config,output:str)->None:
     signature=classify_build_failure(output)
-    descriptor=hold_descriptor(root,plan,records)
-    if signature is None or descriptor is None:
+    if signature is None:
+        return
+    descriptor=hold_descriptor(root,plan,records,signature)
+    if descriptor is None:
         return
     history=load_failure_history(config["repository"],root) if os.environ.get("GITHUB_ACTIONS") else []
     evidence=consecutive_matches(history,descriptor,signature)
