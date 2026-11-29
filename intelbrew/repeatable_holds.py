@@ -30,6 +30,13 @@ TRANSIENT = re.compile(
     r"\bEOF\b|network is unreachable|failed to download|temporary failure",
     re.I,
 )
+# Signatures decided by the root recipe alone, before anything compiles: brew
+# rejects `depends_on arch: :arm64` on Intel whatever the dependency hashes are.
+# Their hold pair is only the root formula hash, so a bulk homebrew-core edit
+# (for example manifest_sha256 in every bottle block) that drifts many
+# dependency hashes cannot widen the pair past MAX_DEPS. The hold still expires
+# as soon as the root formula file changes.
+ROOT_ONLY_SIGNATURES = frozenset({"arch_arm64_required"})
 MAX_DEPS = 2
 MAX_HISTORY = 10
 ARTIFACT_PREFIX = "intelbrew-failure-"
@@ -48,13 +55,15 @@ def classify_build_failure(output):
     return hits[0]
 
 
-def hold_descriptor(root, plan, records):
+def hold_descriptor(root, plan, records, signature=None):
     """Describe the root plus at most two formula-hash dependencies that drifted."""
     nodes = plan.get("nodes") if isinstance(plan, dict) else None
     meta = nodes.get(root) if isinstance(nodes, dict) else None
     if not isinstance(meta, dict):
         return None
     require_sha(meta.get("formula_sha256"))
+    if signature in ROOT_ONLY_SIGNATURES:
+        return {"name": canonical_name(root), "formula_sha256": meta["formula_sha256"], "dependencies": []}
     published = records.get(root) if isinstance(records, dict) else None
     published_deps = {}
     if isinstance(published, dict):
