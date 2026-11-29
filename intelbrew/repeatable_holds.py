@@ -20,10 +20,14 @@ SIGNATURES = (
     (re.compile(r"failed assertion `Target device architecture is nil'"), "metal_device_arch_nil"),
     (re.compile(r"static assertion failed|static_assert\s*\(", re.I), "static_assertion"),
 )
+# Status codes and short tokens need context: bare "502" also matches Homebrew's
+# "glib/2.90.2: 502 files" pour summary, and "certificate" matches ca-certificates.
 TRANSIENT = re.compile(
     r"timed? out|cancelled|no space left|connection reset|could not resolve|"
-    r"tls|certificate|curl:|HTTP [45]\d\d|429|502|503|504|EOF|network is unreachable|"
-    r"failed to download|temporary failure",
+    r"\btls\b|(?<![\w-])certificate|curl:|HTTP(?:/[\d.]+)?:? [45]\d\d\b|"
+    r"\b(?:status(?: code)?|error)[: ]+(?:429|50[234])\b|"
+    r"\b(?:429 Too Many Requests|502 Bad Gateway|503 Service Unavailable|504 Gateway Time-?out)|"
+    r"\bEOF\b|network is unreachable|failed to download|temporary failure",
     re.I,
 )
 MAX_DEPS = 2
