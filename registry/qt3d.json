@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "17fbd1a26be5a232c38ce78383adb3dd67c6eb13",
   "cellar": "any",
-  "core_commit": "941ded336c5487681bbdb34154919122b374f0a6",
-  "filename": "qt3d--6.12.0_1.sequoia.bottle.tar.gz",
-  "formula_sha256": "2ea401b93b1f8b5fe67144ed84a6de227518ca4bec7f2274795920d5c1cffc6f",
+  "core_commit": "fc101915d8b248f00dc613f423815fe5aef71e1e",
+  "filename": "qt3d--6.12.1.sequoia.bottle.tar.gz",
+  "formula_sha256": "854cfcad6c17c77badf0044590343989b66b0d31fc8be46a468411ab142f2d3f",
   "license": {
     "all_of": [
       {
@@ -19,11 +19,11 @@
     ]
   },
   "name": "qt3d",
-  "pkg_version": "6.12.0_1",
-  "recipe_sha256": "31a1c896e6b6228de4283c7773c5849e7a0e50fc563bb122e3cebcc8131f4cb7",
-  "release": "intel-46291440454-1-qt3d",
-  "revision": 1,
-  "run_id": "46291440454",
+  "pkg_version": "6.12.1",
+  "recipe_sha256": "b2926d6dbb4e51a8454a818ab8bc2c2c9ec64900daf9cdece49fde401bbbd774",
+  "release": "intel-46478554935-1-qt3d",
+  "revision": 0,
+  "run_id": "46478554935",
   "runtime_dependencies": [
     {
       "formula_sha256": "c3ddd3bb2bfad8a11175df25c044458713a1d966ad8fb25bcbbfb00e7c65eb9e",
@@ -176,24 +176,24 @@
       "pkg_version": "0.46.4"
     },
     {
-      "formula_sha256": "1912c9bc69fa4e81c28c65413580223219fb59938973bf885eeee99434022c0e",
+      "formula_sha256": "39e4ff2100fc69eefaaef18f5cdcf25f414ac1a6090ab4ed0ba3a05814761e4e",
       "name": "qtbase",
-      "pkg_version": "6.12.0_2"
+      "pkg_version": "6.12.1"
     },
     {
-      "formula_sha256": "8d3a9c5a12d2d5e0af643d6503e873130bd57d3aa6b2fd9ca07baf5e9111cf17",
+      "formula_sha256": "2887cb1322eb595a19cebde5c43fd035922bf13c081c7b619ce6494c59cb03a5",
       "name": "qtdeclarative",
-      "pkg_version": "6.12.0_1"
+      "pkg_version": "6.12.1"
     },
     {
-      "formula_sha256": "886201ab043731a9a4c76ab678a06adcb3290420a1392434efcc1f7d4d6dcf61",
+      "formula_sha256": "f18bbab2113460a86ab9fdb26a211c2a3fed72eb84d9bee23ceaade8acefe07a",
       "name": "qtshadertools",
-      "pkg_version": "6.12.0_1"
+      "pkg_version": "6.12.1"
     },
     {
-      "formula_sha256": "42c75b3edbf183f164e5735d6c412da46a8cca6f48adf48112e7a935a8f1ec56",
+      "formula_sha256": "4799239391a89bebfb9ae6948d5b7e5f9c33be4549687b6dbcb4f5bb61a54aa5",
       "name": "qtsvg",
-      "pkg_version": "6.12.0_1"
+      "pkg_version": "6.12.1"
     },
     {
       "formula_sha256": "93c653e874403dae25612322b0faee2fe4fd2c2387c76b7ccf91e3b6738e5393",
@@ -212,15 +212,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "72490be0982598dddbbc714c5ff4e4c5f0cfde91974205443bf63e6c1a5559a0",
-  "size": 3769476,
+  "sha256": "93d2e8489457066a11bf8984ecab3520bafbf9d5a3e8f37dd4f0f01ebbe6baa1",
+  "size": 3770202,
   "source": {
-    "filename": "qt3d--6.12.0_1.sources.tar.gz",
-    "sha256": "44bdea04ecf73d4a2bb258ac8556b4be1a251c39a5ee019c39746fbb46955e24",
-    "size": 141960344
+    "filename": "qt3d--6.12.1.sources.tar.gz",
+    "sha256": "ea8968730e45f59c1531cd15aa490012a1c32ee037b2d61336b2a4578bebfc33",
+    "size": 141983991
   },
   "tag": "sequoia",
-  "version": "6.12.0",
+  "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "fcb80a77737bf884931553c00dd10c23c1d4784d"
+  "workflow_commit": "877ebf45fe10de64f2254e543413768f625646b5"
 }
