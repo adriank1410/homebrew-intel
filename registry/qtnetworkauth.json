@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "17fbd1a26be5a232c38ce78383adb3dd67c6eb13",
   "cellar": "any",
-  "core_commit": "aa9bbabd79c8ede40b9c21e7a2b4e78847d400dc",
-  "filename": "qtnetworkauth--6.12.0_1.sequoia.bottle.tar.gz",
-  "formula_sha256": "4d91c47235e64adbc892814a89b2f56f5fe560fc207144e70e3f4b46483b29e7",
+  "core_commit": "fc101915d8b248f00dc613f423815fe5aef71e1e",
+  "filename": "qtnetworkauth--6.12.1.sequoia.bottle.tar.gz",
+  "formula_sha256": "e2ebba33e728b6422396d787d4855e39ee2487fb19c1b938e6481fcc42403ef6",
   "license": {
     "all_of": [
       "GPL-3.0-only",
@@ -12,11 +12,11 @@
     ]
   },
   "name": "qtnetworkauth",
-  "pkg_version": "6.12.0_1",
-  "recipe_sha256": "0d30e63213db1811c20d488071283be84a32ed255526f5c11a09257410e41d03",
-  "release": "intel-46235788438-1-qtnetworkauth",
-  "revision": 1,
-  "run_id": "46235788438",
+  "pkg_version": "6.12.1",
+  "recipe_sha256": "d6bfad8c673de80ecd049547e47618afd71b10af137daa658f43000642b4d325",
+  "release": "intel-46448067119-1-qtnetworkauth",
+  "revision": 0,
+  "run_id": "46448067119",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -164,9 +164,9 @@
       "pkg_version": "0.46.4"
     },
     {
-      "formula_sha256": "1912c9bc69fa4e81c28c65413580223219fb59938973bf885eeee99434022c0e",
+      "formula_sha256": "39e4ff2100fc69eefaaef18f5cdcf25f414ac1a6090ab4ed0ba3a05814761e4e",
       "name": "qtbase",
-      "pkg_version": "6.12.0_2"
+      "pkg_version": "6.12.1"
     },
     {
       "formula_sha256": "93c653e874403dae25612322b0faee2fe4fd2c2387c76b7ccf91e3b6738e5393",
@@ -185,15 +185,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "72f8eaa3c1d400f62b57d9ad77ab729a02db2b0201b92794a96b5233565d50e1",
-  "size": 138476,
+  "sha256": "c28b78f22f15ad085822139731ef3fd3f862d5cc905984ed7450690ca1555077",
+  "size": 138604,
   "source": {
-    "filename": "qtnetworkauth--6.12.0_1.sources.tar.gz",
-    "sha256": "81fd1bb206b5fe03a62632246cbd394eaf329279fe8eb4f0078ff3a8a4a0a096",
-    "size": 462636
+    "filename": "qtnetworkauth--6.12.1.sources.tar.gz",
+    "sha256": "f0471530fb66bf5ee7ae68e57bd75b766fac27dba6c8822337501cbf286f1ab3",
+    "size": 462555
   },
   "tag": "sequoia",
-  "version": "6.12.0",
+  "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "23303d795c8cbbc89e331bf9b0f28c669cdb6235"
+  "workflow_commit": "c1f915b53d7ca89aa4b4703464666aba66114fb9"
 }
