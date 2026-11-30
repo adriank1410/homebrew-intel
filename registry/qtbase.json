@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "17fbd1a26be5a232c38ce78383adb3dd67c6eb13",
   "cellar": "any",
-  "core_commit": "aa9bbabd79c8ede40b9c21e7a2b4e78847d400dc",
-  "filename": "qtbase--6.12.0_2.sequoia.bottle.tar.gz",
-  "formula_sha256": "1912c9bc69fa4e81c28c65413580223219fb59938973bf885eeee99434022c0e",
+  "core_commit": "fc101915d8b248f00dc613f423815fe5aef71e1e",
+  "filename": "qtbase--6.12.1.sequoia.bottle.tar.gz",
+  "formula_sha256": "39e4ff2100fc69eefaaef18f5cdcf25f414ac1a6090ab4ed0ba3a05814761e4e",
   "license": {
     "all_of": [
       {
@@ -24,11 +24,11 @@
     ]
   },
   "name": "qtbase",
-  "pkg_version": "6.12.0_2",
-  "recipe_sha256": "12389f1795c5d7149e9b499f118134453d498fcdabe9c2fa799437e059e354b4",
-  "release": "intel-46230943073-1-qtbase",
-  "revision": 2,
-  "run_id": "46230943073",
+  "pkg_version": "6.12.1",
+  "recipe_sha256": "cee8c7e97674c366e94d70c4f41f3ecf479afb04bc6cc273161d8194b252b6b2",
+  "release": "intel-46434897414-1-qtbase",
+  "revision": 0,
+  "run_id": "46434897414",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -192,15 +192,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "a629600af4d81ba4feb71d4a5969c1d2ecb9bc049682fe02d39eafd5fefe7319",
-  "size": 17643854,
+  "sha256": "53c97484f2bd8b6d7ec3ae88160ab628864afe5cfb0a27f0bf55a7966f5b64b4",
+  "size": 17703072,
   "source": {
-    "filename": "qtbase--6.12.0_2.sources.tar.gz",
-    "sha256": "621e0dd91fffcdac325c2ba3986690416a61884d4e9a88c24959a47c7bdbcda3",
-    "size": 51420600
+    "filename": "qtbase--6.12.1.sources.tar.gz",
+    "sha256": "b8f76efeb6fbd834ee52de119230969c9b83562c7f0512982084c06ac9c91bb3",
+    "size": 51660200
   },
   "tag": "sequoia",
-  "version": "6.12.0",
+  "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "5ce40864ddc90d8ea7b1ff52067d0f986433bbe3"
+  "workflow_commit": "52742229fbbbd801f0e4db0c396ef9dcffcc362f"
 }
