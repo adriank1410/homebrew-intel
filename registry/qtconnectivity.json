@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "17fbd1a26be5a232c38ce78383adb3dd67c6eb13",
   "cellar": "any",
-  "core_commit": "aa9bbabd79c8ede40b9c21e7a2b4e78847d400dc",
-  "filename": "qtconnectivity--6.12.0_1.sequoia.bottle.tar.gz",
-  "formula_sha256": "62974c81f09167663851d52275598e00dd97726e1e257459cbc69c3ba713784a",
+  "core_commit": "fc101915d8b248f00dc613f423815fe5aef71e1e",
+  "filename": "qtconnectivity--6.12.1.sequoia.bottle.tar.gz",
+  "formula_sha256": "950da3e13fc00615fa598798a1dd717c5d44a973d8f9452aaa6e2fc2aaa75f52",
   "license": {
     "all_of": [
       {
@@ -18,11 +18,11 @@
     ]
   },
   "name": "qtconnectivity",
-  "pkg_version": "6.12.0_1",
-  "recipe_sha256": "2fa8928debb66ec8208872ec190e33668a84440cce5be84d0e6b633ead1aa049",
-  "release": "intel-46235788438-1-qtconnectivity",
-  "revision": 1,
-  "run_id": "46235788438",
+  "pkg_version": "6.12.1",
+  "recipe_sha256": "58bfecd43d93efb143debb746ebcf75709048c473ec9208815cc890e8577e9b4",
+  "release": "intel-46448067119-1-qtconnectivity",
+  "revision": 0,
+  "run_id": "46448067119",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -170,9 +170,9 @@
       "pkg_version": "0.46.4"
     },
     {
-      "formula_sha256": "1912c9bc69fa4e81c28c65413580223219fb59938973bf885eeee99434022c0e",
+      "formula_sha256": "39e4ff2100fc69eefaaef18f5cdcf25f414ac1a6090ab4ed0ba3a05814761e4e",
       "name": "qtbase",
-      "pkg_version": "6.12.0_2"
+      "pkg_version": "6.12.1"
     },
     {
       "formula_sha256": "93c653e874403dae25612322b0faee2fe4fd2c2387c76b7ccf91e3b6738e5393",
@@ -191,15 +191,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "725a441348d3e9f8643944cbc75049ef023016c3e90457e72f526805a8b9ad28",
-  "size": 435339,
+  "sha256": "cec7fe3ab81df186b5b7838cda6f13252c2c01f5e5c1b22779a1d9b5b377c807",
+  "size": 436185,
   "source": {
-    "filename": "qtconnectivity--6.12.0_1.sources.tar.gz",
-    "sha256": "6bc6bb13c2c2f6a6d58d7a5bee59d25e65febeb0493049e8fff236da19ffd132",
-    "size": 1103506
+    "filename": "qtconnectivity--6.12.1.sources.tar.gz",
+    "sha256": "9e4f88bec0f0058f50f4b677e1fc1fae5276d851cf2d259c7939a559cecc8685",
+    "size": 1126088
   },
   "tag": "sequoia",
-  "version": "6.12.0",
+  "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "23303d795c8cbbc89e331bf9b0f28c669cdb6235"
+  "workflow_commit": "c1f915b53d7ca89aa4b4703464666aba66114fb9"
 }
