@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "96c963e7eb934ecb61c3ee668b3f77d91be59131",
+  "brew_commit": "17fbd1a26be5a232c38ce78383adb3dd67c6eb13",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "310a8735f63eb49df327d4a5251f96fb94cb3658",
-  "filename": "hashcat--8.0.0.sequoia.bottle.tar.gz",
-  "formula_sha256": "1bde25e59d2abbbe5a52daaf6c855a24f006f86f7958693de94cb89370125164",
+  "core_commit": "fc101915d8b248f00dc613f423815fe5aef71e1e",
+  "filename": "hashcat--8.1.0.sequoia.bottle.tar.gz",
+  "formula_sha256": "6fa27bf3f8eeea90876758544a7db29893c0d6af43d3be3bcd9ae6515ee8a783",
   "license": {
     "all_of": [
       "MIT",
@@ -13,22 +13,22 @@
     ]
   },
   "name": "hashcat",
-  "pkg_version": "8.0.0",
-  "recipe_sha256": "6d9d50b66b36508d35b8e22363102849715e133db9b2ce96cda2a9baea952fcf",
-  "release": "intel-46083558041-1-hashcat",
+  "pkg_version": "8.1.0",
+  "recipe_sha256": "f48534b0f027964d2b0093e6672f3d7b98190707e076f6177793cf0c9b17ef18",
+  "release": "intel-46434897414-1-hashcat",
   "revision": 0,
-  "run_id": "46083558041",
+  "run_id": "46434897414",
   "runtime_dependencies": [],
   "schema": 1,
-  "sha256": "3b0af027e685603c1badb62912fa477399e32b9c5388ab160277df3bc52694df",
-  "size": 29291502,
+  "sha256": "c5622baf5e8e3c637ad3af66e16bf90cdc8463e813e30fdd847ca26ed49831c9",
+  "size": 32415400,
   "source": {
-    "filename": "hashcat--8.0.0.sources.tar.gz",
-    "sha256": "3817d8f423790e2e85774219b0229bfb3176b7ec082d4caa3a745fba794287e7",
-    "size": 24319539
+    "filename": "hashcat--8.1.0.sources.tar.gz",
+    "sha256": "789442de3f29e35e6b8f360f9e20e2febefc4f9e7a6b943faf805304899bd5ba",
+    "size": 27267208
   },
   "tag": "sequoia",
-  "version": "8.0.0",
+  "version": "8.1.0",
   "version_scheme": 1,
-  "workflow_commit": "5f5ce9667716bf575e9565ac7eb5f695381917af"
+  "workflow_commit": "52742229fbbbd801f0e4db0c396ef9dcffcc362f"
 }
