@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "17fbd1a26be5a232c38ce78383adb3dd67c6eb13",
   "cellar": "any",
-  "core_commit": "aa9bbabd79c8ede40b9c21e7a2b4e78847d400dc",
-  "filename": "qtimageformats--6.12.0.sequoia.bottle.tar.gz",
-  "formula_sha256": "5f79eef7a1f6fcefc8b1d64d7f8ccb1991d8db4954a331844e707174e957c448",
+  "core_commit": "fc101915d8b248f00dc613f423815fe5aef71e1e",
+  "filename": "qtimageformats--6.12.1.sequoia.bottle.tar.gz",
+  "formula_sha256": "37b6bb4c63f420dda0eeeb880ddfa0092d9e5505cd7a1457f133d16f05bb87e5",
   "license": {
     "all_of": [
       {
@@ -18,11 +18,11 @@
     ]
   },
   "name": "qtimageformats",
-  "pkg_version": "6.12.0",
-  "recipe_sha256": "903b6e5e413997c763bd723b31665170c16649452ae2c30ca8fa5dbc01e35349",
-  "release": "intel-46235788438-1-qtimageformats",
+  "pkg_version": "6.12.1",
+  "recipe_sha256": "a2a169b9e414220f94e772545f331e34a763a779b7f3102be345ab66c4bfca84",
+  "release": "intel-46448067119-1-qtimageformats",
   "revision": 0,
-  "run_id": "46235788438",
+  "run_id": "46448067119",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -180,9 +180,9 @@
       "pkg_version": "0.46.4"
     },
     {
-      "formula_sha256": "1912c9bc69fa4e81c28c65413580223219fb59938973bf885eeee99434022c0e",
+      "formula_sha256": "39e4ff2100fc69eefaaef18f5cdcf25f414ac1a6090ab4ed0ba3a05814761e4e",
       "name": "qtbase",
-      "pkg_version": "6.12.0_2"
+      "pkg_version": "6.12.1"
     },
     {
       "formula_sha256": "34677b519578961755505f160f15fa20cf7774e0d6c63640b58be033e8c9e154",
@@ -206,15 +206,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "732bff6aab71bf724e3a42f988679571efa9d97027d34aac1bcabb7205860bca",
-  "size": 101652,
+  "sha256": "b448cc9cad1fddb209e59e0435e7443da6985c74af7ee3e69b958352cb7f13e0",
+  "size": 101670,
   "source": {
-    "filename": "qtimageformats--6.12.0.sources.tar.gz",
-    "sha256": "ca43ba4816592e5beb453803d7b02f6a50615bb9bd209962f6b44d4f52e8f855",
-    "size": 1882788
+    "filename": "qtimageformats--6.12.1.sources.tar.gz",
+    "sha256": "a06fe9971d733b56ab3d09e3f2bfcd9d01bde984f0b06568bb3c9fdbc2dad8fe",
+    "size": 1881671
   },
   "tag": "sequoia",
-  "version": "6.12.0",
+  "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "23303d795c8cbbc89e331bf9b0f28c669cdb6235"
+  "workflow_commit": "c1f915b53d7ca89aa4b4703464666aba66114fb9"
 }
