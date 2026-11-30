@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "17fbd1a26be5a232c38ce78383adb3dd67c6eb13",
   "cellar": "any",
-  "core_commit": "aa9bbabd79c8ede40b9c21e7a2b4e78847d400dc",
-  "filename": "qttasktree--6.12.0_1.sequoia.bottle.tar.gz",
-  "formula_sha256": "f9cdbc387faa2fd292854467eb726c4cbb14744f3aef54815f981abccca63b4b",
+  "core_commit": "fc101915d8b248f00dc613f423815fe5aef71e1e",
+  "filename": "qttasktree--6.12.1.sequoia.bottle.tar.gz",
+  "formula_sha256": "c97335a9959b02076bdf2636ae395efa0890ff1c34e0c569185c18f1e17b51bf",
   "license": {
     "all_of": [
       {
@@ -18,11 +18,11 @@
     ]
   },
   "name": "qttasktree",
-  "pkg_version": "6.12.0_1",
-  "recipe_sha256": "7bdf42ed88b585e5a18bd8ce2da59810f649bafa288d95cadc444a02a752f1d0",
-  "release": "intel-46235788438-1-qttasktree",
-  "revision": 1,
-  "run_id": "46235788438",
+  "pkg_version": "6.12.1",
+  "recipe_sha256": "27f2e7b8d5450d1ec191c10f2b0dc5c7e32fc5ac00c0d8e7abc42d9ebcf942bb",
+  "release": "intel-46448067119-1-qttasktree",
+  "revision": 0,
+  "run_id": "46448067119",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -170,9 +170,9 @@
       "pkg_version": "0.46.4"
     },
     {
-      "formula_sha256": "1912c9bc69fa4e81c28c65413580223219fb59938973bf885eeee99434022c0e",
+      "formula_sha256": "39e4ff2100fc69eefaaef18f5cdcf25f414ac1a6090ab4ed0ba3a05814761e4e",
       "name": "qtbase",
-      "pkg_version": "6.12.0_2"
+      "pkg_version": "6.12.1"
     },
     {
       "formula_sha256": "93c653e874403dae25612322b0faee2fe4fd2c2387c76b7ccf91e3b6738e5393",
@@ -191,15 +191,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "e8b9aaf8498b1be6aa943a13f0a35efefc06f2841ebfec7e29811e8c2b2be1ec",
-  "size": 137977,
+  "sha256": "21aea4a5fea24816f702bbf69cbfc9a5dbab7e92c6bc2ab77c8ffbc64e34440d",
+  "size": 141013,
   "source": {
-    "filename": "qttasktree--6.12.0_1.sources.tar.gz",
-    "sha256": "c7ae7d7fdeeb51c581ec3534cf8f577287c7b15968e5bc57f1d5f57477dcc59d",
-    "size": 291719
+    "filename": "qttasktree--6.12.1.sources.tar.gz",
+    "sha256": "340364797eae2a7b49947f5cc9175ef32dd989e463735bac7a5f3275f507c4e2",
+    "size": 292188
   },
   "tag": "sequoia",
-  "version": "6.12.0",
+  "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "23303d795c8cbbc89e331bf9b0f28c669cdb6235"
+  "workflow_commit": "c1f915b53d7ca89aa4b4703464666aba66114fb9"
 }
