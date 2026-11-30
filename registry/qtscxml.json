@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "17fbd1a26be5a232c38ce78383adb3dd67c6eb13",
   "cellar": "any",
-  "core_commit": "941ded336c5487681bbdb34154919122b374f0a6",
-  "filename": "qtscxml--6.12.0_1.sequoia.bottle.tar.gz",
-  "formula_sha256": "8f1c94080310fc9d76b08d94a5aaaab7fb9add007db04d89b73763b5e36ab719",
+  "core_commit": "fc101915d8b248f00dc613f423815fe5aef71e1e",
+  "filename": "qtscxml--6.12.1.sequoia.bottle.tar.gz",
+  "formula_sha256": "33560f7e62ee12161778c9271d54b55697c7dec15bc7f18c3cc5a66cb810b7d6",
   "license": {
     "all_of": [
       {
@@ -23,11 +23,11 @@
     ]
   },
   "name": "qtscxml",
-  "pkg_version": "6.12.0_1",
-  "recipe_sha256": "0f61b6c1b9ad8022a635eaad991f8a7a85e9746458de10f5fe71dd8c2548268f",
-  "release": "intel-46291440454-1-qtscxml",
-  "revision": 1,
-  "run_id": "46291440454",
+  "pkg_version": "6.12.1",
+  "recipe_sha256": "0ee037f267473ab017180f763ff448db8d7e3f3337f28110819886a48d92b690",
+  "release": "intel-46478554935-1-qtscxml",
+  "revision": 0,
+  "run_id": "46478554935",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -175,19 +175,19 @@
       "pkg_version": "0.46.4"
     },
     {
-      "formula_sha256": "1912c9bc69fa4e81c28c65413580223219fb59938973bf885eeee99434022c0e",
+      "formula_sha256": "39e4ff2100fc69eefaaef18f5cdcf25f414ac1a6090ab4ed0ba3a05814761e4e",
       "name": "qtbase",
-      "pkg_version": "6.12.0_2"
+      "pkg_version": "6.12.1"
     },
     {
-      "formula_sha256": "8d3a9c5a12d2d5e0af643d6503e873130bd57d3aa6b2fd9ca07baf5e9111cf17",
+      "formula_sha256": "2887cb1322eb595a19cebde5c43fd035922bf13c081c7b619ce6494c59cb03a5",
       "name": "qtdeclarative",
-      "pkg_version": "6.12.0_1"
+      "pkg_version": "6.12.1"
     },
     {
-      "formula_sha256": "42c75b3edbf183f164e5735d6c412da46a8cca6f48adf48112e7a935a8f1ec56",
+      "formula_sha256": "4799239391a89bebfb9ae6948d5b7e5f9c33be4549687b6dbcb4f5bb61a54aa5",
       "name": "qtsvg",
-      "pkg_version": "6.12.0_1"
+      "pkg_version": "6.12.1"
     },
     {
       "formula_sha256": "93c653e874403dae25612322b0faee2fe4fd2c2387c76b7ccf91e3b6738e5393",
@@ -206,15 +206,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "eeb57c711be4acccc4916880ba15863ac7000f7032fcbabccae0cfd4d393e69f",
-  "size": 659401,
+  "sha256": "2a1b58394dbb988d52f22c825591fbd86b9c5a67cc49d2ff05842b2dab20d540",
+  "size": 660082,
   "source": {
-    "filename": "qtscxml--6.12.0_1.sources.tar.gz",
-    "sha256": "b5d5edc342a76d163a9d9b82102910b59be2af2134493177d8c4eab6a9ded2c7",
-    "size": 591781
+    "filename": "qtscxml--6.12.1.sources.tar.gz",
+    "sha256": "a9efd242d7a55c71f2cac74af6fafd467669c4dda4f83e00494f5fc0e9dd178c",
+    "size": 592193
   },
   "tag": "sequoia",
-  "version": "6.12.0",
+  "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "fcb80a77737bf884931553c00dd10c23c1d4784d"
+  "workflow_commit": "877ebf45fe10de64f2254e543413768f625646b5"
 }
