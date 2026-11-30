@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "17fbd1a26be5a232c38ce78383adb3dd67c6eb13",
   "cellar": "any",
-  "core_commit": "941ded336c5487681bbdb34154919122b374f0a6",
-  "filename": "qtcanvaspainter--6.12.0_1.sequoia.bottle.tar.gz",
-  "formula_sha256": "8b9761bcd3d00fa5cb9ed61c2568d23293679d95fc00ad07b37224e32ddbacda",
+  "core_commit": "fc101915d8b248f00dc613f423815fe5aef71e1e",
+  "filename": "qtcanvaspainter--6.12.1.sequoia.bottle.tar.gz",
+  "formula_sha256": "05e839f6ad2ea3333af22ef0eb063d897b2841e40c8b6fd0b4ac6d0dee9e6c75",
   "license": {
     "all_of": [
       "GPL-3.0-only",
@@ -18,11 +18,11 @@
     ]
   },
   "name": "qtcanvaspainter",
-  "pkg_version": "6.12.0_1",
-  "recipe_sha256": "71794f907e67de16952d7b45d929c533281d19f27b98aaa3d56c8df1fe1ab87d",
-  "release": "intel-46291440454-1-qtcanvaspainter",
-  "revision": 1,
-  "run_id": "46291440454",
+  "pkg_version": "6.12.1",
+  "recipe_sha256": "7eec60e1bc1dac2914d09d9b9fcf4e26129a77e83dfb5c3de74a175942132218",
+  "release": "intel-46478554935-1-qtcanvaspainter",
+  "revision": 0,
+  "run_id": "46478554935",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -170,19 +170,19 @@
       "pkg_version": "0.46.4"
     },
     {
-      "formula_sha256": "1912c9bc69fa4e81c28c65413580223219fb59938973bf885eeee99434022c0e",
+      "formula_sha256": "39e4ff2100fc69eefaaef18f5cdcf25f414ac1a6090ab4ed0ba3a05814761e4e",
       "name": "qtbase",
-      "pkg_version": "6.12.0_2"
+      "pkg_version": "6.12.1"
     },
     {
-      "formula_sha256": "8d3a9c5a12d2d5e0af643d6503e873130bd57d3aa6b2fd9ca07baf5e9111cf17",
+      "formula_sha256": "2887cb1322eb595a19cebde5c43fd035922bf13c081c7b619ce6494c59cb03a5",
       "name": "qtdeclarative",
-      "pkg_version": "6.12.0_1"
+      "pkg_version": "6.12.1"
     },
     {
-      "formula_sha256": "42c75b3edbf183f164e5735d6c412da46a8cca6f48adf48112e7a935a8f1ec56",
+      "formula_sha256": "4799239391a89bebfb9ae6948d5b7e5f9c33be4549687b6dbcb4f5bb61a54aa5",
       "name": "qtsvg",
-      "pkg_version": "6.12.0_1"
+      "pkg_version": "6.12.1"
     },
     {
       "formula_sha256": "93c653e874403dae25612322b0faee2fe4fd2c2387c76b7ccf91e3b6738e5393",
@@ -201,15 +201,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "31010a6185a44de3a38176b39c5801a5308e339c508a40a0c81b6a9a3e8fbfcf",
-  "size": 583935,
+  "sha256": "ffe80efc0f3b7f79369f0fd4ca360588da77b8e92a9113eefb3d5b12e750a944",
+  "size": 581589,
   "source": {
-    "filename": "qtcanvaspainter--6.12.0_1.sources.tar.gz",
-    "sha256": "45db9a686516e67e13ac321d3d12d20067838764ad741183e2f24faaabcbd4e1",
-    "size": 1171409
+    "filename": "qtcanvaspainter--6.12.1.sources.tar.gz",
+    "sha256": "d5e3e3d1469792babe1e271583e7cfd5028243fdd2f0d53dac6ee3f907f75a2e",
+    "size": 1171526
   },
   "tag": "sequoia",
-  "version": "6.12.0",
+  "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "fcb80a77737bf884931553c00dd10c23c1d4784d"
+  "workflow_commit": "877ebf45fe10de64f2254e543413768f625646b5"
 }
