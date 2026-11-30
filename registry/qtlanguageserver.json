@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "17fbd1a26be5a232c38ce78383adb3dd67c6eb13",
   "cellar": "any_skip_relocation",
-  "core_commit": "aa9bbabd79c8ede40b9c21e7a2b4e78847d400dc",
-  "filename": "qtlanguageserver--6.12.0.sequoia.bottle.tar.gz",
-  "formula_sha256": "624899eaed75d4b6c0242c4ee0182233d1ceb36abfbe52fdaf59017a98bdd6c6",
+  "core_commit": "fc101915d8b248f00dc613f423815fe5aef71e1e",
+  "filename": "qtlanguageserver--6.12.1.sequoia.bottle.tar.gz",
+  "formula_sha256": "e7a4e9bf74c2b578d0af9e9f99d3657ab9cacad35e23f3d0ee4ea20d0dd936ae",
   "license": {
     "all_of": [
       {
@@ -18,11 +18,11 @@
     ]
   },
   "name": "qtlanguageserver",
-  "pkg_version": "6.12.0",
-  "recipe_sha256": "3d01cb83d28742f548ed2ddbfb5a8437849a6fd272fdac6d041a6f0a7c9b91a7",
-  "release": "intel-46235788438-1-qtlanguageserver",
+  "pkg_version": "6.12.1",
+  "recipe_sha256": "cdffcc615a86c5a5684e90253811f96caaed267ab20e32ae92e95300cef12eca",
+  "release": "intel-46448067119-1-qtlanguageserver",
   "revision": 0,
-  "run_id": "46235788438",
+  "run_id": "46448067119",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -170,9 +170,9 @@
       "pkg_version": "0.46.4"
     },
     {
-      "formula_sha256": "1912c9bc69fa4e81c28c65413580223219fb59938973bf885eeee99434022c0e",
+      "formula_sha256": "39e4ff2100fc69eefaaef18f5cdcf25f414ac1a6090ab4ed0ba3a05814761e4e",
       "name": "qtbase",
-      "pkg_version": "6.12.0_2"
+      "pkg_version": "6.12.1"
     },
     {
       "formula_sha256": "93c653e874403dae25612322b0faee2fe4fd2c2387c76b7ccf91e3b6738e5393",
@@ -191,15 +191,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "b609ac06f4b28ff1f493a974cf22781de89f7e2d5c2033a8f5219bd5cd64cb19",
-  "size": 890637,
+  "sha256": "cebbce43abb903c1e88681e34f704c3dfb2287ce7f410dbec87a14f0e5223a85",
+  "size": 890085,
   "source": {
-    "filename": "qtlanguageserver--6.12.0.sources.tar.gz",
-    "sha256": "f38ca8e31f283f4d387d7a6febcd409f6923c22d498c009091cd5422f4c55ac0",
-    "size": 174534
+    "filename": "qtlanguageserver--6.12.1.sources.tar.gz",
+    "sha256": "846053d9ff0af19a733f7fc23b3fe499ad30f37e4da8241055dbaea10b0427d7",
+    "size": 174588
   },
   "tag": "sequoia",
-  "version": "6.12.0",
+  "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "23303d795c8cbbc89e331bf9b0f28c669cdb6235"
+  "workflow_commit": "c1f915b53d7ca89aa4b4703464666aba66114fb9"
 }
