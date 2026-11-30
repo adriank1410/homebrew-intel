@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1e2cb9b8605c0d35c12614c554302d5b7bd9a91d",
+  "brew_commit": "17fbd1a26be5a232c38ce78383adb3dd67c6eb13",
   "cellar": "any",
-  "core_commit": "79d5fb55d53c585e5dc767110510ae06014b64e2",
-  "filename": "qthttpserver--6.12.0_1.sequoia.bottle.tar.gz",
-  "formula_sha256": "d41a623f0479f36ed9d2c81926e21e1b3ab56051eb5800a82d6f585ad72073fe",
+  "core_commit": "fc101915d8b248f00dc613f423815fe5aef71e1e",
+  "filename": "qthttpserver--6.12.1.sequoia.bottle.tar.gz",
+  "formula_sha256": "9c36e624742a619feafe6a9aaa29f9e86bd2051f6a1de9f127a643ae796ce9bd",
   "license": {
     "all_of": [
       "GPL-3.0-only",
@@ -12,11 +12,11 @@
     ]
   },
   "name": "qthttpserver",
-  "pkg_version": "6.12.0_1",
-  "recipe_sha256": "5a3abdd42158bdc9ce99125e5be1e73ff47e04b7aa8dfd6d053195ed1b1d1a7f",
-  "release": "intel-46303808192-1-qthttpserver",
-  "revision": 1,
-  "run_id": "46303808192",
+  "pkg_version": "6.12.1",
+  "recipe_sha256": "0e172e161808ede5ce42de5741cc6fa46732df8c6e4a53ed8a859092ad603488",
+  "release": "intel-46499702698-1-qthttpserver",
+  "revision": 0,
+  "run_id": "46499702698",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -164,24 +164,24 @@
       "pkg_version": "0.46.4"
     },
     {
-      "formula_sha256": "1912c9bc69fa4e81c28c65413580223219fb59938973bf885eeee99434022c0e",
+      "formula_sha256": "39e4ff2100fc69eefaaef18f5cdcf25f414ac1a6090ab4ed0ba3a05814761e4e",
       "name": "qtbase",
-      "pkg_version": "6.12.0_2"
+      "pkg_version": "6.12.1"
     },
     {
-      "formula_sha256": "8d3a9c5a12d2d5e0af643d6503e873130bd57d3aa6b2fd9ca07baf5e9111cf17",
+      "formula_sha256": "2887cb1322eb595a19cebde5c43fd035922bf13c081c7b619ce6494c59cb03a5",
       "name": "qtdeclarative",
-      "pkg_version": "6.12.0_1"
+      "pkg_version": "6.12.1"
     },
     {
-      "formula_sha256": "42c75b3edbf183f164e5735d6c412da46a8cca6f48adf48112e7a935a8f1ec56",
+      "formula_sha256": "4799239391a89bebfb9ae6948d5b7e5f9c33be4549687b6dbcb4f5bb61a54aa5",
       "name": "qtsvg",
-      "pkg_version": "6.12.0_1"
+      "pkg_version": "6.12.1"
     },
     {
-      "formula_sha256": "c33d09ee3853eace12c337854c6a0f6e31f232de7a1ca9f0bc263cc8720ec9aa",
+      "formula_sha256": "b7afa81749b8b0dde1780bb87b8f6c01ac436dc3269a43671369749eb1f3294d",
       "name": "qtwebsockets",
-      "pkg_version": "6.12.0_1"
+      "pkg_version": "6.12.1"
     },
     {
       "formula_sha256": "93c653e874403dae25612322b0faee2fe4fd2c2387c76b7ccf91e3b6738e5393",
@@ -200,15 +200,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "0df95ae285a1dc1c68fc1ccc8c28cd2be64852010632c1094a8fb3680e067ff2",
-  "size": 127117,
+  "sha256": "10ecdb1df2837ac74d00ec9c34ec09df56356a720d0ec168accbf685b5124be8",
+  "size": 128477,
   "source": {
-    "filename": "qthttpserver--6.12.0_1.sources.tar.gz",
-    "sha256": "269d26dc7fae5f6b6654d4adba832ee156838d586dea8e77a85cbee5c968210a",
-    "size": 214461
+    "filename": "qthttpserver--6.12.1.sources.tar.gz",
+    "sha256": "918e558cf219b2527243e9baacf5cf36d11c17ea728e6b77f39c88fbaaa145e9",
+    "size": 216554
   },
   "tag": "sequoia",
-  "version": "6.12.0",
+  "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "81cb1de819719f0b4aa2ae042917b39880422d77"
+  "workflow_commit": "bb0464b29fea0c80c8b50cd60f364d22c40fa75a"
 }
