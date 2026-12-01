@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1e2cb9b8605c0d35c12614c554302d5b7bd9a91d",
+  "brew_commit": "53fe92738d73c29f6bd21f123ec9a56b5f8bfe0c",
   "cellar": "any",
-  "core_commit": "79d5fb55d53c585e5dc767110510ae06014b64e2",
-  "filename": "qtvirtualkeyboard--6.12.0_1.sequoia.bottle.tar.gz",
-  "formula_sha256": "7d72a860ebef086787b5c51f65db9385102ff3e7027f74d8171fa52ebcb9a9ab",
+  "core_commit": "cb809f15a81616adf9cb6c38d39176f27b8b765e",
+  "filename": "qtvirtualkeyboard--6.12.1.sequoia.bottle.tar.gz",
+  "formula_sha256": "d22dabea307e5b7f20c97aa8bb860cc8acfc04dba8e92bb9505a95f95d38db2e",
   "license": {
     "all_of": [
       "GPL-3.0-only",
@@ -13,11 +13,11 @@
     ]
   },
   "name": "qtvirtualkeyboard",
-  "pkg_version": "6.12.0_1",
-  "recipe_sha256": "e48da6095249ee23c239123a8b5352d7a4b1102fd7b3fd88b64f1ffe3ea3a8bf",
-  "release": "intel-46314358118-1-qtvirtualkeyboard",
-  "revision": 1,
-  "run_id": "46314358118",
+  "pkg_version": "6.12.1",
+  "recipe_sha256": "547bf7146b763ca29daa9507c1fec15f82cef952d4fa7ea0f4a2da4de21a3185",
+  "release": "intel-46593368043-1-qtvirtualkeyboard",
+  "revision": 0,
+  "run_id": "46593368043",
   "runtime_dependencies": [
     {
       "formula_sha256": "c3ddd3bb2bfad8a11175df25c044458713a1d966ad8fb25bcbbfb00e7c65eb9e",
@@ -175,39 +175,39 @@
       "pkg_version": "0.46.4"
     },
     {
-      "formula_sha256": "1912c9bc69fa4e81c28c65413580223219fb59938973bf885eeee99434022c0e",
+      "formula_sha256": "39e4ff2100fc69eefaaef18f5cdcf25f414ac1a6090ab4ed0ba3a05814761e4e",
       "name": "qtbase",
-      "pkg_version": "6.12.0_2"
+      "pkg_version": "6.12.1"
     },
     {
-      "formula_sha256": "8d3a9c5a12d2d5e0af643d6503e873130bd57d3aa6b2fd9ca07baf5e9111cf17",
+      "formula_sha256": "2887cb1322eb595a19cebde5c43fd035922bf13c081c7b619ce6494c59cb03a5",
       "name": "qtdeclarative",
-      "pkg_version": "6.12.0_1"
+      "pkg_version": "6.12.1"
     },
     {
-      "formula_sha256": "810e76fcd8671de74255958255dc1e9cd146f77bf3520b1daa006ad404661927",
+      "formula_sha256": "2c5fbe1c974a140ddb0c85823beb1413a5d5316f309543561b26d0bf60100078",
       "name": "qtmultimedia",
-      "pkg_version": "6.12.0_1"
+      "pkg_version": "6.12.1"
     },
     {
-      "formula_sha256": "9f29f8e1d6f61c768f4dfd7d736bc15c9fdbeac98e8f98cbae5c42dc9c3d3501",
+      "formula_sha256": "0e92023096e34eceaf2ca66c27f16e82287e074c2f14118ec1092341aebb6a41",
       "name": "qtquick3d",
-      "pkg_version": "6.12.0_1"
+      "pkg_version": "6.12.1"
     },
     {
-      "formula_sha256": "1ec09a708647df1921c7817592f76c999f81fa195e837e795e6e633881ee4307",
+      "formula_sha256": "5f5f35f325d813b78bf02935ba2e66ac673ffa24a8486da6ed016d966c2e1c9d",
       "name": "qtquicktimeline",
-      "pkg_version": "6.12.0_1"
+      "pkg_version": "6.12.1"
     },
     {
-      "formula_sha256": "886201ab043731a9a4c76ab678a06adcb3290420a1392434efcc1f7d4d6dcf61",
+      "formula_sha256": "f18bbab2113460a86ab9fdb26a211c2a3fed72eb84d9bee23ceaade8acefe07a",
       "name": "qtshadertools",
-      "pkg_version": "6.12.0_1"
+      "pkg_version": "6.12.1"
     },
     {
-      "formula_sha256": "42c75b3edbf183f164e5735d6c412da46a8cca6f48adf48112e7a935a8f1ec56",
+      "formula_sha256": "4799239391a89bebfb9ae6948d5b7e5f9c33be4549687b6dbcb4f5bb61a54aa5",
       "name": "qtsvg",
-      "pkg_version": "6.12.0_1"
+      "pkg_version": "6.12.1"
     },
     {
       "formula_sha256": "fd64c83fb1998710ca1ec5a3e711061934c86315a73994370033ea2e7996a971",
@@ -231,15 +231,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "bbfb5409562836907b884eccedf1a94874e51ba08dfd8bb99a90247bf732c210",
-  "size": 3030302,
+  "sha256": "38310d0c84809fa9e760254c68ee1e8273bc2a40b94ae0ac22ba4dbb2d104b6a",
+  "size": 3028214,
   "source": {
-    "filename": "qtvirtualkeyboard--6.12.0_1.sources.tar.gz",
-    "sha256": "eacbc24c43ee005cdb775fc069b3bf8c8753d2f23b48f2f4b17183c3ffba0b85",
-    "size": 3317771
+    "filename": "qtvirtualkeyboard--6.12.1.sources.tar.gz",
+    "sha256": "1236c4de2a759bf5f655a0b49500166b616ec69324aac8785b63c4aa8dfcc63b",
+    "size": 3320864
   },
   "tag": "sequoia",
-  "version": "6.12.0",
+  "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "ad79ae865936ec8d797dca72ca090e6fd4a246a4"
+  "workflow_commit": "544625643d10ed81c9e2d6c89cc7242b95dfb3c4"
 }
