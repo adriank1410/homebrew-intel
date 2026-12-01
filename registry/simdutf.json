@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "96c963e7eb934ecb61c3ee668b3f77d91be59131",
+  "brew_commit": "53fe92738d73c29f6bd21f123ec9a56b5f8bfe0c",
   "cellar": "any",
-  "core_commit": "a4c6b5013f3169085ce466b387f3c55c04f1e1e4",
-  "filename": "simdutf--9.5.0.sequoia.bottle.tar.gz",
-  "formula_sha256": "e86570087875adf6d3a0189bf10da4426e6138eecdb6e32cdd38ffe10a72ca04",
+  "core_commit": "cb809f15a81616adf9cb6c38d39176f27b8b765e",
+  "filename": "simdutf--9.5.1.sequoia.bottle.tar.gz",
+  "formula_sha256": "614a29e766da1c1a752fbc948cabd02c0da33fcf94507ca210ded3964d6e3b9e",
   "license": {
     "any_of": [
       "Apache-2.0",
@@ -12,11 +12,11 @@
     ]
   },
   "name": "simdutf",
-  "pkg_version": "9.5.0",
-  "recipe_sha256": "b08a324b2b4fd0e935e470b2ec44dfae7d211f8b4ae15edfa46f7ce1f2d291bc",
-  "release": "intel-46141256182-1-simdutf",
+  "pkg_version": "9.5.1",
+  "recipe_sha256": "c76cd48e71a107d654acf28b604159e4aa8b475bb7d80964619f7a72d94ae6bc",
+  "release": "intel-46586820270-1-simdutf",
   "revision": 0,
-  "run_id": "46141256182",
+  "run_id": "46586820270",
   "runtime_dependencies": [
     {
       "formula_sha256": "a9af6f84f74b1ec3464369bee4ace1f6b6bc843b1acb08e11781da898c32b15b",
@@ -25,15 +25,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "6d3f3410407b6983b98366c013d95f1b7b8830e3643643f67f50ea2475e9f1a9",
-  "size": 681535,
+  "sha256": "7c19385f354097f218d978c3b49ca794debc4e84cacf5ceec3c129773702e37e",
+  "size": 682139,
   "source": {
-    "filename": "simdutf--9.5.0.sources.tar.gz",
-    "sha256": "9c72c3971af289b2704caaef9b788fc82e959b4ec8944493a4547c89bb46a80c",
-    "size": 3550735
+    "filename": "simdutf--9.5.1.sources.tar.gz",
+    "sha256": "bebf8963f04be37e87b627ed9afb01c1feeaac5c255f12ce349879a336eb2187",
+    "size": 3553349
   },
   "tag": "sequoia",
-  "version": "9.5.0",
+  "version": "9.5.1",
   "version_scheme": 0,
-  "workflow_commit": "f710d5999185719317c0c98aa1f3baf70bd97d22"
+  "workflow_commit": "7cb4fb0807fd00760acc3de600aba08513947827"
 }
