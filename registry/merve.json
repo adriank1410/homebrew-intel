@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "96c963e7eb934ecb61c3ee668b3f77d91be59131",
+  "brew_commit": "53fe92738d73c29f6bd21f123ec9a56b5f8bfe0c",
   "cellar": "any",
-  "core_commit": "a4c6b5013f3169085ce466b387f3c55c04f1e1e4",
+  "core_commit": "cb809f15a81616adf9cb6c38d39176f27b8b765e",
   "filename": "merve--1.2.2_6.sequoia.bottle.tar.gz",
   "formula_sha256": "d5d8f0d4bd25eedee50ac18033aa7c466e29c14c83a6d69cec2f792d7953b469",
   "license": "Apache-2.0",
   "name": "merve",
   "pkg_version": "1.2.2_6",
   "recipe_sha256": "00f963529cdcb5c39fcd338879f64821c431f2d03df011dde1328f77d2749318",
-  "release": "intel-46147334438-1-merve",
+  "release": "intel-46593368043-1-merve",
   "revision": 6,
-  "run_id": "46147334438",
+  "run_id": "46593368043",
   "runtime_dependencies": [
     {
       "formula_sha256": "a9af6f84f74b1ec3464369bee4ace1f6b6bc843b1acb08e11781da898c32b15b",
@@ -19,21 +19,21 @@
       "pkg_version": "79.1"
     },
     {
-      "formula_sha256": "e86570087875adf6d3a0189bf10da4426e6138eecdb6e32cdd38ffe10a72ca04",
+      "formula_sha256": "614a29e766da1c1a752fbc948cabd02c0da33fcf94507ca210ded3964d6e3b9e",
       "name": "simdutf",
-      "pkg_version": "9.5.0"
+      "pkg_version": "9.5.1"
     }
   ],
   "schema": 1,
-  "sha256": "de5016a33e1fdc33e32e4fc72ff66b35d624276ff23f09bd4324b01487a5a382",
-  "size": 34149,
+  "sha256": "63784ff920151217d7ca067a6fe41c1f8688f069c5a0a6652da54f353b773b57",
+  "size": 34147,
   "source": {
     "filename": "merve--1.2.2_6.sources.tar.gz",
-    "sha256": "bde2b9118a5e54b904d2d6b8ca4d45be67f0c2c04edeb7b0da06ebf72e6833fb",
-    "size": 77406
+    "sha256": "e45af80f0608bf392c991ebd24cec69fc6b69f8f28001ed2d7828ce401b54dfa",
+    "size": 77405
   },
   "tag": "sequoia",
   "version": "1.2.2",
   "version_scheme": 0,
-  "workflow_commit": "3c4001ab0aa88e7ffb0cb5e10c599744e53c9158"
+  "workflow_commit": "544625643d10ed81c9e2d6c89cc7242b95dfb3c4"
 }
