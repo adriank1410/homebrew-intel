@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "ac86092f0d4f5e331e1a7d58cd0ba86a29983edc",
+  "brew_commit": "53fe92738d73c29f6bd21f123ec9a56b5f8bfe0c",
   "cellar": "any",
-  "core_commit": "bb8be67efd4cdcea38d7624f148cdbbdf2d8f258",
-  "filename": "blake3--1.8.8.sequoia.bottle.tar.gz",
-  "formula_sha256": "dd4cc81f6e67b6d9b0d6b9cd01dfd99dfb85bc021e4d557d19f74b0ebc5ba7a3",
+  "core_commit": "cb809f15a81616adf9cb6c38d39176f27b8b765e",
+  "filename": "blake3--1.8.9.sequoia.bottle.tar.gz",
+  "formula_sha256": "533ecb7d2e768495ee63530eeca94c10330265d7670a78491481a71c75fa0335",
   "license": {
     "any_of": [
       "CC0-1.0",
@@ -12,22 +12,22 @@
     ]
   },
   "name": "blake3",
-  "pkg_version": "1.8.8",
-  "recipe_sha256": "98ce01645fa37df49685bbb041b18f091487d0d97e98bd8ddf195232b586c293",
-  "release": "intel-46001826777-1-blake3",
+  "pkg_version": "1.8.9",
+  "recipe_sha256": "a6d5d5e141f54a04691959469d76a4eac2df56000da564a0e93667f0f3c1b994",
+  "release": "intel-46586820270-1-blake3",
   "revision": 0,
-  "run_id": "46001826777",
+  "run_id": "46586820270",
   "runtime_dependencies": [],
   "schema": 1,
-  "sha256": "61be16e2a207a5ac0bead447216055b9fb83d73cc0a07a7b374d7bcbed51280e",
-  "size": 31311,
+  "sha256": "ab5ec68121226c42a1b04133728e16637b33da5eaca5e36b3d0d5221ca45a3bb",
+  "size": 31289,
   "source": {
-    "filename": "blake3--1.8.8.sources.tar.gz",
-    "sha256": "9a823a105cd507fe63dbe982eb17463d6cc6924aa01bd40c41329df2a87e2e16",
-    "size": 277982
+    "filename": "blake3--1.8.9.sources.tar.gz",
+    "sha256": "bc0a660a8ee667246b2e28623e194ad4c79034d616d736d68414c3674ed67717",
+    "size": 279703
   },
   "tag": "sequoia",
-  "version": "1.8.8",
+  "version": "1.8.9",
   "version_scheme": 0,
-  "workflow_commit": "3c3d5cd01ae244129ce2ab59cc506e46eac9a834"
+  "workflow_commit": "7cb4fb0807fd00760acc3de600aba08513947827"
 }
