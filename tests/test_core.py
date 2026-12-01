@@ -509,6 +509,16 @@ class ValidationTests(unittest.TestCase):
         self.assertFalse(is_transient_error(Error(
             "curl: (56) Failure writing output to destination")))
 
+    def test_is_transient_error_retries_expired_signed_url_618(self):
+        import io
+        import urllib.error
+        from intelbrew.core import is_transient_error
+        with urllib.error.HTTPError("url", 618, "jwt:expired", {}, io.BytesIO(b"")) as err:
+            self.assertTrue(is_transient_error(err))
+            self.assertTrue(is_transient_error(Error(f"Download failed; partial retained at x.partial: {err}")))
+        self.assertFalse(is_transient_error(Error(
+            "resource sha256 618e7b4c9a1d0f6e8c3b7a5d4e2f1c0b9a8d7e6f5c4b3a2918071625344")))
+
     def test_is_transient_error_rejects_permanent_and_integrity_errors(self):
         from intelbrew.core import is_transient_error
         import io

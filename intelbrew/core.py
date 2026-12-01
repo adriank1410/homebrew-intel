@@ -47,7 +47,7 @@ def retry_transient(operation,settings=None):
 
 def is_transient_error(exc: Exception | str) -> bool:
     if isinstance(exc, urllib.error.HTTPError):
-        return exc.code in {408, 429, 500, 502, 503, 504, 522}
+        return exc.code in {408, 429, 500, 502, 503, 504, 522, 618}
     if isinstance(exc, _TRANSIENT_NETWORK):
         return True
     if isinstance(exc, urllib.error.URLError):
@@ -78,6 +78,9 @@ def is_transient_error(exc: Exception | str) -> bool:
         "incomplete read", "incompleteread", "retrieval incomplete",
         "http 408", "http 429", "http 500", "http 502", "http 503", "http 504",
         "http 522", "returned error: 522",
+        # GitHub's signed blob redirect URL expired mid-flight; a fresh request
+        # to the original URL is redirected with a new token.
+        "http error 618", "jwt:expired",
         "502 bad gateway", "503 service unavailable", "504 gateway time-out", "504 gateway timeout",
         "bad gateway", "service unavailable", "gateway time-out", "gateway timeout",
         "internal server error"
