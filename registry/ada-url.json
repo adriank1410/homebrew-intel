@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "96c963e7eb934ecb61c3ee668b3f77d91be59131",
+  "brew_commit": "53fe92738d73c29f6bd21f123ec9a56b5f8bfe0c",
   "cellar": "any",
-  "core_commit": "a4c6b5013f3169085ce466b387f3c55c04f1e1e4",
+  "core_commit": "cb809f15a81616adf9cb6c38d39176f27b8b765e",
   "filename": "ada-url--4.1.1_1.sequoia.bottle.tar.gz",
   "formula_sha256": "2cec676a7b0c3f07bb2c942458310db0cc219f18b6693e8be3fbfc451288609c",
   "license": {
@@ -14,9 +14,9 @@
   "name": "ada-url",
   "pkg_version": "4.1.1_1",
   "recipe_sha256": "011df1f8103c2ecc319f608a6db07bb0a0065a897a15c39b69b4597f7b9aceed",
-  "release": "intel-46147334438-1-ada-url",
+  "release": "intel-46593368043-1-ada-url",
   "revision": 1,
-  "run_id": "46147334438",
+  "run_id": "46593368043",
   "runtime_dependencies": [
     {
       "formula_sha256": "c1dc2e5d9900dae26e4da28468a8c857018d773a0b12695b1386798056f160c0",
@@ -29,21 +29,21 @@
       "pkg_version": "79.1"
     },
     {
-      "formula_sha256": "e86570087875adf6d3a0189bf10da4426e6138eecdb6e32cdd38ffe10a72ca04",
+      "formula_sha256": "614a29e766da1c1a752fbc948cabd02c0da33fcf94507ca210ded3964d6e3b9e",
       "name": "simdutf",
-      "pkg_version": "9.5.0"
+      "pkg_version": "9.5.1"
     }
   ],
   "schema": 1,
-  "sha256": "e1604e7ebc24322f5168b8a6207d75c62d0e6058ff0eb9dcaa48b3c2235b9896",
-  "size": 435088,
+  "sha256": "a6da5a7c14e75bdbaab6953aeac897139bc45e42f7726583eb854ab87a3d680b",
+  "size": 435086,
   "source": {
     "filename": "ada-url--4.1.1_1.sources.tar.gz",
-    "sha256": "572fb2914426b85ee2752b6c8eecb122adc3f8c0e1d6ffd97928bdff330daa4f",
-    "size": 633572
+    "sha256": "0ad95265192b8f00e53eb7db59bcb70b9f21c7484187b5e25c4452fe0f807a4b",
+    "size": 633574
   },
   "tag": "sequoia",
   "version": "4.1.1",
   "version_scheme": 0,
-  "workflow_commit": "3c4001ab0aa88e7ffb0cb5e10c599744e53c9158"
+  "workflow_commit": "544625643d10ed81c9e2d6c89cc7242b95dfb3c4"
 }
