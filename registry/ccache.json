@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "53fe92738d73c29f6bd21f123ec9a56b5f8bfe0c",
+  "brew_commit": "5673bd68dfd17888bae4092df5814f8b20ad06bf",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "cb809f15a81616adf9cb6c38d39176f27b8b765e",
-  "filename": "ccache--4.14.3.sequoia.bottle.tar.gz",
-  "formula_sha256": "ab447054091aedd82c3f38906982d81a399057f39808f4664fad5e10b503bd8f",
+  "core_commit": "13c7ab3979a81b72c246584cee77d4d6b854db3b",
+  "filename": "ccache--4.14.4.sequoia.bottle.tar.gz",
+  "formula_sha256": "9ba0d9c486f8dc1b58ba1a8944c2325a3056dd6fbd0c5fadc0660d5ddc078942",
   "license": "GPL-3.0-or-later",
   "name": "ccache",
-  "pkg_version": "4.14.3",
-  "recipe_sha256": "cc0f277b686afe06a3759f7ed751afea21d36de2f0d44bdb162ca46b21f376ea",
-  "release": "intel-46593368043-1-ccache",
+  "pkg_version": "4.14.4",
+  "recipe_sha256": "6c0ec8fd2a2438b7d1b3aaff278f2f63487f7be666a479712816515535c55a24",
+  "release": "intel-46800347617-1-ccache",
   "revision": 0,
-  "run_id": "46593368043",
+  "run_id": "46800347617",
   "runtime_dependencies": [
     {
       "formula_sha256": "533ecb7d2e768495ee63530eeca94c10330265d7670a78491481a71c75fa0335",
@@ -60,15 +60,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "a96cdd3b0f4c16ba788d85dd72ad278c887d2372dd0151e8f71a675679835ed0",
-  "size": 706382,
+  "sha256": "0eb1abd01d1f9817c44789f8eecd3f864482a50d9db827ce27efe3ba2f51c59c",
+  "size": 711799,
   "source": {
-    "filename": "ccache--4.14.3.sources.tar.gz",
-    "sha256": "d14af3b8216da85f61a5fe6704f28ce4f81c3a29bd1977666ed13194d9a7830c",
-    "size": 582494
+    "filename": "ccache--4.14.4.sources.tar.gz",
+    "sha256": "4f652af8bd204d2faa5bd4145d720095cc0347fdcbadb5387d9520c1410af3e8",
+    "size": 590212
   },
   "tag": "sequoia",
-  "version": "4.14.3",
+  "version": "4.14.4",
   "version_scheme": 0,
-  "workflow_commit": "544625643d10ed81c9e2d6c89cc7242b95dfb3c4"
+  "workflow_commit": "1b67278e6bbe17bee9069637850450f294bc385d"
 }
