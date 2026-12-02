@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "5673bd68dfd17888bae4092df5814f8b20ad06bf",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "aa9bbabd79c8ede40b9c21e7a2b4e78847d400dc",
-  "filename": "fontforge--20251009_2.sequoia.bottle.tar.gz",
-  "formula_sha256": "f073c022dea22e76b862b8be15a72c56f6d1dba449b9458f2ee14433dfcb0b48",
+  "core_commit": "13c7ab3979a81b72c246584cee77d4d6b854db3b",
+  "filename": "fontforge--20251009_3.sequoia.bottle.tar.gz",
+  "formula_sha256": "0a77568c3e76908b02ba6eece230ea3aa92316523294462f65c3a3082c32c40b",
   "license": "GPL-3.0-or-later",
   "name": "fontforge",
-  "pkg_version": "20251009_2",
-  "recipe_sha256": "e4e2a8c148bc8ded219db500b20e813f568b0e36183cfbe55ff26962abb86112",
-  "release": "intel-46235788438-1-fontforge",
-  "revision": 2,
-  "run_id": "46235788438",
+  "pkg_version": "20251009_3",
+  "recipe_sha256": "7278fa1c72a1fe506953bc220599628222815c70ac1a83424fd04f6ab34bffec",
+  "release": "intel-46830112114-1-fontforge",
+  "revision": 3,
+  "run_id": "46830112114",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -214,9 +214,9 @@
       "pkg_version": "1.6.0"
     },
     {
-      "formula_sha256": "6859619ef245d9bff5ef8d2bc8f813c3f057680820c84a61256915d76fddefe1",
+      "formula_sha256": "f85cb523233133014fbf05546278aabcc1f7ce1af7d7b3f9940793b7865a931c",
       "name": "woff2",
-      "pkg_version": "1.0.2"
+      "pkg_version": "1.0.3"
     },
     {
       "formula_sha256": "93c653e874403dae25612322b0faee2fe4fd2c2387c76b7ccf91e3b6738e5393",
@@ -235,15 +235,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "5319faeb0809532599ec1db7b0457a3d460d71203937742003b4dc98377347fb",
-  "size": 5858175,
+  "sha256": "fea303fa0b3aac20459b6620221909b9d1f3cdb66f3906743c1097a360dc3dc5",
+  "size": 5858181,
   "source": {
-    "filename": "fontforge--20251009_2.sources.tar.gz",
-    "sha256": "2233eeb70853bb5b47f4ae49edbabe51f6a0a1dd34486a08a8762b14b0d502da",
-    "size": 14132367
+    "filename": "fontforge--20251009_3.sources.tar.gz",
+    "sha256": "22e180b46ccbde522ec714941d6facf3f536aa96fe000c6c97618033aba90154",
+    "size": 14132350
   },
   "tag": "sequoia",
   "version": "20251009",
   "version_scheme": 0,
-  "workflow_commit": "23303d795c8cbbc89e331bf9b0f28c669cdb6235"
+  "workflow_commit": "d65473813285b66330ade1ce3d4ec10e7e671692"
 }

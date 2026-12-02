@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "5673bd68dfd17888bae4092df5814f8b20ad06bf",
   "cellar": "any",
-  "core_commit": "2ecad2755b1cf8935ccdd90de1d57aef38981328",
+  "core_commit": "13c7ab3979a81b72c246584cee77d4d6b854db3b",
   "filename": "openexr--3.5.5.sequoia.bottle.tar.gz",
   "formula_sha256": "92b7e8eec3257da45611aa5ee01902836066d2554fab076e1f0f109c7db14b91",
   "license": "BSD-3-Clause",
   "name": "openexr",
   "pkg_version": "3.5.5",
   "recipe_sha256": "6fa7ba582ab0d939cc6fc32148547a7532a49fd0cb9215c96415183fb9d62598",
-  "release": "intel-46184691989-1-openexr",
+  "release": "intel-46830112114-1-openexr",
   "revision": 0,
-  "run_id": "46184691989",
+  "run_id": "46830112114",
   "runtime_dependencies": [
     {
       "formula_sha256": "efd55a1cf82ea85db05c7e23bd8140c9e68d759554f89768c36fa0ca15775cfe",
@@ -29,9 +29,9 @@
       "pkg_version": "3.2.1"
     },
     {
-      "formula_sha256": "4bcb38b1f72c3f57b2c2d484185b96ce8af4931cb5d479b4c6f71b8808672002",
+      "formula_sha256": "0f0de3365e6076bdaeeb8fd9505e8297115a75859c3a0ed5d7ab85bda1d1e87f",
       "name": "libdeflate",
-      "pkg_version": "1.26"
+      "pkg_version": "1.27"
     },
     {
       "formula_sha256": "35e225a1296594d2b09cd433bd50b4950fd577ffd51889210ee13f52f31f72cc",
@@ -70,15 +70,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "348d69c233992485f974afd3bb67dcbd7785fbe4f4d514315399ff1102d94563",
-  "size": 1181184,
+  "sha256": "185579c204bb0656b9e20a1ef87dc48d10fd1a3b45c9a177a93fca104a4cb23c",
+  "size": 1181183,
   "source": {
     "filename": "openexr--3.5.5.sources.tar.gz",
-    "sha256": "60abafbe72883441e7f95281a6f33da5f9098cb073c4c7c7a75412121f1cba71",
-    "size": 26469605
+    "sha256": "58f714d2ff73a3d01ede15bdf937d98d8c48aec4e38b632536e1101c9f32a273",
+    "size": 26469599
   },
   "tag": "sequoia",
   "version": "3.5.5",
   "version_scheme": 0,
-  "workflow_commit": "04c31975a683130bc3c20378c8125a3d3765afed"
+  "workflow_commit": "d65473813285b66330ade1ce3d4ec10e7e671692"
 }
