@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "5673bd68dfd17888bae4092df5814f8b20ad06bf",
   "cellar": "any",
-  "core_commit": "aa9bbabd79c8ede40b9c21e7a2b4e78847d400dc",
+  "core_commit": "13c7ab3979a81b72c246584cee77d4d6b854db3b",
   "filename": "jpeg-xl--0.13.0.sequoia.bottle.tar.gz",
   "formula_sha256": "d7a32c60d92f37f947bef8ed2c571c91660d9992c09cce7726ded6c7b17817f8",
   "license": "BSD-3-Clause",
   "name": "jpeg-xl",
   "pkg_version": "0.13.0",
   "recipe_sha256": "9948bb4fab9e7ca54d8d763de518210cda37afbb44b1429b593ef50b692f6830",
-  "release": "intel-46214690973-1-jpeg-xl",
+  "release": "intel-46838553160-1-jpeg-xl",
   "revision": 0,
-  "run_id": "46214690973",
+  "run_id": "46838553160",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -39,9 +39,9 @@
       "pkg_version": "3.2.1"
     },
     {
-      "formula_sha256": "4bcb38b1f72c3f57b2c2d484185b96ce8af4931cb5d479b4c6f71b8808672002",
+      "formula_sha256": "0f0de3365e6076bdaeeb8fd9505e8297115a75859c3a0ed5d7ab85bda1d1e87f",
       "name": "libdeflate",
-      "pkg_version": "1.26"
+      "pkg_version": "1.27"
     },
     {
       "formula_sha256": "35e225a1296594d2b09cd433bd50b4950fd577ffd51889210ee13f52f31f72cc",
@@ -90,15 +90,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "99e620dc32f667bd1e5fdb75e767f27c558e7429fc8868fb15d3d31b6607fc3b",
-  "size": 18767397,
+  "sha256": "0e8d1260e6f3613664abc61e59a9ec7e6401e4733f37c260784fbb8785d3f862",
+  "size": 18767348,
   "source": {
     "filename": "jpeg-xl--0.13.0.sources.tar.gz",
-    "sha256": "6182c871af7a4a7aa284111cb39d6b3d050b2c01d86ad3e86a876de4f1decc88",
-    "size": 4255842
+    "sha256": "88f8c44fcf666b304cf1fcb9a730bada2e6c7376d9255ad7eb5d47194d22e057",
+    "size": 4255849
   },
   "tag": "sequoia",
   "version": "0.13.0",
   "version_scheme": 0,
-  "workflow_commit": "4abc70ec22e032cc2469b119aa4c404a31eab08e"
+  "workflow_commit": "94b440646e64a8be988f8b39093d725099d027b0"
 }
