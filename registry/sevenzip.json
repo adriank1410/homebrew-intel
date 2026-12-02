@@ -1,33 +1,35 @@
 {
   "arch": "x86_64",
-  "brew_commit": "96c963e7eb934ecb61c3ee668b3f77d91be59131",
+  "brew_commit": "5673bd68dfd17888bae4092df5814f8b20ad06bf",
   "cellar": "any",
-  "core_commit": "310a8735f63eb49df327d4a5251f96fb94cb3658",
-  "filename": "sevenzip--26.06.sequoia.bottle.tar.gz",
-  "formula_sha256": "2bbaa308c8a96cce5b0f5e9f52ad36ec3357534346e833a56f599c6746623bb3",
+  "core_commit": "13c7ab3979a81b72c246584cee77d4d6b854db3b",
+  "filename": "sevenzip--26.06_1.sequoia.bottle.tar.gz",
+  "formula_sha256": "34f61eb265fb43495de3875e999c13e23d3a531a2da89fa26a8cbbc32d3a29b0",
   "license": {
     "all_of": [
       "LGPL-2.1-or-later",
-      "BSD-3-Clause"
+      "BSD-3-Clause",
+      "BSD-2-Clause",
+      "public_domain"
     ]
   },
   "name": "sevenzip",
-  "pkg_version": "26.06",
-  "recipe_sha256": "52bf7c95ac10f24ee61c4b889d4b5b8375ab501bbe867679a8323197fe387e1e",
-  "release": "intel-46108518082-1-sevenzip",
-  "revision": 0,
-  "run_id": "46108518082",
+  "pkg_version": "26.06_1",
+  "recipe_sha256": "aeb818e1c617cdfb88e5a3b1976ab0c89ca65a7a1df509968478da5252c57ca5",
+  "release": "intel-46800347617-1-sevenzip",
+  "revision": 1,
+  "run_id": "46800347617",
   "runtime_dependencies": [],
   "schema": 1,
-  "sha256": "53281e2c57f3843ccea20386824d3664518aba2d19dfc0b0bc5d2a132c66afc9",
-  "size": 1963176,
+  "sha256": "e5470d5182cd1338f25bc8cfad4abccab98632b205a849613a5db0216ded4329",
+  "size": 3598917,
   "source": {
-    "filename": "sevenzip--26.06.sources.tar.gz",
-    "sha256": "1efabe95552449e1ea3e97666df4c3f81c9239c446227a3a9dcfda94081e907b",
-    "size": 2285743
+    "filename": "sevenzip--26.06_1.sources.tar.gz",
+    "sha256": "9c0c01ad8e0ea713721ea95dc46583542a759e6175686011de98a42cfe158788",
+    "size": 2286165
   },
   "tag": "sequoia",
   "version": "26.06",
   "version_scheme": 0,
-  "workflow_commit": "02f075d982a966c7dfead7d8c843c0e1ef79409f"
+  "workflow_commit": "1b67278e6bbe17bee9069637850450f294bc385d"
 }
