@@ -1,0 +1,34 @@
+{
+  "arch": "x86_64",
+  "brew_commit": "5673bd68dfd17888bae4092df5814f8b20ad06bf",
+  "cellar": "any",
+  "core_commit": "13c7ab3979a81b72c246584cee77d4d6b854db3b",
+  "filename": "woff2--1.0.3.sequoia.bottle.tar.gz",
+  "formula_sha256": "f85cb523233133014fbf05546278aabcc1f7ce1af7d7b3f9940793b7865a931c",
+  "license": "MIT",
+  "name": "woff2",
+  "pkg_version": "1.0.3",
+  "recipe_sha256": "b01feaff0bcd3e3aa2e50fe64c4136d53cb187bc908349f3bb1e64202d253aed",
+  "release": "intel-46800347617-1-woff2",
+  "revision": 0,
+  "run_id": "46800347617",
+  "runtime_dependencies": [
+    {
+      "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
+      "name": "brotli",
+      "pkg_version": "1.2.1"
+    }
+  ],
+  "schema": 1,
+  "sha256": "8d48bdfba5d04bbadefdf5b634fe5a768b4ea93ce15aa6d183fa2025ce5ec041",
+  "size": 63669,
+  "source": {
+    "filename": "woff2--1.0.3.sources.tar.gz",
+    "sha256": "6df63dfb8264ba1cf1a0b1608610b850bbd4e97ad43f69870d614461abe1e7ba",
+    "size": 76448
+  },
+  "tag": "sequoia",
+  "version": "1.0.3",
+  "version_scheme": 0,
+  "workflow_commit": "1b67278e6bbe17bee9069637850450f294bc385d"
+}
