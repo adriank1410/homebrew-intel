@@ -1,22 +1,22 @@
 {
   "arch": "x86_64",
-  "brew_commit": "96c963e7eb934ecb61c3ee668b3f77d91be59131",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "build_profile": "llvm-no-pgo",
   "cellar": "any",
-  "core_commit": "a4c6b5013f3169085ce466b387f3c55c04f1e1e4",
-  "filename": "llvm--23.1.6.sequoia.bottle.tar.gz",
-  "formula_sha256": "d3d192419933942e6b10dfa77d60eee0982619a0f46333ea6d514304eb1886fc",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "filename": "llvm--23.1.7.sequoia.bottle.tar.gz",
+  "formula_sha256": "69e7484b779ca79fecc84a542f6815c56b1947f381a7e117667b5d4af85a4f4f",
   "license": {
     "Apache-2.0": {
       "with": "LLVM-exception"
     }
   },
   "name": "llvm",
-  "pkg_version": "23.1.6",
-  "recipe_sha256": "7e07ff5641295d6e292fc9064b8bd8b7b236acbcaeba00703bd0ef74250659d4",
-  "release": "intel-46147334438-1-llvm",
+  "pkg_version": "23.1.7",
+  "recipe_sha256": "e5a9192486d151de7a89f0363915b08f5b5a318b30687a0e913e8fb3736b5e7d",
+  "release": "intel-47096544606-1-llvm",
   "revision": 0,
-  "run_id": "46147334438",
+  "run_id": "47096544606",
   "runtime_dependencies": [
     {
       "formula_sha256": "75292ba5186536dd958c784412a10c8591149e8c541879669159684385721a3b",
@@ -40,15 +40,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "6201fd362942650f3f22969da32369ea8a6db34033e1f5d5e19482273b90bb16",
-  "size": 356236478,
+  "sha256": "28d210b0647adbfd5d87e3cab420045e43289a00c35366fd531c0dccc6b1d1aa",
+  "size": 356242484,
   "source": {
-    "filename": "llvm--23.1.6.sources.tar.gz",
-    "sha256": "24a945beecc48739adf67c1e0d5286e78f0bc1f8d61afc7b3f88e1205c54f788",
-    "size": 179265794
+    "filename": "llvm--23.1.7.sources.tar.gz",
+    "sha256": "f0c70450eb1482ac305ab259c47efcbd759321e8416b925c2ec799d6ce89610b",
+    "size": 179252380
   },
   "tag": "sequoia",
-  "version": "23.1.6",
+  "version": "23.1.7",
   "version_scheme": 0,
-  "workflow_commit": "3c4001ab0aa88e7ffb0cb5e10c599744e53c9158"
+  "workflow_commit": "64d533f184f497601200337fdc3f360b60405a95"
 }
