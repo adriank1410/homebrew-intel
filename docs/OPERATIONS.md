@@ -116,7 +116,7 @@ Before merging pipeline changes, dispatch `bottles.yml` on the review branch
 with a small selection such as `formula=simdjson,gnupg`. This also exercises
 partial failure if one selected root is blocked by policy. This runs the native source/guard tests, build and fresh
 runner verification. Publication remains restricted to `main`; a branch run
-cannot produce client-trusted releases. On an Intel Sequoia or Tahoe Mac, the read-only
+cannot produce client-trusted releases. On an Intel Sequoia Mac, the read-only
 native tests (which may download source archives into Homebrew's cache) run with:
 
 ```sh
