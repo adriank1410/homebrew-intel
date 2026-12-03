@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "any",
-  "core_commit": "aa9bbabd79c8ede40b9c21e7a2b4e78847d400dc",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "yt-dlp--2026.11.23.sequoia.bottle.tar.gz",
   "formula_sha256": "c4bbdb0d40ea56a18f6f11bba1785832d23f825e4367a2767266c9b4a1bc399f",
   "license": "Unlicense",
   "name": "yt-dlp",
   "pkg_version": "2026.11.23",
   "recipe_sha256": "14802a64fc1157c1a548f05a8ac7bc72ea3995de8142cdd1bff35207659f9c74",
-  "release": "intel-46214690973-1-yt-dlp",
+  "release": "intel-47096544606-1-yt-dlp",
   "revision": 0,
-  "run_id": "46214690973",
+  "run_id": "47096544606",
   "runtime_dependencies": [
     {
       "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
@@ -74,9 +74,9 @@
       "pkg_version": "4.0.1"
     },
     {
-      "formula_sha256": "7b48db33b52344c39aaea06c20b239f3e0c5fab1556adf966d5d129347e91eaa",
+      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
       "name": "openssl@4",
-      "pkg_version": "4.1.0"
+      "pkg_version": "4.1.1"
     },
     {
       "formula_sha256": "89735257c94bdbf7360bab6063538b89509a920cb57460b1238553c25aec6b85",
@@ -115,15 +115,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "98814535ca3ac5bc5cbe5a99b9a1d292a6f18f42a9b810c61a88b012af337e31",
-  "size": 5576629,
+  "sha256": "8147c3428684c62aa2829c2373460a4e069220eb05d3b633f31bf7838662b720",
+  "size": 5576218,
   "source": {
     "filename": "yt-dlp--2026.11.23.sources.tar.gz",
-    "sha256": "db1dc523a88c271a974c73a3c6539ef8c60b04a057977aadbc252fb70dbd9543",
+    "sha256": "01cd703c182511a8fb797c2c6698dd431707c4261d994c04fdde04f164c1afdb",
     "size": 18233383
   },
   "tag": "sequoia",
   "version": "2026.11.23",
   "version_scheme": 0,
-  "workflow_commit": "4abc70ec22e032cc2469b119aa4c404a31eab08e"
+  "workflow_commit": "64d533f184f497601200337fdc3f360b60405a95"
 }
