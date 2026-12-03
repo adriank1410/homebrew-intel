@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "any_skip_relocation",
-  "core_commit": "941ded336c5487681bbdb34154919122b374f0a6",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "pipx--1.19.2.sequoia.bottle.tar.gz",
   "formula_sha256": "20d29a5f2b99cdbb059c5eb5b980918e253aeb818a59b7874900b31b4ef54403",
   "license": "MIT",
   "name": "pipx",
   "pkg_version": "1.19.2",
   "recipe_sha256": "45e9b96ae6e66fbeb7404f098ffb74fb32d843a978c0590670305b8b300b621a",
-  "release": "intel-46244815507-1-pipx",
+  "release": "intel-47041027889-1-pipx",
   "revision": 0,
-  "run_id": "46244815507",
+  "run_id": "47041027889",
   "runtime_dependencies": [
     {
       "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
@@ -29,9 +29,9 @@
       "pkg_version": "4.0.1"
     },
     {
-      "formula_sha256": "7b48db33b52344c39aaea06c20b239f3e0c5fab1556adf966d5d129347e91eaa",
+      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
       "name": "openssl@4",
-      "pkg_version": "4.1.0"
+      "pkg_version": "4.1.1"
     },
     {
       "formula_sha256": "75a937345ba05b51353f167440ce2d31bb1a0ed4aeeba7b05970d5276118008f",
@@ -60,15 +60,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "1394a27b940671d071bc6532f1fbcc2c89515cacc89ec9776c91156d3db9a203",
-  "size": 831587,
+  "sha256": "99630bdae5cf3991d89663e5dee15907bd884fd606c044d12342713475dee6ca",
+  "size": 831593,
   "source": {
     "filename": "pipx--1.19.2.sources.tar.gz",
-    "sha256": "d3b7620a1cf86320013aacd47576146a10e2eb38a15035182ec512dda691e3ff",
-    "size": 2129152
+    "sha256": "b716fc0c758298dbdd21e5272f3fb673507e3c2cced8a4e017dc65da1d4b324f",
+    "size": 2129161
   },
   "tag": "sequoia",
   "version": "1.19.2",
   "version_scheme": 0,
-  "workflow_commit": "d80f54e036a5562319af2d76d9833ccb95bf93d7"
+  "workflow_commit": "579ac3c5966c3ca0a04ebe939891e665f443a751"
 }
