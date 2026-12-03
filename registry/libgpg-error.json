@@ -1,0 +1,44 @@
+{
+  "arch": "x86_64",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "cellar": "/usr/local/Cellar",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "filename": "libgpg-error--1.62.sequoia.bottle.tar.gz",
+  "formula_sha256": "aaa7f2616d3b56bb63bebefa73b59820d736625713b67c565207d5cf88b28ee6",
+  "license": "LGPL-2.1-or-later",
+  "name": "libgpg-error",
+  "pkg_version": "1.62",
+  "recipe_sha256": "41c5761e14514af29a2707e185e5418a6c89ff7d352e0bc47d2fc3b28b13541d",
+  "release": "intel-47022114564-1-libgpg-error",
+  "revision": 0,
+  "run_id": "47022114564",
+  "runtime_dependencies": [
+    {
+      "formula_sha256": "8a73e85d8ff0a88024b482ccbe8332e323459cfb95702c926d07b1a1188e88e5",
+      "name": "gettext",
+      "pkg_version": "1.0"
+    },
+    {
+      "formula_sha256": "f61243b94980d609475e48ad3c9bd2c2a308125acc8fdbb031fa28163c8b4c48",
+      "name": "json-c",
+      "pkg_version": "0.19"
+    },
+    {
+      "formula_sha256": "a5f9474431a9422be5a7fe744dde97f0ccd4eac10092aa17562265be2e956b5f",
+      "name": "libunistring",
+      "pkg_version": "1.5"
+    }
+  ],
+  "schema": 1,
+  "sha256": "c4beac43fdba3b56c5450211e9daecef531fa54f608ec316a462ec50226de6b9",
+  "size": 583160,
+  "source": {
+    "filename": "libgpg-error--1.62.sources.tar.gz",
+    "sha256": "8e1e211ef2ed32f035670cfe03d3f59f55135a0e72e0f2ec7ed689ff3bb96210",
+    "size": 1161457
+  },
+  "tag": "sequoia",
+  "version": "1.62",
+  "version_scheme": 0,
+  "workflow_commit": "2cc3c1eef290c5904e4526816ffcce70739edb4a"
+}
