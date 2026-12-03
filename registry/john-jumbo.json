@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "96c963e7eb934ecb61c3ee668b3f77d91be59131",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "310a8735f63eb49df327d4a5251f96fb94cb3658",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "john-jumbo--1.9.0_1.sequoia.bottle.tar.gz",
   "formula_sha256": "7369852f3393e2bf65443abd330d7117cfd7b27f7f52846a40761744b20ba116",
   "license": "GPL-2.0-or-later",
   "name": "john-jumbo",
   "pkg_version": "1.9.0_1",
   "recipe_sha256": "aa7ccfb0a7c53a31188cf29e1503e2f3c97cfc8314cd203d7937f67261de193a",
-  "release": "intel-46095064862-1-john-jumbo",
+  "release": "intel-47029043287-1-john-jumbo",
   "revision": 1,
-  "run_id": "46095064862",
+  "run_id": "47029043287",
   "runtime_dependencies": [
     {
       "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
@@ -24,21 +24,21 @@
       "pkg_version": "6.3.0"
     },
     {
-      "formula_sha256": "7b48db33b52344c39aaea06c20b239f3e0c5fab1556adf966d5d129347e91eaa",
+      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
       "name": "openssl@4",
-      "pkg_version": "4.1.0"
+      "pkg_version": "4.1.1"
     }
   ],
   "schema": 1,
-  "sha256": "fc079aaf07e4ae9151786fd772b39691f2387d778b4a1aaa88d8b37319903f74",
-  "size": 42495838,
+  "sha256": "703bf73b8598d6e2fc3594e6d78bc5c65b3e6490a7d880e9039ade9db0901f92",
+  "size": 42495841,
   "source": {
     "filename": "john-jumbo--1.9.0_1.sources.tar.gz",
-    "sha256": "42a498e8defbcedb61cd505dc38d9639e1afb78340dd6ce491cb62c033426422",
-    "size": 33668810
+    "sha256": "1b6cb2b4c5bf221635a012004e78538c7f26c401f208067626f6777623386df3",
+    "size": 33668822
   },
   "tag": "sequoia",
   "version": "1.9.0",
   "version_scheme": 0,
-  "workflow_commit": "569e80426011c6387c1cdc42f0dc1e45f9677ecc"
+  "workflow_commit": "82c4937c998b561bc2d60190f48627de8f4e5645"
 }
