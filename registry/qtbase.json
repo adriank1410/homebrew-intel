@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "17fbd1a26be5a232c38ce78383adb3dd67c6eb13",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "any",
-  "core_commit": "fc101915d8b248f00dc613f423815fe5aef71e1e",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "qtbase--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "39e4ff2100fc69eefaaef18f5cdcf25f414ac1a6090ab4ed0ba3a05814761e4e",
   "license": {
@@ -26,9 +26,9 @@
   "name": "qtbase",
   "pkg_version": "6.12.1",
   "recipe_sha256": "cee8c7e97674c366e94d70c4f41f3ecf479afb04bc6cc273161d8194b252b6b2",
-  "release": "intel-46434897414-1-qtbase",
+  "release": "intel-47029043287-1-qtbase",
   "revision": 0,
-  "run_id": "46434897414",
+  "run_id": "47029043287",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -161,9 +161,9 @@
       "pkg_version": "0.6.0"
     },
     {
-      "formula_sha256": "7b48db33b52344c39aaea06c20b239f3e0c5fab1556adf966d5d129347e91eaa",
+      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
       "name": "openssl@4",
-      "pkg_version": "4.1.0"
+      "pkg_version": "4.1.1"
     },
     {
       "formula_sha256": "00be3a25fd559acfe901c0aa451ded5f46ab071b9b8e387536c867b94aa9f738",
@@ -192,15 +192,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "53c97484f2bd8b6d7ec3ae88160ab628864afe5cfb0a27f0bf55a7966f5b64b4",
-  "size": 17703072,
+  "sha256": "e78a55d4a167e6ee7097c6acee0ed92ef8b9a51ca1d2c93fb1469b3510bf8121",
+  "size": 17702694,
   "source": {
     "filename": "qtbase--6.12.1.sources.tar.gz",
-    "sha256": "b8f76efeb6fbd834ee52de119230969c9b83562c7f0512982084c06ac9c91bb3",
-    "size": 51660200
+    "sha256": "a144bdb4929c907f5dc8fc954b3443969084e7a60c44c4262df9ae9617aa899a",
+    "size": 51660199
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "52742229fbbbd801f0e4db0c396ef9dcffcc362f"
+  "workflow_commit": "82c4937c998b561bc2d60190f48627de8f4e5645"
 }
