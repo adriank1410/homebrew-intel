@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "96c963e7eb934ecb61c3ee668b3f77d91be59131",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "a4c6b5013f3169085ce466b387f3c55c04f1e1e4",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "openssh--10.6p2.sequoia.bottle.tar.gz",
   "formula_sha256": "b8a9cbd6df3208d0f73875539abe84595395e8777add4c6cc7532698001b17ba",
   "license": "SSH-OpenSSH",
   "name": "openssh",
   "pkg_version": "10.6p2",
   "recipe_sha256": "5426a5534199ea12f570e393a00c1ab3735eb2a8594f82814b88d3959b2a8102",
-  "release": "intel-46147334438-1-openssh",
+  "release": "intel-47096544606-1-openssh",
   "revision": 0,
-  "run_id": "46147334438",
+  "run_id": "47096544606",
   "runtime_dependencies": [
     {
       "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
@@ -24,9 +24,9 @@
       "pkg_version": "1.9.2_1"
     },
     {
-      "formula_sha256": "eed180134987af674fe6bbbba90f45d98bb11e2a9b35e7c2e82396f32157dab7",
+      "formula_sha256": "566af523c00872cb5727f2084b1de492610289c1a4a75dba043628b1e93821a3",
       "name": "libcbor",
-      "pkg_version": "0.15.0"
+      "pkg_version": "0.15.1"
     },
     {
       "formula_sha256": "8adfef79df46c5ab40e0f33c17d5b2c972e6ac6a33f897e2bd22fd0703a0e0c1",
@@ -44,9 +44,9 @@
       "pkg_version": "4.0.1"
     },
     {
-      "formula_sha256": "7b48db33b52344c39aaea06c20b239f3e0c5fab1556adf966d5d129347e91eaa",
+      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
       "name": "openssl@4",
-      "pkg_version": "4.1.0"
+      "pkg_version": "4.1.1"
     },
     {
       "formula_sha256": "75a937345ba05b51353f167440ce2d31bb1a0ed4aeeba7b05970d5276118008f",
@@ -75,15 +75,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "ba3d7d6709f7367019bd6b06adac46759ab86a1748ff623cdf522ddb911504d2",
-  "size": 3284269,
+  "sha256": "7303b7e4ca3afc7bbdfee06613c46ab318438a973c93c8059b21571f9262ac69",
+  "size": 3284264,
   "source": {
     "filename": "openssh--10.6p2.sources.tar.gz",
-    "sha256": "d88c3eceedafd0f28ea8851157b179aec82662099940a9e06fe9b383c873eb53",
-    "size": 2361737
+    "sha256": "4c13972d36dd9901cca6cb5dd638b8b3b2be5fb59dcfea9fb4602c6a60cc7d02",
+    "size": 2361747
   },
   "tag": "sequoia",
   "version": "10.6p2",
   "version_scheme": 0,
-  "workflow_commit": "3c4001ab0aa88e7ffb0cb5e10c599744e53c9158"
+  "workflow_commit": "64d533f184f497601200337fdc3f360b60405a95"
 }
