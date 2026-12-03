@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "17fbd1a26be5a232c38ce78383adb3dd67c6eb13",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "any",
-  "core_commit": "fc101915d8b248f00dc613f423815fe5aef71e1e",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "qttools--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "04fd40b5a3b7b9b0362ef4f216d54c59f589b51ccbb97a5059149c1145b14ba1",
   "license": {
@@ -26,9 +26,9 @@
   "name": "qttools",
   "pkg_version": "6.12.1",
   "recipe_sha256": "69c1cb608a2d6dbcd4284d42d137b35ccb5205872d0bfe877cc27cafc138e197",
-  "release": "intel-46478554935-1-qttools",
+  "release": "intel-47174020687-1-qttools",
   "revision": 0,
-  "run_id": "46478554935",
+  "run_id": "47174020687",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -171,9 +171,9 @@
       "pkg_version": "0.6.0"
     },
     {
-      "formula_sha256": "7b48db33b52344c39aaea06c20b239f3e0c5fab1556adf966d5d129347e91eaa",
+      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
       "name": "openssl@4",
-      "pkg_version": "4.1.0"
+      "pkg_version": "4.1.1"
     },
     {
       "formula_sha256": "00be3a25fd559acfe901c0aa451ded5f46ab071b9b8e387536c867b94aa9f738",
@@ -217,15 +217,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "26dd920d710bb497765835cb037276b11c60fd39c93a720c4de80c3e932f9892",
-  "size": 8100290,
+  "sha256": "024dd1b4e77afc1e95841a07881340f19b64fc5f7b5e94b8ba811c866f24b4d8",
+  "size": 8100267,
   "source": {
     "filename": "qttools--6.12.1.sources.tar.gz",
-    "sha256": "e9c935e386848fc86febedb660d9d2ff6b2ea48aabd4bac18a360e9a26e191d0",
-    "size": 10999504
+    "sha256": "4aafe1b29cdd044fcf30c85f2f0e99453d0859c02135b7272bc3d255f8a3e90c",
+    "size": 10999500
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "877ebf45fe10de64f2254e543413768f625646b5"
+  "workflow_commit": "01144e4c05cf4be6f2984973e1989eb5839f9268"
 }

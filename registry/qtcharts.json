@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "17fbd1a26be5a232c38ce78383adb3dd67c6eb13",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "any",
-  "core_commit": "fc101915d8b248f00dc613f423815fe5aef71e1e",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "qtcharts--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "149e4827c09a0fa3264f43f7f2f262e33e0fb2dc6a154a8dadb4c51d7d1798e4",
   "license": {
@@ -14,9 +14,9 @@
   "name": "qtcharts",
   "pkg_version": "6.12.1",
   "recipe_sha256": "a3cf94f23cb12bc3b55dc1d8e021ffe338d4d6dfb393e8c10f26c4e7a067d971",
-  "release": "intel-46478554935-1-qtcharts",
+  "release": "intel-47174020687-1-qtcharts",
   "revision": 0,
-  "run_id": "46478554935",
+  "run_id": "47174020687",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -149,9 +149,9 @@
       "pkg_version": "0.6.0"
     },
     {
-      "formula_sha256": "7b48db33b52344c39aaea06c20b239f3e0c5fab1556adf966d5d129347e91eaa",
+      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
       "name": "openssl@4",
-      "pkg_version": "4.1.0"
+      "pkg_version": "4.1.1"
     },
     {
       "formula_sha256": "00be3a25fd559acfe901c0aa451ded5f46ab071b9b8e387536c867b94aa9f738",
@@ -195,15 +195,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "2c0aea10940fc64b7f21921861bfb6e7a021fff4dbae1df066a47558794fdf46",
-  "size": 976431,
+  "sha256": "ab0fe4d02051bf7fa1517642c643b68e2c158751021e316d711f26af6164d8c6",
+  "size": 976436,
   "source": {
     "filename": "qtcharts--6.12.1.sources.tar.gz",
-    "sha256": "9b22c073b988f51e1b3e658167ba1aac0708261098ab1565fd532334ab122306",
-    "size": 4679908
+    "sha256": "9ccbd8c94fbef7f9d05cf01728f843efee32c5c943b119392afe3ad5145b6c09",
+    "size": 4679910
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "877ebf45fe10de64f2254e543413768f625646b5"
+  "workflow_commit": "01144e4c05cf4be6f2984973e1989eb5839f9268"
 }
