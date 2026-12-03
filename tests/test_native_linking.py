@@ -8,7 +8,7 @@ from intelbrew.core import ROOT, brew_env, run
 
 
 @unittest.skipUnless(os.environ.get("INTELBREW_NATIVE_TESTS") == "1",
-                     "set INTELBREW_NATIVE_TESTS=1 on Intel Sequoia")
+                     "set INTELBREW_NATIVE_TESTS=1 on Intel Sequoia or Tahoe")
 class NativeLinkingTests(unittest.TestCase):
     def probe(self, body):
         script = r'''require "json"; require "stringio"; require "formula_installer"; require "tmpdir"

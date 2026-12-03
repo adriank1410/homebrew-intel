@@ -2,6 +2,11 @@
 
 Verified on 2026-09-08 for Intel macOS Sequoia (15.7.9), Homebrew in `/usr/local`.
 
+Intel macOS Tahoe (26) clients are accepted since PR #4850. CI checks this on
+the Intel Sequoia runner by simulating Tahoe: the platform check passes and
+Homebrew matches a Sequoia Intel bottle for the Tahoe Intel host. No production
+installation on a Tahoe Mac is recorded here.
+
 ## Source checks
 
 ```sh
@@ -113,7 +118,11 @@ builds and hourly registry maintenance were enabled on 2026-09-08. License
 review can block dependencies. A separate branch run confirmed that a blocked
 `gnupg` root did not suppress building and verifying `simdjson`. The private App
 production cycle passed as described above. There is no claim of complete Intel or Qt
-coverage, reproducible builds, atomic rollback, or support outside Intel Sequoia.
+coverage, reproducible builds, atomic rollback, or validated installs outside Intel
+Sequoia. Tahoe clients pour the same Sequoia bottles; that path is covered only
+by the simulated check above. Recipes with `uses_from_macos ..., since: :tahoe`
+drop that dependency on Tahoe, so a Sequoia bottle linked against the brewed
+library would lack it there. No such formula is in the registry yet.
 
 ## Installed coverage expansion (2026-09-09)
 
