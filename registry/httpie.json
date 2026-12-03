@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "96c963e7eb934ecb61c3ee668b3f77d91be59131",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "any_skip_relocation",
-  "core_commit": "310a8735f63eb49df327d4a5251f96fb94cb3658",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "httpie--3.2.4_13.sequoia.bottle.tar.gz",
   "formula_sha256": "0c09ca007679eeb4180114d2a6ba0df1e322b6ce21c636d80a8c83653c67917b",
   "license": "BSD-3-Clause",
   "name": "httpie",
   "pkg_version": "3.2.4_13",
   "recipe_sha256": "fbfdaec1be5612c9986445e106a7d2d2ea9809b2e4b1e5261fc7d21e6b1bef76",
-  "release": "intel-46114253316-1-httpie",
+  "release": "intel-47041027889-1-httpie",
   "revision": 13,
-  "run_id": "46114253316",
+  "run_id": "47041027889",
   "runtime_dependencies": [
     {
       "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
@@ -34,9 +34,9 @@
       "pkg_version": "4.0.1"
     },
     {
-      "formula_sha256": "7b48db33b52344c39aaea06c20b239f3e0c5fab1556adf966d5d129347e91eaa",
+      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
       "name": "openssl@4",
-      "pkg_version": "4.1.0"
+      "pkg_version": "4.1.1"
     },
     {
       "formula_sha256": "75a937345ba05b51353f167440ce2d31bb1a0ed4aeeba7b05970d5276118008f",
@@ -65,15 +65,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "e8b806c2a9873cae4719c9f8f634536227c45d731380d1511c63f5077e3dfd39",
-  "size": 2681043,
+  "sha256": "a5571bfc7f6860dae96407a52b339ff661eda814ab9b9403159e00357a66d5a8",
+  "size": 2681300,
   "source": {
     "filename": "httpie--3.2.4_13.sources.tar.gz",
-    "sha256": "827037317ebf47a674af29771371332cac5c3398c2f32cbb4c8288e6ae3c59ce",
-    "size": 9779846
+    "sha256": "30ed2584c3da50a77873a5b00b6af3c68b2b392e2dce85b641b8596e74f4d52c",
+    "size": 9779832
   },
   "tag": "sequoia",
   "version": "3.2.4",
   "version_scheme": 0,
-  "workflow_commit": "edfdb414828de94dc17f22418120b54d82d22b9c"
+  "workflow_commit": "579ac3c5966c3ca0a04ebe939891e665f443a751"
 }
