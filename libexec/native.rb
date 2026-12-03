@@ -43,7 +43,31 @@ module IntelbrewNative
     raise "Invalid canonical formula name" unless name.is_a?(String)&&name.match?(/\A[a-z0-9][a-z0-9+_.-]*(?:@[0-9][a-z0-9+_.-]*)?\z/)&&!name.include?("..")
     f=Formulary.factory("homebrew/core/#{name}");raise "Formula alias or foreign tap" unless f.name==name&&f.tap&.name=="homebrew/core";f
   end
-  def active_dependencies(f);f.deps.reject{|d|d.prune_from_option?(f.build)||(d.uses_from_macos?&&d.use_macos_install?)};end
+  # Homebrew resolves `uses_from_macos ..., since:` for the macOS an official
+  # bottle was built on, not for the host (FormulaInstaller#determine_bottle_tab_attributes).
+  # A Sonoma bottle poured on Sequoia or Tahoe can therefore need a dependency
+  # the host would take from macOS. Plan with the same rule, or Homebrew installs
+  # that dependency itself, outside the plan, possibly from source.
+  def active_dependencies(f,bottle_os_version: nil);f.deps.reject{|d|d.prune_from_option?(f.build)||(d.uses_from_macos?&&d.use_macos_install?(bottle_os_version: bottle_os_version))};end
+  def official_bottle_os_version(f,b)
+    return if b.nil?||b.tag.system==:all
+    return unless f.deps.any?{|d|d.uses_from_macos?&&d.use_macos_install?}
+    saved=$stdout.dup
+    begin
+      $stdout.reopen($stderr);b.fetch_tab(quiet: true)
+    rescue StandardError
+      nil # Fall back to the bottle tag below.
+    ensure
+      $stdout.reopen(saved);saved.close
+    end
+    built=b.tab_attributes.dig("built_on","os_version")
+    return built if built.is_a?(String)&&built.start_with?("macOS ")
+    # Without the manifest, assume the tag's macOS. That keeps the dependency in
+    # the plan; Homebrew skips an installed dependency it does not need.
+    "macOS #{b.tag.to_macos_version}"
+  rescue MacOSVersion::Error
+    nil
+  end
   def formula_sha(f);v=f.ruby_source_checksum&.hexdigest if f.respond_to?(:ruby_source_checksum);v||=Digest::SHA256.file(f.path).hexdigest if f.path.file?;raise "Missing official recipe digest" unless v&.match?(/\A[0-9a-f]{64}\z/);v;end
   def installed_versions(f);f.installed_kegs.map(&:version).sort.map(&:to_s);end
   def source_entries(f);entries=[["main",f.stable.resource]];f.resources.each{|r|entries<<["resource-#{r.name}",r]};f.patchlist.each_with_index{|p,i|entries<<["patch-#{i}",p.resource] if p.respond_to?(:resource)};entries;end
@@ -52,7 +76,8 @@ module IntelbrewNative
   def pinned_svn_source?(f);entries=source_entries(f).select{|_,r|(r.download_strategy<=VCSDownloadStrategy)==true};!entries.empty?&&entries.all?{|_,r|SvnSources.supported?(r)};end
   def metadata(name)
     f=core_formula(name);deps={"runtime"=>[],"build"=>[],"test"=>[]}
-    active_dependencies(f).each do |d|
+    b=f.bottle_for_tag(Utils::Bottles.tag);official=b&&f.pour_bottle?&&b.compatible_locations? ? {"tag"=>b.tag.to_s,"sha256"=>b.resource.checksum.hexdigest,"url"=>b.url,"cellar"=>b.cellar.to_s}:nil
+    active_dependencies(f,bottle_os_version: official ? official_bottle_os_version(f,b) : nil).each do |d|
       df=d.to_formula
       raise "Foreign dependency" unless df.tap&.name=="homebrew/core"
       # Local recipes retain both tags; API metadata can split them into edges.
@@ -60,7 +85,7 @@ module IntelbrewNative
       deps["test"] << df.name if d.test?
       deps["runtime"] << df.name unless d.build? || d.test?
     end
-    b=f.bottle_for_tag(Utils::Bottles.tag);official=b&&f.pour_bottle?&&b.compatible_locations? ? {"tag"=>b.tag.to_s,"sha256"=>b.resource.checksum.hexdigest,"url"=>b.url,"cellar"=>b.cellar.to_s}:nil;k=f.any_installed_keg;t=Tab.for_keg(k) if k;foreign=!!(t&&t.source["tap"]!="homebrew/core")
+    k=f.any_installed_keg;t=Tab.for_keg(k) if k;foreign=!!(t&&t.source["tap"]!="homebrew/core")
     {"name"=>f.name,"tap"=>f.tap.name,"version"=>f.version.to_s,"revision"=>f.revision,"version_scheme"=>f.version_scheme,"pkg_version"=>f.pkg_version.to_s,"formula_sha256"=>formula_sha(f),"license"=>f.license,"official_bottle"=>official,"vcs_source"=>vcs_source?(f),"pinned_git_source"=>pinned_git_source?(f),"pinned_svn_source"=>pinned_svn_source?(f),"disabled"=>f.disabled?,"installed_current"=>f.latest_version_installed?&&!foreign,"installed_newer"=>!!(k&&(k.scheme_and_version<=>[f.version_scheme,f.pkg_version])==1),"installed_options"=>t ? t.used_options.to_a.map(&:to_s):[],"installed_head"=>!!(t&&t.spec==:head),"foreign_install"=>foreign,"pinned"=>f.pinned?,"installed_versions"=>installed_versions(f),"runtime"=>deps["runtime"].uniq.sort,"build"=>deps["build"].uniq.sort,"test"=>deps["test"].uniq.sort}
   end
   def receipt(name);f=core_formula(name);raise "Expected installed current version" unless f.latest_version_installed?;t=Tab.for_formula(f);{"name"=>f.name,"pkg_version"=>f.pkg_version.to_s,"tap"=>t.source["tap"],"poured_from_bottle"=>t.poured_from_bottle,"built_as_bottle"=>t.built_as_bottle,"installed_versions"=>installed_versions(f)};end

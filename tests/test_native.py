@@ -27,6 +27,25 @@ abort "Sequoia Intel bottle did not match Tahoe Intel" unless collector.tag?(tah
 '''
         run(["brew", "ruby", "-e", script], env=brew_env())
 
+    def test_official_older_bottle_keeps_since_dependency_on_the_host(self):
+        # oq has only a Sonoma Intel bottle and `uses_from_macos "jq", since: :sequoia`.
+        # Homebrew resolves that for the bottle's macOS, so Sequoia still needs jq.
+        item = native({"mode": "inspect", "names": ["oq"]}, ci=True)["oq"]
+        self.assertTrue(item["official_bottle"])
+        self.assertIn("jq", item["runtime"])
+
+    def test_tahoe_client_keeps_since_dependency_of_an_older_bottle(self):
+        # rnv: Sonoma Intel bottle, `uses_from_macos "expat", since: :tahoe`.
+        script = f'''
+require "stringio"
+MacOS.define_singleton_method(:version) {{ MacOSVersion.new("26.0") }}
+$stdin = StringIO.new('{{"mode":"inspect","names":["rnv"]}}')
+load {json.dumps(str(ROOT / "libexec/native.rb"))}
+'''
+        item = json.loads(run(["brew", "ruby", "-e", script], env=brew_env(ci=True)))["rnv"]
+        self.assertTrue(item["official_bottle"])
+        self.assertIn("expat", item["runtime"])
+
     def test_verified_local_bottle_scope_uses_homebrew_opt_out(self):
         script = ('require "formulary"; require ' + json.dumps(str(ROOT / 'libexec/bottle_only.rb')) + '; '
                   'before = ENV["HOMEBREW_INTERNAL_ALLOW_PACKAGES_FROM_PATHS"]; '
