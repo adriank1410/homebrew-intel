@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "2ecad2755b1cf8935ccdd90de1d57aef38981328",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "ruby--4.0.10.sequoia.bottle.tar.gz",
   "formula_sha256": "cdac63ac59634fafe3efb359af63a4e0e8b1d1de156d274041c9cd1da0766665",
   "license": "Ruby",
   "name": "ruby",
   "pkg_version": "4.0.10",
   "recipe_sha256": "129b8f26977a6d15dfb27368366bc1aea60a3995570b45d6f7a3fff7ccd7be85",
-  "release": "intel-46184691989-1-ruby",
+  "release": "intel-47214845669-1-ruby",
   "revision": 0,
-  "run_id": "46184691989",
+  "run_id": "47214845669",
   "runtime_dependencies": [
     {
       "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
@@ -24,21 +24,21 @@
       "pkg_version": "0.2.7"
     },
     {
-      "formula_sha256": "7b48db33b52344c39aaea06c20b239f3e0c5fab1556adf966d5d129347e91eaa",
+      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
       "name": "openssl@4",
-      "pkg_version": "4.1.0"
+      "pkg_version": "4.1.1"
     }
   ],
   "schema": 1,
-  "sha256": "4408d83c8c9d53f910878b1643ac0a3198273224750d7f1e271584cbf3339a95",
-  "size": 17153469,
+  "sha256": "29f24b384a095b8c0199be94315f9653e10d64c2f9a2bc89d16c67f9a3a0dd56",
+  "size": 17152457,
   "source": {
     "filename": "ruby--4.0.10.sources.tar.gz",
-    "sha256": "4f39c43d2df2122a5759ae1644c6ff22d1c055e66aaea66e36c45f3a4ed1c7d1",
-    "size": 24382284
+    "sha256": "a7b1affc8a468e5d86fc8fa34fc9f521893b5725504c3edd0202bfc181accbe7",
+    "size": 24382298
   },
   "tag": "sequoia",
   "version": "4.0.10",
   "version_scheme": 0,
-  "workflow_commit": "04c31975a683130bc3c20378c8125a3d3765afed"
+  "workflow_commit": "232fc561f9522d38f82c9266ad540fe9429d368f"
 }
