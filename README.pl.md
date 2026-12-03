@@ -5,7 +5,7 @@ publikacja butelek przeszły testy produkcyjne. Pokrycie pozostaje ograniczone;
 zobacz aktualny [rejestr butelek](registry/), [wyniki walidacji](docs/VALIDATION.md)
 i [warunki odbioru](CONTRIBUTING.md).
 
-Gotowe pakiety binarne (*bottles*) dla Maców z Intelem i macOS Sequoia (15).
+Gotowe pakiety binarne (*bottles*) dla Maców z Intelem i macOS Sequoia (15) lub Tahoe (26).
 Komenda `brew intel` korzysta z oficjalnych pakietów, a gdy ich brakuje —
 ze zweryfikowanych buildów tego repozytorium. Pakiety zachowują tożsamość
 `homebrew/core`, a Homebrew pozostaje w `/usr/local`.
@@ -233,7 +233,7 @@ python3 scripts/check-project.py
 
 ## Zakres
 
-Obsługiwany klient to Intel Sequoia z Homebrew w `/usr/local`. Projekt nie
+Obsługiwany klient to Intel Sequoia lub Tahoe z Homebrew w `/usr/local`. Projekt nie
 obejmuje Apple Silicon, innych prefiksów, casków, obcych tapów, buildów HEAD
 ani niestandardowych opcji, automatycznych aktualizacji po stronie klienta,
 awaryjnego użycia płatnych runnerów ani ogólnej gwarancji zgodności ABI.

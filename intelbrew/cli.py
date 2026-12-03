@@ -470,7 +470,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     try:
         if platform.system() != "Darwin" or platform.machine() != "x86_64":
-            raise Error("Supported client: native Intel macOS 15 (Sequoia), /usr/local Homebrew")
+            raise Error("Supported client: native Intel macOS 15 (Sequoia) or 26 (Tahoe), /usr/local Homebrew")
         config = load_config()
         records = registry()
         if args.available and args.command != "upgrade":

@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "53fe92738d73c29f6bd21f123ec9a56b5f8bfe0c",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "cb809f15a81616adf9cb6c38d39176f27b8b765e",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "zbar--0.23.95.sequoia.bottle.tar.gz",
   "formula_sha256": "cf1fec4792fbe98d23fb8a7b32d6a53ef65e5eafbaa7a148ebe822b9520a80dc",
   "license": "LGPL-2.1-only",
   "name": "zbar",
   "pkg_version": "0.23.95",
   "recipe_sha256": "2f6e7840c3b1485ecc7431fd30a32b998407a13e45d87f8a2fd3613b67513b07",
-  "release": "intel-46593368043-1-zbar",
+  "release": "intel-47096544606-1-zbar",
   "revision": 0,
-  "run_id": "46593368043",
+  "run_id": "47096544606",
   "runtime_dependencies": [
     {
       "formula_sha256": "ad84a874abb643daff4ecda98fe1be0f0f204f150702a912b50d38aadec5e4d3",
@@ -79,9 +79,9 @@
       "pkg_version": "0.4.3"
     },
     {
-      "formula_sha256": "265612ff660661228ca2a8ef6267565b7a42773ec5894d2e98bd1efaece583ca",
+      "formula_sha256": "6c9b78cf1605aeddce2f4a3f9c9e83105aef201865729e3d4f766e5f60d1ec01",
       "name": "libomp",
-      "pkg_version": "23.1.6"
+      "pkg_version": "23.1.7"
     },
     {
       "formula_sha256": "35e225a1296594d2b09cd433bd50b4950fd577ffd51889210ee13f52f31f72cc",
@@ -150,15 +150,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "396470937fff93bb1a4a5b3b91a8203197bbc30c2b69d250499bad3bd1fca8fb",
-  "size": 324352,
+  "sha256": "fe0487f25150d791253e4f151f945f84bc010f980e95553ea0339655cd8a803e",
+  "size": 324363,
   "source": {
     "filename": "zbar--0.23.95.sources.tar.gz",
-    "sha256": "2cd9c368f23dc4aaa594cca1152568cb56d0a573f1c42c9811e27c64a02aaf84",
-    "size": 1031923
+    "sha256": "97be6730832962e0c0938989dc664ca73ef44b2fd81ab68097c8d8e035eee3b2",
+    "size": 1031912
   },
   "tag": "sequoia",
   "version": "0.23.95",
   "version_scheme": 0,
-  "workflow_commit": "544625643d10ed81c9e2d6c89cc7242b95dfb3c4"
+  "workflow_commit": "64d533f184f497601200337fdc3f360b60405a95"
 }

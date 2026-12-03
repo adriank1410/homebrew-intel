@@ -5,7 +5,7 @@ have passed production tests. Coverage remains limited; see the current
 [bottle registry](registry/), [validation results](docs/VALIDATION.md) and
 [acceptance checklist](CONTRIBUTING.md).
 
-Prebuilt Homebrew packages for Intel Macs running macOS Sequoia (15).
+Prebuilt Homebrew packages for Intel Macs running macOS Sequoia (15) or Tahoe (26).
 `brew intel` uses official bottles when available and verified builds from this
 repository when they are missing. Packages keep their `homebrew/core` identity;
 Homebrew stays in `/usr/local`.
@@ -223,7 +223,7 @@ python3 scripts/check-project.py
 
 ## Scope
 
-The supported client is Intel Sequoia Homebrew under `/usr/local`. The project
+The supported client is Intel Homebrew under `/usr/local` on Sequoia or Tahoe. The project
 does not cover Apple Silicon, other prefixes, casks, foreign taps, HEAD or
 custom-option builds, unattended client scheduling, paid-runner fallback, or a
 general ABI-compatibility guarantee.

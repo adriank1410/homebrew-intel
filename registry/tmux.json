@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "96c963e7eb934ecb61c3ee668b3f77d91be59131",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "any",
-  "core_commit": "a4c6b5013f3169085ce466b387f3c55c04f1e1e4",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "tmux--3.8.sequoia.bottle.tar.gz",
   "formula_sha256": "71e2d5f5622010a59da379c96f3629754ff13da00f1d9b786b0c1b73bf39721d",
   "license": "ISC",
   "name": "tmux",
   "pkg_version": "3.8",
   "recipe_sha256": "ae7a4844a7903932b80cdff21ad49dd6ec2537d0783c2871ade1d2a56a5cf229",
-  "release": "intel-46141256182-1-tmux",
+  "release": "intel-47096544606-1-tmux",
   "revision": 0,
-  "run_id": "46141256182",
+  "run_id": "47096544606",
   "runtime_dependencies": [
     {
       "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
@@ -34,9 +34,9 @@
       "pkg_version": "6.6"
     },
     {
-      "formula_sha256": "7b48db33b52344c39aaea06c20b239f3e0c5fab1556adf966d5d129347e91eaa",
+      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
       "name": "openssl@4",
-      "pkg_version": "4.1.0"
+      "pkg_version": "4.1.1"
     },
     {
       "formula_sha256": "69d881d0cca82ac22fc6906ec9d9824364894eb324024ba776de3f6c72ddf53a",
@@ -45,15 +45,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "3c69d67107dda93c0e8a12ee37c55f19507d08e168425dad09ec6627ade4d277",
-  "size": 647527,
+  "sha256": "22277875f757e8ff625b7fb3f4d7fa6b61157ed76da757319ba68237792a232e",
+  "size": 647514,
   "source": {
     "filename": "tmux--3.8.sources.tar.gz",
-    "sha256": "96554c115a6fd62eb3e22c515f266d2a2bfcb3380100c40e88072e806a7b9a8c",
-    "size": 900733
+    "sha256": "4d73cad8be3e1d5cfc8f42067f2f088891e9773f226be43352afb593ac507ae3",
+    "size": 900737
   },
   "tag": "sequoia",
   "version": "3.8",
   "version_scheme": 0,
-  "workflow_commit": "f710d5999185719317c0c98aa1f3baf70bd97d22"
+  "workflow_commit": "64d533f184f497601200337fdc3f360b60405a95"
 }

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: BSD-2-Clause
-"""Opt-in integration checks against a real Intel Sequoia Homebrew installation."""
+"""Opt-in integration checks against a real Intel Homebrew installation."""
 import json
 import os
 import unittest
@@ -10,8 +10,23 @@ from intelbrew.ci import BOTTLE_OPTIONS, transient_builds
 
 
 @unittest.skipUnless(os.environ.get("INTELBREW_NATIVE_TESTS") == "1",
-                     "set INTELBREW_NATIVE_TESTS=1 on Intel Sequoia")
+                     "set INTELBREW_NATIVE_TESTS=1 on Intel Sequoia or Tahoe")
 class NativeTests(unittest.TestCase):
+    def test_tahoe_client_accepts_the_sequoia_intel_bottle_tag(self):
+        script = f'''
+require "stringio"
+MacOS.define_singleton_method(:version) {{ MacOSVersion.new("26.0") }}
+$stdin = StringIO.new('{{"mode":"inspect","names":[]}}')
+load {json.dumps(str(ROOT / "libexec/native.rb"))}
+tahoe = Utils::Bottles.tag
+abort "Expected the Tahoe Intel host tag" unless tahoe.to_s == "tahoe"
+sequoia = Utils::Bottles.tag(:sequoia)
+collector = Utils::Bottles::Collector.new
+collector.add(sequoia, checksum: Checksum.new("a" * 64), cellar: :any_skip_relocation)
+abort "Sequoia Intel bottle did not match Tahoe Intel" unless collector.tag?(tahoe)
+'''
+        run(["brew", "ruby", "-e", script], env=brew_env())
+
     def test_verified_local_bottle_scope_uses_homebrew_opt_out(self):
         script = ('require "formulary"; require ' + json.dumps(str(ROOT / 'libexec/bottle_only.rb')) + '; '
                   'before = ENV["HOMEBREW_INTERNAL_ALLOW_PACKAGES_FROM_PATHS"]; '
