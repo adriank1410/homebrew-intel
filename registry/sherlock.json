@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "96c963e7eb934ecb61c3ee668b3f77d91be59131",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "any_skip_relocation",
-  "core_commit": "a4c6b5013f3169085ce466b387f3c55c04f1e1e4",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "sherlock--0.16.2_1.sequoia.bottle.tar.gz",
   "formula_sha256": "74b1968890ef6861ca36d6a2387f2564ef6b649f5eba5dea8f6937130a0c51d9",
   "license": "MIT",
   "name": "sherlock",
   "pkg_version": "0.16.2_1",
   "recipe_sha256": "27503168383111a9c4b107963c155c73a89dd297a8a57584ceaeee5836142c04",
-  "release": "intel-46133509957-1-sherlock",
+  "release": "intel-47096544606-1-sherlock",
   "revision": 1,
-  "run_id": "46133509957",
+  "run_id": "47096544606",
   "runtime_dependencies": [
     {
       "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
@@ -44,9 +44,9 @@
       "pkg_version": "1.4.1"
     },
     {
-      "formula_sha256": "265612ff660661228ca2a8ef6267565b7a42773ec5894d2e98bd1efaece583ca",
+      "formula_sha256": "6c9b78cf1605aeddce2f4a3f9c9e83105aef201865729e3d4f766e5f60d1ec01",
       "name": "libomp",
-      "pkg_version": "23.1.6"
+      "pkg_version": "23.1.7"
     },
     {
       "formula_sha256": "75292ba5186536dd958c784412a10c8591149e8c541879669159684385721a3b",
@@ -74,9 +74,9 @@
       "pkg_version": "0.3.34"
     },
     {
-      "formula_sha256": "7b48db33b52344c39aaea06c20b239f3e0c5fab1556adf966d5d129347e91eaa",
+      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
       "name": "openssl@4",
-      "pkg_version": "4.1.0"
+      "pkg_version": "4.1.1"
     },
     {
       "formula_sha256": "75a937345ba05b51353f167440ce2d31bb1a0ed4aeeba7b05970d5276118008f",
@@ -105,15 +105,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "d6f5bd78ac1a29ad94a9397f04fcab28adf0145dbf5385ac734de5482f1c724e",
-  "size": 11947799,
+  "sha256": "543d4491b6c80be47e1d31ef3b6de3d022d220604e42cd78eb9e0d5de6d7d537",
+  "size": 11947718,
   "source": {
     "filename": "sherlock--0.16.2_1.sources.tar.gz",
-    "sha256": "7dc417c98f53532b920473e71dc2ede98f31632b0bdb327d2b38008d0f138413",
-    "size": 9840795
+    "sha256": "904e6edd4223e38d985b0f6779cec978a16044f2ace9ce40ac35b747cdcf8f1d",
+    "size": 9840791
   },
   "tag": "sequoia",
   "version": "0.16.2",
   "version_scheme": 0,
-  "workflow_commit": "8f550def5f531ec2e09b912d0220806832ef3ce6"
+  "workflow_commit": "64d533f184f497601200337fdc3f360b60405a95"
 }
