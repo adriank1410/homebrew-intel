@@ -46,6 +46,23 @@ load {json.dumps(str(ROOT / "libexec/native.rb"))}
         self.assertTrue(item["official_bottle"])
         self.assertIn("expat", item["runtime"])
 
+    def test_tahoe_client_probe_homebrew_installer_dependencies(self):
+        # TEMPORARY DIAGNOSTIC: what Homebrew's own installer requires.
+        out = {}
+        for name, version in (("oq", None), ("rnv", "26.0")):
+            stub = f'MacOS.define_singleton_method(:version) {{ MacOSVersion.new("{version}") }}\n' if version else ""
+            script = stub + f'''
+require "formula_installer"; require "json"
+f = Formulary.factory("{name}")
+fi = FormulaInstaller.new(f)
+fi.send(:fetch_bottle_tab) rescue nil
+fi.send(:determine_bottle_tab_attributes)
+deps = fi.compute_dependencies.map(&:name)
+puts JSON.generate({{"host"=>MacOS.version.to_s, "bottle_os"=>fi.instance_variable_get(:@bottle_built_os_version), "deps"=>f.deps.map(&:name), "declared"=>f.declared_deps.map(&:name), "installer"=>deps, "jq_installed"=>Formula["jq"].any_version_installed?, "expat_installed"=>Formula["expat"].any_version_installed?}})
+'''
+            out[name] = run(["brew", "ruby", "-e", script], env=brew_env(ci=True)).strip().splitlines()[-1]
+        self.fail("PROBE " + json.dumps(out))
+
     def test_verified_local_bottle_scope_uses_homebrew_opt_out(self):
         script = ('require "formulary"; require ' + json.dumps(str(ROOT / 'libexec/bottle_only.rb')) + '; '
                   'before = ENV["HOMEBREW_INTERNAL_ALLOW_PACKAGES_FROM_PATHS"]; '
