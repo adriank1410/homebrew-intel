@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "96c963e7eb934ecb61c3ee668b3f77d91be59131",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "any",
-  "core_commit": "310a8735f63eb49df327d4a5251f96fb94cb3658",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "bandit--1.9.4_1.sequoia.bottle.tar.gz",
   "formula_sha256": "a15623afdff4709da5f94957216c969cc0c5cc66501471db1c952e00209c267d",
   "license": "Apache-2.0",
   "name": "bandit",
   "pkg_version": "1.9.4_1",
   "recipe_sha256": "f73724a571176f3d7f5f2f6297180162791091cedbbb33723efb15e90caeda9f",
-  "release": "intel-46114253316-1-bandit",
+  "release": "intel-47041027889-1-bandit",
   "revision": 1,
-  "run_id": "46114253316",
+  "run_id": "47041027889",
   "runtime_dependencies": [
     {
       "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
@@ -34,9 +34,9 @@
       "pkg_version": "4.0.1"
     },
     {
-      "formula_sha256": "7b48db33b52344c39aaea06c20b239f3e0c5fab1556adf966d5d129347e91eaa",
+      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
       "name": "openssl@4",
-      "pkg_version": "4.1.0"
+      "pkg_version": "4.1.1"
     },
     {
       "formula_sha256": "75a937345ba05b51353f167440ce2d31bb1a0ed4aeeba7b05970d5276118008f",
@@ -65,15 +65,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "43fa0d4f8cc2b5bfafeac91455eb8d80897f7ab2d6ea0001c666e0bae639f29b",
-  "size": 1669609,
+  "sha256": "51683deb0d1ac34421ac4b54cc296ceff75aaa873ea2c7b82240ae29ef48fff9",
+  "size": 1669689,
   "source": {
     "filename": "bandit--1.9.4_1.sources.tar.gz",
-    "sha256": "29920316b60c7ca0f5a93582ffe7461e8b3e0ffd113421b2711b5c6644600a08",
-    "size": 10228107
+    "sha256": "6729d296ec0a52b25b51060a9d6bd5ecb7e80e64c14ddecf69f0a96d328dfc0a",
+    "size": 10228101
   },
   "tag": "sequoia",
   "version": "1.9.4",
   "version_scheme": 0,
-  "workflow_commit": "edfdb414828de94dc17f22418120b54d82d22b9c"
+  "workflow_commit": "579ac3c5966c3ca0a04ebe939891e665f443a751"
 }
