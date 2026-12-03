@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "96c963e7eb934ecb61c3ee668b3f77d91be59131",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "any",
-  "core_commit": "310a8735f63eb49df327d4a5251f96fb94cb3658",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "dotnet--11.0.100.sequoia.bottle.tar.gz",
   "formula_sha256": "6c0550d0db9621bcf3c4faf725b2cd170f6805f774f7ba64d0539a40235a8e9b",
   "license": "MIT",
   "name": "dotnet",
   "pkg_version": "11.0.100",
   "recipe_sha256": "21424f79d41547f7e61a3960d5c0532e35aaa0f8a48d5227f31d05d67806ea38",
-  "release": "intel-46114253316-1-dotnet",
+  "release": "intel-47041027889-1-dotnet",
   "revision": 0,
-  "run_id": "46114253316",
+  "run_id": "47041027889",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -34,9 +34,9 @@
       "pkg_version": "1.11.1"
     },
     {
-      "formula_sha256": "7b48db33b52344c39aaea06c20b239f3e0c5fab1556adf966d5d129347e91eaa",
+      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
       "name": "openssl@4",
-      "pkg_version": "4.1.0"
+      "pkg_version": "4.1.1"
     },
     {
       "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
@@ -50,15 +50,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "0fdd5292a1b5ecd9dd9f20f35ce8edb752ce56ced298460ac5339fc3f869d80e",
-  "size": 274263478,
+  "sha256": "0a0f913df8f490da6fc17ada281212a6a5a56d52061eaf5cbb210e413a452520",
+  "size": 274156780,
   "source": {
     "filename": "dotnet--11.0.100.sources.tar.gz",
-    "sha256": "d21846dc63d12b6f62aaef86d069c97783424e458f215fbcf168c504fd9aad2b",
-    "size": 972754264
+    "sha256": "fbc433e0ed7ae0619aaf059c2a6df1d0bc208b8dd46e16bc3caa5d95f9978526",
+    "size": 972754256
   },
   "tag": "sequoia",
   "version": "11.0.100",
   "version_scheme": 1,
-  "workflow_commit": "edfdb414828de94dc17f22418120b54d82d22b9c"
+  "workflow_commit": "579ac3c5966c3ca0a04ebe939891e665f443a751"
 }
