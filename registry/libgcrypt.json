@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "96c963e7eb934ecb61c3ee668b3f77d91be59131",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "any",
-  "core_commit": "310a8735f63eb49df327d4a5251f96fb94cb3658",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "libgcrypt--1.12.4.sequoia.bottle.tar.gz",
   "formula_sha256": "7e393cae80f1dbf54a26ffce27ea02c04ecda1f27edc29be0822dab6dbc3bb4e",
   "license": {
@@ -14,9 +14,9 @@
   "name": "libgcrypt",
   "pkg_version": "1.12.4",
   "recipe_sha256": "59f28d087b146509aae83c81e912f1ae86fd0a45c799f32545e24702de6a51c7",
-  "release": "intel-46108518082-1-libgcrypt",
+  "release": "intel-47029043287-1-libgcrypt",
   "revision": 0,
-  "run_id": "46108518082",
+  "run_id": "47029043287",
   "runtime_dependencies": [
     {
       "formula_sha256": "8a73e85d8ff0a88024b482ccbe8332e323459cfb95702c926d07b1a1188e88e5",
@@ -29,9 +29,9 @@
       "pkg_version": "0.19"
     },
     {
-      "formula_sha256": "da74deab0b2bed589a95b2f176cb061d0fa21e6e04493e1988beb3478b3d719e",
+      "formula_sha256": "aaa7f2616d3b56bb63bebefa73b59820d736625713b67c565207d5cf88b28ee6",
       "name": "libgpg-error",
-      "pkg_version": "1.61"
+      "pkg_version": "1.62"
     },
     {
       "formula_sha256": "a5f9474431a9422be5a7fe744dde97f0ccd4eac10092aa17562265be2e956b5f",
@@ -40,15 +40,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "d4cb19bba98d7ca085aa6c78062b69faf95d069249b8126f3b49adb64c312447",
-  "size": 1537734,
+  "sha256": "26c987b9a3954faf7a63b7e5a692188a6b776f352b1ab5fbc7ca8b6edce8ae1b",
+  "size": 1537758,
   "source": {
     "filename": "libgcrypt--1.12.4.sources.tar.gz",
-    "sha256": "34ef810509a9b18b26a9660ba247d8e36cb9f690446cb6a12fc13c45f8e7438c",
-    "size": 4489085
+    "sha256": "0d8aaf7b533fe1382602d018ed4ba70da8b69abfbe58f261c909009a9c6fd6ea",
+    "size": 4489074
   },
   "tag": "sequoia",
   "version": "1.12.4",
   "version_scheme": 0,
-  "workflow_commit": "02f075d982a966c7dfead7d8c843c0e1ef79409f"
+  "workflow_commit": "82c4937c998b561bc2d60190f48627de8f4e5645"
 }
