@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "96c963e7eb934ecb61c3ee668b3f77d91be59131",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "any",
-  "core_commit": "310a8735f63eb49df327d4a5251f96fb94cb3658",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "curl--8.23.0.sequoia.bottle.tar.gz",
   "formula_sha256": "1a90143710fdc61038f66f37b80046a50f4d0bd38d17a134650336b256ce2f9a",
   "license": "curl",
   "name": "curl",
   "pkg_version": "8.23.0",
   "recipe_sha256": "ebbb6ce519bce382f0ca692435ffa077858d58f5e8864a1af09e8b73fc2ab128",
-  "release": "intel-46095064862-1-curl",
+  "release": "intel-47041027889-1-curl",
   "revision": 0,
-  "run_id": "46095064862",
+  "run_id": "47041027889",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -54,9 +54,9 @@
       "pkg_version": "1.11.1"
     },
     {
-      "formula_sha256": "7b48db33b52344c39aaea06c20b239f3e0c5fab1556adf966d5d129347e91eaa",
+      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
       "name": "openssl@4",
-      "pkg_version": "4.1.0"
+      "pkg_version": "4.1.1"
     },
     {
       "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
@@ -70,15 +70,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "7ac1d2342ad78d1eaaffcce753bf75ffe37226dbaa2ef4bdb1b7d86e7ed2b22e",
-  "size": 1716238,
+  "sha256": "d1f302c7c6b06677256a386320c037246ae8a6186f8691b7c96fb282a625a09e",
+  "size": 1716176,
   "source": {
     "filename": "curl--8.23.0.sources.tar.gz",
-    "sha256": "eb320f77accc2f55023299a5f1d42066260416c05788e3c49be031b190e72a65",
-    "size": 3453527
+    "sha256": "9fa48ee0b66ee86bad8fb7294936729628dde7d1732bce5a0687271a5c032510",
+    "size": 3453512
   },
   "tag": "sequoia",
   "version": "8.23.0",
   "version_scheme": 0,
-  "workflow_commit": "569e80426011c6387c1cdc42f0dc1e45f9677ecc"
+  "workflow_commit": "579ac3c5966c3ca0a04ebe939891e665f443a751"
 }
