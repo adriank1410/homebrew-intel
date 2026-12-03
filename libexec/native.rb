@@ -31,7 +31,9 @@ end
 module IntelbrewNative
   module_function
   def check_platform!
-    raise "macOS 15 on Intel is required" unless OS.mac? && Hardware::CPU.intel? && MacOS.version.to_s.split(".").first=="15"
+    unless OS.mac? && Hardware::CPU.intel? && %i[sequoia tahoe].include?(MacOS.version.to_sym)
+      raise "macOS 15 (Sequoia) or 26 (Tahoe) on Intel is required"
+    end
     raise "The default /usr/local prefix is required" unless HOMEBREW_PREFIX.to_s=="/usr/local" && HOMEBREW_CELLAR.to_s=="/usr/local/Cellar"
     {"HOMEBREW_API_DOMAIN"=>"https://formulae.brew.sh/api","HOMEBREW_BOTTLE_DOMAIN"=>"https://ghcr.io/v2/homebrew/core"}.each{|k,o|v=ENV[k];raise "Custom #{k} is unsupported" if v&&v!=o};raise "Custom artifact mirror is unsupported" if ENV["HOMEBREW_ARTIFACT_DOMAIN"]
     accepted=["https://github.com/Homebrew/homebrew-core","https://github.com/Homebrew/homebrew-core.git","git@github.com:Homebrew/homebrew-core.git"];remote=ENV["HOMEBREW_CORE_GIT_REMOTE"];raise "Custom core remote is not supported" if remote&&!accepted.include?(remote)

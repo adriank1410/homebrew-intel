@@ -76,7 +76,7 @@ those checks pass.
 
 ## Scope
 
-No casks, HEAD/default-option overrides, foreign taps, ARM/Tahoe client,
+No casks, HEAD/default-option overrides, foreign taps, ARM client,
 nonstandard prefix, automatic same-version rebuild migration, reverse-ABI repair,
 unattended client scheduler, paid runner fallback, full-core rebuild or general
 binary compatibility guarantee.
