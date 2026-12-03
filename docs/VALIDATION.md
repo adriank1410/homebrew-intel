@@ -2,6 +2,12 @@
 
 Verified on 2026-09-08 for Intel macOS Sequoia (15.7.9), Homebrew in `/usr/local`.
 
+Intel macOS Tahoe (26) clients are accepted since PR #4850. CI checks this on
+the Intel Sequoia runner by simulating Tahoe: the platform check passes and
+Homebrew's bottle collector matches a synthetic Sequoia Intel entry for the
+Tahoe Intel host. No real formula is inspected or poured in that check, and no
+installation on a Tahoe Mac is recorded here.
+
 ## Source checks
 
 ```sh
@@ -113,7 +119,19 @@ builds and hourly registry maintenance were enabled on 2026-09-08. License
 review can block dependencies. A separate branch run confirmed that a blocked
 `gnupg` root did not suppress building and verifying `simdjson`. The private App
 production cycle passed as described above. There is no claim of complete Intel or Qt
-coverage, reproducible builds, atomic rollback, or support outside Intel Sequoia.
+coverage, reproducible builds, atomic rollback, or validated installs outside Intel
+Sequoia. Tahoe clients pour the same Sequoia bottles; that path is covered only
+by the simulated check above. The planner resolves macOS-conditional
+dependencies (`uses_from_macos ..., since:`, `on_sequoia :or_older`,
+`on_system macos: :tahoe_or_newer`) for the host, while Homebrew resolves them
+for the OS a bottle was built on. On Tahoe, a registry bottle whose recorded
+runtime closure includes such a dependency fails with a dependency-drift error
+that a rebuild cannot fix; no such record exists yet. An official older bottle
+can need a dependency the plan dropped: `rnv` (Sonoma bottle,
+`uses_from_macos "expat", since: :tahoe`) makes Homebrew ask for `expat`,
+which has no official Intel bottle, so the source-build guard stops the run
+unless `expat` is already installed. The same mismatch exists on Sequoia for
+`since: :sequoia` recipes with Sonoma bottles. Both cases fail closed.
 
 ## Installed coverage expansion (2026-09-09)
 

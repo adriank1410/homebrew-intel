@@ -5,7 +5,7 @@ Describe what broke or is intentionally changing.
 ## Validation
 
 Include local test results and, where relevant, actual Intel Sequoia build/pour
-logs. Distinguish fixture tests, syntax checks and native results.
+logs (or Tahoe pour logs). Distinguish fixture tests, syntax checks and native results.
 
 ## Review
 

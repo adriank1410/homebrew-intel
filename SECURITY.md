@@ -16,7 +16,8 @@ still be harmful. Narrow Homebrew tap/command trust is **not a sandbox**.
 A signed attestation identifies a producing workflow; it does not establish that
 its output is benign, reproducible, legally distributable or free of CVEs.
 
-The client only accepts registry entries for Sequoia x86_64/default Cellar, with
+The client only accepts registry entries for Sequoia x86_64/default Cellar (on Sequoia
+or Tahoe hosts), with
 exact package/revision/recipe identities, associated sources, digest/size limits,
 and an attestation from this repo's main workflow at the recorded commit. It
 rejects archive path traversal, duplicate members, foreign-keg content, special
