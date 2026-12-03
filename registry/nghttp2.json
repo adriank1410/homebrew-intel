@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "96c963e7eb934ecb61c3ee668b3f77d91be59131",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "any",
-  "core_commit": "310a8735f63eb49df327d4a5251f96fb94cb3658",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "nghttp2--1.71.0.sequoia.bottle.tar.gz",
   "formula_sha256": "79e207c935aebd404a6711e2b30bd0f7cfc7bf9edd8dfaaef425db117fb2d354",
   "license": "MIT",
   "name": "nghttp2",
   "pkg_version": "1.71.0",
   "recipe_sha256": "693c3cd558da86f560e967fe0db3e06c1320533a46e5272f7179944fa1519106",
-  "release": "intel-46095064862-1-nghttp2",
+  "release": "intel-47029043287-1-nghttp2",
   "revision": 0,
-  "run_id": "46095064862",
+  "run_id": "47029043287",
   "runtime_dependencies": [
     {
       "formula_sha256": "45a76b45880b4887fe1331583c0d16be809e7cb9cabe6b7648873c2d40c843cd",
@@ -39,21 +39,21 @@
       "pkg_version": "1.71.0"
     },
     {
-      "formula_sha256": "7b48db33b52344c39aaea06c20b239f3e0c5fab1556adf966d5d129347e91eaa",
+      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
       "name": "openssl@4",
-      "pkg_version": "4.1.0"
+      "pkg_version": "4.1.1"
     }
   ],
   "schema": 1,
-  "sha256": "3ee4db353c72a1bd35815afd8559f12c180d9c49b5e01eb3b005c4615d59e792",
-  "size": 987360,
+  "sha256": "28bd34b8855fac82303938594dfb333fb6530beb6f3f59af67bbb69f8a8fb2bc",
+  "size": 987358,
   "source": {
     "filename": "nghttp2--1.71.0.sources.tar.gz",
-    "sha256": "9f8e4c1dae0b66f8541fd63b5d62948e3d8a4a1831b333f98413b3e7ef2c0b90",
-    "size": 3094517
+    "sha256": "45c3f207ee0e7eda97ca853905643edd960450c584bc3e238c3ba73ca7440a54",
+    "size": 3094511
   },
   "tag": "sequoia",
   "version": "1.71.0",
   "version_scheme": 0,
-  "workflow_commit": "569e80426011c6387c1cdc42f0dc1e45f9677ecc"
+  "workflow_commit": "82c4937c998b561bc2d60190f48627de8f4e5645"
 }
