@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "any",
-  "core_commit": "aa9bbabd79c8ede40b9c21e7a2b4e78847d400dc",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "pygobject3--3.58.1_1.sequoia.bottle.tar.gz",
   "formula_sha256": "8e4c6a2fe2db82c9d15bf4139e076453956d5dc29c217bf4baa88f752b04bde1",
   "license": "LGPL-2.1-or-later",
   "name": "pygobject3",
   "pkg_version": "3.58.1_1",
   "recipe_sha256": "c8aa131ac419c336b46738b9c32045ef3b35e776cb860ab3a6aa34a9209484e7",
-  "release": "intel-46220715212-1-pygobject3",
+  "release": "intel-47096544606-1-pygobject3",
   "revision": 1,
-  "run_id": "46220715212",
+  "run_id": "47096544606",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -114,9 +114,9 @@
       "pkg_version": "4.0.1"
     },
     {
-      "formula_sha256": "7b48db33b52344c39aaea06c20b239f3e0c5fab1556adf966d5d129347e91eaa",
+      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
       "name": "openssl@4",
-      "pkg_version": "4.1.0"
+      "pkg_version": "4.1.1"
     },
     {
       "formula_sha256": "00be3a25fd559acfe901c0aa451ded5f46ab071b9b8e387536c867b94aa9f738",
@@ -170,15 +170,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "efdaece006584a59e3b68f334c9024d03f72c0c3b797ece32b32a74b48dc96e3",
-  "size": 470309,
+  "sha256": "8366291c292cfefb6ec2023ce4fb6b3c92dbb45fa0369cde227fb411f0b0da79",
+  "size": 470319,
   "source": {
     "filename": "pygobject3--3.58.1_1.sources.tar.gz",
-    "sha256": "11ca8bc65c7569219f89777b69c8f701fd626ab999c7251347bcabedad6f1b1e",
-    "size": 1434342
+    "sha256": "047b77116dc3988224155092d924f12b557b5cd13650439490f1cf0e1df78712",
+    "size": 1434345
   },
   "tag": "sequoia",
   "version": "3.58.1",
   "version_scheme": 0,
-  "workflow_commit": "4943f755fe16d62ebb3bab3bc56d74ff6ee3e5db"
+  "workflow_commit": "64d533f184f497601200337fdc3f360b60405a95"
 }
