@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "96c963e7eb934ecb61c3ee668b3f77d91be59131",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "any",
-  "core_commit": "310a8735f63eb49df327d4a5251f96fb94cb3658",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "libssh2--1.11.1_7.sequoia.bottle.tar.gz",
   "formula_sha256": "16b13b6bba34f49314ff0f55d7f43eb8f0e128273f64f59f35661db65beaa7ac",
   "license": "BSD-3-Clause",
   "name": "libssh2",
   "pkg_version": "1.11.1_7",
   "recipe_sha256": "8c7614ca225d0c8cc5d12d237e4f5c1715366b11947a4ad937b6c4eea3710ab3",
-  "release": "intel-46083558041-1-libssh2",
+  "release": "intel-47029043287-1-libssh2",
   "revision": 7,
-  "run_id": "46083558041",
+  "run_id": "47029043287",
   "runtime_dependencies": [
     {
       "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
@@ -19,21 +19,21 @@
       "pkg_version": "2026-11-05"
     },
     {
-      "formula_sha256": "7b48db33b52344c39aaea06c20b239f3e0c5fab1556adf966d5d129347e91eaa",
+      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
       "name": "openssl@4",
-      "pkg_version": "4.1.0"
+      "pkg_version": "4.1.1"
     }
   ],
   "schema": 1,
-  "sha256": "f62765258410be004dba1d5192481a75caca5286140adf067ec95db8a480c743",
-  "size": 427745,
+  "sha256": "4fa89d02bf079e0015c5c946574da26475e419521f9db98c2522663572695fa4",
+  "size": 427751,
   "source": {
     "filename": "libssh2--1.11.1_7.sources.tar.gz",
-    "sha256": "a879d789fd27755a5f6907d1d02c9240b95281ce01ce515a356691102e7657d9",
+    "sha256": "151cb9629e1e5932cefba1cfc2903a263c9c8d5ea5b053cdb9f1f1fae9e9f0d7",
     "size": 1104282
   },
   "tag": "sequoia",
   "version": "1.11.1",
   "version_scheme": 0,
-  "workflow_commit": "5f5ce9667716bf575e9565ac7eb5f695381917af"
+  "workflow_commit": "82c4937c998b561bc2d60190f48627de8f4e5645"
 }

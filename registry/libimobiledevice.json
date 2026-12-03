@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "96c963e7eb934ecb61c3ee668b3f77d91be59131",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "any",
-  "core_commit": "310a8735f63eb49df327d4a5251f96fb94cb3658",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "libimobiledevice--1.4.0_3.sequoia.bottle.tar.gz",
   "formula_sha256": "ea100f1160b536192fdb50007998b3dedf2bdb9b5230f9aae32a515cea4cebc9",
   "license": "LGPL-2.1-or-later",
   "name": "libimobiledevice",
   "pkg_version": "1.4.0_3",
   "recipe_sha256": "6691add95282eb08c79dc13780d867a2f4f0e4a9e01add5b7c2f25993bf5e9f8",
-  "release": "intel-46114253316-1-libimobiledevice",
+  "release": "intel-47029043287-1-libimobiledevice",
   "revision": 3,
-  "run_id": "46114253316",
+  "run_id": "47029043287",
   "runtime_dependencies": [
     {
       "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
@@ -44,21 +44,21 @@
       "pkg_version": "2.1.1_1"
     },
     {
-      "formula_sha256": "7b48db33b52344c39aaea06c20b239f3e0c5fab1556adf966d5d129347e91eaa",
+      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
       "name": "openssl@4",
-      "pkg_version": "4.1.0"
+      "pkg_version": "4.1.1"
     }
   ],
   "schema": 1,
-  "sha256": "d4af504a3f208ac94eb1a72602ddcf52026f6ed708bdb336ee5949b69a28293e",
-  "size": 496802,
+  "sha256": "e53d8b477351d245982d17d1d6ca581a610c529395d4b0175586330e1603282e",
+  "size": 496822,
   "source": {
     "filename": "libimobiledevice--1.4.0_3.sources.tar.gz",
-    "sha256": "2ad66fc1747ffccd33ac857d9a34615eb934cbe47a753adffd97a06a3bd15f55",
-    "size": 732179
+    "sha256": "cbe41f70aa188bf5ae7113384488829718bfa9f3cfec4cb2cad32230e5cbc504",
+    "size": 732186
   },
   "tag": "sequoia",
   "version": "1.4.0",
   "version_scheme": 0,
-  "workflow_commit": "edfdb414828de94dc17f22418120b54d82d22b9c"
+  "workflow_commit": "82c4937c998b561bc2d60190f48627de8f4e5645"
 }
