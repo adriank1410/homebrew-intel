@@ -27,41 +27,43 @@ abort "Sequoia Intel bottle did not match Tahoe Intel" unless collector.tag?(tah
 '''
         run(["brew", "ruby", "-e", script], env=brew_env())
 
-    def test_official_older_bottle_keeps_since_dependency_on_the_host(self):
-        # oq has only a Sonoma Intel bottle and `uses_from_macos "jq", since: :sequoia`.
-        # Homebrew resolves that for the bottle's macOS, so Sequoia still needs jq.
-        item = native({"mode": "inspect", "names": ["oq"]}, ci=True)["oq"]
-        self.assertTrue(item["official_bottle"])
-        self.assertIn("jq", item["runtime"])
-
-    def test_tahoe_client_keeps_since_dependency_of_an_older_bottle(self):
-        # rnv: Sonoma Intel bottle, `uses_from_macos "expat", since: :tahoe`.
-        script = f'''
-require "stringio"
-MacOS.define_singleton_method(:version) {{ MacOSVersion.new("26.0") }}
-$stdin = StringIO.new('{{"mode":"inspect","names":["rnv"]}}')
+    @staticmethod
+    def _planner_and_installer(name, macos=None):
+        # The planner (native.rb inspect) and Homebrew's own installer, in one
+        # process, optionally on a simulated macOS version.
+        stub = f'MacOS.define_singleton_method(:version) {{ MacOSVersion.new("{macos}") }}\n' if macos else ""
+        script = stub + f'''
+require "stringio"; require "json"; require "formula_installer"
+$stdout = StringIO.new
+$stdin = StringIO.new(JSON.generate({{"mode" => "inspect", "names" => ["{name}"]}}))
 load {json.dumps(str(ROOT / "libexec/native.rb"))}
+planned = JSON.parse($stdout.string)["{name}"]
+$stdout = STDOUT
+installer = FormulaInstaller.new(Formulary.factory("{name}"))
+installer.send(:fetch_bottle_tab)
+installer.send(:determine_bottle_tab_attributes)
+puts JSON.generate({{"planned" => planned, "installer" => installer.compute_dependencies.map(&:name),
+                    "bottle_os" => installer.instance_variable_get(:@bottle_built_os_version)}})
 '''
-        item = json.loads(run(["brew", "ruby", "-e", script], env=brew_env(ci=True)))["rnv"]
-        self.assertTrue(item["official_bottle"])
-        self.assertIn("expat", item["runtime"])
+        return json.loads(run(["brew", "ruby", "-e", script], env=brew_env(ci=True)).strip().splitlines()[-1])
 
-    def test_tahoe_client_probe_homebrew_installer_dependencies(self):
-        # TEMPORARY DIAGNOSTIC: what Homebrew's own installer requires.
-        out = {}
-        for name, version in (("oq", None), ("rnv", "26.0")):
-            stub = f'MacOS.define_singleton_method(:version) {{ MacOSVersion.new("{version}") }}\n' if version else ""
-            script = stub + f'''
-require "formula_installer"; require "json"
-f = Formulary.factory("{name}")
-fi = FormulaInstaller.new(f)
-fi.send(:fetch_bottle_tab) rescue nil
-fi.send(:determine_bottle_tab_attributes)
-deps = fi.compute_dependencies.map(&:name)
-puts JSON.generate({{"host"=>MacOS.version.to_s, "bottle_os"=>fi.instance_variable_get(:@bottle_built_os_version), "deps"=>f.deps.map(&:name), "declared"=>f.declared_deps.map(&:name), "installer"=>deps, "jq_installed"=>Formula["jq"].any_version_installed?, "expat_installed"=>Formula["expat"].any_version_installed?}})
-'''
-            out[name] = run(["brew", "ruby", "-e", script], env=brew_env(ci=True)).strip().splitlines()[-1]
-        self.fail("PROBE " + json.dumps(out))
+    def assert_planner_matches_installer(self, name, dependency, macos=None):
+        result = self._planner_and_installer(name, macos)
+        # Precondition: an official bottle built on an older macOS than the host.
+        self.assertTrue(result["planned"]["official_bottle"])
+        self.assertTrue((result["bottle_os"] or "").startswith("macOS 14"))
+        self.assertNotIn(dependency, result["installer"], "Homebrew now resolves this for the bottle OS; the planner must follow")
+        # Homebrew drops a `uses_from_macos ..., since:` dependency the host
+        # provides even for an older bottle; the plan must not add it either.
+        self.assertEqual(dependency in result["planned"]["runtime"], dependency in result["installer"])
+
+    def test_official_older_bottle_since_dependency_matches_homebrew_installer(self):
+        # oq: Sonoma Intel bottle, `uses_from_macos "jq", since: :sequoia`.
+        self.assert_planner_matches_installer("oq", "jq")
+
+    def test_tahoe_client_since_dependency_matches_homebrew_installer(self):
+        # rnv: Sonoma Intel bottle, `uses_from_macos "expat", since: :tahoe`.
+        self.assert_planner_matches_installer("rnv", "expat", macos="26.0")
 
     def test_verified_local_bottle_scope_uses_homebrew_opt_out(self):
         script = ('require "formulary"; require ' + json.dumps(str(ROOT / 'libexec/bottle_only.rb')) + '; '

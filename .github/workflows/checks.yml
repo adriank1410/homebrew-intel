@@ -104,7 +104,7 @@ jobs:
           # Local fixtures only: Git exports through `brew ruby`, mirror selection.
           python3 -m unittest discover -s tests -p test_git_sources.py -v
           python3 -m unittest discover -s tests -p test_source_mirrors.py -v
-          python3 -m unittest discover -s tests -p test_native.py -k test_ci_metadata_preserves -k test_tahoe_client -k test_official_older_bottle -v
+          python3 -m unittest discover -s tests -p test_native.py -k test_ci_metadata_preserves -k test_tahoe_client -k test_official_older_bottle_since -v
       - name: Load real formulae and exercise Cargo fetch
         run: bash scripts/verify-homebrew-pins.sh
   tests:

@@ -121,14 +121,15 @@ review can block dependencies. A separate branch run confirmed that a blocked
 production cycle passed as described above. There is no claim of complete Intel or Qt
 coverage, reproducible builds, atomic rollback, or validated installs outside Intel
 Sequoia. Tahoe clients pour the same Sequoia bottles; that path is covered only
-by the simulated check above. For official bottles, the planner resolves
-`uses_from_macos ..., since:` for the macOS the bottle was built on, read from
-its manifest as Homebrew does, so `rnv` (Sonoma bottle,
-`uses_from_macos "expat", since: :tahoe`) plans `expat` on Tahoe and `oq` plans
-`jq` on Sequoia. Registry bottles are poured from a local file, for which
-Homebrew uses the host's macOS, and so does the planner. A registry record's
-runtime closure is still the Sequoia one: on Tahoe, a record that includes a
-dependency the host drops (`uses_from_macos ..., since: :tahoe`,
+by the simulated check above. For `uses_from_macos ..., since:`, the planner
+and Homebrew's installer agree: Homebrew drops a dependency the host provides
+before it considers the macOS an older bottle was built on, so neither installs
+`expat` for `rnv` (Sonoma bottle, `since: :tahoe`) on Tahoe or `jq` for `oq`
+(Sonoma bottle, `since: :sequoia`) on Sequoia. Native tests compare both on the
+Sequoia runner, `rnv` under simulated Tahoe. Whether such an older bottle runs
+without the brewed library is Homebrew's behaviour and is not verified here.
+A registry record's runtime closure is the Sequoia one: on Tahoe, a record that
+includes a dependency the host drops (`uses_from_macos ..., since: :tahoe`,
 `on_sequoia :or_older`) fails with a dependency-drift error that a rebuild
 cannot fix. No such record exists yet. That case fails closed.
 
