@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "96c963e7eb934ecb61c3ee668b3f77d91be59131",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "any",
-  "core_commit": "a4c6b5013f3169085ce466b387f3c55c04f1e1e4",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "gpgme--2.3.1.sequoia.bottle.tar.gz",
   "formula_sha256": "537b946299d68a06e4e4b7018bf1e01eff1f42eac03634e5ec360ce4eb80bf34",
   "license": "LGPL-2.1-or-later",
   "name": "gpgme",
   "pkg_version": "2.3.1",
   "recipe_sha256": "d70271192b0104cf29f7e09a478da3cb2f66d9622a06b8423bdefe190fca6ebb",
-  "release": "intel-46147334438-1-gpgme",
+  "release": "intel-47096544606-1-gpgme",
   "revision": 0,
-  "run_id": "46147334438",
+  "run_id": "47096544606",
   "runtime_dependencies": [
     {
       "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
@@ -54,9 +54,9 @@
       "pkg_version": "1.12.4"
     },
     {
-      "formula_sha256": "da74deab0b2bed589a95b2f176cb061d0fa21e6e04493e1988beb3478b3d719e",
+      "formula_sha256": "aaa7f2616d3b56bb63bebefa73b59820d736625713b67c565207d5cf88b28ee6",
       "name": "libgpg-error",
-      "pkg_version": "1.61"
+      "pkg_version": "1.62"
     },
     {
       "formula_sha256": "1cc5293447570e7996182dce79af594354dc6eaf8c6aea14d98ebafa36103167",
@@ -110,15 +110,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "11a229ea094b3004ae22cf2ff422a0593820a2275e2b54138c3056e9c9526d2e",
-  "size": 787644,
+  "sha256": "03317555f23bd11ca87cf71a0becacbd152ee4d4c794ef7984476f9cf3da66c1",
+  "size": 787638,
   "source": {
     "filename": "gpgme--2.3.1.sources.tar.gz",
-    "sha256": "f14c565d6808a22c519aa3e621892a4e7169b35b9ac060fae3d8fc45b05066bd",
-    "size": 1444349
+    "sha256": "cb578588fa298598946e42e3d176ef45cf87ffca6c260c38de438fce539ba83b",
+    "size": 1444335
   },
   "tag": "sequoia",
   "version": "2.3.1",
   "version_scheme": 0,
-  "workflow_commit": "3c4001ab0aa88e7ffb0cb5e10c599744e53c9158"
+  "workflow_commit": "64d533f184f497601200337fdc3f360b60405a95"
 }
