@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "17fbd1a26be5a232c38ce78383adb3dd67c6eb13",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "any",
-  "core_commit": "fc101915d8b248f00dc613f423815fe5aef71e1e",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "qtlottie--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "4eef2c187f88d85195a44639192eacde193d1750c817fce5cbeb67e91b34d584",
   "license": {
@@ -14,9 +14,9 @@
   "name": "qtlottie",
   "pkg_version": "6.12.1",
   "recipe_sha256": "3d1432d301d7095385e61c60da1c49912a36142e2d2b01fe51012ad736fb13e9",
-  "release": "intel-46499702698-1-qtlottie",
+  "release": "intel-47214845669-1-qtlottie",
   "revision": 0,
-  "run_id": "46499702698",
+  "run_id": "47214845669",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -149,9 +149,9 @@
       "pkg_version": "0.6.0"
     },
     {
-      "formula_sha256": "7b48db33b52344c39aaea06c20b239f3e0c5fab1556adf966d5d129347e91eaa",
+      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
       "name": "openssl@4",
-      "pkg_version": "4.1.0"
+      "pkg_version": "4.1.1"
     },
     {
       "formula_sha256": "00be3a25fd559acfe901c0aa451ded5f46ab071b9b8e387536c867b94aa9f738",
@@ -200,15 +200,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "b8f6f20e2eaed963c45ea2cd0d9fc5eb98a106b17b815046f84004ebf64e282b",
-  "size": 352069,
+  "sha256": "fe120c6b33a421f9fa16ff571fb8cf7fd1e46f1bf51ee5cb8c354085426975dd",
+  "size": 352060,
   "source": {
     "filename": "qtlottie--6.12.1.sources.tar.gz",
-    "sha256": "eec030bcd5ba3ae6534e20525cedbc6c823c9c992ffc5a851653b5a9c13a9938",
-    "size": 864474
+    "sha256": "6c66c2079e4430ca8cade4544a83826127699896be4c4736139415e2ae04f30a",
+    "size": 864475
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "bb0464b29fea0c80c8b50cd60f364d22c40fa75a"
+  "workflow_commit": "232fc561f9522d38f82c9266ad540fe9429d368f"
 }
