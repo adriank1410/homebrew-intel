@@ -29,6 +29,27 @@ class ArchiveNoticeTests(unittest.TestCase):
             self.assertEqual(archive_notices(zip_path, 1024, 4, extra_members=("pkg/README",)),
                              [("pkg/README", b"zip readme")])
 
+    def test_extra_members_match_version_independent_path_patterns(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            tar_path = root / "source.tar.gz"
+            with tarfile.open(tar_path, "w:gz") as archive:
+                for name, data in (
+                    ("Image-ExifTool-13.65/README", b"license in 13.65"),
+                    ("Image-ExifTool-13.65/Changes", b"history"),
+                ):
+                    member = tarfile.TarInfo(name); member.size = len(data)
+                    archive.addfile(member, io.BytesIO(data))
+            self.assertEqual(
+                archive_notices(tar_path, 1024, 4, extra_members=("Image-ExifTool-*/README",)),
+                [("Image-ExifTool-13.65/README", b"license in 13.65")])
+            zip_path = root / "source.zip"
+            with zipfile.ZipFile(zip_path, "w") as archive:
+                archive.writestr("Image-ExifTool-13.55/README", b"license in 13.55")
+            self.assertEqual(
+                archive_notices(zip_path, 1024, 4, extra_members=("Image-ExifTool-*/README",)),
+                [("Image-ExifTool-13.55/README", b"license in 13.55")])
+
     def test_reads_regular_notices_and_rejects_unsafe_or_symlink_members(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)

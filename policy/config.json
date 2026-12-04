@@ -2,8 +2,8 @@
   "schema": 1,
   "repository": "adriank1410/homebrew-intel",
   "tap": "adriank1410/intel",
-  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
-  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
+  "brew_commit": "4487694e4e830b9306b395546b075c0673907b71",
+  "core_commit": "4efbbf09f857d63d116c435273f1dc79d44753c3",
   "max_graph_nodes": 400,
   "max_source_builds": 60,
   "runner": "macos-15-intel",
@@ -148,7 +148,11 @@
   "redistribution_exceptions": {},
   "source_license_notice_members": {
     "exiftool": {
-      "Image-ExifTool-13.55/README": "4a25f5dfdd2c353123bfe805aec511a574cb695fffc9871defd2e0c4dee86091"
+      "Image-ExifTool-*/README": {
+        "sha256": "45bea85115bba5cdc50680cbdd4f359ef745e66b7b238fdffdd28cd196d70225",
+        "section_start": "COPYRIGHT AND LICENSE",
+        "section_end": "DISTRIBUTION FILES"
+      }
     }
   },
   "required_license_notices": {

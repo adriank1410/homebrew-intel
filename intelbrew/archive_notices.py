@@ -13,6 +13,7 @@ import zipfile
 from pathlib import Path, PurePosixPath
 
 from .core import Error
+from .license_exceptions import match_license_members
 
 NOTICE_NAME = re.compile(r"(?:LICENSE|LICENCE|COPYING|NOTICE|COPYRIGHT)(?:[._-].*)?\Z", re.I)
 # Qt and other REUSE-style source trees keep SPDX license texts in the
@@ -30,9 +31,15 @@ def _safe_name(value: str) -> bool:
     return bool(value) and not name.is_absolute() and ".." not in name.parts
 
 
+def _matches_extra(value: str, extra: frozenset) -> bool:
+    if value in extra:
+        return True
+    return any("*" in pattern and match_license_members([value], pattern) for pattern in extra)
+
+
 def _is_notice(value: str, extra: frozenset = frozenset()) -> bool:
     path = PurePosixPath(value)
-    return bool(value in extra or NOTICE_NAME.fullmatch(path.name) or (
+    return bool(_matches_extra(value, extra) or NOTICE_NAME.fullmatch(path.name) or (
         len(path.parts) >= 2 and path.parts[-2] == "LICENSES"
         and SPDX_LICENSE_NAME.fullmatch(path.name)
     ))
@@ -113,8 +120,11 @@ def archive_notices(path: Path, max_notice_size: int, max_notices: int, *, dedup
                     extra_members=()):
     """Return safe regular notice members as ``(archive_name, bytes)`` pairs.
 
-    ``extra_members`` names exact archive paths that carry the license notice
+    ``extra_members`` names archive paths that carry the license notice
     for sources without a LICENSE/COPYING-style file (for example a README).
+    A path may be exact or use a single ``*`` per component, which never
+    crosses ``/``, so a versioned directory such as ``Image-ExifTool-*/README``
+    still matches.
     """
     path = Path(path)
     extra = frozenset(extra_members)
