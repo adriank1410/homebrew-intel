@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
   "cellar": "any",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
   "filename": "retdec--5.0_1.sequoia.bottle.tar.gz",
   "formula_sha256": "58b0abd77a9f1aa9e4895d42e5c09faa5f35011e98f925d8618674f4e95f4cb0",
   "license": {
@@ -14,14 +14,14 @@
   "name": "retdec",
   "pkg_version": "5.0_1",
   "recipe_sha256": "ca6a67c4dc64519d14d27b81ce746b40b6793c0b2bd9ff0d771119455278aa21",
-  "release": "intel-47096544606-1-retdec",
+  "release": "intel-47320456912-1-retdec",
   "revision": 1,
-  "run_id": "47096544606",
+  "run_id": "47320456912",
   "runtime_dependencies": [
     {
-      "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
+      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     },
     {
       "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
@@ -30,15 +30,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "2117d3bf3d97a2ae4eec2adce8478a9fb597401b40e35b846d57feec464ffe8d",
-  "size": 270452276,
+  "sha256": "230a62638a388ee56adec88c3b90b24bbce1217b9130b2bca9a616006fa05c4a",
+  "size": 270452589,
   "source": {
     "filename": "retdec--5.0_1.sources.tar.gz",
-    "sha256": "b6cb288e3d734d9ef3a442d658d94651b516dc5c2491613175a35d7b5f1d4fe0",
-    "size": 26988314
+    "sha256": "d9a9c9d753603dcfa89405384025e5bfa6f4b26a4317eb782d706672d2ac482a",
+    "size": 26988284
   },
   "tag": "sequoia",
   "version": "5.0",
   "version_scheme": 0,
-  "workflow_commit": "64d533f184f497601200337fdc3f360b60405a95"
+  "workflow_commit": "cfd8f626fa4c28e22a7b6d241d6de6596c363ddd"
 }
