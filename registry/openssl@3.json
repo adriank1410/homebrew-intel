@@ -1,34 +1,34 @@
 {
   "arch": "x86_64",
-  "brew_commit": "5673bd68dfd17888bae4092df5814f8b20ad06bf",
+  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "13c7ab3979a81b72c246584cee77d4d6b854db3b",
+  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
   "filename": "openssl@3--3.5.10.sequoia.bottle.tar.gz",
   "formula_sha256": "1568e01171e98bea6e97be109ad4b21f8d60d3da47b317a1e5709a0cd024ff95",
   "license": "Apache-2.0",
   "name": "openssl@3",
   "pkg_version": "3.5.10",
   "recipe_sha256": "d4a2fdd45b8280f206edcb948fda3333f874c801d6e11900085f08170cf541bd",
-  "release": "intel-46800347617-1-openssl-at-3",
+  "release": "intel-47268012573-1-openssl-at-3",
   "revision": 0,
-  "run_id": "46800347617",
+  "run_id": "47268012573",
   "runtime_dependencies": [
     {
-      "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
+      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     }
   ],
   "schema": 1,
-  "sha256": "99df2b8e051804be60c20a7399df1ac47f5fa641ae546a96bba085865fbb6661",
-  "size": 10377335,
+  "sha256": "f0a40635a610cd1ee362deae5a8eb771773af48cad2227bedf31f993092dc636",
+  "size": 10379356,
   "source": {
     "filename": "openssl@3--3.5.10.sources.tar.gz",
-    "sha256": "13afa955aeab3c372d69f58404ce5b9d994d2c532056e3cb3142e3ce6b066a41",
-    "size": 53335223
+    "sha256": "2523398237b1f02e85a4288a6dafd599761081ffa85d9a995b8a234b383dabbd",
+    "size": 53335221
   },
   "tag": "sequoia",
   "version": "3.5.10",
   "version_scheme": 1,
-  "workflow_commit": "1b67278e6bbe17bee9069637850450f294bc385d"
+  "workflow_commit": "48be4542a970fca7580f27d82328c0cad9ba0c56"
 }
