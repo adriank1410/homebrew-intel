@@ -179,3 +179,13 @@ GPL)"). That README is pinned in `policy/config.json` under
 copied into the source bundle as the main-archive notice. A missing or changed
 pinned member, including the new path after a version bump, blocks the build
 until the new text is reviewed.
+
+2026-12-04 renewal for 13.65: upstream archive `Image-ExifTool-13.65.tar.gz`
+(`bf3b7b3ab7da81a22245f53b77929cddcb1c5d22aeb9d77bb55905e265338b01`, matching
+the Homebrew formula) still has no LICENSE or COPYING file. The "COPYRIGHT AND
+LICENSE" section of `Image-ExifTool-13.65/README` is byte-identical to 13.55
+(same copyright line, same Perl terms: Artistic License or GPL); the README
+diff only touches the supported-file-type table, the version in the install
+example, and two new config/args file entries. The pin now points to
+`Image-ExifTool-13.65/README` with SHA-256
+`537fde2dc0d9481d98ff29154daa5d20a026424c4eba0195aef4e6415de0e5ea`.
