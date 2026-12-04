@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
   "cellar": "any",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
   "filename": "pyenv--2.8.15.sequoia.bottle.tar.gz",
   "formula_sha256": "987d39a4f1ca8b16d1e265382b10fadccd63f4fbcc2d55e43f5139a63529338a",
   "license": "MIT",
   "name": "pyenv",
   "pkg_version": "2.8.15",
   "recipe_sha256": "7e2e4caa720594466c247aa2afcc6065b9551f51a78ea9fc447aa214823ea251",
-  "release": "intel-47029043287-1-pyenv",
+  "release": "intel-47273081444-1-pyenv",
   "revision": 0,
-  "run_id": "47029043287",
+  "run_id": "47273081444",
   "runtime_dependencies": [
     {
       "formula_sha256": "295ff4786343003d6cd37f000a3999572184b1d6ef6cd85a91c9febfccbd6355",
@@ -19,9 +19,9 @@
       "pkg_version": "2.73"
     },
     {
-      "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
+      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     },
     {
       "formula_sha256": "0474e4c6f7e3e4f94eb6e181146956e2737736c8bb2b3c14d4cc8c2c89db0885",
@@ -45,15 +45,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "da7bafbf6c5f62a18b74b7b611a6ab2a2c3a5445ee0d797c680eae2813ed8820",
-  "size": 2190094,
+  "sha256": "ecd2db1f6b6023e39be1747fb64f66d994b317a92b2cf5e60a02469ec5a41cdb",
+  "size": 2190092,
   "source": {
     "filename": "pyenv--2.8.15.sources.tar.gz",
-    "sha256": "7fa5a045da74ee678b829af33357f684fe61b406f9803bec0cf0a554121063cc",
-    "size": 2000623
+    "sha256": "0da638c72673aa9c703ffe269f56159efefcb4b0def3798afe7c23388c386bf1",
+    "size": 2000618
   },
   "tag": "sequoia",
   "version": "2.8.15",
   "version_scheme": 1,
-  "workflow_commit": "82c4937c998b561bc2d60190f48627de8f4e5645"
+  "workflow_commit": "dbd6329f4e8ff293a4368d5fc97bbb36e451bbfb"
 }
