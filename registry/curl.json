@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
+  "brew_commit": "4487694e4e830b9306b395546b075c0673907b71",
   "cellar": "any",
-  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
+  "core_commit": "4efbbf09f857d63d116c435273f1dc79d44753c3",
   "filename": "curl--8.23.0.sequoia.bottle.tar.gz",
   "formula_sha256": "1a90143710fdc61038f66f37b80046a50f4d0bd38d17a134650336b256ce2f9a",
   "license": "curl",
   "name": "curl",
   "pkg_version": "8.23.0",
   "recipe_sha256": "ebbb6ce519bce382f0ca692435ffa077858d58f5e8864a1af09e8b73fc2ab128",
-  "release": "intel-47299241578-1-curl",
+  "release": "intel-47411033926-1-curl",
   "revision": 0,
-  "run_id": "47299241578",
+  "run_id": "47411033926",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -59,9 +59,9 @@
       "pkg_version": "4.1.1"
     },
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -70,15 +70,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "f9fa5e04ce649b18d885cd2bdc63bb9daee0a3d3c644cb6e16c402fc9c5aa9dc",
-  "size": 1716153,
+  "sha256": "c23fa74befd6f253f72f863b34b1d4a394cd5c365d9871c7a01482f6ba2157e4",
+  "size": 1716174,
   "source": {
     "filename": "curl--8.23.0.sources.tar.gz",
-    "sha256": "49f0d3414808cbf4012e3aa9812c6cd9db9b102c9c7fa9bf9c21aa9890ebe373",
-    "size": 3453510
+    "sha256": "34f031a194bacb81fab7faf3f517c27f53121a9e6c44aef3cd3d989b7ed2fafb",
+    "size": 3453523
   },
   "tag": "sequoia",
   "version": "8.23.0",
   "version_scheme": 0,
-  "workflow_commit": "d6e160f40d01f30374b0916c5c49c97522d0144e"
+  "workflow_commit": "9f30c50d13e40cdd987fc13f402b1a4598de0dc9"
 }
