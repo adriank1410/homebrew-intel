@@ -1,9 +1,9 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
   "build_profile": "llvm-no-pgo",
   "cellar": "any",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
   "filename": "llvm--23.1.7.sequoia.bottle.tar.gz",
   "formula_sha256": "69e7484b779ca79fecc84a542f6815c56b1947f381a7e117667b5d4af85a4f4f",
   "license": {
@@ -14,9 +14,9 @@
   "name": "llvm",
   "pkg_version": "23.1.7",
   "recipe_sha256": "e5a9192486d151de7a89f0363915b08f5b5a318b30687a0e913e8fb3736b5e7d",
-  "release": "intel-47096544606-1-llvm",
+  "release": "intel-47341429431-1-llvm",
   "revision": 0,
-  "run_id": "47096544606",
+  "run_id": "47341429431",
   "runtime_dependencies": [
     {
       "formula_sha256": "75292ba5186536dd958c784412a10c8591149e8c541879669159684385721a3b",
@@ -29,9 +29,9 @@
       "pkg_version": "5.8.4"
     },
     {
-      "formula_sha256": "6030af8c46bf9859d07d0f2b3c6fc0629e30fe2d604157e3213024cf05d78501",
+      "formula_sha256": "45258144b961ff0f4b4f9a38bbce29c215905f07383ab4d9c958eb7c117a5bbf",
       "name": "z3",
-      "pkg_version": "5.4.1"
+      "pkg_version": "5.4.2"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -40,15 +40,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "28d210b0647adbfd5d87e3cab420045e43289a00c35366fd531c0dccc6b1d1aa",
-  "size": 356242484,
+  "sha256": "32931fcb9159027cd993a3cd3018cdc909565fcf5487f80d71a7b2bc19026b0a",
+  "size": 356243080,
   "source": {
     "filename": "llvm--23.1.7.sources.tar.gz",
-    "sha256": "f0c70450eb1482ac305ab259c47efcbd759321e8416b925c2ec799d6ce89610b",
+    "sha256": "d3253d2850f57ca656fb3fb4e27c4e0103365bbab4532d2af7f31d43f49afca0",
     "size": 179252380
   },
   "tag": "sequoia",
   "version": "23.1.7",
   "version_scheme": 0,
-  "workflow_commit": "64d533f184f497601200337fdc3f360b60405a95"
+  "workflow_commit": "036621b47b0b0ee0cb0757639fe8068ec43aaf6d"
 }
