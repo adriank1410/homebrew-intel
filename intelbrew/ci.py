@@ -435,17 +435,22 @@ def notice_section_digest(data, start, end):
         raise Error("Pinned source license notice is not valid UTF-8") from exc
     text = text.replace("\r\n", "\n").replace("\r", "\n")
     lines = text.split("\n")
-    start_at = end_at = None
+    start_at = None
+    end_ats = []
     for index, line in enumerate(lines):
         stripped = line.strip()
         if stripped == start:
             if start_at is not None:
                 raise Error("Pinned source license notice section start is not unique")
             start_at = index
-        elif start_at is not None and end_at is None and stripped == end:
-            end_at = index
-    if start_at is None or end_at is None or end_at <= start_at:
+        elif stripped == end:
+            end_ats.append(index)
+    ends_after = [index for index in end_ats if start_at is not None and index > start_at]
+    if start_at is None or not ends_after:
         raise Error("Pinned source license notice section markers missing or changed")
+    if len(ends_after) != 1:
+        raise Error("Pinned source license notice section end is not unique")
+    end_at = ends_after[0]
     section = "\n".join(line.rstrip() for line in lines[start_at:end_at]).strip() + "\n"
     return hashlib.sha256(section.encode("utf-8")).hexdigest()
 

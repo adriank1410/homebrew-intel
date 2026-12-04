@@ -478,6 +478,12 @@ class SourceBundleTests(unittest.TestCase):
         self.assertNotEqual(notice_section_digest(changed, "COPYRIGHT AND LICENSE", "DISTRIBUTION FILES"), expected)
         with self.assertRaisesRegex(Error, "section markers missing or changed"):
             notice_section_digest(b"No license heading here.\n", "COPYRIGHT AND LICENSE", "DISTRIBUTION FILES")
+        duplicate_end = (
+            b"COPYRIGHT AND LICENSE\n\nPerl terms.\n\nDISTRIBUTION FILES\n"
+            b"extra license terms.\n\nDISTRIBUTION FILES\n"
+        )
+        with self.assertRaisesRegex(Error, "section end is not unique"):
+            notice_section_digest(duplicate_end, "COPYRIGHT AND LICENSE", "DISTRIBUTION FILES")
 
     def test_source_notice_artifacts_sanitize_and_preserve_colliding_paths(self):
         with tempfile.TemporaryDirectory() as d:
