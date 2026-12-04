@@ -1,22 +1,22 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
   "cellar": "any",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
   "filename": "bandit--1.9.4_1.sequoia.bottle.tar.gz",
   "formula_sha256": "a15623afdff4709da5f94957216c969cc0c5cc66501471db1c952e00209c267d",
   "license": "Apache-2.0",
   "name": "bandit",
   "pkg_version": "1.9.4_1",
   "recipe_sha256": "f73724a571176f3d7f5f2f6297180162791091cedbbb33723efb15e90caeda9f",
-  "release": "intel-47041027889-1-bandit",
+  "release": "intel-47299241578-1-bandit",
   "revision": 1,
-  "run_id": "47041027889",
+  "run_id": "47299241578",
   "runtime_dependencies": [
     {
-      "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
+      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     },
     {
       "formula_sha256": "0e6e343f6b705b39e000924796c535b055ad67334a10b7bf76b43d6bc2bbfaef",
@@ -65,15 +65,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "51683deb0d1ac34421ac4b54cc296ceff75aaa873ea2c7b82240ae29ef48fff9",
-  "size": 1669689,
+  "sha256": "def196f386afea37b1c6dba88699002b7908bed07c1eae3f9290fa44fa7f280f",
+  "size": 1669688,
   "source": {
     "filename": "bandit--1.9.4_1.sources.tar.gz",
-    "sha256": "6729d296ec0a52b25b51060a9d6bd5ecb7e80e64c14ddecf69f0a96d328dfc0a",
-    "size": 10228101
+    "sha256": "9b819dbc18ee80356358e41a901edc8f1cc90c0bb2dc5f0e8cceb2ffb67abecb",
+    "size": 10228107
   },
   "tag": "sequoia",
   "version": "1.9.4",
   "version_scheme": 0,
-  "workflow_commit": "579ac3c5966c3ca0a04ebe939891e665f443a751"
+  "workflow_commit": "d6e160f40d01f30374b0916c5c49c97522d0144e"
 }
