@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
+  "brew_commit": "4487694e4e830b9306b395546b075c0673907b71",
   "cellar": "any",
-  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
+  "core_commit": "4efbbf09f857d63d116c435273f1dc79d44753c3",
   "filename": "qtbase--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "39e4ff2100fc69eefaaef18f5cdcf25f414ac1a6090ab4ed0ba3a05814761e4e",
   "license": {
@@ -26,9 +26,9 @@
   "name": "qtbase",
   "pkg_version": "6.12.1",
   "recipe_sha256": "cee8c7e97674c366e94d70c4f41f3ecf479afb04bc6cc273161d8194b252b6b2",
-  "release": "intel-47273081444-1-qtbase",
+  "release": "intel-47411033926-1-qtbase",
   "revision": 0,
-  "run_id": "47273081444",
+  "run_id": "47411033926",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -181,9 +181,9 @@
       "pkg_version": "2026.1"
     },
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -192,15 +192,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "8f2166725f9eb0d00ec3b5fd7593ffb5a32d185cc77b779c60004860bff7a41c",
-  "size": 17702975,
+  "sha256": "7f3c239c65194119c876b71c2e1ba8f1c876467e95f4f3e39255636d6cd23ce9",
+  "size": 17702883,
   "source": {
     "filename": "qtbase--6.12.1.sources.tar.gz",
-    "sha256": "0e796deaadb6e2917e78273b25d81374c13497432b11a0fede30b9c11aec5b8b",
-    "size": 51660200
+    "sha256": "a34fbc06e861bc4466efc283cc006e0eeaa4bd3f63db11e40f230b13ebb2fb70",
+    "size": 51660189
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "dbd6329f4e8ff293a4368d5fc97bbb36e451bbfb"
+  "workflow_commit": "9f30c50d13e40cdd987fc13f402b1a4598de0dc9"
 }
