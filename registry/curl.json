@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
   "cellar": "any",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
   "filename": "curl--8.23.0.sequoia.bottle.tar.gz",
   "formula_sha256": "1a90143710fdc61038f66f37b80046a50f4d0bd38d17a134650336b256ce2f9a",
   "license": "curl",
   "name": "curl",
   "pkg_version": "8.23.0",
   "recipe_sha256": "ebbb6ce519bce382f0ca692435ffa077858d58f5e8864a1af09e8b73fc2ab128",
-  "release": "intel-47041027889-1-curl",
+  "release": "intel-47299241578-1-curl",
   "revision": 0,
-  "run_id": "47041027889",
+  "run_id": "47299241578",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -19,9 +19,9 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
+      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     },
     {
       "formula_sha256": "ba6babc8d541ae73fd185d5cae7757cd4ab46fd47ce4ec87290eca5b8d72f1c9",
@@ -70,15 +70,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "d1f302c7c6b06677256a386320c037246ae8a6186f8691b7c96fb282a625a09e",
-  "size": 1716176,
+  "sha256": "f9fa5e04ce649b18d885cd2bdc63bb9daee0a3d3c644cb6e16c402fc9c5aa9dc",
+  "size": 1716153,
   "source": {
     "filename": "curl--8.23.0.sources.tar.gz",
-    "sha256": "9fa48ee0b66ee86bad8fb7294936729628dde7d1732bce5a0687271a5c032510",
-    "size": 3453512
+    "sha256": "49f0d3414808cbf4012e3aa9812c6cd9db9b102c9c7fa9bf9c21aa9890ebe373",
+    "size": 3453510
   },
   "tag": "sequoia",
   "version": "8.23.0",
   "version_scheme": 0,
-  "workflow_commit": "579ac3c5966c3ca0a04ebe939891e665f443a751"
+  "workflow_commit": "d6e160f40d01f30374b0916c5c49c97522d0144e"
 }
