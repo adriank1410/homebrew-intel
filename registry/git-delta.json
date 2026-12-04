@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "any",
-  "core_commit": "aa9bbabd79c8ede40b9c21e7a2b4e78847d400dc",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "git-delta--0.23.0.sequoia.bottle.tar.gz",
   "formula_sha256": "ecf284d9026cb51104a3e593b2b5e6c732525f35fbabae249ee4dcb0a559403f",
   "license": "MIT",
   "name": "git-delta",
   "pkg_version": "0.23.0",
   "recipe_sha256": "fd06c392a894f29da3bf0b343cecac954ada53bb4c4ca20009fe993fa4299f91",
-  "release": "intel-46214690973-1-git-delta",
+  "release": "intel-47214845669-1-git-delta",
   "revision": 0,
-  "run_id": "46214690973",
+  "run_id": "47214845669",
   "runtime_dependencies": [
     {
       "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
@@ -39,21 +39,21 @@
       "pkg_version": "6.9.10"
     },
     {
-      "formula_sha256": "7b48db33b52344c39aaea06c20b239f3e0c5fab1556adf966d5d129347e91eaa",
+      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
       "name": "openssl@4",
-      "pkg_version": "4.1.0"
+      "pkg_version": "4.1.1"
     }
   ],
   "schema": 1,
-  "sha256": "46e06d2d3b8fbbd7830f8d86249a686ad33dcde8d6c891c169934fbc6edcbace",
-  "size": 5020262,
+  "sha256": "0933bf7d473228d066277578015d9a659c52230d5e3dec1c3bd1920fd87195c3",
+  "size": 5018980,
   "source": {
     "filename": "git-delta--0.23.0.sources.tar.gz",
-    "sha256": "64030dfeb1da815ab1ed8ad8ab918b1d1b6ade2606bd2e212fdd739c41be869f",
-    "size": 30615391
+    "sha256": "d7a0bb1047fe7843c57c6ee094dbaf45963d5ab9c0b7b28015f5bb636cfac1f2",
+    "size": 30618284
   },
   "tag": "sequoia",
   "version": "0.23.0",
   "version_scheme": 0,
-  "workflow_commit": "4abc70ec22e032cc2469b119aa4c404a31eab08e"
+  "workflow_commit": "232fc561f9522d38f82c9266ad540fe9429d368f"
 }
