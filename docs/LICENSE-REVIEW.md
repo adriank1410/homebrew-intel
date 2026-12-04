@@ -173,19 +173,25 @@ upstream archive `Image-ExifTool-13.55.tar.gz`
 LICENSE or COPYING file. Its only license statement is the "COPYRIGHT AND
 LICENSE" section of `Image-ExifTool-13.55/README` ("Copyright 2003-2026, Phil
 Harvey ... same terms as Perl itself (either the Perl Artistic License or
-GPL)"). That README is pinned in `policy/config.json` under
-`source_license_notice_members` with SHA-256
-`4a25f5dfdd2c353123bfe805aec511a574cb695fffc9871defd2e0c4dee86091` and is
-copied into the source bundle as the main-archive notice. A missing or changed
-pinned member, including the new path after a version bump, blocks the build
-until the new text is reviewed.
+GPL)"). That section is pinned in `policy/config.json` under
+`source_license_notice_members` and is copied into the source bundle as the
+main-archive notice.
 
-2026-12-04 renewal for 13.65: upstream archive `Image-ExifTool-13.65.tar.gz`
+2026-12-04 review for 13.65: upstream archive `Image-ExifTool-13.65.tar.gz`
 (`bf3b7b3ab7da81a22245f53b77929cddcb1c5d22aeb9d77bb55905e265338b01`, matching
 the Homebrew formula) still has no LICENSE or COPYING file. The "COPYRIGHT AND
 LICENSE" section of `Image-ExifTool-13.65/README` is byte-identical to 13.55
 (same copyright line, same Perl terms: Artistic License or GPL); the README
 diff only touches the supported-file-type table, the version in the install
-example, and two new config/args file entries. The pin now points to
-`Image-ExifTool-13.65/README` with SHA-256
-`537fde2dc0d9481d98ff29154daa5d20a026424c4eba0195aef4e6415de0e5ea`.
+example, and two new config/args file entries.
+
+The pin now uses the version-independent path `Image-ExifTool-*/README` and
+the SHA-256 of that section only
+(`45bea85115bba5cdc50680cbdd4f359ef745e66b7b238fdffdd28cd196d70225`), taken
+from the heading "COPYRIGHT AND LICENSE" up to (but not including) the
+following heading "DISTRIBUTION FILES", after normalizing newlines and
+trailing spaces. A later ExifTool release with the same license text passes
+without a pin renewal. A missing member, a non-unique match, missing section
+markers, or a change in the license text still blocks the build until the new
+text is reviewed. Exact-path pins that hash a whole member remain valid for
+other formulae.
