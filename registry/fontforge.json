@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
   "filename": "fontforge--20251009_3.sequoia.bottle.tar.gz",
   "formula_sha256": "0a77568c3e76908b02ba6eece230ea3aa92316523294462f65c3a3082c32c40b",
   "license": "GPL-3.0-or-later",
   "name": "fontforge",
   "pkg_version": "20251009_3",
   "recipe_sha256": "7278fa1c72a1fe506953bc220599628222815c70ac1a83424fd04f6ab34bffec",
-  "release": "intel-47041027889-1-fontforge",
+  "release": "intel-47299241578-1-fontforge",
   "revision": 3,
-  "run_id": "47041027889",
+  "run_id": "47299241578",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -19,9 +19,9 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
+      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     },
     {
       "formula_sha256": "91c9e715192961d98ab6a8b67f409fdc846d0f3838aedb699b621d4e94195c5a",
@@ -235,15 +235,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "2aa1fac891a23ca6cc442ebd39e6f2af7552bc9f52599a06f47ac71db30a2525",
-  "size": 5858203,
+  "sha256": "f70251988c395738edfde6331c02fdf4c7ca88b8ebb019a457396bc470df6780",
+  "size": 5858169,
   "source": {
     "filename": "fontforge--20251009_3.sources.tar.gz",
-    "sha256": "b9f5ccacbd7ab24c34ae37c400029eb1f3661b3a6d0fcad97776e96cff38e6e0",
+    "sha256": "b4f007c52e3b9f6e7e2c669ff9cf5e5d4ff7915251ffd73ae76d11b60a28b661",
     "size": 14132358
   },
   "tag": "sequoia",
   "version": "20251009",
   "version_scheme": 0,
-  "workflow_commit": "579ac3c5966c3ca0a04ebe939891e665f443a751"
+  "workflow_commit": "d6e160f40d01f30374b0916c5c49c97522d0144e"
 }
