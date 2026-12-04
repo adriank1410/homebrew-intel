@@ -1,22 +1,22 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
   "cellar": "any_skip_relocation",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
   "filename": "yamlfix--1.19.1_3.sequoia.bottle.tar.gz",
   "formula_sha256": "ed067aaf55cc7cadf4875ad4a439042f2916b3e1b8e352f849fab5b40ca277cd",
   "license": "GPL-3.0-or-later",
   "name": "yamlfix",
   "pkg_version": "1.19.1_3",
   "recipe_sha256": "eae385b7670a007ac52c12501d4788ad95f9021e9ba12ccb30c9d441b42e554b",
-  "release": "intel-47096544606-1-yamlfix",
+  "release": "intel-47320456912-1-yamlfix",
   "revision": 3,
-  "run_id": "47096544606",
+  "run_id": "47320456912",
   "runtime_dependencies": [
     {
-      "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
+      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     },
     {
       "formula_sha256": "75292ba5186536dd958c784412a10c8591149e8c541879669159684385721a3b",
@@ -65,15 +65,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "02f1aa9f320d8a56aadaee4c480c6c741ae73a5b15ead7ccea6300884e6832eb",
-  "size": 2582026,
+  "sha256": "9841e90252adb3e7a82e11638c930ec15648c05261464fe28939004f99ab33a6",
+  "size": 2582081,
   "source": {
     "filename": "yamlfix--1.19.1_3.sources.tar.gz",
-    "sha256": "95841ad86644b7b950efc2e34bc5e9ca092d0af02d9125e6f2278db8a5b22f44",
-    "size": 7690120
+    "sha256": "293c23aae604360645dc36bab57adc65e5a84f0bd9f8131ffb62a013535f9f2a",
+    "size": 7690135
   },
   "tag": "sequoia",
   "version": "1.19.1",
   "version_scheme": 0,
-  "workflow_commit": "64d533f184f497601200337fdc3f360b60405a95"
+  "workflow_commit": "cfd8f626fa4c28e22a7b6d241d6de6596c363ddd"
 }
