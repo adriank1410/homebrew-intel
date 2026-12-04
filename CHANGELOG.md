@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Pin the ExifTool README license notice to `Image-ExifTool-*/README` and the SHA-256 of the normalized "COPYRIGHT AND LICENSE" section, so a version bump with unchanged license text no longer fails the bottles build. A change in that section still blocks until review. Exact-path, whole-file pins stay valid.
+
 - Correct `docs/VALIDATION.md`: it said Homebrew resolves `uses_from_macos ..., since:` for an older bottle's build OS and would install `expat` for `rnv` on Tahoe. Homebrew's installer drops a dependency the host provides before that check, as the planner does; a CI probe showed no `expat` for `rnv` on simulated Tahoe and no `jq` for `oq` on Sequoia. Native tests now compare the planner with Homebrew's installer for both.
 - Accept Intel macOS Tahoe (26) clients (#4850). Homebrew's bottle matching selects the Sequoia Intel bottle on a Tahoe Intel host; the native CI job simulates Tahoe on the Sequoia runner to check the platform gate and that match. Validation, security and PR template docs now name Tahoe, and `docs/VALIDATION.md` records that no Tahoe install has been verified and that a Sequoia registry record whose runtime closure includes a dependency Tahoe drops would fail with a dependency-drift error.
 - Retry bottle downloads on GitHub's `HTTP Error 618: jwt:expired` (an expired signed redirect URL). A fresh request to the original URL gets a new token, but the error was not classified as transient, so `qtgraphs` (run 46586820270) and `qtquick3d` verify (run 46499702698) failed on the first attempt.

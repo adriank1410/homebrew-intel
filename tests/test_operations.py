@@ -16,7 +16,7 @@ from contextlib import redirect_stdout, redirect_stderr
 from unittest.mock import patch
 from intelbrew.cli import apply_plan, attest
 from intelbrew.ci import (_brew_install_args, _build_env, _generated_basename, _prepare_source_sets, _validate_source_bundle,
-                         allowed_redistribution, build, permissive_license, require_ci_mac, runtime_closure,
+                         allowed_redistribution, build, notice_section_digest, permissive_license, require_ci_mac, runtime_closure,
                          source_bundle, transient_builds, verify)
 from intelbrew.core import ROOT, Error, Planner, canonical_name, load_config, read_json
 from intelbrew.publish import release_tag
@@ -418,6 +418,72 @@ class SourceBundleTests(unittest.TestCase):
             changed=folder/'changed';changed.mkdir()
             with self.assertRaisesRegex(Error,'pinned source license notice tool/README missing or changed'):
                 source_bundle('tool',item,sources,changed,item['formula_sha256'][:40],G,requirements=('GPL-3.0-only',),notice_members={'tool/README':'b'*64})
+
+    def test_pinned_readme_license_section_is_version_independent(self):
+        section = (
+            "COPYRIGHT AND LICENSE\n\n"
+            "Copyright 2003-2026, Phil Harvey\n\n"
+            "This is free software; you can redistribute it and/or modify it under the\n"
+            "same terms as Perl itself (either the Perl Artistic License or GPL).\n"
+        )
+        digest = hashlib.sha256(section.encode()).hexdigest()
+        pin = {"Image-ExifTool-*/README": {
+            "sha256": digest,
+            "section_start": "COPYRIGHT AND LICENSE",
+            "section_end": "DISTRIBUTION FILES",
+        }}
+        def readme(version, extra, license_text=section):
+            return (f"ExifTool {version}\n{extra}\n\n{license_text}\nDISTRIBUTION FILES\nlist\n").encode()
+        with tempfile.TemporaryDirectory() as d:
+            folder=Path(d)
+            recipe=folder/'tool.rb';recipe.write_text('class Tool < Formula\nend\n')
+            item=meta(license='GPL-3.0-only',formula_sha256=hashlib.sha256(recipe.read_bytes()).hexdigest())
+            def make_sources(version, data):
+                source=folder/f'source-{version}.tar.gz'
+                with tarfile.open(source,'w:gz') as archive:
+                    member=tarfile.TarInfo(f'Image-ExifTool-{version}/README');member.size=len(data)
+                    archive.addfile(member,io.BytesIO(data))
+                return {'formula_sha256':item['formula_sha256'],'formula_path':str(recipe),
+                        'resources':[{'label':'main','url':'https://example.test/source','path':str(source),
+                                      'sha256':hashlib.sha256(source.read_bytes()).hexdigest()}]}
+            for version, extra in (("13.55", "supported types v1"), ("13.65", "supported types v2 and new args")):
+                out=folder/f'out-{version}';out.mkdir()
+                data=readme(version, extra)
+                if version == "13.65":
+                    # Trailing spaces and CRLF around an unchanged license section still pass.
+                    data=data.replace(b"GPL).\n", b"GPL).  \r\n")
+                bundle=source_bundle('tool',item,make_sources(version, data),out,item['formula_sha256'][:40],G,
+                                     requirements=('GPL-3.0-only',),notice_members=pin)
+                rec=record(formula_sha256=item['formula_sha256'],core_commit=item['formula_sha256'][:40],license='GPL-3.0-only')
+                _validate_source_bundle(bundle,rec,load_config())
+                with tarfile.open(bundle) as archive:
+                    index=json.load(archive.extractfile('sources.json'))
+                self.assertEqual(index['notices'][0]['source'], f'Image-ExifTool-{version}/README')
+            changed=folder/'changed';changed.mkdir()
+            changed_text=readme("13.70", "later release", license_text=section.replace("or GPL", "or MIT"))
+            with self.assertRaisesRegex(Error, r'pinned source license notice Image-ExifTool-\*/README missing or changed'):
+                source_bundle('tool',item,make_sources("13.70", changed_text),changed,item['formula_sha256'][:40],G,
+                              requirements=('GPL-3.0-only',),notice_members=pin)
+
+    def test_notice_section_digest_normalizes_whitespace_and_rejects_text_changes(self):
+        section = "COPYRIGHT AND LICENSE\n\nCopyright 2003-2026, Phil Harvey\n\nPerl terms.\n"
+        expected = hashlib.sha256(section.encode()).hexdigest()
+        padded = b"intro\r\n\r\nCOPYRIGHT AND LICENSE  \r\n\r\nCopyright 2003-2026, Phil Harvey\r\n\r\nPerl terms.  \r\n\r\nDISTRIBUTION FILES\r\n"
+        self.assertEqual(notice_section_digest(padded, "COPYRIGHT AND LICENSE", "DISTRIBUTION FILES"), expected)
+        self.assertEqual(
+            notice_section_digest(b"intro\n\n" + section.encode() + b"\nDISTRIBUTION FILES\n",
+                                  "COPYRIGHT AND LICENSE", "DISTRIBUTION FILES"),
+            expected)
+        changed = b"COPYRIGHT AND LICENSE\n\nDifferent terms.\n\nDISTRIBUTION FILES\n"
+        self.assertNotEqual(notice_section_digest(changed, "COPYRIGHT AND LICENSE", "DISTRIBUTION FILES"), expected)
+        with self.assertRaisesRegex(Error, "section markers missing or changed"):
+            notice_section_digest(b"No license heading here.\n", "COPYRIGHT AND LICENSE", "DISTRIBUTION FILES")
+        duplicate_end = (
+            b"COPYRIGHT AND LICENSE\n\nPerl terms.\n\nDISTRIBUTION FILES\n"
+            b"extra license terms.\n\nDISTRIBUTION FILES\n"
+        )
+        with self.assertRaisesRegex(Error, "section end is not unique"):
+            notice_section_digest(duplicate_end, "COPYRIGHT AND LICENSE", "DISTRIBUTION FILES")
 
     def test_source_notice_artifacts_sanitize_and_preserve_colliding_paths(self):
         with tempfile.TemporaryDirectory() as d:

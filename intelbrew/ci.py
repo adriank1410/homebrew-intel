@@ -15,7 +15,8 @@ from .core import (MAX_JSON, ROOT, Error, Planner, artifact_url, basename, block
                    validate_record, write_json_new, source_build_blocklist, LLVM_NO_PGO,
                    APPROVED_BUILD_PROFILES, OPENJDK_INTEL_BOOT_JDK_26)
 from .license_exceptions import (
-    fetch_verified_https, resolve_source_requirement, stable_source_from_native)
+    LICENSE_FILE_RE, fetch_verified_https, match_license_members,
+    resolve_source_requirement, stable_source_from_native)
 from .repeatable_holds import (
     RepeatableHold, classify_build_failure, consecutive_matches, describe_hold,
     hold_descriptor, load_failure_history, make_failure_record, write_failure_record)
@@ -394,6 +395,72 @@ def _building_text(name:str,core_commit:str,brew_commit:str,requirements=(),buil
             f"{altered}").encode()
 
 
+NOTICE_SECTION_KEYS = {"sha256", "section_start", "section_end"}
+MAX_NOTICE_SECTION_MARKER = 200
+
+
+def normalize_notice_members(notice_members):
+    """Accept exact-path SHA pins or a version-independent section pin."""
+    if not notice_members:
+        return {}
+    if not isinstance(notice_members, dict) or len(notice_members) > 50:
+        raise Error("Invalid pinned source license notices")
+    normalized = {}
+    for member, pin in notice_members.items():
+        if not isinstance(member, str) or LICENSE_FILE_RE.fullmatch(member) is None:
+            raise Error("Invalid pinned source license notice path")
+        if isinstance(pin, str):
+            normalized[member] = require_sha(pin)
+            continue
+        if not isinstance(pin, dict) or set(pin) != NOTICE_SECTION_KEYS:
+            raise Error("Invalid pinned source license notice")
+        start, end = pin["section_start"], pin["section_end"]
+        if (not isinstance(start, str) or not start or len(start) > MAX_NOTICE_SECTION_MARKER
+                or not isinstance(end, str) or not end or len(end) > MAX_NOTICE_SECTION_MARKER
+                or start == end):
+            raise Error("Invalid pinned source license notice")
+        normalized[member] = {
+            "sha256": require_sha(pin["sha256"]),
+            "section_start": start,
+            "section_end": end,
+        }
+    return normalized
+
+
+def notice_section_digest(data, start, end):
+    """Hash the marked section after normalizing newlines and trailing spaces."""
+    try:
+        text = data.decode("utf-8")
+    except UnicodeDecodeError as exc:
+        raise Error("Pinned source license notice is not valid UTF-8") from exc
+    text = text.replace("\r\n", "\n").replace("\r", "\n")
+    lines = text.split("\n")
+    start_at = None
+    end_ats = []
+    for index, line in enumerate(lines):
+        stripped = line.strip()
+        if stripped == start:
+            if start_at is not None:
+                raise Error("Pinned source license notice section start is not unique")
+            start_at = index
+        elif stripped == end:
+            end_ats.append(index)
+    ends_after = [index for index in end_ats if start_at is not None and index > start_at]
+    if start_at is None or not ends_after:
+        raise Error("Pinned source license notice section markers missing or changed")
+    if len(ends_after) != 1:
+        raise Error("Pinned source license notice section end is not unique")
+    end_at = ends_after[0]
+    section = "\n".join(line.rstrip() for line in lines[start_at:end_at]).strip() + "\n"
+    return hashlib.sha256(section.encode("utf-8")).hexdigest()
+
+
+def pinned_notice_digest(data, pin):
+    if isinstance(pin, str):
+        return hashlib.sha256(data).hexdigest()
+    return notice_section_digest(data, pin["section_start"], pin["section_end"])
+
+
 def source_bundle(name,meta,sources,output,core_commit,brew_commit,*,requirements=(),build_sources=(),notice_members=None):
     if sources["formula_sha256"]!=meta["formula_sha256"]:raise Error("Source recipe differs from plan")
     archive=output/f'{name}--{meta["pkg_version"]}.sources.tar.gz'
@@ -422,7 +489,7 @@ def source_bundle(name,meta,sources,output,core_commit,brew_commit,*,requirement
             if path.is_symlink() or not path.is_file() or digest(path)!=res["sha256"]:raise Error("Source archive changed")
             filename=f'{i:03d}-{_generated_basename(path.name)}';bundle.add(path,arcname=f"inputs/{filename}",recursive=False)
             index["resources"].append({"filename":f"inputs/{filename}","label":res["label"],"url":res["url"],"sha256":res["sha256"]})
-            pinned=(notice_members or {}) if res["label"]=="main" else {}
+            pinned=normalize_notice_members(notice_members if res["label"]=="main" else None)
             try:
                 notices = archive_notices(path, MAX_JSON, MAX_SOURCE_NOTICES, deduplicate=True, extra_members=pinned)
             except Error as exc:
@@ -431,9 +498,17 @@ def source_bundle(name,meta,sources,output,core_commit,brew_commit,*,requirement
                 raise
             # Reviewed notice members (e.g. a README carrying the only license text)
             # are pinned to their SHA-256; missing or changed text needs a new review.
-            found_pinned={source_name:hashlib.sha256(data).hexdigest() for source_name,data in notices if source_name in pinned}
+            # A path may use a single * per component so a versioned directory still
+            # matches. A pin may hash only the marked license section after whitespace
+            # normalization; otherwise the whole member is hashed.
             for member_name,sha in pinned.items():
-                if found_pinned.get(member_name)!=require_sha(sha):
+                matches=[(source_name,data) for source_name,data in notices if match_license_members([source_name], member_name)]
+                try:
+                    actual=pinned_notice_digest(matches[0][1], sha) if len(matches)==1 else None
+                except Error:
+                    actual=None
+                expected=sha if isinstance(sha,str) else sha["sha256"]
+                if actual!=require_sha(expected):
                     raise Error(f"{name}: pinned source license notice {member_name} missing or changed; review needed")
             for source_name,data in notices:
                 if len(index["notices"])>=MAX_SOURCE_NOTICES:raise Error("Too many upstream license notices")
