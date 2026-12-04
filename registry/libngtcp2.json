@@ -1,22 +1,22 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
   "cellar": "any",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
   "filename": "libngtcp2--1.26.0.sequoia.bottle.tar.gz",
   "formula_sha256": "010ca48d1924f4f11f906e59c9dd0e15a3d0e95efd15d42d0f96715a36972354",
   "license": "MIT",
   "name": "libngtcp2",
   "pkg_version": "1.26.0",
   "recipe_sha256": "1d089745a6705763b43a87fe8638ade54ca497ec45abe27c90567b5e858d01b9",
-  "release": "intel-47029043287-1-libngtcp2",
+  "release": "intel-47273081444-1-libngtcp2",
   "revision": 0,
-  "run_id": "47029043287",
+  "run_id": "47273081444",
   "runtime_dependencies": [
     {
-      "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
+      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     },
     {
       "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
@@ -25,15 +25,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "02228186216647cac79da4df79267b74575829460a6b5f956e20c01e4bdf4a79",
-  "size": 439339,
+  "sha256": "6724ec1a1440cfebe507b267078b9f1fc334eca24c4633542c47b2326515be58",
+  "size": 439347,
   "source": {
     "filename": "libngtcp2--1.26.0.sources.tar.gz",
-    "sha256": "07ce778e32c0776e553f1ef7def15704f7c2bc38b353aa4aea58a42b1c996bba",
-    "size": 740628
+    "sha256": "f91a9a7f863a18613f743b1b962a7d2efb472b23828dba55bc058788d9661f7b",
+    "size": 740616
   },
   "tag": "sequoia",
   "version": "1.26.0",
   "version_scheme": 0,
-  "workflow_commit": "82c4937c998b561bc2d60190f48627de8f4e5645"
+  "workflow_commit": "dbd6329f4e8ff293a4368d5fc97bbb36e451bbfb"
 }
