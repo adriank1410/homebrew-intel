@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "any",
-  "core_commit": "aa9bbabd79c8ede40b9c21e7a2b4e78847d400dc",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "recon-ng--5.1.2_4.sequoia.bottle.tar.gz",
   "formula_sha256": "62f14836022f46bf334686b0d865551e307a1dfae552ef6065298481820ecbc8",
   "license": "GPL-3.0-only",
   "name": "recon-ng",
   "pkg_version": "5.1.2_4",
   "recipe_sha256": "7a89ba397c23d5dc2b446539124580aba5804ac5d76a24f012b77c8fb734ed49",
-  "release": "intel-46220715212-1-recon-ng",
+  "release": "intel-47214845669-1-recon-ng",
   "revision": 4,
-  "run_id": "46220715212",
+  "run_id": "47214845669",
   "runtime_dependencies": [
     {
       "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
@@ -39,9 +39,9 @@
       "pkg_version": "4.0.1"
     },
     {
-      "formula_sha256": "7b48db33b52344c39aaea06c20b239f3e0c5fab1556adf966d5d129347e91eaa",
+      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
       "name": "openssl@4",
-      "pkg_version": "4.1.0"
+      "pkg_version": "4.1.1"
     },
     {
       "formula_sha256": "75a937345ba05b51353f167440ce2d31bb1a0ed4aeeba7b05970d5276118008f",
@@ -75,15 +75,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "7ee63ea24a7b5cbc29b9a94fc2b5af3dd5c4e95adf9d65c1b2aa580f0d5291f6",
-  "size": 8729494,
+  "sha256": "32c4430918e9c97a69283b05a8e15aa15d3b6b16c116a356e6ae53ec11732ae4",
+  "size": 8729604,
   "source": {
     "filename": "recon-ng--5.1.2_4.sources.tar.gz",
-    "sha256": "a78ddba6c23d98ac1910b9f41be91d505a569298901141c2f49c3262f28c185c",
-    "size": 129997102
+    "sha256": "ca116e648413ad3f0179d7e4b47f4ec4352b08d904f6de663c070ba16c9136e5",
+    "size": 89614021
   },
   "tag": "sequoia",
   "version": "5.1.2",
   "version_scheme": 0,
-  "workflow_commit": "4943f755fe16d62ebb3bab3bc56d74ff6ee3e5db"
+  "workflow_commit": "232fc561f9522d38f82c9266ad540fe9429d368f"
 }
