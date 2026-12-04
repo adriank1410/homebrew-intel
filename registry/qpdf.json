@@ -1,22 +1,22 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
   "cellar": "any",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
   "filename": "qpdf--12.4.2_1.sequoia.bottle.tar.gz",
   "formula_sha256": "1bc1fec03665e7e28c7015c208313049c74a81a3327e712e6718ade389e8804a",
   "license": "Apache-2.0",
   "name": "qpdf",
   "pkg_version": "12.4.2_1",
   "recipe_sha256": "02f1c3e48230d6257b702874d23d0d16aa22d87bc076916c88eeabb1c998fe49",
-  "release": "intel-47029043287-1-qpdf",
+  "release": "intel-47273081444-1-qpdf",
   "revision": 1,
-  "run_id": "47029043287",
+  "run_id": "47273081444",
   "runtime_dependencies": [
     {
-      "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
+      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     },
     {
       "formula_sha256": "0cb728004994d208d6f1019a42fe01842fa42d0f0a117bc529e94b058c7f1bf3",
@@ -30,15 +30,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "b6c9b95b200a482c10731fe36dc716b72eef45ed39cbfd7ec3ab91eaad739980",
+  "sha256": "b240676722729d944dbdf21247898ddab552ba3a23819a13de72369846239bfd",
   "size": 2838723,
   "source": {
     "filename": "qpdf--12.4.2_1.sources.tar.gz",
-    "sha256": "009fb685b45a4decdd285e8522b6589b570b4dd9172da519160f86c7b367ff4e",
-    "size": 19355067
+    "sha256": "7b878ae3b0eae23704d2ac639b93ca650c46874dc7d2f9a072ae56c82cb53aea",
+    "size": 19355068
   },
   "tag": "sequoia",
   "version": "12.4.2",
   "version_scheme": 0,
-  "workflow_commit": "82c4937c998b561bc2d60190f48627de8f4e5645"
+  "workflow_commit": "dbd6329f4e8ff293a4368d5fc97bbb36e451bbfb"
 }
