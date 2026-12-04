@@ -1,22 +1,22 @@
 {
   "arch": "x86_64",
-  "brew_commit": "5673bd68dfd17888bae4092df5814f8b20ad06bf",
+  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
   "cellar": "any",
-  "core_commit": "13c7ab3979a81b72c246584cee77d4d6b854db3b",
+  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
   "filename": "python-tk@3.11--3.11.18.sequoia.bottle.tar.gz",
   "formula_sha256": "49a434dc604b5dc4c518284a00e7012f871068d3ac8ee89a9947af9e360c306d",
   "license": "Python-2.0",
   "name": "python-tk@3.11",
   "pkg_version": "3.11.18",
   "recipe_sha256": "b7d42e15e948ef1eb596879ff132ec6e32f5f83127751fcfabb5f18420d68f7c",
-  "release": "intel-46838553160-1-python-tk-at-3.11",
+  "release": "intel-47299241578-1-python-tk-at-3.11",
   "revision": 0,
-  "run_id": "46838553160",
+  "run_id": "47299241578",
   "runtime_dependencies": [
     {
-      "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
+      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     },
     {
       "formula_sha256": "298ce48275ac18f3443a05eaa38f6ee6e3db231c33c0a94e905db2c1dc65543e",
@@ -55,15 +55,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "b382d7493daf0dcf5bfa909045649d8aafd4bb4b3afddaee792f5f234f4c8777",
-  "size": 33132,
+  "sha256": "5d90c98cfb53aa5d92a29e578d77bb297d0d51a5e96cc01861a84092c8e01832",
+  "size": 33139,
   "source": {
     "filename": "python-tk@3.11--3.11.18.sources.tar.gz",
-    "sha256": "fef8457e7547b558465fd86062fadcda338c0c0a89fc601b1e39594bbb5b1506",
-    "size": 26535308
+    "sha256": "02ba4b4fd9f23e32b4124467de21161afdb62873f77570a1b32a587e6b8f34a2",
+    "size": 26535305
   },
   "tag": "sequoia",
   "version": "3.11.18",
   "version_scheme": 0,
-  "workflow_commit": "94b440646e64a8be988f8b39093d725099d027b0"
+  "workflow_commit": "d6e160f40d01f30374b0916c5c49c97522d0144e"
 }
