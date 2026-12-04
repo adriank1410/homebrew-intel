@@ -1,22 +1,22 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
   "cellar": "any_skip_relocation",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
   "filename": "sherlock--0.16.2_1.sequoia.bottle.tar.gz",
   "formula_sha256": "74b1968890ef6861ca36d6a2387f2564ef6b649f5eba5dea8f6937130a0c51d9",
   "license": "MIT",
   "name": "sherlock",
   "pkg_version": "0.16.2_1",
   "recipe_sha256": "27503168383111a9c4b107963c155c73a89dd297a8a57584ceaeee5836142c04",
-  "release": "intel-47096544606-1-sherlock",
+  "release": "intel-47320456912-1-sherlock",
   "revision": 1,
-  "run_id": "47096544606",
+  "run_id": "47320456912",
   "runtime_dependencies": [
     {
-      "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
+      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     },
     {
       "formula_sha256": "af22f232df97633adcd5cb9f222240d5bdd5196dc970496596dbb02bf9d81103",
@@ -105,15 +105,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "543d4491b6c80be47e1d31ef3b6de3d022d220604e42cd78eb9e0d5de6d7d537",
-  "size": 11947718,
+  "sha256": "6ebf789de4b1a07d2a9cd70e5d17b018b062a62d778908071c494c9ba8929065",
+  "size": 11947618,
   "source": {
     "filename": "sherlock--0.16.2_1.sources.tar.gz",
-    "sha256": "904e6edd4223e38d985b0f6779cec978a16044f2ace9ce40ac35b747cdcf8f1d",
+    "sha256": "1d8a68d95a3791f332f8719e66ab1427c298a81b51093d33dc06f01184af2450",
     "size": 9840791
   },
   "tag": "sequoia",
   "version": "0.16.2",
   "version_scheme": 0,
-  "workflow_commit": "64d533f184f497601200337fdc3f360b60405a95"
+  "workflow_commit": "cfd8f626fa4c28e22a7b6d241d6de6596c363ddd"
 }
