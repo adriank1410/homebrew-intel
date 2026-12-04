@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1ee88bcfe930a17c9d1cee74d46bf24ef8c4144d",
+  "brew_commit": "4487694e4e830b9306b395546b075c0673907b71",
   "cellar": "any",
-  "core_commit": "8076a578a06e782488296d7417ea459e619a566d",
-  "filename": "xz--5.8.4.sequoia.bottle.tar.gz",
-  "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+  "core_commit": "4efbbf09f857d63d116c435273f1dc79d44753c3",
+  "filename": "xz--5.8.5.sequoia.bottle.tar.gz",
+  "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
   "license": {
     "all_of": [
       "0BSD",
@@ -12,22 +12,22 @@
     ]
   },
   "name": "xz",
-  "pkg_version": "5.8.4",
-  "recipe_sha256": "0a0ec0394575eadc853cdb509c8ababc01c8926b973bd76841a1f6f254e1ebdf",
-  "release": "intel-44899550451-1-xz",
+  "pkg_version": "5.8.5",
+  "recipe_sha256": "75a97fed10491f97f2934ed98fbd9d3c002c71972bb34f96e29f47798f63222c",
+  "release": "intel-47389333941-1-xz",
   "revision": 0,
-  "run_id": "44899550451",
+  "run_id": "47389333941",
   "runtime_dependencies": [],
   "schema": 1,
-  "sha256": "76b191be44a2e4c79624cbce6ea80facdaa79ee629c0270ecdcc49625b17469b",
-  "size": 776422,
+  "sha256": "a28b4da4f803a15026260745217b225d753fce5c554c4196d8e9b435df6aec2f",
+  "size": 795679,
   "source": {
-    "filename": "xz--5.8.4.sources.tar.gz",
-    "sha256": "1335ed77db277a27ff16add2fe88a6e4fda565f13f386a89b313f8c373f54276",
-    "size": 2833347
+    "filename": "xz--5.8.5.sources.tar.gz",
+    "sha256": "fba7244f5296275131e794a4d1eb1deb958b257b266c5cc739cb9beff0f81c82",
+    "size": 3121247
   },
   "tag": "sequoia",
-  "version": "5.8.4",
+  "version": "5.8.5",
   "version_scheme": 1,
-  "workflow_commit": "58e9c7577f629f325c1b44296caf4b312e771fe4"
+  "workflow_commit": "b36795860776d36937f0cbafb85a11ce46b3f88e"
 }
