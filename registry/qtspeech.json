@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "53fe92738d73c29f6bd21f123ec9a56b5f8bfe0c",
+  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
   "cellar": "any",
-  "core_commit": "cb809f15a81616adf9cb6c38d39176f27b8b765e",
+  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
   "filename": "qtspeech--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "74a5b2810ba767186028f9c0b05661fe0b8eb58f3f010e16d9e9fcf42e7b7cc2",
   "license": {
@@ -20,9 +20,9 @@
   "name": "qtspeech",
   "pkg_version": "6.12.1",
   "recipe_sha256": "5deb0ff60d143bef0791ffa650f21b5543a172d5ac5073864f799e8b58e161f4",
-  "release": "intel-46593368043-1-qtspeech",
+  "release": "intel-47261487082-1-qtspeech",
   "revision": 0,
-  "run_id": "46593368043",
+  "run_id": "47261487082",
   "runtime_dependencies": [
     {
       "formula_sha256": "c3ddd3bb2bfad8a11175df25c044458713a1d966ad8fb25bcbbfb00e7c65eb9e",
@@ -160,9 +160,9 @@
       "pkg_version": "0.6.0"
     },
     {
-      "formula_sha256": "7b48db33b52344c39aaea06c20b239f3e0c5fab1556adf966d5d129347e91eaa",
+      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
       "name": "openssl@4",
-      "pkg_version": "4.1.0"
+      "pkg_version": "4.1.1"
     },
     {
       "formula_sha256": "00be3a25fd559acfe901c0aa451ded5f46ab071b9b8e387536c867b94aa9f738",
@@ -226,15 +226,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "5d82334d0998a60b7c74703d9706c365182313a1616c6fd531bb499b49bb56a8",
-  "size": 142785,
+  "sha256": "00ad25f753e60d6db03f9c9a0e369184e8d7fa89b7d895e5c8f46e0b9d86191a",
+  "size": 142791,
   "source": {
     "filename": "qtspeech--6.12.1.sources.tar.gz",
-    "sha256": "cf13dd3804eb5677f956e472ac55b7fba338470d3deb1df057ac2e4443a92d4d",
-    "size": 289134
+    "sha256": "fd7f7cfc34ef4fd3334eee694bcf2dca3bf15084ed643518706c821dc74cc3b8",
+    "size": 289142
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "544625643d10ed81c9e2d6c89cc7242b95dfb3c4"
+  "workflow_commit": "041daaf817720d70cd1b228245644b059b46b21a"
 }
