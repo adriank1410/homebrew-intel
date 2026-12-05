@@ -1,27 +1,27 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
   "cellar": "any",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "core_commit": "5070013854978560d932464f57436e46b5eab845",
   "filename": "cargo-c--0.10.28.sequoia.bottle.tar.gz",
   "formula_sha256": "4d07909e6d81f08695ba887b99104efc438b613f3aaf260c06272d9f28e4922f",
   "license": "MIT",
   "name": "cargo-c",
   "pkg_version": "0.10.28",
   "recipe_sha256": "693c51584003350e647467f7e778af8e92dec924f822f16684522fc7f185e3b7",
-  "release": "intel-47214845669-1-cargo-c",
+  "release": "intel-47547048032-1-cargo-c",
   "revision": 0,
-  "run_id": "47214845669",
+  "run_id": "47547048032",
   "runtime_dependencies": [
     {
-      "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
+      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "b958beba34e0edb060649181c9a12336502562a99dcca6476fb3a249310b1fb6",
+      "formula_sha256": "abf1f42f8a20f7cfcf578ca12fc56c42fb8562e57582c8a0240c4c30107542c3",
       "name": "libgit2",
-      "pkg_version": "1.9.7_2"
+      "pkg_version": "1.9.7_3"
     },
     {
       "formula_sha256": "16b13b6bba34f49314ff0f55d7f43eb8f0e128273f64f59f35661db65beaa7ac",
@@ -29,9 +29,9 @@
       "pkg_version": "1.11.1_7"
     },
     {
-      "formula_sha256": "bb604c0d4dfdddf0d9f80b585381db4fa72ce1add9802fdc633ece9596b0434f",
+      "formula_sha256": "ef3bfd512a57536a1eaaf6e93e11cbefba44e429890cc0cd27e956abb8d6efb6",
       "name": "llhttp",
-      "pkg_version": "9.4.4"
+      "pkg_version": "9.5.0"
     },
     {
       "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
@@ -40,15 +40,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "ed077ea815fb86751f18fd92c7f7102d8013d2029a824ba84082f55899419c6f",
-  "size": 45246755,
+  "sha256": "88f8096fefb6c64c21b73521fe54fc3fca42f148373e11129fe5b0b07e05c36d",
+  "size": 45237969,
   "source": {
     "filename": "cargo-c--0.10.28.sources.tar.gz",
-    "sha256": "195791015f1bb6419766c1f6da6c345cabdc490a70da01a54e19155b394195bb",
-    "size": 47896506
+    "sha256": "89fe419c6b3865cef55bb73a50b2ee269a7168bbf56fbe0bf119651a8ce20514",
+    "size": 47900659
   },
   "tag": "sequoia",
   "version": "0.10.28",
   "version_scheme": 0,
-  "workflow_commit": "232fc561f9522d38f82c9266ad540fe9429d368f"
+  "workflow_commit": "91c61e6598d1939eb7fc607ae45432cc458e31e9"
 }
