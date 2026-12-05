@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
+  "brew_commit": "4487694e4e830b9306b395546b075c0673907b71",
   "cellar": "any",
-  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
+  "core_commit": "4efbbf09f857d63d116c435273f1dc79d44753c3",
   "filename": "dotnet--11.0.100.sequoia.bottle.tar.gz",
   "formula_sha256": "6c0550d0db9621bcf3c4faf725b2cd170f6805f774f7ba64d0539a40235a8e9b",
   "license": "MIT",
   "name": "dotnet",
   "pkg_version": "11.0.100",
   "recipe_sha256": "21424f79d41547f7e61a3960d5c0532e35aaa0f8a48d5227f31d05d67806ea38",
-  "release": "intel-47273081444-1-dotnet",
+  "release": "intel-47411033926-1-dotnet",
   "revision": 0,
-  "run_id": "47273081444",
+  "run_id": "47411033926",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -39,9 +39,9 @@
       "pkg_version": "4.1.1"
     },
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -50,15 +50,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "190e7b280293d1c7532cbda55383877665222e90463eb50f8e5a382edb9a232c",
-  "size": 274262012,
+  "sha256": "fc109b16a8a3a6b7d07a0d0450f54545a5e0b261b4b56a7e1203475b8b57ba40",
+  "size": 274258452,
   "source": {
     "filename": "dotnet--11.0.100.sources.tar.gz",
-    "sha256": "5f7872987839146402efaa0117cbae295b62e9d8c4fc18ad0b77abe7ebceeb51",
-    "size": 972754177
+    "sha256": "a61a442fc188271f6f67d62786116760069953a946cdbd172828f131ae52cabf",
+    "size": 972754233
   },
   "tag": "sequoia",
   "version": "11.0.100",
   "version_scheme": 1,
-  "workflow_commit": "dbd6329f4e8ff293a4368d5fc97bbb36e451bbfb"
+  "workflow_commit": "9f30c50d13e40cdd987fc13f402b1a4598de0dc9"
 }
