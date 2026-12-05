@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
   "cellar": "any",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "core_commit": "5070013854978560d932464f57436e46b5eab845",
   "filename": "qttools--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "04fd40b5a3b7b9b0362ef4f216d54c59f589b51ccbb97a5059149c1145b14ba1",
   "license": {
@@ -26,9 +26,9 @@
   "name": "qttools",
   "pkg_version": "6.12.1",
   "recipe_sha256": "69c1cb608a2d6dbcd4284d42d137b35ccb5205872d0bfe877cc27cafc138e197",
-  "release": "intel-47174020687-1-qttools",
+  "release": "intel-47518747677-1-qttools",
   "revision": 0,
-  "run_id": "47174020687",
+  "run_id": "47518747677",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -36,9 +36,9 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
+      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     },
     {
       "formula_sha256": "91c9e715192961d98ab6a8b67f409fdc846d0f3838aedb699b621d4e94195c5a",
@@ -206,9 +206,9 @@
       "pkg_version": "2026.1"
     },
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -217,15 +217,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "024dd1b4e77afc1e95841a07881340f19b64fc5f7b5e94b8ba811c866f24b4d8",
-  "size": 8100267,
+  "sha256": "6fd4f52a27a865fc21eb00d576226fb1491a486206bcdf2d3b58c7261a9d5a1c",
+  "size": 8100288,
   "source": {
     "filename": "qttools--6.12.1.sources.tar.gz",
-    "sha256": "4aafe1b29cdd044fcf30c85f2f0e99453d0859c02135b7272bc3d255f8a3e90c",
-    "size": 10999500
+    "sha256": "ea149f75da98343b9e0190fd86b21b50962610c75304a4e15cdba008ff444826",
+    "size": 10999489
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "01144e4c05cf4be6f2984973e1989eb5839f9268"
+  "workflow_commit": "fadde1f66321b210ba8df13b3746a07a0b9cf5aa"
 }
