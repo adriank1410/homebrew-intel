@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
   "cellar": "any",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "core_commit": "5070013854978560d932464f57436e46b5eab845",
   "filename": "rust--1.100.1.sequoia.bottle.tar.gz",
   "formula_sha256": "9b0df82360ba189d7490045cbdcf715a91f560de85dd712b23b7b704432803b5",
   "license": {
@@ -14,19 +14,19 @@
   "name": "rust",
   "pkg_version": "1.100.1",
   "recipe_sha256": "e9801622f35e6007f9ecc3ce1d07a6a4aefdb0b96c4154b07fa58e64a6bc0561",
-  "release": "intel-47174020687-1-rust",
+  "release": "intel-47518747677-1-rust",
   "revision": 0,
-  "run_id": "47174020687",
+  "run_id": "47518747677",
   "runtime_dependencies": [
     {
-      "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
+      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "b958beba34e0edb060649181c9a12336502562a99dcca6476fb3a249310b1fb6",
+      "formula_sha256": "abf1f42f8a20f7cfcf578ca12fc56c42fb8562e57582c8a0240c4c30107542c3",
       "name": "libgit2",
-      "pkg_version": "1.9.7_2"
+      "pkg_version": "1.9.7_3"
     },
     {
       "formula_sha256": "16b13b6bba34f49314ff0f55d7f43eb8f0e128273f64f59f35661db65beaa7ac",
@@ -34,9 +34,9 @@
       "pkg_version": "1.11.1_7"
     },
     {
-      "formula_sha256": "bb604c0d4dfdddf0d9f80b585381db4fa72ce1add9802fdc633ece9596b0434f",
+      "formula_sha256": "ef3bfd512a57536a1eaaf6e93e11cbefba44e429890cc0cd27e956abb8d6efb6",
       "name": "llhttp",
-      "pkg_version": "9.4.4"
+      "pkg_version": "9.5.0"
     },
     {
       "formula_sha256": "69e7484b779ca79fecc84a542f6815c56b1947f381a7e117667b5d4af85a4f4f",
@@ -64,19 +64,19 @@
       "pkg_version": "8.3.6"
     },
     {
-      "formula_sha256": "a64a84eedd14491bbc11a6caa925f3081193acd986f60c9ee4b961c0f0478a64",
+      "formula_sha256": "d0c92c711c6d304aeae7b32a61bb8c1be414e21e439219ead49e5d072a32cf34",
       "name": "sqlite",
       "pkg_version": "3.54.1"
     },
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
-      "formula_sha256": "6030af8c46bf9859d07d0f2b3c6fc0629e30fe2d604157e3213024cf05d78501",
+      "formula_sha256": "45258144b961ff0f4b4f9a38bbce29c215905f07383ab4d9c958eb7c117a5bbf",
       "name": "z3",
-      "pkg_version": "5.4.1"
+      "pkg_version": "5.4.2"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -85,15 +85,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "fbaa70450e6f6e3feff1f37a67f05a809bc95695bebbf86eab66a99b103942e5",
-  "size": 104046518,
+  "sha256": "d1163c329be7f89aaca98ca181ce18d75843f031905ee04b2612759b6953151f",
+  "size": 104046548,
   "source": {
     "filename": "rust--1.100.1.sources.tar.gz",
-    "sha256": "75c28a174c4f94195e03dd021ab1bb035ff093dc480a5de77ac1d9c275786463",
-    "size": 655021792
+    "sha256": "47dee75ad4fa394254520f391dfb8bbeb359ee77d40e7357bdfd5b0561c2561f",
+    "size": 655021982
   },
   "tag": "sequoia",
   "version": "1.100.1",
   "version_scheme": 0,
-  "workflow_commit": "01144e4c05cf4be6f2984973e1989eb5839f9268"
+  "workflow_commit": "fadde1f66321b210ba8df13b3746a07a0b9cf5aa"
 }
