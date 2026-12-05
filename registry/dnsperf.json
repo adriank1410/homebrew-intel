@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
+  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
   "cellar": "any",
-  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
+  "core_commit": "568943b08fdfd6c7a777fd04f1bc0646996b473f",
   "filename": "dnsperf--2.16.0_1.sequoia.bottle.tar.gz",
   "formula_sha256": "a893b4c8b7404cb22eedd948bd935d5ba5b48b9f5c31a0e7f7c70bcbbd26c436",
   "license": "Apache-2.0",
   "name": "dnsperf",
   "pkg_version": "2.16.0_1",
   "recipe_sha256": "ec244f51ecfb986e7ee9a74afc89cc03b78594d60f40bc64c2af6c143e2241ff",
-  "release": "intel-47320456912-1-dnsperf",
+  "release": "intel-47450230723-1-dnsperf",
   "revision": 1,
-  "run_id": "47320456912",
+  "run_id": "47450230723",
   "runtime_dependencies": [
     {
       "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
@@ -64,9 +64,9 @@
       "pkg_version": "3.54.1"
     },
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -75,15 +75,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "00568d76b1c886fb80101fbfcb530a2f75331cdcc6f46da908a7a94480c4f80e",
+  "sha256": "4d69519b65b0e9bdc3dd5a37576e946681e7139ea25fdbf08055ab7a44f0573c",
   "size": 132797,
   "source": {
     "filename": "dnsperf--2.16.0_1.sources.tar.gz",
-    "sha256": "796d1756e60e0e64b0821530e9b98247603b4d82edcfe8999750eff891b9bff7",
-    "size": 486612
+    "sha256": "7ef9a5f10ca5381e742331884692b4b5d414a327250ad6a0a447274d83ceb39a",
+    "size": 486629
   },
   "tag": "sequoia",
   "version": "2.16.0",
   "version_scheme": 0,
-  "workflow_commit": "cfd8f626fa4c28e22a7b6d241d6de6596c363ddd"
+  "workflow_commit": "c6b51ce872f191410cd8c7dba8a262a5357f8bcf"
 }
