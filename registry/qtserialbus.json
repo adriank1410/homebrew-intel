@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
+  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
   "cellar": "any",
-  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
+  "core_commit": "568943b08fdfd6c7a777fd04f1bc0646996b473f",
   "filename": "qtserialbus--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "5f02be67f26150cf6fd5a37692ceb9b6b06d04c0bdbc62faeec54dd3ce9bad9c",
   "license": {
@@ -25,9 +25,9 @@
   "name": "qtserialbus",
   "pkg_version": "6.12.1",
   "recipe_sha256": "77ac2e013553b15ce338597e812480ec5a277970ba9da5303046d2dffbf57662",
-  "release": "intel-47320456912-1-qtserialbus",
+  "release": "intel-47450230723-1-qtserialbus",
   "revision": 0,
-  "run_id": "47320456912",
+  "run_id": "47450230723",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -190,9 +190,9 @@
       "pkg_version": "2026.1"
     },
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -201,15 +201,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "cf10f7024d7da548c26bdf8b31cb2c93d506c3f57e54815070d0c64656cc6e64",
-  "size": 316208,
+  "sha256": "acd518dee033dac702adc8821fafd9689a6a9d7d634e69ca8724284cfb921622",
+  "size": 316213,
   "source": {
     "filename": "qtserialbus--6.12.1.sources.tar.gz",
-    "sha256": "da3b5b712297b3e146d7cd8d4275024e1c8e0b9ecfb49204b54404ae6eb74334",
-    "size": 572053
+    "sha256": "7f032709861d0fc1c95b727ca1632a375f49e797a4091edb7e6e582b85b11a0c",
+    "size": 572041
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "cfd8f626fa4c28e22a7b6d241d6de6596c363ddd"
+  "workflow_commit": "c6b51ce872f191410cd8c7dba8a262a5357f8bcf"
 }
