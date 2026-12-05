@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "4da0c36a02a02ae36a81e328713447ceb68b7539",
   "cellar": "any",
-  "core_commit": "aa9bbabd79c8ede40b9c21e7a2b4e78847d400dc",
-  "filename": "pango--1.58.2.sequoia.bottle.tar.gz",
-  "formula_sha256": "89278c44d06f41622cd7c981fdc7bc67d380949f359c188f0e38d5e2a28a8a8b",
+  "core_commit": "15aa4a3d4b643612384feac1801b71589e9a47fd",
+  "filename": "pango--1.58.3.sequoia.bottle.tar.gz",
+  "formula_sha256": "16a329571b8fa5afd02aa793f1a4c7f566d2d28c0b06ffd1a803de6326359eae",
   "license": "LGPL-2.0-or-later",
   "name": "pango",
-  "pkg_version": "1.58.2",
-  "recipe_sha256": "76a53ae335049f16d35ec276bcc72d31f03a8e159bac858e4d0fdb911fb10d78",
-  "release": "intel-46230943073-1-pango",
+  "pkg_version": "1.58.3",
+  "recipe_sha256": "ddcd867de622abf807e0f213d2f0518e0f2623ba0f351f4a5659487b7c247a1f",
+  "release": "intel-47578420495-1-pango",
   "revision": 0,
-  "run_id": "46230943073",
+  "run_id": "47578420495",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -140,15 +140,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "d49d79a2e9236a2f6259727babda95adb3f254cb826a98390b85dea7987dc4cd",
-  "size": 882842,
+  "sha256": "dead487f47666a2b08bf940c3d662cf63dcca513cbd82d2e9e2aa83f6088092e",
+  "size": 883740,
   "source": {
-    "filename": "pango--1.58.2.sources.tar.gz",
-    "sha256": "20d28c1968b74b054685f7d52639ae5f7206fcde9222bef22713b41ebc75e521",
-    "size": 1932813
+    "filename": "pango--1.58.3.sources.tar.gz",
+    "sha256": "a99e2a2f196d22be2b131f3f8457fe4c0e574faba1605d666cdca5f25893ca06",
+    "size": 1935397
   },
   "tag": "sequoia",
-  "version": "1.58.2",
+  "version": "1.58.3",
   "version_scheme": 0,
-  "workflow_commit": "5ce40864ddc90d8ea7b1ff52067d0f986433bbe3"
+  "workflow_commit": "a416985949de625cba73fabbe9eaf1795ba01bdf"
 }
