@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
   "cellar": "any",
-  "core_commit": "2ecad2755b1cf8935ccdd90de1d57aef38981328",
+  "core_commit": "568943b08fdfd6c7a777fd04f1bc0646996b473f",
   "filename": "openjpeg--2.5.4_1.sequoia.bottle.tar.gz",
   "formula_sha256": "5cd77e91a9f790bf969812e3c2ab560297fa4841a3de030b46a932c82b6de992",
   "license": "BSD-2-Clause",
   "name": "openjpeg",
   "pkg_version": "2.5.4_1",
   "recipe_sha256": "915431603bad9e45dae28681590d4773f3f4b8576880b336b070e45a48f26594",
-  "release": "intel-46184691989-1-openjpeg",
+  "release": "intel-47450230723-1-openjpeg",
   "revision": 1,
-  "run_id": "46184691989",
+  "run_id": "47450230723",
   "runtime_dependencies": [
     {
       "formula_sha256": "efd55a1cf82ea85db05c7e23bd8140c9e68d759554f89768c36fa0ca15775cfe",
@@ -49,9 +49,9 @@
       "pkg_version": "1.6.0"
     },
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -60,15 +60,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "b1519b674fef9f1162bfac8a38f38882386ffedca38e76cd6b60b67aaa7529e6",
-  "size": 2393531,
+  "sha256": "3d167e7ceda055596a67076cbb31ead0f8e043778548d34e519ff1cb48ee35f6",
+  "size": 2394068,
   "source": {
     "filename": "openjpeg--2.5.4_1.sources.tar.gz",
-    "sha256": "114cf5b3e03a787b8c0fe0a5431fc85a7700e32f4f915841e1572b8d44216403",
-    "size": 2163268
+    "sha256": "11dde8cb00f7f5a3d63d82e9e805f8cc0ad3f1c98f512d10c2c8fa5aec70a06b",
+    "size": 2163271
   },
   "tag": "sequoia",
   "version": "2.5.4",
   "version_scheme": 0,
-  "workflow_commit": "04c31975a683130bc3c20378c8125a3d3765afed"
+  "workflow_commit": "c6b51ce872f191410cd8c7dba8a262a5357f8bcf"
 }
