@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
+  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
   "cellar": "any",
-  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
+  "core_commit": "568943b08fdfd6c7a777fd04f1bc0646996b473f",
   "filename": "qtsvg--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "4799239391a89bebfb9ae6948d5b7e5f9c33be4549687b6dbcb4f5bb61a54aa5",
   "license": {
@@ -20,9 +20,9 @@
   "name": "qtsvg",
   "pkg_version": "6.12.1",
   "recipe_sha256": "d413303e1da08f6a73c612d0d4bf7c079bc4b1a40d7db83ee2292eb48e34bc34",
-  "release": "intel-47320456912-1-qtsvg",
+  "release": "intel-47450230723-1-qtsvg",
   "revision": 0,
-  "run_id": "47320456912",
+  "run_id": "47450230723",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -180,9 +180,9 @@
       "pkg_version": "2026.1"
     },
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -191,15 +191,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "fc2e921b6bfed366255a78100ad8a8d4cd49e836531af5cd76a3bba75537002d",
-  "size": 320128,
+  "sha256": "f0276ebf7f0f2ab8d5bd9ef1523c2dcc81253f4936c0b85f518b3327104d4aae",
+  "size": 320126,
   "source": {
     "filename": "qtsvg--6.12.1.sources.tar.gz",
-    "sha256": "5646a96d2019e4baaa3cde67f019081fe457e9dc4a7fe41974722190a3ee6e55",
-    "size": 2376967
+    "sha256": "a22a627ffcfe55a500269fdfa2edb9e689358aa39a30e092f35ce42604400e69",
+    "size": 2376962
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "cfd8f626fa4c28e22a7b6d241d6de6596c363ddd"
+  "workflow_commit": "c6b51ce872f191410cd8c7dba8a262a5357f8bcf"
 }
