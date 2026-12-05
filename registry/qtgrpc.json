@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
   "cellar": "any",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "core_commit": "5070013854978560d932464f57436e46b5eab845",
   "filename": "qtgrpc--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "3f6a099d751d04178f92093885f50d59074596092722aba010699a930e6d9e1b",
   "license": {
@@ -26,12 +26,12 @@
   "name": "qtgrpc",
   "pkg_version": "6.12.1",
   "recipe_sha256": "a6688d969644db59823c95761bb6faa253bc0c9a464a0c58bd4ed856224e0471",
-  "release": "intel-47174020687-1-qtgrpc",
+  "release": "intel-47518747677-1-qtgrpc",
   "revision": 0,
-  "run_id": "47174020687",
+  "run_id": "47518747677",
   "runtime_dependencies": [
     {
-      "formula_sha256": "599a74b01a5d5530c3c48873ae3e745456281a99b1555eb2326b0a9e0de113ec",
+      "formula_sha256": "663560c5e804e5a3de8de56112b5015d6e8e68db9c417f59e5027270709021ef",
       "name": "abseil",
       "pkg_version": "20260817.0"
     },
@@ -41,9 +41,9 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
+      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     },
     {
       "formula_sha256": "91c9e715192961d98ab6a8b67f409fdc846d0f3838aedb699b621d4e94195c5a",
@@ -206,9 +206,9 @@
       "pkg_version": "2026.1"
     },
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -217,15 +217,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "4f304770ec27cd155f7182f30e6bf2ed62fb6ecbd2a66f1a9db7ac183ae21f6d",
-  "size": 1144328,
+  "sha256": "2c5914c266a1269c9cdbdc289fdb4e99f892c93f0c2d47fd8e4696afc542be4a",
+  "size": 1144384,
   "source": {
     "filename": "qtgrpc--6.12.1.sources.tar.gz",
-    "sha256": "608ab632875bd3c9dce19cf7909bf4afcad3fe5b52acfd3ed6303341f96327df",
-    "size": 817130
+    "sha256": "c42cfbfab1511a9acdcb7a066e0c66f05cde0dc7fc577760e5dad84b3651db05",
+    "size": 817131
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "01144e4c05cf4be6f2984973e1989eb5839f9268"
+  "workflow_commit": "fadde1f66321b210ba8df13b3746a07a0b9cf5aa"
 }
