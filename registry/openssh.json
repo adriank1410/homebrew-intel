@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
+  "brew_commit": "4da0c36a02a02ae36a81e328713447ceb68b7539",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "568943b08fdfd6c7a777fd04f1bc0646996b473f",
+  "core_commit": "15aa4a3d4b643612384feac1801b71589e9a47fd",
   "filename": "openssh--10.6p2.sequoia.bottle.tar.gz",
   "formula_sha256": "b8a9cbd6df3208d0f73875539abe84595395e8777add4c6cc7532698001b17ba",
   "license": "SSH-OpenSSH",
   "name": "openssh",
   "pkg_version": "10.6p2",
   "recipe_sha256": "5426a5534199ea12f570e393a00c1ab3735eb2a8594f82814b88d3959b2a8102",
-  "release": "intel-47450230723-1-openssh",
+  "release": "intel-47570629200-1-openssh",
   "revision": 0,
-  "run_id": "47450230723",
+  "run_id": "47570629200",
   "runtime_dependencies": [
     {
       "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
@@ -59,7 +59,7 @@
       "pkg_version": "8.3.6"
     },
     {
-      "formula_sha256": "a64a84eedd14491bbc11a6caa925f3081193acd986f60c9ee4b961c0f0478a64",
+      "formula_sha256": "d0c92c711c6d304aeae7b32a61bb8c1be414e21e439219ead49e5d072a32cf34",
       "name": "sqlite",
       "pkg_version": "3.54.1"
     },
@@ -75,15 +75,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "fd289a5a1844277ee8f9eb15365ed40c2bacd9b8b0219a4b0f1228c7a1fd0a78",
-  "size": 3284284,
+  "sha256": "6a9ee6db190ab1609a35e79819be855b160dcad4dfcd6ae0024812640aaf1933",
+  "size": 3284288,
   "source": {
     "filename": "openssh--10.6p2.sources.tar.gz",
-    "sha256": "4bd759731c80bcb0621ca9b196b9c93596a850ac7a9bc30452caf2585b5f8f44",
-    "size": 2361740
+    "sha256": "2dfc639791e198e808526dbad6a653256603d4471085f5c306abb3aa3f376d87",
+    "size": 2361732
   },
   "tag": "sequoia",
   "version": "10.6p2",
   "version_scheme": 0,
-  "workflow_commit": "c6b51ce872f191410cd8c7dba8a262a5357f8bcf"
+  "workflow_commit": "d9514446f0cf1c47feb9b791e8a3516c5ababc01"
 }
