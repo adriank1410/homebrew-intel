@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
   "cellar": "any",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "core_commit": "5070013854978560d932464f57436e46b5eab845",
   "filename": "qtwebchannel--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "e19d7ae256cda412bee3d0ec9876f6320dc6e59259d7da9f290c0061a8052c2b",
   "license": {
@@ -20,9 +20,9 @@
   "name": "qtwebchannel",
   "pkg_version": "6.12.1",
   "recipe_sha256": "ba20be5a78301ee285ee7af2252d844c89b1efe327dbf04d38527b00db9a6e39",
-  "release": "intel-47174020687-1-qtwebchannel",
+  "release": "intel-47518747677-1-qtwebchannel",
   "revision": 0,
-  "run_id": "47174020687",
+  "run_id": "47518747677",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -30,9 +30,9 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
+      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     },
     {
       "formula_sha256": "91c9e715192961d98ab6a8b67f409fdc846d0f3838aedb699b621d4e94195c5a",
@@ -190,9 +190,9 @@
       "pkg_version": "2026.1"
     },
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -201,15 +201,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "168db986e891bfc7241b15e9155ed4d76a6058b1b806f04a88700b97652a38e4",
-  "size": 149795,
+  "sha256": "b8fd59c72daf2dcb4b7f96dc9f12ec75d469f4789f9b70e34dc63a2cbadd5ba1",
+  "size": 149793,
   "source": {
     "filename": "qtwebchannel--6.12.1.sources.tar.gz",
-    "sha256": "690441b05241c497518fc2162aae74d10c340696050e80c545deab6182323f14",
-    "size": 231046
+    "sha256": "9ac1008d6ecf2dec247689b27073844c0ba65008348de3f1060a6108a308cc4f",
+    "size": 231055
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "01144e4c05cf4be6f2984973e1989eb5839f9268"
+  "workflow_commit": "fadde1f66321b210ba8df13b3746a07a0b9cf5aa"
 }
