@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
   "cellar": "any",
-  "core_commit": "2ecad2755b1cf8935ccdd90de1d57aef38981328",
+  "core_commit": "5070013854978560d932464f57436e46b5eab845",
   "filename": "maturin--1.16.0.sequoia.bottle.tar.gz",
   "formula_sha256": "05994edd3c64d67dd3a0f66d2be1d0ade07281c2a5d0b6819624afdd8f8501ec",
   "license": {
@@ -14,26 +14,26 @@
   "name": "maturin",
   "pkg_version": "1.16.0",
   "recipe_sha256": "5572dfd28f535c6f95cc5fb9411dfd663828bbddedd565356216270f07112cc4",
-  "release": "intel-46184691989-1-maturin",
+  "release": "intel-47547048032-1-maturin",
   "revision": 0,
-  "run_id": "46184691989",
+  "run_id": "47547048032",
   "runtime_dependencies": [
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     }
   ],
   "schema": 1,
-  "sha256": "6264341c9c607c415174957dac574804e103e48476c52fa40c880134e42150f0",
-  "size": 10770028,
+  "sha256": "ad51aa61ffdfd8e73dd8cfa28ed58d4908211a4c6dd6ebe8aa71dcfeb85cd442",
+  "size": 10770044,
   "source": {
     "filename": "maturin--1.16.0.sources.tar.gz",
-    "sha256": "8863b6fbcc1da14188dfe8e9619f68cadc8fabf64e51cd7bc7f8e0e1a50ef72f",
-    "size": 32462026
+    "sha256": "bca077044741441d373cb658b1b7b4cb093e4d33b98375b801e1ab1aed9361ac",
+    "size": 32466133
   },
   "tag": "sequoia",
   "version": "1.16.0",
   "version_scheme": 0,
-  "workflow_commit": "04c31975a683130bc3c20378c8125a3d3765afed"
+  "workflow_commit": "91c61e6598d1939eb7fc607ae45432cc458e31e9"
 }
