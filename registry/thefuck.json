@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
+  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
   "cellar": "any_skip_relocation",
-  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
+  "core_commit": "568943b08fdfd6c7a777fd04f1bc0646996b473f",
   "filename": "thefuck--3.32.sequoia.bottle.tar.gz",
   "formula_sha256": "2681b8ec9c880a4fa947b4e52c52cd8909b75c53b125b7a203f94d13a69c4a4b",
   "license": "MIT",
   "name": "thefuck",
   "pkg_version": "3.32",
   "recipe_sha256": "d95a4ee571ce6f0bf152058ed06cdd22e389b9669365b4cfe2e10cfce2035217",
-  "release": "intel-47320456912-1-thefuck",
+  "release": "intel-47450230723-1-thefuck",
   "revision": 0,
-  "run_id": "47320456912",
+  "run_id": "47450230723",
   "runtime_dependencies": [
     {
       "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
@@ -49,9 +49,9 @@
       "pkg_version": "3.54.1"
     },
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -60,15 +60,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "4e01179e34bb8bedc5d2f27f662de3f9f426726aa01ad090cf374bdfa4eb60fa",
-  "size": 836793,
+  "sha256": "8514e5129f160926114a98751ce7bb30e9d28146b2875fb9bc424833fce2c6e1",
+  "size": 836777,
   "source": {
     "filename": "thefuck--3.32.sources.tar.gz",
-    "sha256": "1a6c9af8a0bedab8a3c0a98bd9e6bfc61fc0b17036f65f2ecdebfa59dbd016bf",
-    "size": 1721228
+    "sha256": "d9eb6f1665c80672f374f98ac677c31653b93995c0f801008b9ffccfcdfefa44",
+    "size": 1721232
   },
   "tag": "sequoia",
   "version": "3.32",
   "version_scheme": 0,
-  "workflow_commit": "cfd8f626fa4c28e22a7b6d241d6de6596c363ddd"
+  "workflow_commit": "c6b51ce872f191410cd8c7dba8a262a5357f8bcf"
 }
