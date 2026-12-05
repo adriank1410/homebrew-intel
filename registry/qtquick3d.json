@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
   "cellar": "any",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "core_commit": "5070013854978560d932464f57436e46b5eab845",
   "filename": "qtquick3d--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "0e92023096e34eceaf2ca66c27f16e82287e074c2f14118ec1092341aebb6a41",
   "license": {
@@ -21,9 +21,9 @@
   "name": "qtquick3d",
   "pkg_version": "6.12.1",
   "recipe_sha256": "94b6c20459e68f1b914ff17923a3369719e3ef62800f8e7bd3de037121257f04",
-  "release": "intel-47214845669-1-qtquick3d",
+  "release": "intel-47547048032-1-qtquick3d",
   "revision": 0,
-  "run_id": "47214845669",
+  "run_id": "47547048032",
   "runtime_dependencies": [
     {
       "formula_sha256": "c3ddd3bb2bfad8a11175df25c044458713a1d966ad8fb25bcbbfb00e7c65eb9e",
@@ -36,9 +36,9 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
+      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     },
     {
       "formula_sha256": "91c9e715192961d98ab6a8b67f409fdc846d0f3838aedb699b621d4e94195c5a",
@@ -206,9 +206,9 @@
       "pkg_version": "2026.1"
     },
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -217,15 +217,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "48f3f123a28e8d0bc74d25cd722f693ae0919044f1215a68a98d8f879135d4de",
-  "size": 10172758,
+  "sha256": "f39272425279102b4022e8e04bf85d92e955696e2013f2445495551509754306",
+  "size": 10172767,
   "source": {
     "filename": "qtquick3d--6.12.1.sources.tar.gz",
-    "sha256": "fe7f979b7b4a3b8d7fd50c32bc395802c4f163c7fa293a5ce78a370be744af68",
-    "size": 70740484
+    "sha256": "d84f12666c42063efd136748701e9f4f789912fd7e5e02282ffc67b6470ee7de",
+    "size": 70740491
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "232fc561f9522d38f82c9266ad540fe9429d368f"
+  "workflow_commit": "91c61e6598d1939eb7fc607ae45432cc458e31e9"
 }
