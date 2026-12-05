@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
+  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
   "cellar": "any",
-  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
+  "core_commit": "568943b08fdfd6c7a777fd04f1bc0646996b473f",
   "filename": "ldns--1.9.2_1.sequoia.bottle.tar.gz",
   "formula_sha256": "45d05876ab6984112a762809532d70f772c78bb51126719c72992330a74e73aa",
   "license": "BSD-3-Clause",
   "name": "ldns",
   "pkg_version": "1.9.2_1",
   "recipe_sha256": "efe0f2b4c7e8367d83a8605c966e7c0fed1eb81b2fba93b22ac788c7ef56de44",
-  "release": "intel-47299241578-1-ldns",
+  "release": "intel-47440352313-1-ldns",
   "revision": 1,
-  "run_id": "47299241578",
+  "run_id": "47440352313",
   "runtime_dependencies": [
     {
       "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
@@ -49,9 +49,9 @@
       "pkg_version": "3.54.1"
     },
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -60,15 +60,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "00e5c875b21c6c4829fd39169586a7364b511ffaeb0b90fbbeeefd2302d447e9",
-  "size": 1308837,
+  "sha256": "d6bf8c7581fba16f1276afdcb5dc84935a86382031638e8f550f36ccad532141",
+  "size": 1308894,
   "source": {
     "filename": "ldns--1.9.2_1.sources.tar.gz",
-    "sha256": "141600086f5299954118946578a03386bfc687d4cc94f74deeefa164832d615c",
-    "size": 1314607
+    "sha256": "1c316bf4f296a0ad73159685fc0330b01a57cb492fc72fbceaced4d2b0fd267c",
+    "size": 1314604
   },
   "tag": "sequoia",
   "version": "1.9.2",
   "version_scheme": 0,
-  "workflow_commit": "d6e160f40d01f30374b0916c5c49c97522d0144e"
+  "workflow_commit": "dbc958c92df9acf7ddc2d715702bf698318c36e4"
 }
