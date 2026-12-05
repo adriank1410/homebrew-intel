@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "5673bd68dfd17888bae4092df5814f8b20ad06bf",
+  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
   "cellar": "any",
-  "core_commit": "13c7ab3979a81b72c246584cee77d4d6b854db3b",
+  "core_commit": "568943b08fdfd6c7a777fd04f1bc0646996b473f",
   "filename": "openexr--3.5.5.sequoia.bottle.tar.gz",
   "formula_sha256": "92b7e8eec3257da45611aa5ee01902836066d2554fab076e1f0f109c7db14b91",
   "license": "BSD-3-Clause",
   "name": "openexr",
   "pkg_version": "3.5.5",
   "recipe_sha256": "6fa7ba582ab0d939cc6fc32148547a7532a49fd0cb9215c96415183fb9d62598",
-  "release": "intel-46830112114-1-openexr",
+  "release": "intel-47450230723-1-openexr",
   "revision": 0,
-  "run_id": "46830112114",
+  "run_id": "47450230723",
   "runtime_dependencies": [
     {
       "formula_sha256": "efd55a1cf82ea85db05c7e23bd8140c9e68d759554f89768c36fa0ca15775cfe",
@@ -59,9 +59,9 @@
       "pkg_version": "1.6.0"
     },
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -70,15 +70,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "185579c204bb0656b9e20a1ef87dc48d10fd1a3b45c9a177a93fca104a4cb23c",
-  "size": 1181183,
+  "sha256": "309eb005ed92e5630f6eab9c2cbb3f13e183c228c94cc99e87173f85b5545ad2",
+  "size": 1181181,
   "source": {
     "filename": "openexr--3.5.5.sources.tar.gz",
-    "sha256": "58f714d2ff73a3d01ede15bdf937d98d8c48aec4e38b632536e1101c9f32a273",
-    "size": 26469599
+    "sha256": "e70e3cee4dd079c06a042ee8cf8b94995e405bf7c39896eae4606a3eb879426d",
+    "size": 26469589
   },
   "tag": "sequoia",
   "version": "3.5.5",
   "version_scheme": 0,
-  "workflow_commit": "d65473813285b66330ade1ce3d4ec10e7e671692"
+  "workflow_commit": "c6b51ce872f191410cd8c7dba8a262a5357f8bcf"
 }
