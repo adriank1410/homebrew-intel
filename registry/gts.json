@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
   "cellar": "any",
-  "core_commit": "2ecad2755b1cf8935ccdd90de1d57aef38981328",
+  "core_commit": "568943b08fdfd6c7a777fd04f1bc0646996b473f",
   "filename": "gts--0.7.6_4.sequoia.bottle.tar.gz",
   "formula_sha256": "85796e5de73c7fb452eb3f7296fe417e642e97487199e6d953601ab22c84f066",
   "license": "LGPL-2.0-or-later",
   "name": "gts",
   "pkg_version": "0.7.6_4",
   "recipe_sha256": "018ef6238ed29972628b043e1b8db765b36921bc7b7b7358ed9a90de931a01b6",
-  "release": "intel-46184691989-1-gts",
+  "release": "intel-47450230723-1-gts",
   "revision": 4,
-  "run_id": "46184691989",
+  "run_id": "47450230723",
   "runtime_dependencies": [
     {
       "formula_sha256": "8a73e85d8ff0a88024b482ccbe8332e323459cfb95702c926d07b1a1188e88e5",
@@ -79,9 +79,9 @@
       "pkg_version": "1.6.0"
     },
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -90,15 +90,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "acf9b5cd6af3cbcb0ea33652e30d04e520f7692d5b5376651318c553b87a88b0",
-  "size": 431601,
+  "sha256": "d4ac5e1c2abecf55779f2a6ad86b704a5d9c19fa1a4ec4d5e15b520f35605766",
+  "size": 431597,
   "source": {
     "filename": "gts--0.7.6_4.sources.tar.gz",
-    "sha256": "1efd39ec84415f2b0473ee144a1b38dc402d48746d33e0b5e27129d007b64fb1",
-    "size": 959683
+    "sha256": "af368066a0c2bb6ee1b7924ace6dc355a71be1ee91c75121251e8f1ce45739fb",
+    "size": 959694
   },
   "tag": "sequoia",
   "version": "0.7.6",
   "version_scheme": 0,
-  "workflow_commit": "04c31975a683130bc3c20378c8125a3d3765afed"
+  "workflow_commit": "c6b51ce872f191410cd8c7dba8a262a5357f8bcf"
 }
