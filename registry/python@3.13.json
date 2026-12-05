@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "4487694e4e830b9306b395546b075c0673907b71",
+  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "4efbbf09f857d63d116c435273f1dc79d44753c3",
+  "core_commit": "5070013854978560d932464f57436e46b5eab845",
   "filename": "python@3.13--3.13.18.sequoia.bottle.tar.gz",
   "formula_sha256": "96aa88b3aaaf50115f8b4057a945241fcf95101da0893a749e1040dfd2662888",
   "license": "Python-2.0",
   "name": "python@3.13",
   "pkg_version": "3.13.18",
   "recipe_sha256": "34ddd0c057d49e166547ec0a2134e30f280ff9fe61489cb9b88b8bf9492adcc5",
-  "release": "intel-47394062626-1-python-at-3.13",
+  "release": "intel-47518747677-1-python-at-3.13",
   "revision": 0,
-  "run_id": "47394062626",
+  "run_id": "47518747677",
   "runtime_dependencies": [
     {
       "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
@@ -34,7 +34,7 @@
       "pkg_version": "8.3.6"
     },
     {
-      "formula_sha256": "a64a84eedd14491bbc11a6caa925f3081193acd986f60c9ee4b961c0f0478a64",
+      "formula_sha256": "d0c92c711c6d304aeae7b32a61bb8c1be414e21e439219ead49e5d072a32cf34",
       "name": "sqlite",
       "pkg_version": "3.54.1"
     },
@@ -45,15 +45,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "fba63cf25db6f817c6ff4168913104ce0d2e40848720ed02b5eb0ed3ebe6c477",
-  "size": 18619330,
+  "sha256": "d5dc8f83143af5c454e2d8a945fc74e4e71df2fa81f1a78a809d7ec2e8144cbd",
+  "size": 18618881,
   "source": {
     "filename": "python@3.13--3.13.18.sources.tar.gz",
-    "sha256": "5dad927add1d059aba87106fc45a4e3128e9429eb50281d49aa127c06792d2ad",
-    "size": 32399987
+    "sha256": "5f74f624ed9ba3566b1da6dc9e17085f6ca0a2290a416d298a3dddf57d82bc69",
+    "size": 32399978
   },
   "tag": "sequoia",
   "version": "3.13.18",
   "version_scheme": 0,
-  "workflow_commit": "c604f5ccd2c3664d8bacfa0529b85d84f9a639a2"
+  "workflow_commit": "fadde1f66321b210ba8df13b3746a07a0b9cf5aa"
 }
