@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "4da0c36a02a02ae36a81e328713447ceb68b7539",
   "cellar": "any",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "core_commit": "15aa4a3d4b643612384feac1801b71589e9a47fd",
   "filename": "qtmultimedia--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "2c5fbe1c974a140ddb0c85823beb1413a5d5316f309543561b26d0bf60100078",
   "license": {
@@ -29,9 +29,9 @@
   "name": "qtmultimedia",
   "pkg_version": "6.12.1",
   "recipe_sha256": "19e2727a12ad5709e072b5e970c0f531da87432fa764591c29a8e38b3e313640",
-  "release": "intel-47249264393-1-qtmultimedia",
+  "release": "intel-47578420495-1-qtmultimedia",
   "revision": 0,
-  "run_id": "47249264393",
+  "run_id": "47578420495",
   "runtime_dependencies": [
     {
       "formula_sha256": "c3ddd3bb2bfad8a11175df25c044458713a1d966ad8fb25bcbbfb00e7c65eb9e",
@@ -44,9 +44,9 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
+      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     },
     {
       "formula_sha256": "91c9e715192961d98ab6a8b67f409fdc846d0f3838aedb699b621d4e94195c5a",
@@ -219,9 +219,9 @@
       "pkg_version": "2026.1"
     },
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -230,15 +230,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "93746fc22a7688f399fa2eacf9ae288f7ea24e1e60f4b2ef7e71cc454cbe502b",
-  "size": 1899103,
+  "sha256": "6c5f2a74eafcf1bbf5dddcf4318cb9abd345f9204434d5cc25a045ad1485080e",
+  "size": 1899174,
   "source": {
     "filename": "qtmultimedia--6.12.1.sources.tar.gz",
-    "sha256": "77163f1f705ac8c2c4bd73559a06e2c2683ed0907518b6b139e09d67a1e0c612",
-    "size": 10724614
+    "sha256": "70559f3dcc7e97e5419991c5815b13d8f89568e0c5098dbd97d8fa04d874eb92",
+    "size": 10724617
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "e3b74557ced9564a0a2a3abe3a3fc5d8130391ab"
+  "workflow_commit": "a416985949de625cba73fabbe9eaf1795ba01bdf"
 }

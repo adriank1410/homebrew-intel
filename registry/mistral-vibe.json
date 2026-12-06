@@ -1,22 +1,22 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "4da0c36a02a02ae36a81e328713447ceb68b7539",
   "cellar": "any",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "core_commit": "15aa4a3d4b643612384feac1801b71589e9a47fd",
   "filename": "mistral-vibe--3.1.2.sequoia.bottle.tar.gz",
   "formula_sha256": "27e853441d28586866a518af4ccab60e4835835a1d7c5d1f9e1ab0dc894d86c0",
   "license": "Apache-2.0",
   "name": "mistral-vibe",
   "pkg_version": "3.1.2",
   "recipe_sha256": "5a440b05f806631b1e29c66e69df0d67a12ba603727b54662871213817e6dbf9",
-  "release": "intel-47249264393-1-mistral-vibe",
+  "release": "intel-47578420495-1-mistral-vibe",
   "revision": 0,
-  "run_id": "47249264393",
+  "run_id": "47578420495",
   "runtime_dependencies": [
     {
-      "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
+      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     },
     {
       "formula_sha256": "af22f232df97633adcd5cb9f222240d5bdd5196dc970496596dbb02bf9d81103",
@@ -29,9 +29,9 @@
       "pkg_version": "2.1.1_1"
     },
     {
-      "formula_sha256": "80152c2d6a3c711b5ea0d6377a444feb3b5fb97a2c8977ab576c15e0378a71b8",
+      "formula_sha256": "b74b08fb992da9b0d88ea392aa1b40b248ec0186637e6998ab9abbb9fb222a0e",
       "name": "cryptography",
-      "pkg_version": "50.0.2_2"
+      "pkg_version": "51.0.1"
     },
     {
       "formula_sha256": "0e6e343f6b705b39e000924796c535b055ad67334a10b7bf76b43d6bc2bbfaef",
@@ -79,14 +79,14 @@
       "pkg_version": "2026.9.1_1"
     },
     {
-      "formula_sha256": "a64a84eedd14491bbc11a6caa925f3081193acd986f60c9ee4b961c0f0478a64",
+      "formula_sha256": "d0c92c711c6d304aeae7b32a61bb8c1be414e21e439219ead49e5d072a32cf34",
       "name": "sqlite",
       "pkg_version": "3.54.1"
     },
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -95,15 +95,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "e105c715b88aef7184754e89d6e605c68f71f7b9f90476bacd3ea7c704f483da",
-  "size": 44808792,
+  "sha256": "f5b479f40f9ddfd3120875e50c722ae6f7538451a7ea70dc48aeec18c35da14e",
+  "size": 44808997,
   "source": {
     "filename": "mistral-vibe--3.1.2.sources.tar.gz",
-    "sha256": "51c2383fe44798420f0be4dbd8fe5990639c16a664ed50f4e71913522cb21dba",
-    "size": 170787467
+    "sha256": "3a9dd685880a6f7efdcca93ac199660d02f88678c75f8eda41bad8e01dfdb06e",
+    "size": 170789885
   },
   "tag": "sequoia",
   "version": "3.1.2",
   "version_scheme": 0,
-  "workflow_commit": "e3b74557ced9564a0a2a3abe3a3fc5d8130391ab"
+  "workflow_commit": "a416985949de625cba73fabbe9eaf1795ba01bdf"
 }
