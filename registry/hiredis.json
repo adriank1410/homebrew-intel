@@ -1,20 +1,20 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
+  "brew_commit": "d9f238c27481dac706d9cf7754673c170c7b676c",
   "cellar": "any",
-  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
+  "core_commit": "dd43805e3cd3f5c3281d0463eb4531dd15ab08ed",
   "filename": "hiredis--1.5.1.sequoia.bottle.tar.gz",
   "formula_sha256": "0d79016fdff994dae833d24b3e5d5e18a4873e3f4fc7504d47338c80aed1a144",
   "license": "BSD-3-Clause",
   "name": "hiredis",
   "pkg_version": "1.5.1",
   "recipe_sha256": "c75083bc0b5987bd665509496092b80801ec8bf6c50df001fa430b30d8f6f38a",
-  "release": "intel-47273081444-1-hiredis",
+  "release": "intel-47706699127-1-hiredis",
   "revision": 0,
-  "run_id": "47273081444",
+  "run_id": "47706699127",
   "runtime_dependencies": [
     {
-      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
+      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -25,15 +25,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "52ac5a4ed8176179481b69d2efbf077151de1e6ea40392c0329d8cf949046713",
-  "size": 172618,
+  "sha256": "618de8d9d53d8b89f0d017eec72d7d2752ef1f8130b960b6706f907ddc7fb80f",
+  "size": 172620,
   "source": {
     "filename": "hiredis--1.5.1.sources.tar.gz",
-    "sha256": "00db7aca31f06da801a587c35b40b7bac80d0aa1b5cb4e81b8db9f2f474977d8",
-    "size": 188824
+    "sha256": "a598fa550539ee32a4651b69a7287e805c3eb16fc2642c9434cc16119946e8ef",
+    "size": 188841
   },
   "tag": "sequoia",
   "version": "1.5.1",
   "version_scheme": 0,
-  "workflow_commit": "dbd6329f4e8ff293a4368d5fc97bbb36e451bbfb"
+  "workflow_commit": "7a62b2905fc7824f249fffe1a9e8deb6287fccb0"
 }
