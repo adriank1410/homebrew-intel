@@ -1,54 +1,69 @@
 {
   "arch": "x86_64",
-  "brew_commit": "53c5856230b72e866ee4da77cfb9d39880291a99",
+  "brew_commit": "0c50fcfea3ea604f606fb93c13dc0ce18c3fa284",
   "cellar": "any_skip_relocation",
-  "core_commit": "8f6b4bc20a75802324114b265bb034699a69d76d",
-  "filename": "archi-steam-farm--6.3.11.7.sequoia.bottle.tar.gz",
-  "formula_sha256": "1d2fba0e814e9568b49f9f2d9454eca8ed7e15b9526608c6e3019d8303facac4",
+  "core_commit": "16d16ddc57fb3fc5040321e5712fce0798949512",
+  "filename": "archi-steam-farm--7.0.0.11.sequoia.bottle.tar.gz",
+  "formula_sha256": "113617eca342db60b370910d7b658db5027ab28377d7458b6a1f1a2746c017b6",
   "license": "Apache-2.0",
   "name": "archi-steam-farm",
-  "pkg_version": "6.3.11.7",
-  "recipe_sha256": "5160f2867afebf167d70646fd3125c68a4e6c2468cb233e15929170dfb356b79",
-  "release": "intel-43332389372-1-archi-steam-farm",
+  "pkg_version": "7.0.0.11",
+  "recipe_sha256": "64cc51408c15c31432529200075868583279b001184fd4733ee10bc46f8cf5c2",
+  "release": "intel-47599710596-1-archi-steam-farm",
   "revision": 0,
-  "run_id": "43332389372",
+  "run_id": "47599710596",
   "runtime_dependencies": [
     {
-      "formula_sha256": "dd52c7983ad63e4f322a3d44f610dec3ada3448583c3c66e35030ebbaee3433c",
+      "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
       "name": "brotli",
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "f91688b4ef39b7655316d645b9a3054e3a9a9e3a027226fb375911a1685c7cf3",
+      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "fec7099333ef120833d0ef9b34881aa94a43d22a210fc8ca634a1665e0d5e4b0",
+      "formula_sha256": "6c0550d0db9621bcf3c4faf725b2cd170f6805f774f7ba64d0539a40235a8e9b",
       "name": "dotnet",
-      "pkg_version": "10.0.403"
+      "pkg_version": "11.0.100"
     },
     {
-      "formula_sha256": "501b5029e184ab296555618fb394762996c08090b0ad1a44f675d97abf38afa1",
+      "formula_sha256": "a9af6f84f74b1ec3464369bee4ace1f6b6bc843b1acb08e11781da898c32b15b",
       "name": "icu4c@79",
       "pkg_version": "79.1"
     },
     {
-      "formula_sha256": "50f58cda0dfd54aabc627e53205a88afc2e1780d83f43a99c525b58950c32049",
+      "formula_sha256": "75292ba5186536dd958c784412a10c8591149e8c541879669159684385721a3b",
+      "name": "lz4",
+      "pkg_version": "1.11.1"
+    },
+    {
+      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
       "name": "openssl@4",
-      "pkg_version": "4.1.0"
+      "pkg_version": "4.1.1"
+    },
+    {
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
+      "name": "xz",
+      "pkg_version": "5.8.5"
+    },
+    {
+      "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
+      "name": "zstd",
+      "pkg_version": "1.6.0"
     }
   ],
   "schema": 1,
-  "sha256": "322aa31eb2923c1368b2e77086b7431d3bbbb548761cfffd3d27a52e419b63d5",
-  "size": 8752414,
+  "sha256": "9026851c9e5d9148f6af17f05dd0fca95355fef6dbdfcea5012ee4fbc045da2d",
+  "size": 9590675,
   "source": {
-    "filename": "archi-steam-farm--6.3.11.7.sources.tar.gz",
-    "sha256": "eb636e55de99cd09c0d0840fff6b69c3b276e9b8943320d500e9f1cd9af8c70b",
-    "size": 10874786
+    "filename": "archi-steam-farm--7.0.0.11.sources.tar.gz",
+    "sha256": "fadb2adbb79fe260f2c11e99637b0787366afc7577632341fe189b1155a3d282",
+    "size": 10943558
   },
   "tag": "sequoia",
-  "version": "6.3.11.7",
+  "version": "7.0.0.11",
   "version_scheme": 0,
-  "workflow_commit": "bf3b29e4f526b285e7237062cb3d808752a34416"
+  "workflow_commit": "b8a0d4c3ba3d95c72d5c5bb9a9745978a739f758"
 }
