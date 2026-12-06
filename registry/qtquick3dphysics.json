@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "4da0c36a02a02ae36a81e328713447ceb68b7539",
   "cellar": "any",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "core_commit": "15aa4a3d4b643612384feac1801b71589e9a47fd",
   "filename": "qtquick3dphysics--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "9c8e2affd6d2ef99f735ed396954fa87221073267a0d04f67d1c810b37e24cbd",
   "license": {
@@ -19,9 +19,9 @@
   "name": "qtquick3dphysics",
   "pkg_version": "6.12.1",
   "recipe_sha256": "21daa06e71061808283d073e57073e4f12f0e3d7e75536ed98a9c86c24697caf",
-  "release": "intel-47249264393-1-qtquick3dphysics",
+  "release": "intel-47578420495-1-qtquick3dphysics",
   "revision": 0,
-  "run_id": "47249264393",
+  "run_id": "47578420495",
   "runtime_dependencies": [
     {
       "formula_sha256": "c3ddd3bb2bfad8a11175df25c044458713a1d966ad8fb25bcbbfb00e7c65eb9e",
@@ -34,9 +34,9 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
+      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     },
     {
       "formula_sha256": "91c9e715192961d98ab6a8b67f409fdc846d0f3838aedb699b621d4e94195c5a",
@@ -209,9 +209,9 @@
       "pkg_version": "2026.1"
     },
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -220,15 +220,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "101216149ac319061bad6ea3854d08154c2dd7945fcf97ec54daffd01be8a5db",
-  "size": 5071455,
+  "sha256": "2a36f49989f421f9d53ca2670d583bfbb0f5acf027ecca8156f37c5b83522a8b",
+  "size": 5071428,
   "source": {
     "filename": "qtquick3dphysics--6.12.1.sources.tar.gz",
-    "sha256": "f391c13f4cd23524e2148ae179f8a8f083397e1b9f7f8422d82d77d94344c1ad",
-    "size": 4750000
+    "sha256": "8ff53983a958b398bd0ec1ea49983f2d9f5d00aeaea6116bb3068a8f2d67cb14",
+    "size": 4750009
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "e3b74557ced9564a0a2a3abe3a3fc5d8130391ab"
+  "workflow_commit": "a416985949de625cba73fabbe9eaf1795ba01bdf"
 }
