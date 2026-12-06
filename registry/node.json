@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
+  "brew_commit": "4da0c36a02a02ae36a81e328713447ceb68b7539",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "5070013854978560d932464f57436e46b5eab845",
-  "filename": "node--26.14.0_1.sequoia.bottle.tar.gz",
-  "formula_sha256": "0e49aa44c10fcccc85e0672994db8a101a1de08594e4a9939107698ca7496ce4",
+  "core_commit": "15aa4a3d4b643612384feac1801b71589e9a47fd",
+  "filename": "node--26.14.0_2.sequoia.bottle.tar.gz",
+  "formula_sha256": "20c53d32adcdd728364b436cef4196db64f0b9e60bacf05da6e75d3416536f66",
   "license": "MIT",
   "name": "node",
-  "pkg_version": "26.14.0_1",
-  "recipe_sha256": "1799a15a7d09133f077c9e64d27f60b9b1ae76e752499f3c8426d06c08834d0b",
-  "release": "intel-47547048032-1-node",
-  "revision": 1,
-  "run_id": "47547048032",
+  "pkg_version": "26.14.0_2",
+  "recipe_sha256": "20808f5839bd395d47a1ae64529def93204f1da899e0e48c5f2c8182e16680ef",
+  "release": "intel-47578420495-1-node",
+  "revision": 2,
+  "run_id": "47578420495",
   "runtime_dependencies": [
     {
       "formula_sha256": "663560c5e804e5a3de8de56112b5015d6e8e68db9c417f59e5027270709021ef",
@@ -99,9 +99,9 @@
       "pkg_version": "8.3.6"
     },
     {
-      "formula_sha256": "96703b9a68d7a90506d02f5d3b055ce43c448c01bb7137393fc773baa387eb56",
+      "formula_sha256": "763a9931a275677ace7421c4d3f2791edf234dd2c091401bea2fa4fe5a0db26d",
       "name": "simdjson",
-      "pkg_version": "5.3.0"
+      "pkg_version": "5.4.0"
     },
     {
       "formula_sha256": "614a29e766da1c1a752fbc948cabd02c0da33fcf94507ca210ded3964d6e3b9e",
@@ -130,15 +130,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "25ff2bf5f33d946f70c32952b873234e96ff27dbec5b8f86fc4dba1969937352",
-  "size": 21708407,
+  "sha256": "a797fc9cb63f3c51be805b223740c821223ef288ec435719c5bb8902a838dfdc",
+  "size": 21708725,
   "source": {
-    "filename": "node--26.14.0_1.sources.tar.gz",
-    "sha256": "fe2c3bff74a7be0d3f847d304aff85307d0a8e4b97ef092f9facf2e2c60102b9",
-    "size": 66703877
+    "filename": "node--26.14.0_2.sources.tar.gz",
+    "sha256": "f192ce3ab60bbdd6b664424aedb62f4bb5cfb3773d34d2d8b3210b99a8f179d7",
+    "size": 66703880
   },
   "tag": "sequoia",
   "version": "26.14.0",
   "version_scheme": 0,
-  "workflow_commit": "91c61e6598d1939eb7fc607ae45432cc458e31e9"
+  "workflow_commit": "a416985949de625cba73fabbe9eaf1795ba01bdf"
 }
