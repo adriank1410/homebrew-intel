@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "4da0c36a02a02ae36a81e328713447ceb68b7539",
   "cellar": "any",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "core_commit": "15aa4a3d4b643612384feac1801b71589e9a47fd",
   "filename": "qtquickeffectmaker--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "83f4314ffd863e32a990d00c9578331522121012d661fef47f64659875709fc1",
   "license": {
@@ -18,9 +18,9 @@
   "name": "qtquickeffectmaker",
   "pkg_version": "6.12.1",
   "recipe_sha256": "8e50d2e88045f3cedf84db13f23b6f6d543056190fda630569fb04f89f38d297",
-  "release": "intel-47249264393-1-qtquickeffectmaker",
+  "release": "intel-47578420495-1-qtquickeffectmaker",
   "revision": 0,
-  "run_id": "47249264393",
+  "run_id": "47578420495",
   "runtime_dependencies": [
     {
       "formula_sha256": "c3ddd3bb2bfad8a11175df25c044458713a1d966ad8fb25bcbbfb00e7c65eb9e",
@@ -33,9 +33,9 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
+      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     },
     {
       "formula_sha256": "91c9e715192961d98ab6a8b67f409fdc846d0f3838aedb699b621d4e94195c5a",
@@ -208,9 +208,9 @@
       "pkg_version": "2026.1"
     },
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -219,15 +219,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "45495c34963d02808b0821c9215b74b4fdfa20c490421497205ea487ee6f123a",
-  "size": 4190241,
+  "sha256": "a380545779670f7a4905b11604093302dab03bdbcfe15fc3f92b8e3cfc4efa40",
+  "size": 4190243,
   "source": {
     "filename": "qtquickeffectmaker--6.12.1.sources.tar.gz",
-    "sha256": "a83847da185c655b5f4f2cf04d048b5a92f012892764c88a8e7c9063a3bca8b7",
-    "size": 4371776
+    "sha256": "457be5062f5a80e905be678470c6b76653337ae6528f9fa9c45b94bf4a174b77",
+    "size": 4371770
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "e3b74557ced9564a0a2a3abe3a3fc5d8130391ab"
+  "workflow_commit": "a416985949de625cba73fabbe9eaf1795ba01bdf"
 }
