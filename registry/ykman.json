@@ -1,22 +1,22 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "4da0c36a02a02ae36a81e328713447ceb68b7539",
   "cellar": "any_skip_relocation",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "core_commit": "15aa4a3d4b643612384feac1801b71589e9a47fd",
   "filename": "ykman--5.9.2.sequoia.bottle.tar.gz",
   "formula_sha256": "4a59919e5793c019e60416f497500bf5c9b01e0e002f4d49dd74f6224bc40ad1",
   "license": "BSD-2-Clause",
   "name": "ykman",
   "pkg_version": "5.9.2",
   "recipe_sha256": "0c6dea0e2ab871ffea30bd4f5ced9311279a037a877408ef49c475e755e3c396",
-  "release": "intel-47249264393-1-ykman",
+  "release": "intel-47578420495-1-ykman",
   "revision": 0,
-  "run_id": "47249264393",
+  "run_id": "47578420495",
   "runtime_dependencies": [
     {
-      "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
+      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     },
     {
       "formula_sha256": "be9784276c80b0258d83d77a41455cf8cbf01a995e16b61a8bb5ee550fe31b5c",
@@ -24,9 +24,9 @@
       "pkg_version": "2.1.1_1"
     },
     {
-      "formula_sha256": "80152c2d6a3c711b5ea0d6377a444feb3b5fb97a2c8977ab576c15e0378a71b8",
+      "formula_sha256": "b74b08fb992da9b0d88ea392aa1b40b248ec0186637e6998ab9abbb9fb222a0e",
       "name": "cryptography",
-      "pkg_version": "50.0.2_2"
+      "pkg_version": "51.0.1"
     },
     {
       "formula_sha256": "75292ba5186536dd958c784412a10c8591149e8c541879669159684385721a3b",
@@ -59,14 +59,14 @@
       "pkg_version": "8.3.6"
     },
     {
-      "formula_sha256": "a64a84eedd14491bbc11a6caa925f3081193acd986f60c9ee4b961c0f0478a64",
+      "formula_sha256": "d0c92c711c6d304aeae7b32a61bb8c1be414e21e439219ead49e5d072a32cf34",
       "name": "sqlite",
       "pkg_version": "3.54.1"
     },
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -75,15 +75,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "2e887f617ca1adba4524ad2739d95109d479d35a8281941e8e2ca164649bf93d",
-  "size": 974541,
+  "sha256": "3d876c765c44e84ea50f0725402fc4a7060bd2bf0614bc51be4d84c52292ee97",
+  "size": 974510,
   "source": {
     "filename": "ykman--5.9.2.sources.tar.gz",
-    "sha256": "b78486e19f1162ab2647f320781ffb53240efc536a34950f67a008118f9a8349",
-    "size": 2060380
+    "sha256": "fb68df6c1ca4fddb1d713ed9190fcb6c575048d362b843ff58aef2df8432bc5c",
+    "size": 2060395
   },
   "tag": "sequoia",
   "version": "5.9.2",
   "version_scheme": 0,
-  "workflow_commit": "e3b74557ced9564a0a2a3abe3a3fc5d8130391ab"
+  "workflow_commit": "a416985949de625cba73fabbe9eaf1795ba01bdf"
 }
