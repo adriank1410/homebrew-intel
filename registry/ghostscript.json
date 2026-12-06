@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "ba41f89489b77fc35a39b28ed19ff2fe80231673",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "941ded336c5487681bbdb34154919122b374f0a6",
+  "core_commit": "520c499942ab12449b06073ae7926e83c7dc4c91",
   "filename": "ghostscript--10.08.0.sequoia.bottle.tar.gz",
   "formula_sha256": "1e99e0c721baf0617cf9d6a835a16512584c305f87195bab76f5ca1c871f50f0",
   "license": "AGPL-3.0-or-later",
   "name": "ghostscript",
   "pkg_version": "10.08.0",
   "recipe_sha256": "f5f3954efa8a9a852b720514f095ad52d58f74173449442e2fe4231d5fe46d82",
-  "release": "intel-46244815507-1-ghostscript",
+  "release": "intel-47624965329-1-ghostscript",
   "revision": 0,
-  "run_id": "46244815507",
+  "run_id": "47624965329",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -179,9 +179,9 @@
       "pkg_version": "2.5.4_1"
     },
     {
-      "formula_sha256": "89278c44d06f41622cd7c981fdc7bc67d380949f359c188f0e38d5e2a28a8a8b",
+      "formula_sha256": "ad53f45636d63cc30780d1202c3d6a66806e738db0e2ed3fedee33631d51ab25",
       "name": "pango",
-      "pkg_version": "1.58.2"
+      "pkg_version": "1.59.0"
     },
     {
       "formula_sha256": "00be3a25fd559acfe901c0aa451ded5f46ab071b9b8e387536c867b94aa9f738",
@@ -209,9 +209,9 @@
       "pkg_version": "2026.1"
     },
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -220,15 +220,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "fcc606435d59520e92e92e1915d457ed93bd1bfca8aa110f05d40d4af6bdb295",
-  "size": 43802041,
+  "sha256": "ef3b068fefcd0488cf3533adb47bf0684d2f6cb12319543e529365a136d6211d",
+  "size": 43801863,
   "source": {
     "filename": "ghostscript--10.08.0.sources.tar.gz",
-    "sha256": "12109998c4e81b529d9ca57d6de7f4379478204443252d913872e91008512300",
-    "size": 78495511
+    "sha256": "652be7881c84d3c25b10dfe230c1a7346312679dbfdc9ffc6b0dda6995a9d016",
+    "size": 78495496
   },
   "tag": "sequoia",
   "version": "10.08.0",
   "version_scheme": 0,
-  "workflow_commit": "d80f54e036a5562319af2d76d9833ccb95bf93d7"
+  "workflow_commit": "9b1fe2aff50e1c0073ee06b441592638f06d469a"
 }
