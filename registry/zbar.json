@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "4da0c36a02a02ae36a81e328713447ceb68b7539",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "core_commit": "15aa4a3d4b643612384feac1801b71589e9a47fd",
   "filename": "zbar--0.23.95.sequoia.bottle.tar.gz",
   "formula_sha256": "cf1fec4792fbe98d23fb8a7b32d6a53ef65e5eafbaa7a148ebe822b9520a80dc",
   "license": "LGPL-2.1-only",
   "name": "zbar",
   "pkg_version": "0.23.95",
   "recipe_sha256": "2f6e7840c3b1485ecc7431fd30a32b998407a13e45d87f8a2fd3613b67513b07",
-  "release": "intel-47096544606-1-zbar",
+  "release": "intel-47578420495-1-zbar",
   "revision": 0,
-  "run_id": "47096544606",
+  "run_id": "47578420495",
   "runtime_dependencies": [
     {
       "formula_sha256": "ad84a874abb643daff4ecda98fe1be0f0f204f150702a912b50d38aadec5e4d3",
@@ -139,9 +139,9 @@
       "pkg_version": "4.3"
     },
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -150,15 +150,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "fe0487f25150d791253e4f151f945f84bc010f980e95553ea0339655cd8a803e",
-  "size": 324363,
+  "sha256": "7fd9bce558d46dbd518861583cc3fdf8acb95abac94cc6e417317917aad5010c",
+  "size": 324366,
   "source": {
     "filename": "zbar--0.23.95.sources.tar.gz",
-    "sha256": "97be6730832962e0c0938989dc664ca73ef44b2fd81ab68097c8d8e035eee3b2",
-    "size": 1031912
+    "sha256": "6bec601f720117cfde2df40388d9f1b4ad0240663ba47c255e9973bdb51b24d9",
+    "size": 1031922
   },
   "tag": "sequoia",
   "version": "0.23.95",
   "version_scheme": 0,
-  "workflow_commit": "64d533f184f497601200337fdc3f360b60405a95"
+  "workflow_commit": "a416985949de625cba73fabbe9eaf1795ba01bdf"
 }
