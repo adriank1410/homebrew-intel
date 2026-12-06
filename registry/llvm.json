@@ -1,22 +1,22 @@
 {
   "arch": "x86_64",
-  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
+  "brew_commit": "ba41f89489b77fc35a39b28ed19ff2fe80231673",
   "build_profile": "llvm-no-pgo",
   "cellar": "any",
-  "core_commit": "568943b08fdfd6c7a777fd04f1bc0646996b473f",
-  "filename": "llvm--23.1.7.sequoia.bottle.tar.gz",
-  "formula_sha256": "69e7484b779ca79fecc84a542f6815c56b1947f381a7e117667b5d4af85a4f4f",
+  "core_commit": "520c499942ab12449b06073ae7926e83c7dc4c91",
+  "filename": "llvm--23.1.7_1.sequoia.bottle.tar.gz",
+  "formula_sha256": "7ed039724643469769b2e24e8c5168f72ab81b28764df7810c89747d1d076799",
   "license": {
     "Apache-2.0": {
       "with": "LLVM-exception"
     }
   },
   "name": "llvm",
-  "pkg_version": "23.1.7",
-  "recipe_sha256": "e5a9192486d151de7a89f0363915b08f5b5a318b30687a0e913e8fb3736b5e7d",
-  "release": "intel-47450230723-1-llvm",
-  "revision": 0,
-  "run_id": "47450230723",
+  "pkg_version": "23.1.7_1",
+  "recipe_sha256": "8ec0585d860cf9a07298a02cc5336db59248ca40bf764ba4f5213ddafe0b238c",
+  "release": "intel-47628204144-1-llvm",
+  "revision": 1,
+  "run_id": "47628204144",
   "runtime_dependencies": [
     {
       "formula_sha256": "75292ba5186536dd958c784412a10c8591149e8c541879669159684385721a3b",
@@ -29,9 +29,9 @@
       "pkg_version": "5.8.5"
     },
     {
-      "formula_sha256": "45258144b961ff0f4b4f9a38bbce29c215905f07383ab4d9c958eb7c117a5bbf",
+      "formula_sha256": "f28857ec8f9c48f1e0ca418d4a4d3f18a2186307e9cebf42f3beff6bd5e93dc4",
       "name": "z3",
-      "pkg_version": "5.4.2"
+      "pkg_version": "5.5.0"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -40,15 +40,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "f03aadd256ec36551d14c2cab5603259295eeb8587d09f389c1e395951693c62",
-  "size": 356242708,
+  "sha256": "642857b1b87c69a726a39cd0eb757db3c4a746c373370c388a3e7f39375aedc3",
+  "size": 356237933,
   "source": {
-    "filename": "llvm--23.1.7.sources.tar.gz",
-    "sha256": "bb132b56a227449ce556fe2bb4fcc515bd6fbe4c91d9c1ac756c6b343a1c77aa",
-    "size": 179252379
+    "filename": "llvm--23.1.7_1.sources.tar.gz",
+    "sha256": "f0a3cf2a996c0eedc19f6eb04e6ee4faf0f7e0c0c2b01a799519b7e892a08e1a",
+    "size": 179252394
   },
   "tag": "sequoia",
   "version": "23.1.7",
   "version_scheme": 0,
-  "workflow_commit": "c6b51ce872f191410cd8c7dba8a262a5357f8bcf"
+  "workflow_commit": "1ef05e8be5687352790e8362bd299003ac1d3353"
 }
