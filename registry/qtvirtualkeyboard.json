@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "0c50fcfea3ea604f606fb93c13dc0ce18c3fa284",
   "cellar": "any",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
+  "core_commit": "16d16ddc57fb3fc5040321e5712fce0798949512",
   "filename": "qtvirtualkeyboard--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "d22dabea307e5b7f20c97aa8bb860cc8acfc04dba8e92bb9505a95f95d38db2e",
   "license": {
@@ -15,9 +15,9 @@
   "name": "qtvirtualkeyboard",
   "pkg_version": "6.12.1",
   "recipe_sha256": "547bf7146b763ca29daa9507c1fec15f82cef952d4fa7ea0f4a2da4de21a3185",
-  "release": "intel-47261487082-1-qtvirtualkeyboard",
+  "release": "intel-47599710596-1-qtvirtualkeyboard",
   "revision": 0,
-  "run_id": "47261487082",
+  "run_id": "47599710596",
   "runtime_dependencies": [
     {
       "formula_sha256": "c3ddd3bb2bfad8a11175df25c044458713a1d966ad8fb25bcbbfb00e7c65eb9e",
@@ -30,9 +30,9 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "4ad4a8c011a19cc5764c5328747187c56fc724116b7cd3da2f2e109846c8499b",
+      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     },
     {
       "formula_sha256": "91c9e715192961d98ab6a8b67f409fdc846d0f3838aedb699b621d4e94195c5a",
@@ -220,9 +220,9 @@
       "pkg_version": "2026.1"
     },
     {
-      "formula_sha256": "b46274b02361452f897a3cdbd084aed44474f58ec53a53ca67dda99b992cd520",
+      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
       "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
@@ -231,15 +231,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "81821a11216275c96b68af55dbc13700310aa0956410bde475912ee34d40efae",
-  "size": 3028036,
+  "sha256": "203f8c480d115d2611c64319ef6f0786b8d469afc963eb4f6b41d22316300d41",
+  "size": 3028146,
   "source": {
     "filename": "qtvirtualkeyboard--6.12.1.sources.tar.gz",
-    "sha256": "791cd39600879ea12fee97358ce35045c4bdafd8d6dce69380152b716013a1ab",
-    "size": 3320868
+    "sha256": "85afa74d473381e4ddff18fe7b026f8a419b51b6f3dac72ae77ebff4a9fea17e",
+    "size": 3320867
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "041daaf817720d70cd1b228245644b059b46b21a"
+  "workflow_commit": "b8a0d4c3ba3d95c72d5c5bb9a9745978a739f758"
 }
