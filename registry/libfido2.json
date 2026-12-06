@@ -1,20 +1,20 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
+  "brew_commit": "d9f238c27481dac706d9cf7754673c170c7b676c",
   "cellar": "any",
-  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
+  "core_commit": "dd43805e3cd3f5c3281d0463eb4531dd15ab08ed",
   "filename": "libfido2--1.17.0_2.sequoia.bottle.tar.gz",
   "formula_sha256": "8adfef79df46c5ab40e0f33c17d5b2c972e6ac6a33f897e2bd22fd0703a0e0c1",
   "license": "BSD-2-Clause",
   "name": "libfido2",
   "pkg_version": "1.17.0_2",
   "recipe_sha256": "57ed7ad618204fc9169ad6c5cf8e96dd2849a43e6b84feb9d778958252f7e1d8",
-  "release": "intel-47273081444-1-libfido2",
+  "release": "intel-47706699127-1-libfido2",
   "revision": 2,
-  "run_id": "47273081444",
+  "run_id": "47706699127",
   "runtime_dependencies": [
     {
-      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
+      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -30,15 +30,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "fdc60afbeab2841a3ecde416d44687bcd5c613504a512181cd028d018be15fcc",
-  "size": 362632,
+  "sha256": "05fe16802a411b9eca5218f9f3a1974d6eee46de0308e9bd9efc93b1054cba62",
+  "size": 362675,
   "source": {
     "filename": "libfido2--1.17.0_2.sources.tar.gz",
-    "sha256": "3b529fdecd52a604e0152aac178fa09cab79a8c5da3cd35e1987d02c0f5c55d8",
-    "size": 715730
+    "sha256": "f028f1e41d70f65835e3051646d824ef787fb53ddcc72812969ca18c60911a8c",
+    "size": 715737
   },
   "tag": "sequoia",
   "version": "1.17.0",
   "version_scheme": 0,
-  "workflow_commit": "dbd6329f4e8ff293a4368d5fc97bbb36e451bbfb"
+  "workflow_commit": "7a62b2905fc7824f249fffe1a9e8deb6287fccb0"
 }
