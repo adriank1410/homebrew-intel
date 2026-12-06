@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
+  "brew_commit": "4da0c36a02a02ae36a81e328713447ceb68b7539",
   "cellar": "any",
-  "core_commit": "568943b08fdfd6c7a777fd04f1bc0646996b473f",
+  "core_commit": "15aa4a3d4b643612384feac1801b71589e9a47fd",
   "filename": "pygobject3--3.58.1_1.sequoia.bottle.tar.gz",
   "formula_sha256": "8e4c6a2fe2db82c9d15bf4139e076453956d5dc29c217bf4baa88f752b04bde1",
   "license": "LGPL-2.1-or-later",
   "name": "pygobject3",
   "pkg_version": "3.58.1_1",
   "recipe_sha256": "c8aa131ac419c336b46738b9c32045ef3b35e776cb860ab3a6aa34a9209484e7",
-  "release": "intel-47450230723-1-pygobject3",
+  "release": "intel-47578420495-1-pygobject3",
   "revision": 1,
-  "run_id": "47450230723",
+  "run_id": "47578420495",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -149,7 +149,7 @@
       "pkg_version": "8.3.6"
     },
     {
-      "formula_sha256": "a64a84eedd14491bbc11a6caa925f3081193acd986f60c9ee4b961c0f0478a64",
+      "formula_sha256": "d0c92c711c6d304aeae7b32a61bb8c1be414e21e439219ead49e5d072a32cf34",
       "name": "sqlite",
       "pkg_version": "3.54.1"
     },
@@ -170,15 +170,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "5e3488c602df476498fced69eff255822780051785e9415f8f576e8587ebd553",
-  "size": 470310,
+  "sha256": "25ca1bb12da64a583d13e2e77fc6676bb409b3ffe6d980aca3d8e57cff018690",
+  "size": 470308,
   "source": {
     "filename": "pygobject3--3.58.1_1.sources.tar.gz",
-    "sha256": "9c8797b36122bc906acb36ae9514d35128e00971418d3ad1415c2f69a21b0300",
-    "size": 1434358
+    "sha256": "98b37abed12bfd9214ef7e4e57375fe3a952beebaa4d820c438c4743a9f55594",
+    "size": 1434351
   },
   "tag": "sequoia",
   "version": "3.58.1",
   "version_scheme": 0,
-  "workflow_commit": "c6b51ce872f191410cd8c7dba8a262a5357f8bcf"
+  "workflow_commit": "a416985949de625cba73fabbe9eaf1795ba01bdf"
 }
