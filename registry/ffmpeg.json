@@ -1,20 +1,20 @@
 {
   "arch": "x86_64",
-  "brew_commit": "4487694e4e830b9306b395546b075c0673907b71",
+  "brew_commit": "d9f238c27481dac706d9cf7754673c170c7b676c",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "4efbbf09f857d63d116c435273f1dc79d44753c3",
+  "core_commit": "dd43805e3cd3f5c3281d0463eb4531dd15ab08ed",
   "filename": "ffmpeg--9.1.sequoia.bottle.tar.gz",
   "formula_sha256": "073adf5442e10c663c4d24e74a46bb2f03b0c787b11491373912cae821699a9c",
   "license": "GPL-3.0-or-later",
   "name": "ffmpeg",
   "pkg_version": "9.1",
   "recipe_sha256": "055aea31f14cb42027de6d24ceb38ae4cfd9102892ab26bf8bfa23797f91bee5",
-  "release": "intel-47394062626-1-ffmpeg",
+  "release": "intel-47706699127-1-ffmpeg",
   "revision": 0,
-  "run_id": "47394062626",
+  "run_id": "47706699127",
   "runtime_dependencies": [
     {
-      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
+      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -85,15 +85,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "a35a73985f870363a69a37d3dd667fc2081d57d673298755a28791bec7012eac",
-  "size": 22700554,
+  "sha256": "dcf484f551ee0861f7ff5b1696b63b4759c6a36275c1e00562f5f4f207ac1816",
+  "size": 22700581,
   "source": {
     "filename": "ffmpeg--9.1.sources.tar.gz",
-    "sha256": "b3e8732fa51db5aa315a42d4d4487a1b8043b8afeee6d4e8774bc929841b2014",
-    "size": 12594692
+    "sha256": "f12865f6913d9dfcc68778dd6bbf9aafcebc45bfaf4433ba7f7ea5217ed227b8",
+    "size": 12594682
   },
   "tag": "sequoia",
   "version": "9.1",
   "version_scheme": 0,
-  "workflow_commit": "c604f5ccd2c3664d8bacfa0529b85d84f9a639a2"
+  "workflow_commit": "7a62b2905fc7824f249fffe1a9e8deb6287fccb0"
 }
