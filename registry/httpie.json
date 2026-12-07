@@ -1,20 +1,20 @@
 {
   "arch": "x86_64",
-  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
+  "brew_commit": "d9f238c27481dac706d9cf7754673c170c7b676c",
   "cellar": "any_skip_relocation",
-  "core_commit": "5070013854978560d932464f57436e46b5eab845",
+  "core_commit": "dd43805e3cd3f5c3281d0463eb4531dd15ab08ed",
   "filename": "httpie--3.2.4_13.sequoia.bottle.tar.gz",
   "formula_sha256": "0c09ca007679eeb4180114d2a6ba0df1e322b6ce21c636d80a8c83653c67917b",
   "license": "BSD-3-Clause",
   "name": "httpie",
   "pkg_version": "3.2.4_13",
   "recipe_sha256": "fbfdaec1be5612c9986445e106a7d2d2ea9809b2e4b1e5261fc7d21e6b1bef76",
-  "release": "intel-47547048032-1-httpie",
+  "release": "intel-47718676197-1-httpie",
   "revision": 13,
-  "run_id": "47547048032",
+  "run_id": "47718676197",
   "runtime_dependencies": [
     {
-      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
+      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -65,15 +65,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "89d7460efa1d2c73cf753fc244943091a4ed2d240596a883b7ca65131eb779de",
-  "size": 2681257,
+  "sha256": "ba6a66acf30275967acbd63ff4b20726c7c74d23141663cb16db2d0f462d33ab",
+  "size": 2681198,
   "source": {
     "filename": "httpie--3.2.4_13.sources.tar.gz",
-    "sha256": "52ff18df08ff413c53f331b8996b4611cb4751658c23e1c9ec815569e58ed39d",
-    "size": 9779847
+    "sha256": "8a9e562ac943df5e8994f744fee47f2765489a9cb08739d973194ff6f2cd9a6d",
+    "size": 9779836
   },
   "tag": "sequoia",
   "version": "3.2.4",
   "version_scheme": 0,
-  "workflow_commit": "91c61e6598d1939eb7fc607ae45432cc458e31e9"
+  "workflow_commit": "39216e03690697f623c3d9cccdff6b181c97b6f2"
 }
