@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "0c50fcfea3ea604f606fb93c13dc0ce18c3fa284",
+  "brew_commit": "d9f238c27481dac706d9cf7754673c170c7b676c",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "16d16ddc57fb3fc5040321e5712fce0798949512",
+  "core_commit": "dd43805e3cd3f5c3281d0463eb4531dd15ab08ed",
   "filename": "fontforge--20251009_3.sequoia.bottle.tar.gz",
   "formula_sha256": "0a77568c3e76908b02ba6eece230ea3aa92316523294462f65c3a3082c32c40b",
   "license": "GPL-3.0-or-later",
   "name": "fontforge",
   "pkg_version": "20251009_3",
   "recipe_sha256": "7278fa1c72a1fe506953bc220599628222815c70ac1a83424fd04f6ab34bffec",
-  "release": "intel-47608804751-1-fontforge",
+  "release": "intel-47718676197-1-fontforge",
   "revision": 3,
-  "run_id": "47608804751",
+  "run_id": "47718676197",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -19,7 +19,7 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
+      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -235,15 +235,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "755a1c2b55ed65decf210006ec81ac38786ee31f99f71300f62d0b788d0de289",
-  "size": 5858226,
+  "sha256": "60fdde0af277ee7bebe08253d0501186d8b0dbee6d982e0ebde7c986f171e7d8",
+  "size": 5858173,
   "source": {
     "filename": "fontforge--20251009_3.sources.tar.gz",
-    "sha256": "da0a1714d28dad6a4c353d08e52e5f070acaebaea86f456b804876020a4e2619",
-    "size": 14132367
+    "sha256": "e021386d6aed575c3bf9b4a0221cc9820e31cfb3b817a477fbd48cb35270e68e",
+    "size": 14132364
   },
   "tag": "sequoia",
   "version": "20251009",
   "version_scheme": 0,
-  "workflow_commit": "ebf7e2f594d089542f85c875ee3558e5584a31e5"
+  "workflow_commit": "39216e03690697f623c3d9cccdff6b181c97b6f2"
 }
