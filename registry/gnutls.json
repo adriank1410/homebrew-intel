@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
+  "brew_commit": "50a67431c7490558a79f20fa351e7d5319282629",
   "cellar": "any",
-  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
+  "core_commit": "e2b5ab27ef45056784cfb28fd3409f29918ad082",
   "filename": "gnutls--3.8.14.sequoia.bottle.tar.gz",
   "formula_sha256": "6d57b8e58e59852ef85ad395b38338dee691a5c1be1d9e3bc3d95298f037b2d4",
   "license": {
@@ -14,12 +14,12 @@
   "name": "gnutls",
   "pkg_version": "3.8.14",
   "recipe_sha256": "c0ca455623824d4334308a850b7767a163582de82cbe9436e442623c47fb941a",
-  "release": "intel-47320456912-1-gnutls",
+  "release": "intel-47741025011-1-gnutls",
   "revision": 0,
-  "run_id": "47320456912",
+  "run_id": "47741025011",
   "runtime_dependencies": [
     {
-      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
+      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -65,15 +65,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "386739e826afc10a7ed6d33459aed92ded24a442fe2404609c014e85ac12f109",
-  "size": 3220280,
+  "sha256": "2226a7a6b932a39d3291415db24d9b93c739505f351333cf7b6ac00b5233bc87",
+  "size": 3220295,
   "source": {
     "filename": "gnutls--3.8.14.sources.tar.gz",
-    "sha256": "6936950f122b4eba6094676ae720b519b1fd539958b3deaf8d53db07d59a2138",
-    "size": 7404156
+    "sha256": "bf8c5df3bc514426082a6b625b7a223e5b25273b7d781529afdaff8b85bd5cf1",
+    "size": 7404151
   },
   "tag": "sequoia",
   "version": "3.8.14",
   "version_scheme": 0,
-  "workflow_commit": "cfd8f626fa4c28e22a7b6d241d6de6596c363ddd"
+  "workflow_commit": "770e268fbf1ee66e69f76327e4a5d146cbfcf1cc"
 }
