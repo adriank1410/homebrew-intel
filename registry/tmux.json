@@ -1,20 +1,20 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
+  "brew_commit": "50a67431c7490558a79f20fa351e7d5319282629",
   "cellar": "any",
-  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
+  "core_commit": "e2b5ab27ef45056784cfb28fd3409f29918ad082",
   "filename": "tmux--3.8.sequoia.bottle.tar.gz",
   "formula_sha256": "71e2d5f5622010a59da379c96f3629754ff13da00f1d9b786b0c1b73bf39721d",
   "license": "ISC",
   "name": "tmux",
   "pkg_version": "3.8",
   "recipe_sha256": "ae7a4844a7903932b80cdff21ad49dd6ec2537d0783c2871ade1d2a56a5cf229",
-  "release": "intel-47320456912-1-tmux",
+  "release": "intel-47741025011-1-tmux",
   "revision": 0,
-  "run_id": "47320456912",
+  "run_id": "47741025011",
   "runtime_dependencies": [
     {
-      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
+      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -45,15 +45,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "06453a89082f1fd929b7c5c5ebc68ee9f24e5dcdc1fdf48abb10c7c0453469ed",
-  "size": 647521,
+  "sha256": "5e85da198c780b328b2c23d8b77da3cfb67e3d6de01b70baa236979aa642d0c8",
+  "size": 647504,
   "source": {
     "filename": "tmux--3.8.sources.tar.gz",
-    "sha256": "33bf0b5b17d15de43e655e0ba4e0bef741a6f0fd397c3c340d62f2d73e190729",
+    "sha256": "71ecc737f4adb490b0e4fcaba91754135d7d39cc9a87669dbb209736b4509e84",
     "size": 900735
   },
   "tag": "sequoia",
   "version": "3.8",
   "version_scheme": 0,
-  "workflow_commit": "cfd8f626fa4c28e22a7b6d241d6de6596c363ddd"
+  "workflow_commit": "770e268fbf1ee66e69f76327e4a5d146cbfcf1cc"
 }
