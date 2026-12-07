@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
+  "brew_commit": "50a67431c7490558a79f20fa351e7d5319282629",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
+  "core_commit": "e2b5ab27ef45056784cfb28fd3409f29918ad082",
   "filename": "tor--0.4.9.18.sequoia.bottle.tar.gz",
   "formula_sha256": "bb7f9cffe2da0fd32579765e62dd6eba3c324395ee99dd28d7ffa39815d7136e",
   "license": {
@@ -16,12 +16,12 @@
   "name": "tor",
   "pkg_version": "0.4.9.18",
   "recipe_sha256": "19a6a50425f208c44c3b589e93e536a2cef7a844f8510f341dacec55ab0db287",
-  "release": "intel-47320456912-1-tor",
+  "release": "intel-47741025011-1-tor",
   "revision": 0,
-  "run_id": "47320456912",
+  "run_id": "47741025011",
   "runtime_dependencies": [
     {
-      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
+      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -42,15 +42,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "7ef5d2131321fe3126d82604125ada9a49c574380334611bd74a3197f85a2851",
-  "size": 7519109,
+  "sha256": "bb346bc325370c641d96055959690045966b32b27817de3c0437c6bec5be0234",
+  "size": 7519099,
   "source": {
     "filename": "tor--0.4.9.18.sources.tar.gz",
-    "sha256": "8ab1c2fc27f3198e40c70537da1d742e56524bf5ff8c58965922fee82613284a",
-    "size": 10822907
+    "sha256": "98a8ad9f648f0d9d627137eb1dbac5a79c199bb7091d3817fb2a2f3971e9a6d4",
+    "size": 10822898
   },
   "tag": "sequoia",
   "version": "0.4.9.18",
   "version_scheme": 0,
-  "workflow_commit": "cfd8f626fa4c28e22a7b6d241d6de6596c363ddd"
+  "workflow_commit": "770e268fbf1ee66e69f76327e4a5d146cbfcf1cc"
 }
