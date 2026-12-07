@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
+  "brew_commit": "d9f238c27481dac706d9cf7754673c170c7b676c",
   "cellar": "any",
-  "core_commit": "568943b08fdfd6c7a777fd04f1bc0646996b473f",
+  "core_commit": "dd43805e3cd3f5c3281d0463eb4531dd15ab08ed",
   "filename": "qtshadertools--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "f18bbab2113460a86ab9fdb26a211c2a3fed72eb84d9bee23ceaade8acefe07a",
   "license": {
@@ -44,9 +44,9 @@
   "name": "qtshadertools",
   "pkg_version": "6.12.1",
   "recipe_sha256": "837ac874e51fdb937fdf97e479f96b6d8605d52c18d46aaae667d1f16cbd4e7e",
-  "release": "intel-47450230723-1-qtshadertools",
+  "release": "intel-47718676197-1-qtshadertools",
   "revision": 0,
-  "run_id": "47450230723",
+  "run_id": "47718676197",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -54,7 +54,7 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
+      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -215,15 +215,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "3077d057c581b13a629810efb84a234a44d481fcfab76527209b45e7dc4da9fc",
-  "size": 1810447,
+  "sha256": "ff024ecce699b8835aa5ce679be6863a647460dcc6bab5c33d0fbfebf69387e9",
+  "size": 1810441,
   "source": {
     "filename": "qtshadertools--6.12.1.sources.tar.gz",
-    "sha256": "d63a979574ebb59baa3db45cee63d34d200342c9507cd6635380cd0cc462e554",
-    "size": 1310255
+    "sha256": "558103a876fb7e2e8ed061e24d244a616d8b802c5da6f12f45af562b545e68c0",
+    "size": 1310268
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "c6b51ce872f191410cd8c7dba8a262a5357f8bcf"
+  "workflow_commit": "39216e03690697f623c3d9cccdff6b181c97b6f2"
 }
