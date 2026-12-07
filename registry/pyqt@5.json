@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
+  "brew_commit": "d9f238c27481dac706d9cf7754673c170c7b676c",
   "cellar": "any",
-  "core_commit": "5070013854978560d932464f57436e46b5eab845",
+  "core_commit": "dd43805e3cd3f5c3281d0463eb4531dd15ab08ed",
   "filename": "pyqt@5--5.15.11_3.sequoia.bottle.tar.gz",
   "formula_sha256": "fc3e131bc88633c58a7c7510649c9c931022a35d56cb87821f1359eb074f107f",
   "license": "GPL-3.0-only",
   "name": "pyqt@5",
   "pkg_version": "5.15.11_3",
   "recipe_sha256": "100ad4b4ea77dadfe98aa87a64897a0f616c6527de27bd6653104d3f6fc61e25",
-  "release": "intel-47547048032-1-pyqt-at-5",
+  "release": "intel-47718676197-1-pyqt-at-5",
   "revision": 3,
-  "run_id": "47547048032",
+  "run_id": "47718676197",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -19,7 +19,7 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
+      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -130,15 +130,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "c07af61b68e366f2b4b69a6a04984d2a15915bf07954c243822cbdbfc9b62f75",
-  "size": 7031889,
+  "sha256": "678ecc32d7e35118d5180208663ea2dbee21078f5befa6856d7a51bd4b906922",
+  "size": 7031861,
   "source": {
     "filename": "pyqt@5--5.15.11_3.sources.tar.gz",
-    "sha256": "8a194cd601813d4c9923dcc1ba37d2916e92fecf4931cc7ddf1acbb1d67f3632",
-    "size": 11141979
+    "sha256": "f29a7063a28b7a327ef7a613ee3813d12376084722ff89c694e4d22dd9c582c1",
+    "size": 11141986
   },
   "tag": "sequoia",
   "version": "5.15.11",
   "version_scheme": 0,
-  "workflow_commit": "91c61e6598d1939eb7fc607ae45432cc458e31e9"
+  "workflow_commit": "39216e03690697f623c3d9cccdff6b181c97b6f2"
 }
