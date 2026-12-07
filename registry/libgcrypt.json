@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "80d61bb6f2b3fcd63005e14c4bd5752ca7a81cf1",
   "cellar": "any",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
-  "filename": "libgcrypt--1.12.4.sequoia.bottle.tar.gz",
-  "formula_sha256": "7e393cae80f1dbf54a26ffce27ea02c04ecda1f27edc29be0822dab6dbc3bb4e",
+  "core_commit": "c18d957c26bdecd411bdfedfd4b6ce15f0c5bcb6",
+  "filename": "libgcrypt--1.12.5.sequoia.bottle.tar.gz",
+  "formula_sha256": "bcaf1d57a93423ab37372e8f71e46918f57f8520db5fe86aac7c8b8ed49a47cb",
   "license": {
     "all_of": [
       "LGPL-2.1-or-later",
@@ -12,11 +12,11 @@
     ]
   },
   "name": "libgcrypt",
-  "pkg_version": "1.12.4",
-  "recipe_sha256": "59f28d087b146509aae83c81e912f1ae86fd0a45c799f32545e24702de6a51c7",
-  "release": "intel-47029043287-1-libgcrypt",
+  "pkg_version": "1.12.5",
+  "recipe_sha256": "72424874e02d5900092f288a3bf6fd719e8c05a8cec781306acd5cfcb89b9ae7",
+  "release": "intel-47940763619-1-libgcrypt",
   "revision": 0,
-  "run_id": "47029043287",
+  "run_id": "47940763619",
   "runtime_dependencies": [
     {
       "formula_sha256": "8a73e85d8ff0a88024b482ccbe8332e323459cfb95702c926d07b1a1188e88e5",
@@ -40,15 +40,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "26c987b9a3954faf7a63b7e5a692188a6b776f352b1ab5fbc7ca8b6edce8ae1b",
-  "size": 1537758,
+  "sha256": "d008d45a6da6fda2ac96ddc6b5edc7995c61b9294f26dbbe8a37982ca2a6db46",
+  "size": 1558326,
   "source": {
-    "filename": "libgcrypt--1.12.4.sources.tar.gz",
-    "sha256": "0d8aaf7b533fe1382602d018ed4ba70da8b69abfbe58f261c909009a9c6fd6ea",
-    "size": 4489074
+    "filename": "libgcrypt--1.12.5.sources.tar.gz",
+    "sha256": "1af80321ad17fcd4b1486f8dc79b69a9296d8e1072fc980119c394b2aaa7a65d",
+    "size": 4542687
   },
   "tag": "sequoia",
-  "version": "1.12.4",
+  "version": "1.12.5",
   "version_scheme": 0,
-  "workflow_commit": "82c4937c998b561bc2d60190f48627de8f4e5645"
+  "workflow_commit": "324120b1cdef6b60001141bc6fe972252a4cb680"
 }
