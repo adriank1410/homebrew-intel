@@ -1,20 +1,20 @@
 {
   "arch": "x86_64",
-  "brew_commit": "4487694e4e830b9306b395546b075c0673907b71",
+  "brew_commit": "50a67431c7490558a79f20fa351e7d5319282629",
   "cellar": "any",
-  "core_commit": "4efbbf09f857d63d116c435273f1dc79d44753c3",
+  "core_commit": "e2b5ab27ef45056784cfb28fd3409f29918ad082",
   "filename": "gpgme--2.3.1.sequoia.bottle.tar.gz",
   "formula_sha256": "537b946299d68a06e4e4b7018bf1e01eff1f42eac03634e5ec360ce4eb80bf34",
   "license": "LGPL-2.1-or-later",
   "name": "gpgme",
   "pkg_version": "2.3.1",
   "recipe_sha256": "d70271192b0104cf29f7e09a478da3cb2f66d9622a06b8423bdefe190fca6ebb",
-  "release": "intel-47389333941-1-gpgme",
+  "release": "intel-47770800106-1-gpgme",
   "revision": 0,
-  "run_id": "47389333941",
+  "run_id": "47770800106",
   "runtime_dependencies": [
     {
-      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
+      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -110,15 +110,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "619656963406074a2859e41959d062857e73ee4491cca79a7eceb03da90e31d5",
-  "size": 787636,
+  "sha256": "3ff5817294e295c5df39a0f1bf35700c88d4dffeed35b1cdd220eba1b0eacec2",
+  "size": 787645,
   "source": {
     "filename": "gpgme--2.3.1.sources.tar.gz",
-    "sha256": "616d69f3e454745c5cacb545c4c939f8d9efc46c1a8ae62c4bf7c695383be17b",
-    "size": 1444336
+    "sha256": "db689074332a7680702b2ef53450289c2965376b91a2768144b64d2803596053",
+    "size": 1444333
   },
   "tag": "sequoia",
   "version": "2.3.1",
   "version_scheme": 0,
-  "workflow_commit": "b36795860776d36937f0cbafb85a11ce46b3f88e"
+  "workflow_commit": "e9940aa32c82225782d9aefc7c1d537083268583"
 }
