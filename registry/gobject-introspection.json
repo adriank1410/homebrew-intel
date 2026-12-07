@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
+  "brew_commit": "d9f238c27481dac706d9cf7754673c170c7b676c",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "5070013854978560d932464f57436e46b5eab845",
+  "core_commit": "dd43805e3cd3f5c3281d0463eb4531dd15ab08ed",
   "filename": "gobject-introspection--1.86.0_6.sequoia.bottle.tar.gz",
   "formula_sha256": "8f9290249aeec520e49a148ef363c07361b24248416f73cf6f8e930251f8d746",
   "license": {
@@ -15,9 +15,9 @@
   "name": "gobject-introspection",
   "pkg_version": "1.86.0_6",
   "recipe_sha256": "93e086e34ae96b6b4c518b596940a30ed267fd51b1d68e6dbe88d35c0f30b626",
-  "release": "intel-47547048032-1-gobject-introspection",
+  "release": "intel-47718676197-1-gobject-introspection",
   "revision": 6,
-  "run_id": "47547048032",
+  "run_id": "47718676197",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -25,7 +25,7 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
+      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -166,15 +166,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "4e4d42b292880e73a62424ae8208a13fd2b4f21a63e466dccff9f0e25654ef91",
-  "size": 1372918,
+  "sha256": "0446563edabffd794b49b04e94d7df258480be2c8b34dd56eb1da2c21ed70d5e",
+  "size": 1372959,
   "source": {
     "filename": "gobject-introspection--1.86.0_6.sources.tar.gz",
-    "sha256": "14fe911dfd487738be4024f8a782afb141c82afeb223cb9522cce159bb22ba24",
-    "size": 3405169
+    "sha256": "c9587759a0a0be3b69025391e4db071417f58077edabf36920e9470e3f9ec352",
+    "size": 3405152
   },
   "tag": "sequoia",
   "version": "1.86.0",
   "version_scheme": 0,
-  "workflow_commit": "91c61e6598d1939eb7fc607ae45432cc458e31e9"
+  "workflow_commit": "39216e03690697f623c3d9cccdff6b181c97b6f2"
 }
