@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
+  "brew_commit": "aeb8a4a5532eff946cd04ee7cd26dcbfa601903d",
   "cellar": "any",
-  "core_commit": "5070013854978560d932464f57436e46b5eab845",
+  "core_commit": "0e822ad536242c3c6ef1e5f57a3f680db0b06c11",
   "filename": "qtlottie--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "4eef2c187f88d85195a44639192eacde193d1750c817fce5cbeb67e91b34d584",
   "license": {
@@ -14,9 +14,9 @@
   "name": "qtlottie",
   "pkg_version": "6.12.1",
   "recipe_sha256": "3d1432d301d7095385e61c60da1c49912a36142e2d2b01fe51012ad736fb13e9",
-  "release": "intel-47547048032-1-qtlottie",
+  "release": "intel-47825238473-1-qtlottie",
   "revision": 0,
-  "run_id": "47547048032",
+  "run_id": "47825238473",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -24,7 +24,7 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
+      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -200,15 +200,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "ae123e9e3536b5e70c0d93240d9285bdbc65568089357a421d4eb23383f46eac",
-  "size": 352123,
+  "sha256": "0a30ccd5fbe2df948925d04a52ced5af2ca66f6eb3d582c2c4119d79fb0401e3",
+  "size": 352036,
   "source": {
     "filename": "qtlottie--6.12.1.sources.tar.gz",
-    "sha256": "cdfa79f2e972f839df3ccd8b93d86058527bc6f77662d21b982585fa15fb2215",
-    "size": 864475
+    "sha256": "ea1315d65b14b70c2e2730b769f0dbd766fafd27f46863bd661174309ab9d3c6",
+    "size": 864474
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "91c61e6598d1939eb7fc607ae45432cc458e31e9"
+  "workflow_commit": "eff3aec52a91d0fdcf537d8ad7e9a8a0149cad88"
 }

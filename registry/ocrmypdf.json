@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "ba41f89489b77fc35a39b28ed19ff2fe80231673",
+  "brew_commit": "aeb8a4a5532eff946cd04ee7cd26dcbfa601903d",
   "cellar": "any",
-  "core_commit": "520c499942ab12449b06073ae7926e83c7dc4c91",
+  "core_commit": "0e822ad536242c3c6ef1e5f57a3f680db0b06c11",
   "filename": "ocrmypdf--17.15.0.sequoia.bottle.tar.gz",
   "formula_sha256": "7a12c92497095ed5e30cdb465b3a598856f1bac9c8a1aa94190dd06b3cc1aa1d",
   "license": "MPL-2.0",
   "name": "ocrmypdf",
   "pkg_version": "17.15.0",
   "recipe_sha256": "b70c26744834dc5ec3aaf6aa5eb00359b63c07f577ea84fc1402a100b29b058c",
-  "release": "intel-47628204144-1-ocrmypdf",
+  "release": "intel-47825238473-1-ocrmypdf",
   "revision": 0,
-  "run_id": "47628204144",
+  "run_id": "47825238473",
   "runtime_dependencies": [
     {
       "formula_sha256": "ad84a874abb643daff4ecda98fe1be0f0f204f150702a912b50d38aadec5e4d3",
@@ -24,7 +24,7 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
+      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -405,15 +405,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "6a978583c3463e9f2330b97aa9338fd615ebeec0b8bf26e5cd1029487f848565",
-  "size": 18324283,
+  "sha256": "98e9891d42d323611835d5d370027ab27b32b0310a7901d822a3ba74d55ee32b",
+  "size": 18324465,
   "source": {
     "filename": "ocrmypdf--17.15.0.sources.tar.gz",
-    "sha256": "0fd4cfd908fab9066f50f6484183d8eaabad9d4cd717cacdf401798d441236c3",
-    "size": 82518544
+    "sha256": "36a46c32d510513dd172845412b25ef50f34b28096ddde7a3428ed43fff31270",
+    "size": 82518484
   },
   "tag": "sequoia",
   "version": "17.15.0",
   "version_scheme": 0,
-  "workflow_commit": "1ef05e8be5687352790e8362bd299003ac1d3353"
+  "workflow_commit": "eff3aec52a91d0fdcf537d8ad7e9a8a0149cad88"
 }
