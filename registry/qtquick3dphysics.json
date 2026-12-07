@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "4da0c36a02a02ae36a81e328713447ceb68b7539",
+  "brew_commit": "aeb8a4a5532eff946cd04ee7cd26dcbfa601903d",
   "cellar": "any",
-  "core_commit": "15aa4a3d4b643612384feac1801b71589e9a47fd",
+  "core_commit": "0e822ad536242c3c6ef1e5f57a3f680db0b06c11",
   "filename": "qtquick3dphysics--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "9c8e2affd6d2ef99f735ed396954fa87221073267a0d04f67d1c810b37e24cbd",
   "license": {
@@ -19,9 +19,9 @@
   "name": "qtquick3dphysics",
   "pkg_version": "6.12.1",
   "recipe_sha256": "21daa06e71061808283d073e57073e4f12f0e3d7e75536ed98a9c86c24697caf",
-  "release": "intel-47578420495-1-qtquick3dphysics",
+  "release": "intel-47847040815-1-qtquick3dphysics",
   "revision": 0,
-  "run_id": "47578420495",
+  "run_id": "47847040815",
   "runtime_dependencies": [
     {
       "formula_sha256": "c3ddd3bb2bfad8a11175df25c044458713a1d966ad8fb25bcbbfb00e7c65eb9e",
@@ -34,7 +34,7 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
+      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -220,15 +220,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "2a36f49989f421f9d53ca2670d583bfbb0f5acf027ecca8156f37c5b83522a8b",
-  "size": 5071428,
+  "sha256": "aac2d0da2914cc5e78cda3cdfa33c967742c739d84201346a13bb88798435e51",
+  "size": 5071525,
   "source": {
     "filename": "qtquick3dphysics--6.12.1.sources.tar.gz",
-    "sha256": "8ff53983a958b398bd0ec1ea49983f2d9f5d00aeaea6116bb3068a8f2d67cb14",
+    "sha256": "419340af54b0699c9498bea202b408fb440b981b1095c4bc535a37c1f58c864c",
     "size": 4750009
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "a416985949de625cba73fabbe9eaf1795ba01bdf"
+  "workflow_commit": "1d0178e7ea7f0641b0dd650686ca8de5c45b627f"
 }
