@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9891bdc8d78d83bdd423a42cbb14447697129fbc",
+  "brew_commit": "d9f238c27481dac706d9cf7754673c170c7b676c",
   "cellar": "any",
-  "core_commit": "1c823864eca9af4246cfdc335d88ed035ab99e76",
-  "filename": "curl-impersonate--2.3.3.sequoia.bottle.tar.gz",
-  "formula_sha256": "2e26d0b8d5271ca4f712116537d0ea397b82996b9e8863de70f9835bfe9ed58c",
+  "core_commit": "dd43805e3cd3f5c3281d0463eb4531dd15ab08ed",
+  "filename": "curl-impersonate--2.4.0.sequoia.bottle.tar.gz",
+  "formula_sha256": "c91e5c0169d6c530c9a2ce44756ce13f53f07db993ea28d0fd16b064981a7eb0",
   "license": {
     "all_of": [
       "MIT",
@@ -27,28 +27,28 @@
     ]
   },
   "name": "curl-impersonate",
-  "pkg_version": "2.3.3",
-  "recipe_sha256": "ac518894a5a80c037d3ab8f2fe94d248cdb2fb912de4d812616967937163ffc0",
-  "release": "intel-47299241578-1-curl-impersonate",
+  "pkg_version": "2.4.0",
+  "recipe_sha256": "76fe4aef344abd0f8bd39e044363b6a1d99b8bce812f9edb9c1f85959470f285",
+  "release": "intel-47718676197-1-curl-impersonate",
   "revision": 0,
-  "run_id": "47299241578",
+  "run_id": "47718676197",
   "runtime_dependencies": [
     {
-      "formula_sha256": "ba804fff6ef420ed8cb35e237206eb50b89aaa6771c15fdbdbb71df354991639",
+      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     }
   ],
   "schema": 1,
-  "sha256": "6b496b6e6442db5955e0955b8cec559fb4bc1659b6b0eff4f3bc9d004baae0e3",
-  "size": 7045623,
+  "sha256": "6b48d5bb950eb8ad04e6c7e2a29c6f11584eaa56cbd9a6b96e0a8cf2d3553602",
+  "size": 7048173,
   "source": {
-    "filename": "curl-impersonate--2.3.3.sources.tar.gz",
-    "sha256": "f556d1e06f4f5079c0433abd1944ddb1e485e00a095bbe6d7625a8dee01120d5",
-    "size": 89920693
+    "filename": "curl-impersonate--2.4.0.sources.tar.gz",
+    "sha256": "5c4cc8cef1375641892d61d524384c5c2a30f71a8b96b1da900e5666fd456400",
+    "size": 89925638
   },
   "tag": "sequoia",
-  "version": "2.3.3",
+  "version": "2.4.0",
   "version_scheme": 0,
-  "workflow_commit": "d6e160f40d01f30374b0916c5c49c97522d0144e"
+  "workflow_commit": "39216e03690697f623c3d9cccdff6b181c97b6f2"
 }
