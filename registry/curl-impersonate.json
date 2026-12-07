@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "50a67431c7490558a79f20fa351e7d5319282629",
+  "brew_commit": "80d61bb6f2b3fcd63005e14c4bd5752ca7a81cf1",
   "cellar": "any",
-  "core_commit": "e2b5ab27ef45056784cfb28fd3409f29918ad082",
-  "filename": "curl-impersonate--2.4.1.sequoia.bottle.tar.gz",
-  "formula_sha256": "6fe7788e074e6ada00f2ee5e4af090c0c47c0b41fbc56afabe9bfad3a2793f55",
+  "core_commit": "c18d957c26bdecd411bdfedfd4b6ce15f0c5bcb6",
+  "filename": "curl-impersonate--2.4.2.sequoia.bottle.tar.gz",
+  "formula_sha256": "42e60ce430cdaf281e46db9db9422e311f5f61701ddcd7ab38cca14db0f979a7",
   "license": {
     "all_of": [
       "MIT",
@@ -27,11 +27,11 @@
     ]
   },
   "name": "curl-impersonate",
-  "pkg_version": "2.4.1",
-  "recipe_sha256": "5369ccd929b14df9b1ee3044235e491599573153768e600e3d94509687fa3e21",
-  "release": "intel-47741025011-1-curl-impersonate",
+  "pkg_version": "2.4.2",
+  "recipe_sha256": "c389a3f30976e1dcbdf4c85fb9b50b8816b1cc7b245e31c3fa9488f3c5017afb",
+  "release": "intel-47940763619-1-curl-impersonate",
   "revision": 0,
-  "run_id": "47741025011",
+  "run_id": "47940763619",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -40,15 +40,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "22b3f8ebd5362f4f83e112211cb32eb4431a8bb520344faee53f9198db6894d9",
-  "size": 7048253,
+  "sha256": "0780ef333760af0678c5c1b3121b085eb011b803246791422930481278b3acd7",
+  "size": 7049762,
   "source": {
-    "filename": "curl-impersonate--2.4.1.sources.tar.gz",
-    "sha256": "c8c20949c8e2239391637c96bc34de7316d9cd83faa9c3893345ccb12b2de10d",
-    "size": 89928056
+    "filename": "curl-impersonate--2.4.2.sources.tar.gz",
+    "sha256": "b4e6d9b4951682045f000d278115c9000a26305e1ec6d43f6d950e7b41fe5bb3",
+    "size": 89928904
   },
   "tag": "sequoia",
-  "version": "2.4.1",
+  "version": "2.4.2",
   "version_scheme": 0,
-  "workflow_commit": "770e268fbf1ee66e69f76327e4a5d146cbfcf1cc"
+  "workflow_commit": "324120b1cdef6b60001141bc6fe972252a4cb680"
 }
