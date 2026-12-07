@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "4487694e4e830b9306b395546b075c0673907b71",
+  "brew_commit": "50a67431c7490558a79f20fa351e7d5319282629",
   "cellar": "any",
-  "core_commit": "4efbbf09f857d63d116c435273f1dc79d44753c3",
-  "filename": "exiftool--13.65.sequoia.bottle.tar.gz",
-  "formula_sha256": "cbfedd0873ded5b33da70d69ceee147838da32d1242341c2f3e3767b2277e426",
+  "core_commit": "e2b5ab27ef45056784cfb28fd3409f29918ad082",
+  "filename": "exiftool--13.66.sequoia.bottle.tar.gz",
+  "formula_sha256": "49c117020e2ca9439b3a6976bf0730fa54ef6b09c35fe208f933ffc2f11c0d80",
   "license": {
     "any_of": [
       "Artistic-1.0-Perl",
@@ -12,11 +12,11 @@
     ]
   },
   "name": "exiftool",
-  "pkg_version": "13.65",
-  "recipe_sha256": "8c85db1b4a514700443e8984454138e29ab8878c985ff84cc21c3549104c09d2",
-  "release": "intel-47394062626-1-exiftool",
+  "pkg_version": "13.66",
+  "recipe_sha256": "f7062f078e763f01028fec70ab24b007ee5b87a39f1a519fad1c99c65fffcb32",
+  "release": "intel-47741025011-1-exiftool",
   "revision": 0,
-  "run_id": "47394062626",
+  "run_id": "47741025011",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -30,15 +30,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "05d261f44093160a207812554f6c881b1503fbf7bfb6d3adbc1ca3191b526675",
-  "size": 8606596,
+  "sha256": "fb355a41e5a0b04adbf1887783d3e40a1db97f993babf472eb594fc307ee9eb1",
+  "size": 8618556,
   "source": {
-    "filename": "exiftool--13.65.sources.tar.gz",
-    "sha256": "e6e63338a8d583f13613b633dc6628f323b9581968932dfdc049695d5e7159b9",
-    "size": 20703233
+    "filename": "exiftool--13.66.sources.tar.gz",
+    "sha256": "1d283bfc8c755b44114022a9c4e847c36ffab758ac224450bc01673252645a6f",
+    "size": 20709856
   },
   "tag": "sequoia",
-  "version": "13.65",
+  "version": "13.66",
   "version_scheme": 0,
-  "workflow_commit": "c604f5ccd2c3664d8bacfa0529b85d84f9a639a2"
+  "workflow_commit": "770e268fbf1ee66e69f76327e4a5d146cbfcf1cc"
 }
