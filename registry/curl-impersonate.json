@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "d9f238c27481dac706d9cf7754673c170c7b676c",
+  "brew_commit": "50a67431c7490558a79f20fa351e7d5319282629",
   "cellar": "any",
-  "core_commit": "dd43805e3cd3f5c3281d0463eb4531dd15ab08ed",
-  "filename": "curl-impersonate--2.4.0.sequoia.bottle.tar.gz",
-  "formula_sha256": "c91e5c0169d6c530c9a2ce44756ce13f53f07db993ea28d0fd16b064981a7eb0",
+  "core_commit": "e2b5ab27ef45056784cfb28fd3409f29918ad082",
+  "filename": "curl-impersonate--2.4.1.sequoia.bottle.tar.gz",
+  "formula_sha256": "6fe7788e074e6ada00f2ee5e4af090c0c47c0b41fbc56afabe9bfad3a2793f55",
   "license": {
     "all_of": [
       "MIT",
@@ -27,11 +27,11 @@
     ]
   },
   "name": "curl-impersonate",
-  "pkg_version": "2.4.0",
-  "recipe_sha256": "76fe4aef344abd0f8bd39e044363b6a1d99b8bce812f9edb9c1f85959470f285",
-  "release": "intel-47718676197-1-curl-impersonate",
+  "pkg_version": "2.4.1",
+  "recipe_sha256": "5369ccd929b14df9b1ee3044235e491599573153768e600e3d94509687fa3e21",
+  "release": "intel-47741025011-1-curl-impersonate",
   "revision": 0,
-  "run_id": "47718676197",
+  "run_id": "47741025011",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -40,15 +40,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "6b48d5bb950eb8ad04e6c7e2a29c6f11584eaa56cbd9a6b96e0a8cf2d3553602",
-  "size": 7048173,
+  "sha256": "22b3f8ebd5362f4f83e112211cb32eb4431a8bb520344faee53f9198db6894d9",
+  "size": 7048253,
   "source": {
-    "filename": "curl-impersonate--2.4.0.sources.tar.gz",
-    "sha256": "5c4cc8cef1375641892d61d524384c5c2a30f71a8b96b1da900e5666fd456400",
-    "size": 89925638
+    "filename": "curl-impersonate--2.4.1.sources.tar.gz",
+    "sha256": "c8c20949c8e2239391637c96bc34de7316d9cd83faa9c3893345ccb12b2de10d",
+    "size": 89928056
   },
   "tag": "sequoia",
-  "version": "2.4.0",
+  "version": "2.4.1",
   "version_scheme": 0,
-  "workflow_commit": "39216e03690697f623c3d9cccdff6b181c97b6f2"
+  "workflow_commit": "770e268fbf1ee66e69f76327e4a5d146cbfcf1cc"
 }
