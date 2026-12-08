@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
+  "brew_commit": "620889dbac43742a96a82d30255b698796a75348",
   "cellar": "any",
-  "core_commit": "5070013854978560d932464f57436e46b5eab845",
-  "filename": "sqlite--3.54.1.sequoia.bottle.tar.gz",
-  "formula_sha256": "d0c92c711c6d304aeae7b32a61bb8c1be414e21e439219ead49e5d072a32cf34",
+  "core_commit": "49451496e64b1e56a22513d1540a1f52b8ab9c87",
+  "filename": "sqlite--3.55.0.sequoia.bottle.tar.gz",
+  "formula_sha256": "b63ab8a1baec3db7da45b1854b017f2aec37ba9735200815ad423cae7a3846b7",
   "license": "blessing",
   "name": "sqlite",
-  "pkg_version": "3.54.1",
-  "recipe_sha256": "4ceaec4c367861777b473fdcd8041805a845af65e26068ca381d8969fcfaae68",
-  "release": "intel-47511092783-1-sqlite",
+  "pkg_version": "3.55.0",
+  "recipe_sha256": "a01736a7ef5cfc24d2f7828b16e759909b28854b991a42b3acc31cc12c3a273d",
+  "release": "intel-48189320904-1-sqlite",
   "revision": 0,
-  "run_id": "47511092783",
+  "run_id": "48189320904",
   "runtime_dependencies": [
     {
       "formula_sha256": "fd64c83fb1998710ca1ec5a3e711061934c86315a73994370033ea2e7996a971",
@@ -20,15 +20,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "d1a13bb2ded399485d83d80488677c4b7cb2983751a6cd97608cd3682c57bc96",
-  "size": 1860671,
+  "sha256": "348902748db83c7f46207860ca98cd0f9b35eedf9a9ae2c132b29e30ee0eb214",
+  "size": 1900502,
   "source": {
-    "filename": "sqlite--3.54.1.sources.tar.gz",
-    "sha256": "c40e5ae69cda4398cbf580d1de019f91bae4138a043a467a7bc81a2525ecf52d",
-    "size": 3339747
+    "filename": "sqlite--3.55.0.sources.tar.gz",
+    "sha256": "718fa3f66a313e2d0e48e4409cf93f699822078b048a612d0686982d288bca48",
+    "size": 3425842
   },
   "tag": "sequoia",
-  "version": "3.54.1",
+  "version": "3.55.0",
   "version_scheme": 0,
-  "workflow_commit": "6e0e1ca4d8495644677bfd30ddc7bb06bf45ea2a"
+  "workflow_commit": "faee7d22ac749f8a4c961aaf76bc9e62fc2e3db9"
 }
