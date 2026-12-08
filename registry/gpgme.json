@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "50a67431c7490558a79f20fa351e7d5319282629",
+  "brew_commit": "80d61bb6f2b3fcd63005e14c4bd5752ca7a81cf1",
   "cellar": "any",
-  "core_commit": "e2b5ab27ef45056784cfb28fd3409f29918ad082",
+  "core_commit": "c18d957c26bdecd411bdfedfd4b6ce15f0c5bcb6",
   "filename": "gpgme--2.3.1.sequoia.bottle.tar.gz",
   "formula_sha256": "537b946299d68a06e4e4b7018bf1e01eff1f42eac03634e5ec360ce4eb80bf34",
   "license": "LGPL-2.1-or-later",
   "name": "gpgme",
   "pkg_version": "2.3.1",
   "recipe_sha256": "d70271192b0104cf29f7e09a478da3cb2f66d9622a06b8423bdefe190fca6ebb",
-  "release": "intel-47770800106-1-gpgme",
+  "release": "intel-47956907102-1-gpgme",
   "revision": 0,
-  "run_id": "47770800106",
+  "run_id": "47956907102",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -49,9 +49,9 @@
       "pkg_version": "3.0.2"
     },
     {
-      "formula_sha256": "7e393cae80f1dbf54a26ffce27ea02c04ecda1f27edc29be0822dab6dbc3bb4e",
+      "formula_sha256": "bcaf1d57a93423ab37372e8f71e46918f57f8520db5fe86aac7c8b8ed49a47cb",
       "name": "libgcrypt",
-      "pkg_version": "1.12.4"
+      "pkg_version": "1.12.5"
     },
     {
       "formula_sha256": "aaa7f2616d3b56bb63bebefa73b59820d736625713b67c565207d5cf88b28ee6",
@@ -110,15 +110,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "3ff5817294e295c5df39a0f1bf35700c88d4dffeed35b1cdd220eba1b0eacec2",
-  "size": 787645,
+  "sha256": "bbcd82a3837f95837cecd4b9d4b10ebf5e8e156b36ff98cf146ba03dae813969",
+  "size": 787625,
   "source": {
     "filename": "gpgme--2.3.1.sources.tar.gz",
-    "sha256": "db689074332a7680702b2ef53450289c2965376b91a2768144b64d2803596053",
-    "size": 1444333
+    "sha256": "4e51d048fcdef09ac1ce5720e20a07a6d377eca9a2a86f8e7298ce5e957d3c3f",
+    "size": 1444343
   },
   "tag": "sequoia",
   "version": "2.3.1",
   "version_scheme": 0,
-  "workflow_commit": "e9940aa32c82225782d9aefc7c1d537083268583"
+  "workflow_commit": "c78a179d2a9e3a0790ed2a386431f3776a5cde19"
 }
