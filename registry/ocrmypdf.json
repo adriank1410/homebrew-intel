@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "aeb8a4a5532eff946cd04ee7cd26dcbfa601903d",
+  "brew_commit": "80d61bb6f2b3fcd63005e14c4bd5752ca7a81cf1",
   "cellar": "any",
-  "core_commit": "0e822ad536242c3c6ef1e5f57a3f680db0b06c11",
-  "filename": "ocrmypdf--17.15.0.sequoia.bottle.tar.gz",
-  "formula_sha256": "7a12c92497095ed5e30cdb465b3a598856f1bac9c8a1aa94190dd06b3cc1aa1d",
+  "core_commit": "c18d957c26bdecd411bdfedfd4b6ce15f0c5bcb6",
+  "filename": "ocrmypdf--17.15.1.sequoia.bottle.tar.gz",
+  "formula_sha256": "fdb3ae16a9a3418128e4ec253690c8c22dcf17193c33e46674978076451ff88c",
   "license": "MPL-2.0",
   "name": "ocrmypdf",
-  "pkg_version": "17.15.0",
-  "recipe_sha256": "b70c26744834dc5ec3aaf6aa5eb00359b63c07f577ea84fc1402a100b29b058c",
-  "release": "intel-47825238473-1-ocrmypdf",
+  "pkg_version": "17.15.1",
+  "recipe_sha256": "c385088fb6f673f283597628d60c79d270c93200b27b8850b2d4152db8169777",
+  "release": "intel-47947032328-1-ocrmypdf",
   "revision": 0,
-  "run_id": "47825238473",
+  "run_id": "47947032328",
   "runtime_dependencies": [
     {
       "formula_sha256": "ad84a874abb643daff4ecda98fe1be0f0f204f150702a912b50d38aadec5e4d3",
@@ -279,7 +279,7 @@
       "pkg_version": "4.1.1"
     },
     {
-      "formula_sha256": "98fc7a3d7684769be053edc2bb83f667868ddbe85bb9bd0994e1ce628f47f63a",
+      "formula_sha256": "4d7c73759fa08d01078c286c33e9a4b3508db16d596fefa8c5d10ff191cb23c7",
       "name": "opus",
       "pkg_version": "1.6.1"
     },
@@ -405,15 +405,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "98e9891d42d323611835d5d370027ab27b32b0310a7901d822a3ba74d55ee32b",
-  "size": 18324465,
+  "sha256": "f832937c07229ad12b51a7516d91ac1295e827e06706c8fb357a4f812e25c8a7",
+  "size": 18333259,
   "source": {
-    "filename": "ocrmypdf--17.15.0.sources.tar.gz",
-    "sha256": "36a46c32d510513dd172845412b25ef50f34b28096ddde7a3428ed43fff31270",
-    "size": 82518484
+    "filename": "ocrmypdf--17.15.1.sources.tar.gz",
+    "sha256": "55d65b308c78a32db6e4e4c1e2c116cbe4bb4af165865b340af23b3187ef8814",
+    "size": 82545259
   },
   "tag": "sequoia",
-  "version": "17.15.0",
+  "version": "17.15.1",
   "version_scheme": 0,
-  "workflow_commit": "eff3aec52a91d0fdcf537d8ad7e9a8a0149cad88"
+  "workflow_commit": "e64ed011abd85e2efb9091b9960fa91504c4c86d"
 }
