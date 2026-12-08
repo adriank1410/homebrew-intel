@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "aeb8a4a5532eff946cd04ee7cd26dcbfa601903d",
+  "brew_commit": "80d61bb6f2b3fcd63005e14c4bd5752ca7a81cf1",
   "cellar": "any",
-  "core_commit": "0e822ad536242c3c6ef1e5f57a3f680db0b06c11",
+  "core_commit": "c18d957c26bdecd411bdfedfd4b6ce15f0c5bcb6",
   "filename": "yt-dlp--2026.12.6.sequoia.bottle.tar.gz",
   "formula_sha256": "caf686086aac738925815f5b4c86a26ead961a450bcc971afcce95f5a683cfda",
   "license": "Unlicense",
   "name": "yt-dlp",
   "pkg_version": "2026.12.6",
   "recipe_sha256": "b25d969271bf392a2da4ceaa16c8bb87aabf4a06ffa3cdc8a4e9a998335539df",
-  "release": "intel-47825238473-1-yt-dlp",
+  "release": "intel-47947032328-1-yt-dlp",
   "revision": 0,
-  "run_id": "47825238473",
+  "run_id": "47947032328",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -29,9 +29,9 @@
       "pkg_version": "2.1.1_1"
     },
     {
-      "formula_sha256": "6fe7788e074e6ada00f2ee5e4af090c0c47c0b41fbc56afabe9bfad3a2793f55",
+      "formula_sha256": "42e60ce430cdaf281e46db9db9422e311f5f61701ddcd7ab38cca14db0f979a7",
       "name": "curl-impersonate",
-      "pkg_version": "2.4.1"
+      "pkg_version": "2.4.2"
     },
     {
       "formula_sha256": "c91bf6f4c1f623633310010b68d85d39a65a5d993e3c5b9aa9df99558fa580fe",
@@ -115,15 +115,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "74d7ef1b16210e489d9c86911b4dd5a83fe92ee7661119195adca6da5538673b",
-  "size": 5577261,
+  "sha256": "3d1afd57241d0eff18a357a9eecc94d3cbe50ede32ce3e4d52ee0b061318edef",
+  "size": 5576756,
   "source": {
     "filename": "yt-dlp--2026.12.6.sources.tar.gz",
-    "sha256": "ce8d2c299c252db4af89e85c8db866f62f133b1149d652a4030b3bc28b59c994",
+    "sha256": "b374c8fc0117ad9c2516743c73e510ceec9578866ec87d770d825feab34579e0",
     "size": 18197321
   },
   "tag": "sequoia",
   "version": "2026.12.6",
   "version_scheme": 0,
-  "workflow_commit": "eff3aec52a91d0fdcf537d8ad7e9a8a0149cad88"
+  "workflow_commit": "e64ed011abd85e2efb9091b9960fa91504c4c86d"
 }
