@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1cb0bdd8711f9c5e3795b271ad73750d42355755",
+  "brew_commit": "a90e60b7ab6acf063fd586d4cf4236f0103c0639",
   "cellar": "any",
-  "core_commit": "4707dbcbf6457b1735ca94d94a9a8fa70506cb9c",
-  "filename": "libksba--1.9.1.sequoia.bottle.tar.gz",
-  "formula_sha256": "62962cb79d6cee652cac1eaf6d0a2cdd5ded21c27831b7cfcfb5ac79b6f267eb",
+  "core_commit": "40282308baf83e7dab3e4a52f3e281c74afa8e4a",
+  "filename": "libksba--1.9.2.sequoia.bottle.tar.gz",
+  "formula_sha256": "2cd01c65cf4c1739dfeb9b24bfc2b0d50994da58e539ede0e84d1d7d2c2bc586",
   "license": {
     "any_of": [
       "LGPL-3.0-or-later",
@@ -12,11 +12,11 @@
     ]
   },
   "name": "libksba",
-  "pkg_version": "1.9.1",
-  "recipe_sha256": "ea4ca21ff52abd8de21d0011e118eb1eab7fb4cb7c08b718981fb1c83fd83f8f",
-  "release": "intel-47029043287-1-libksba",
+  "pkg_version": "1.9.2",
+  "recipe_sha256": "069766f1f6ec50a6b859114f4d8128c7d011ea449c54909178b67804b15ca9a7",
+  "release": "intel-48046294387-1-libksba",
   "revision": 0,
-  "run_id": "47029043287",
+  "run_id": "48046294387",
   "runtime_dependencies": [
     {
       "formula_sha256": "8a73e85d8ff0a88024b482ccbe8332e323459cfb95702c926d07b1a1188e88e5",
@@ -40,15 +40,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "3031ea6f975fc486c045e51ee1ff8bdf9f067483dd83e24e0cda3fb68e375d3d",
-  "size": 199782,
+  "sha256": "6afc0806af26f36bf03f7976852a707a6377e33b983943b2273a442c4cae803f",
+  "size": 200329,
   "source": {
-    "filename": "libksba--1.9.1.sources.tar.gz",
-    "sha256": "f8f2c0df296ef61c0d7ef542d3bda46867969da9ae2b150466a4902e5ddcf2a3",
-    "size": 792041
+    "filename": "libksba--1.9.2.sources.tar.gz",
+    "sha256": "ba155206505bd5fcacce68c745ec02656a7aaea19422e263e8329fe0ab091743",
+    "size": 792292
   },
   "tag": "sequoia",
-  "version": "1.9.1",
+  "version": "1.9.2",
   "version_scheme": 0,
-  "workflow_commit": "82c4937c998b561bc2d60190f48627de8f4e5645"
+  "workflow_commit": "74210fe53ff86902fc02fa64f465894897289b42"
 }
