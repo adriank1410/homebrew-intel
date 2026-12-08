@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "d9f238c27481dac706d9cf7754673c170c7b676c",
+  "brew_commit": "a90e60b7ab6acf063fd586d4cf4236f0103c0639",
   "cellar": "any_skip_relocation",
-  "core_commit": "dd43805e3cd3f5c3281d0463eb4531dd15ab08ed",
-  "filename": "pipx--1.19.2.sequoia.bottle.tar.gz",
-  "formula_sha256": "20d29a5f2b99cdbb059c5eb5b980918e253aeb818a59b7874900b31b4ef54403",
+  "core_commit": "40282308baf83e7dab3e4a52f3e281c74afa8e4a",
+  "filename": "pipx--1.19.3.sequoia.bottle.tar.gz",
+  "formula_sha256": "bb46ef73fe0b36fc8268cf2376b2d30b5ec0d6536f5f97f6b911ebd75d6abeb6",
   "license": "MIT",
   "name": "pipx",
-  "pkg_version": "1.19.2",
-  "recipe_sha256": "45e9b96ae6e66fbeb7404f098ffb74fb32d843a978c0590670305b8b300b621a",
-  "release": "intel-47718676197-1-pipx",
+  "pkg_version": "1.19.3",
+  "recipe_sha256": "d66afedb58783a4d2e33f95dc540e4330ab2473f70b40894269b10516c4a3a61",
+  "release": "intel-48046294387-1-pipx",
   "revision": 0,
-  "run_id": "47718676197",
+  "run_id": "48046294387",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -60,15 +60,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "dd94d4cc48e1bc99179370eb6cac5fafcb1dab1d9974ac6adc9887cf99de7c16",
-  "size": 831574,
+  "sha256": "c1e3c3981fe652c6e2122e6c59eb5d8f607ac34dc8c5e10fd3f69ab60e9fad59",
+  "size": 903304,
   "source": {
-    "filename": "pipx--1.19.2.sources.tar.gz",
-    "sha256": "3fb88741adf9e49bb40819fa4751c5892646fcfc77804698dcd275af00c32434",
-    "size": 2129166
+    "filename": "pipx--1.19.3.sources.tar.gz",
+    "sha256": "51ccf97e1397cc025724307c11a1d0071591ca88375e1080c98f6ae220f0401e",
+    "size": 2202462
   },
   "tag": "sequoia",
-  "version": "1.19.2",
+  "version": "1.19.3",
   "version_scheme": 0,
-  "workflow_commit": "39216e03690697f623c3d9cccdff6b181c97b6f2"
+  "workflow_commit": "74210fe53ff86902fc02fa64f465894897289b42"
 }
