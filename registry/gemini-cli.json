@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "aeb8a4a5532eff946cd04ee7cd26dcbfa601903d",
+  "brew_commit": "620889dbac43742a96a82d30255b698796a75348",
   "cellar": "any_skip_relocation",
-  "core_commit": "0e822ad536242c3c6ef1e5f57a3f680db0b06c11",
-  "filename": "gemini-cli--0.72.0.sequoia.bottle.tar.gz",
-  "formula_sha256": "59a8f42b415d4e88f393d49fc042be49cfe53852563735ccb60da72959b427fe",
+  "core_commit": "49451496e64b1e56a22513d1540a1f52b8ab9c87",
+  "filename": "gemini-cli--0.72.1.sequoia.bottle.tar.gz",
+  "formula_sha256": "3c8e4a78f2a76a64295e74a75dae2201ff54c8b1d90d735461ef824c42a6ccd3",
   "license": "Apache-2.0",
   "name": "gemini-cli",
-  "pkg_version": "0.72.0",
-  "recipe_sha256": "169494599fcee46a7e973ac0bd4473fb5a66803884f55e6b27e4d305c82b3107",
-  "release": "intel-47825238473-1-gemini-cli",
+  "pkg_version": "0.72.1",
+  "recipe_sha256": "1682564c9583fe0a11f752f40b014f1fbefd740461dcc1dc224c7c8e37da6251",
+  "release": "intel-48253137234-1-gemini-cli",
   "revision": 0,
-  "run_id": "47825238473",
+  "run_id": "48253137234",
   "runtime_dependencies": [
     {
       "formula_sha256": "663560c5e804e5a3de8de56112b5015d6e8e68db9c417f59e5027270709021ef",
@@ -114,9 +114,9 @@
       "pkg_version": "9.5.1"
     },
     {
-      "formula_sha256": "d0c92c711c6d304aeae7b32a61bb8c1be414e21e439219ead49e5d072a32cf34",
+      "formula_sha256": "b63ab8a1baec3db7da45b1854b017f2aec37ba9735200815ad423cae7a3846b7",
       "name": "sqlite",
-      "pkg_version": "3.54.1"
+      "pkg_version": "3.55.0"
     },
     {
       "formula_sha256": "d98a0f47f33b4d36b004de16d1ae52865d2cbbf531bd276c0647742bf1c75143",
@@ -135,15 +135,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "25b3517b8401ad799e4d5711dba3b0359faf081f0b34a7ac77c2714560155429",
-  "size": 21597668,
+  "sha256": "a4a852c3c7457ed438e916c4bf21123fe9eacf548f8a532bc813345de35ecc04",
+  "size": 25801595,
   "source": {
-    "filename": "gemini-cli--0.72.0.sources.tar.gz",
-    "sha256": "78bbbf9af63851a1f2d236e22f6cd6991b042461a7a9341fcee032f0cd34a1d6",
-    "size": 20908552
+    "filename": "gemini-cli--0.72.1.sources.tar.gz",
+    "sha256": "5b3aafbe1123b4321db08d2534e7319bd74aba358d81584f3e0f04eaea15c0f0",
+    "size": 25062875
   },
   "tag": "sequoia",
-  "version": "0.72.0",
+  "version": "0.72.1",
   "version_scheme": 0,
-  "workflow_commit": "eff3aec52a91d0fdcf537d8ad7e9a8a0149cad88"
+  "workflow_commit": "9c0753968faf8c8eba7c781bef19d04d0cd80d0a"
 }
