@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "50a67431c7490558a79f20fa351e7d5319282629",
+  "brew_commit": "620889dbac43742a96a82d30255b698796a75348",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "e2b5ab27ef45056784cfb28fd3409f29918ad082",
-  "filename": "transmission-cli--4.1.4.sequoia.bottle.tar.gz",
-  "formula_sha256": "3e024661d59c0e8d00f4be6a116994e7538f0547d0bcb8a02ce57cb43f935be6",
+  "core_commit": "49451496e64b1e56a22513d1540a1f52b8ab9c87",
+  "filename": "transmission-cli--4.1.5.sequoia.bottle.tar.gz",
+  "formula_sha256": "40adfa286918be9500ac3f97dad4ee17e14bd436e575dcdf23520a94b430f069",
   "license": {
     "any_of": [
       "GPL-2.0-only",
@@ -12,11 +12,11 @@
     ]
   },
   "name": "transmission-cli",
-  "pkg_version": "4.1.4",
-  "recipe_sha256": "af191a16610c3c9034d0882fed47c821e94a33a7a82307ecf7b256bf59968613",
-  "release": "intel-47741025011-1-transmission-cli",
+  "pkg_version": "4.1.5",
+  "recipe_sha256": "b328bddda7baac5a97c0a66eaa670041744feb76be8dac2b3f0896d842c7d604",
+  "release": "intel-48189320904-1-transmission-cli",
   "revision": 0,
-  "run_id": "47741025011",
+  "run_id": "48189320904",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -45,15 +45,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "bdfc10a93aac68f0a24f73847d5e5499924c2b1048e133b32250649c2d9eb68a",
-  "size": 5795735,
+  "sha256": "8ae709282d4b6dc3aa609a26b8870b385de43622ae9b78ef808c9a59f0bfea45",
+  "size": 5831122,
   "source": {
-    "filename": "transmission-cli--4.1.4.sources.tar.gz",
-    "sha256": "2c3e701c4f47f08a0c8fd823eabb4519b08d772f02c54cdf431c018418fa50e2",
-    "size": 11929574
+    "filename": "transmission-cli--4.1.5.sources.tar.gz",
+    "sha256": "eb144d772668e999b18f1596efd28391aa43c9325770e06cdfbc97b8349f9906",
+    "size": 12245507
   },
   "tag": "sequoia",
-  "version": "4.1.4",
+  "version": "4.1.5",
   "version_scheme": 0,
-  "workflow_commit": "770e268fbf1ee66e69f76327e4a5d146cbfcf1cc"
+  "workflow_commit": "faee7d22ac749f8a4c961aaf76bc9e62fc2e3db9"
 }
