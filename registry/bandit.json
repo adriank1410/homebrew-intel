@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "d9f238c27481dac706d9cf7754673c170c7b676c",
+  "brew_commit": "620889dbac43742a96a82d30255b698796a75348",
   "cellar": "any",
-  "core_commit": "dd43805e3cd3f5c3281d0463eb4531dd15ab08ed",
+  "core_commit": "49451496e64b1e56a22513d1540a1f52b8ab9c87",
   "filename": "bandit--1.9.4_1.sequoia.bottle.tar.gz",
   "formula_sha256": "a15623afdff4709da5f94957216c969cc0c5cc66501471db1c952e00209c267d",
   "license": "Apache-2.0",
   "name": "bandit",
   "pkg_version": "1.9.4_1",
   "recipe_sha256": "f73724a571176f3d7f5f2f6297180162791091cedbbb33723efb15e90caeda9f",
-  "release": "intel-47718676197-1-bandit",
+  "release": "intel-48214099101-1-bandit",
   "revision": 1,
-  "run_id": "47718676197",
+  "run_id": "48214099101",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -49,9 +49,9 @@
       "pkg_version": "8.3.6"
     },
     {
-      "formula_sha256": "d0c92c711c6d304aeae7b32a61bb8c1be414e21e439219ead49e5d072a32cf34",
+      "formula_sha256": "b63ab8a1baec3db7da45b1854b017f2aec37ba9735200815ad423cae7a3846b7",
       "name": "sqlite",
-      "pkg_version": "3.54.1"
+      "pkg_version": "3.55.0"
     },
     {
       "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
@@ -65,15 +65,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "43a0e70a84100323967abaabbce13f72d15bfde19949d9d919842fa4ca1d4424",
-  "size": 1669744,
+  "sha256": "62c0b9dab563840ac07481bc2ac11f21c21b2149e7f7338f351c22247c581583",
+  "size": 1669704,
   "source": {
     "filename": "bandit--1.9.4_1.sources.tar.gz",
-    "sha256": "5d356577c7ec5cacc7e1f76fdb05e58f13d2bbd1329e8b39f5e91f946c4f0464",
-    "size": 10228099
+    "sha256": "654a579fd4c047a57836e959f661571e51e49b1d26432ef91e74c5a10c63140a",
+    "size": 10228101
   },
   "tag": "sequoia",
   "version": "1.9.4",
   "version_scheme": 0,
-  "workflow_commit": "39216e03690697f623c3d9cccdff6b181c97b6f2"
+  "workflow_commit": "c0621535a4cdb27ec00cf747b43e1c6e491db64f"
 }
