@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "aeb8a4a5532eff946cd04ee7cd26dcbfa601903d",
+  "brew_commit": "2cc5a68daea07522b440bb5572df76ba67b83141",
   "cellar": "any",
-  "core_commit": "0e822ad536242c3c6ef1e5f57a3f680db0b06c11",
+  "core_commit": "eab77d0be9ac678b40c42c7cd4204b743ecf0e9d",
   "filename": "qtgraphs--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "8a45a649be03a1560ef90ed86bf5153ba736b7fdf1e107e8ca037223b04e096c",
   "license": {
@@ -14,9 +14,9 @@
   "name": "qtgraphs",
   "pkg_version": "6.12.1",
   "recipe_sha256": "56b9ac3d46d805e165480366c98439159019ab430cdac2479de8c36cce02e0c2",
-  "release": "intel-47847040815-1-qtgraphs",
+  "release": "intel-48425131186-1-qtgraphs",
   "revision": 0,
-  "run_id": "47847040815",
+  "run_id": "48425131186",
   "runtime_dependencies": [
     {
       "formula_sha256": "c3ddd3bb2bfad8a11175df25c044458713a1d966ad8fb25bcbbfb00e7c65eb9e",
@@ -39,9 +39,9 @@
       "pkg_version": "1.18.6"
     },
     {
-      "formula_sha256": "9ee6281d3518015e77f2700b0b6dd72c4a0233db806fc2428c778f58523aaace",
+      "formula_sha256": "215cc3675ec32799f698af26f430e3163a0261e0eb8baae8d36dca320c6319eb",
       "name": "dbus",
-      "pkg_version": "1.16.4"
+      "pkg_version": "1.16.6"
     },
     {
       "formula_sha256": "f19782b9b72f4eb9d340dc7e733368c0545b21620fa4f6f60e1ac0f053f4ec4c",
@@ -215,15 +215,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "14923eef53712a5cefcc0b78443c2a0d1a0e8cc0ed29666ec168b7f5ed215a27",
-  "size": 1324076,
+  "sha256": "ab79047ab5061df029b7b6357169ea1bdc9c2f209b08f0c4b5e85c304c6a29e9",
+  "size": 1324098,
   "source": {
     "filename": "qtgraphs--6.12.1.sources.tar.gz",
-    "sha256": "f65f76fc91dc046f7fb8053f59b316d4fced9b40def2d1737187e82e453a58e8",
-    "size": 9352697
+    "sha256": "4ba15c7224632f83555aa79c26dfcb9c6b06bc8d3496b44fb96d0ea486140500",
+    "size": 9352701
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "1d0178e7ea7f0641b0dd650686ca8de5c45b627f"
+  "workflow_commit": "32800beef662417772aab80b235694898b997ea7"
 }
