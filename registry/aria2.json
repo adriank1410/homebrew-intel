@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "d9f238c27481dac706d9cf7754673c170c7b676c",
+  "brew_commit": "620889dbac43742a96a82d30255b698796a75348",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "dd43805e3cd3f5c3281d0463eb4531dd15ab08ed",
+  "core_commit": "49451496e64b1e56a22513d1540a1f52b8ab9c87",
   "filename": "aria2--1.37.0_3.sequoia.bottle.tar.gz",
   "formula_sha256": "55ec9efe9b21b7237c155de9e862fdae57adb73987f924a294c2bc2f6e572f13",
   "license": "GPL-2.0-or-later",
   "name": "aria2",
   "pkg_version": "1.37.0_3",
   "recipe_sha256": "e56d9531a03980d69b7c0da8aa356b1c0f176f991e3f36bdebbe706b1b7ed7d6",
-  "release": "intel-47718676197-1-aria2",
+  "release": "intel-48192871301-1-aria2",
   "revision": 3,
-  "run_id": "47718676197",
+  "run_id": "48192871301",
   "runtime_dependencies": [
     {
       "formula_sha256": "45a76b45880b4887fe1331583c0d16be809e7cb9cabe6b7648873c2d40c843cd",
@@ -54,21 +54,21 @@
       "pkg_version": "8.3.6"
     },
     {
-      "formula_sha256": "d0c92c711c6d304aeae7b32a61bb8c1be414e21e439219ead49e5d072a32cf34",
+      "formula_sha256": "b63ab8a1baec3db7da45b1854b017f2aec37ba9735200815ad423cae7a3846b7",
       "name": "sqlite",
-      "pkg_version": "3.54.1"
+      "pkg_version": "3.55.0"
     }
   ],
   "schema": 1,
-  "sha256": "52bd6467d89f86633590413210417b8358ebcdbed6b6210850d464a0fd36c367",
-  "size": 1768885,
+  "sha256": "eac8d67ecd9b94a49bfa228cf967c75e308cc17e8df373a9e413fc53f952e193",
+  "size": 1768846,
   "source": {
     "filename": "aria2--1.37.0_3.sources.tar.gz",
-    "sha256": "ebfcd5f6e356c7afa4db6009fb88a3cb72c7da08bcca10aff99189c0916027bb",
-    "size": 1721003
+    "sha256": "5aaddc5aa45e586c819936064c35af76eb5d90deef6e71a5cc9609a54825371d",
+    "size": 1721007
   },
   "tag": "sequoia",
   "version": "1.37.0",
   "version_scheme": 0,
-  "workflow_commit": "39216e03690697f623c3d9cccdff6b181c97b6f2"
+  "workflow_commit": "bef28c0449556a5ff2662ee9d403dad041eef448"
 }
