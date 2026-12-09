@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "50a67431c7490558a79f20fa351e7d5319282629",
+  "brew_commit": "2cc5a68daea07522b440bb5572df76ba67b83141",
   "cellar": "any",
-  "core_commit": "e2b5ab27ef45056784cfb28fd3409f29918ad082",
+  "core_commit": "eab77d0be9ac678b40c42c7cd4204b743ecf0e9d",
   "filename": "qtsvg--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "4799239391a89bebfb9ae6948d5b7e5f9c33be4549687b6dbcb4f5bb61a54aa5",
   "license": {
@@ -20,9 +20,9 @@
   "name": "qtsvg",
   "pkg_version": "6.12.1",
   "recipe_sha256": "d413303e1da08f6a73c612d0d4bf7c079bc4b1a40d7db83ee2292eb48e34bc34",
-  "release": "intel-47741025011-1-qtsvg",
+  "release": "intel-48355388029-1-qtsvg",
   "revision": 0,
-  "run_id": "47741025011",
+  "run_id": "48355388029",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -40,9 +40,9 @@
       "pkg_version": "1.18.6"
     },
     {
-      "formula_sha256": "9ee6281d3518015e77f2700b0b6dd72c4a0233db806fc2428c778f58523aaace",
+      "formula_sha256": "215cc3675ec32799f698af26f430e3163a0261e0eb8baae8d36dca320c6319eb",
       "name": "dbus",
-      "pkg_version": "1.16.4"
+      "pkg_version": "1.16.6"
     },
     {
       "formula_sha256": "f19782b9b72f4eb9d340dc7e733368c0545b21620fa4f6f60e1ac0f053f4ec4c",
@@ -191,15 +191,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "24788cc999d9734530869631464582e020568cb4a839bcb739474ad54fd84c1d",
-  "size": 320130,
+  "sha256": "65f8bb9a8b84569a210aed96cd56bea5575f7243307d66baf559621b7a87f1ec",
+  "size": 320111,
   "source": {
     "filename": "qtsvg--6.12.1.sources.tar.gz",
-    "sha256": "3c8e4ce96af841f74fe925a97009073aef750d780554dea0f3097ff391f64d1e",
-    "size": 2376966
+    "sha256": "8da376799c6b2f2046d3109cf2fa4b975fe75f48f7686f85d148bddfc36e0f75",
+    "size": 2376970
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "770e268fbf1ee66e69f76327e4a5d146cbfcf1cc"
+  "workflow_commit": "4198f6c1f90e6db3ccda81e827a88522c118ed3a"
 }
