@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "50a67431c7490558a79f20fa351e7d5319282629",
+  "brew_commit": "620889dbac43742a96a82d30255b698796a75348",
   "cellar": "any",
-  "core_commit": "e2b5ab27ef45056784cfb28fd3409f29918ad082",
+  "core_commit": "49451496e64b1e56a22513d1540a1f52b8ab9c87",
   "filename": "dnsperf--2.16.0_1.sequoia.bottle.tar.gz",
   "formula_sha256": "a893b4c8b7404cb22eedd948bd935d5ba5b48b9f5c31a0e7f7c70bcbbd26c436",
   "license": "Apache-2.0",
   "name": "dnsperf",
   "pkg_version": "2.16.0_1",
   "recipe_sha256": "ec244f51ecfb986e7ee9a74afc89cc03b78594d60f40bc64c2af6c143e2241ff",
-  "release": "intel-47741025011-1-dnsperf",
+  "release": "intel-48253137234-1-dnsperf",
   "revision": 1,
-  "run_id": "47741025011",
+  "run_id": "48253137234",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -59,9 +59,9 @@
       "pkg_version": "8.3.6"
     },
     {
-      "formula_sha256": "d0c92c711c6d304aeae7b32a61bb8c1be414e21e439219ead49e5d072a32cf34",
+      "formula_sha256": "b63ab8a1baec3db7da45b1854b017f2aec37ba9735200815ad423cae7a3846b7",
       "name": "sqlite",
-      "pkg_version": "3.54.1"
+      "pkg_version": "3.55.0"
     },
     {
       "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
@@ -75,15 +75,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "662420f8e6bb92a8b5835c9042e6f494f730fb38a86fc0a511b3de056b1da8e5",
-  "size": 132794,
+  "sha256": "da87f444e9b4e2e49adceb38249f50438a4479c143733c5fdfb08de878f66898",
+  "size": 132793,
   "source": {
     "filename": "dnsperf--2.16.0_1.sources.tar.gz",
-    "sha256": "66d0a8c0b23121c9768cd7b646e7e8bf0bf584bdd45657e1ff243e0091e9d10c",
-    "size": 486618
+    "sha256": "8cd5b31a7372c41fe80aa65b1e49e0571ee7ec33bfc39a2e3f8b21ab2da70cd8",
+    "size": 486629
   },
   "tag": "sequoia",
   "version": "2.16.0",
   "version_scheme": 0,
-  "workflow_commit": "770e268fbf1ee66e69f76327e4a5d146cbfcf1cc"
+  "workflow_commit": "9c0753968faf8c8eba7c781bef19d04d0cd80d0a"
 }
