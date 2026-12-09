@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "50a67431c7490558a79f20fa351e7d5319282629",
+  "brew_commit": "620889dbac43742a96a82d30255b698796a75348",
   "cellar": "any",
-  "core_commit": "e2b5ab27ef45056784cfb28fd3409f29918ad082",
+  "core_commit": "49451496e64b1e56a22513d1540a1f52b8ab9c87",
   "filename": "rust--1.100.1.sequoia.bottle.tar.gz",
   "formula_sha256": "9b0df82360ba189d7490045cbdcf715a91f560de85dd712b23b7b704432803b5",
   "license": {
@@ -14,9 +14,9 @@
   "name": "rust",
   "pkg_version": "1.100.1",
   "recipe_sha256": "e9801622f35e6007f9ecc3ce1d07a6a4aefdb0b96c4154b07fa58e64a6bc0561",
-  "release": "intel-47755066467-1-rust",
+  "release": "intel-48192871301-1-rust",
   "revision": 0,
-  "run_id": "47755066467",
+  "run_id": "48192871301",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -64,9 +64,9 @@
       "pkg_version": "8.3.6"
     },
     {
-      "formula_sha256": "d0c92c711c6d304aeae7b32a61bb8c1be414e21e439219ead49e5d072a32cf34",
+      "formula_sha256": "b63ab8a1baec3db7da45b1854b017f2aec37ba9735200815ad423cae7a3846b7",
       "name": "sqlite",
-      "pkg_version": "3.54.1"
+      "pkg_version": "3.55.0"
     },
     {
       "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
@@ -85,15 +85,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "515f4e23bbed9b68314ec08cc8f518700d51aa2800de141ea86a673746a0197e",
-  "size": 104046530,
+  "sha256": "557028d1af0264115f8d7829a5fec1879aef106e757b0c6bf37f2df9106ec8ae",
+  "size": 104046564,
   "source": {
     "filename": "rust--1.100.1.sources.tar.gz",
-    "sha256": "8bd8cc790f6db398d15c41b61eb66473955c70a65d1b2223721c90239cfbdb44",
-    "size": 655021803
+    "sha256": "5726d58534063a5d8edb33b7b8012c200cbc0b84f6b73c6c13e1c977d8f4f3ba",
+    "size": 655021816
   },
   "tag": "sequoia",
   "version": "1.100.1",
   "version_scheme": 0,
-  "workflow_commit": "3fc93f698288d2d9afc92e7cc9ae99258107e5c8"
+  "workflow_commit": "bef28c0449556a5ff2662ee9d403dad041eef448"
 }
