@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
+  "brew_commit": "620889dbac43742a96a82d30255b698796a75348",
   "cellar": "any",
-  "core_commit": "5070013854978560d932464f57436e46b5eab845",
+  "core_commit": "49451496e64b1e56a22513d1540a1f52b8ab9c87",
   "filename": "lnav--0.14.1.sequoia.bottle.tar.gz",
   "formula_sha256": "6fa9b57d7a881a7143c07154e453742d2522378c3cb08dbb354ce095e98a5c19",
   "license": "BSD-2-Clause",
   "name": "lnav",
   "pkg_version": "0.14.1",
   "recipe_sha256": "55c69ad0c585301200eec159d15912a0846d98ae62bac9a9ea1f32c6becfb100",
-  "release": "intel-47547048032-1-lnav",
+  "release": "intel-48214099101-1-lnav",
   "revision": 0,
-  "run_id": "47547048032",
+  "run_id": "48214099101",
   "runtime_dependencies": [
     {
       "formula_sha256": "74dac0368a01494523ff1410a1c25bc0cd37afe21e2d59533aee171ed042a18a",
@@ -44,9 +44,9 @@
       "pkg_version": "8.3.6"
     },
     {
-      "formula_sha256": "d0c92c711c6d304aeae7b32a61bb8c1be414e21e439219ead49e5d072a32cf34",
+      "formula_sha256": "b63ab8a1baec3db7da45b1854b017f2aec37ba9735200815ad423cae7a3846b7",
       "name": "sqlite",
-      "pkg_version": "3.54.1"
+      "pkg_version": "3.55.0"
     },
     {
       "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
@@ -60,15 +60,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "95975e724fdfae6c73e7a38e0736acb8a9830d9a3c80458b8f0a43d045720986",
-  "size": 14085879,
+  "sha256": "bc29b62ecc8a199d55691de9ac5abee19bab1bd189140b1ed39033e4e1f0f9b2",
+  "size": 14085861,
   "source": {
     "filename": "lnav--0.14.1.sources.tar.gz",
-    "sha256": "3c917d12a52bc148d38bcea0b7ad120c41953766b572abd27cde78eaf5671867",
-    "size": 27886345
+    "sha256": "f6e30977b30c5fccbd0087a448b3ce11d6df78f5a04a11fec2dad4d5044f5780",
+    "size": 27887710
   },
   "tag": "sequoia",
   "version": "0.14.1",
   "version_scheme": 0,
-  "workflow_commit": "91c61e6598d1939eb7fc607ae45432cc458e31e9"
+  "workflow_commit": "c0621535a4cdb27ec00cf747b43e1c6e491db64f"
 }
