@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "d9f238c27481dac706d9cf7754673c170c7b676c",
+  "brew_commit": "2cc5a68daea07522b440bb5572df76ba67b83141",
   "cellar": "any",
-  "core_commit": "dd43805e3cd3f5c3281d0463eb4531dd15ab08ed",
+  "core_commit": "eab77d0be9ac678b40c42c7cd4204b743ecf0e9d",
   "filename": "qtbase--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "39e4ff2100fc69eefaaef18f5cdcf25f414ac1a6090ab4ed0ba3a05814761e4e",
   "license": {
@@ -26,9 +26,9 @@
   "name": "qtbase",
   "pkg_version": "6.12.1",
   "recipe_sha256": "cee8c7e97674c366e94d70c4f41f3ecf479afb04bc6cc273161d8194b252b6b2",
-  "release": "intel-47706699127-1-qtbase",
+  "release": "intel-48298675733-1-qtbase",
   "revision": 0,
-  "run_id": "47706699127",
+  "run_id": "48298675733",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -46,9 +46,9 @@
       "pkg_version": "1.18.6"
     },
     {
-      "formula_sha256": "9ee6281d3518015e77f2700b0b6dd72c4a0233db806fc2428c778f58523aaace",
+      "formula_sha256": "215cc3675ec32799f698af26f430e3163a0261e0eb8baae8d36dca320c6319eb",
       "name": "dbus",
-      "pkg_version": "1.16.4"
+      "pkg_version": "1.16.6"
     },
     {
       "formula_sha256": "f19782b9b72f4eb9d340dc7e733368c0545b21620fa4f6f60e1ac0f053f4ec4c",
@@ -192,15 +192,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "d88f60b3da9302e1dc1bdf738fefecb85e724bc04031f0999027d459381431b1",
-  "size": 17702866,
+  "sha256": "36476122a5a618ecb883f35df435af72f68afa52f0e5815c545088e4f2563b2f",
+  "size": 17702836,
   "source": {
     "filename": "qtbase--6.12.1.sources.tar.gz",
-    "sha256": "b1bdd2abea48e6b8f7fcbfdcb844289871d647148961c4ed8d681241f08c3485",
-    "size": 51660194
+    "sha256": "33a752291941238d8afc65db98476dbec7de6b0f78f432e3b26b4d87a3c38fe2",
+    "size": 51660190
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "7a62b2905fc7824f249fffe1a9e8deb6287fccb0"
+  "workflow_commit": "4884ccdc26b42959c24da67cb9119e86f26f153e"
 }
