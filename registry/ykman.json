@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "aeb8a4a5532eff946cd04ee7cd26dcbfa601903d",
+  "brew_commit": "620889dbac43742a96a82d30255b698796a75348",
   "cellar": "any_skip_relocation",
-  "core_commit": "0e822ad536242c3c6ef1e5f57a3f680db0b06c11",
+  "core_commit": "49451496e64b1e56a22513d1540a1f52b8ab9c87",
   "filename": "ykman--5.9.2.sequoia.bottle.tar.gz",
   "formula_sha256": "4a59919e5793c019e60416f497500bf5c9b01e0e002f4d49dd74f6224bc40ad1",
   "license": "BSD-2-Clause",
   "name": "ykman",
   "pkg_version": "5.9.2",
   "recipe_sha256": "0c6dea0e2ab871ffea30bd4f5ced9311279a037a877408ef49c475e755e3c396",
-  "release": "intel-47825238473-1-ykman",
+  "release": "intel-48214099101-1-ykman",
   "revision": 0,
-  "run_id": "47825238473",
+  "run_id": "48214099101",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -59,9 +59,9 @@
       "pkg_version": "8.3.6"
     },
     {
-      "formula_sha256": "d0c92c711c6d304aeae7b32a61bb8c1be414e21e439219ead49e5d072a32cf34",
+      "formula_sha256": "b63ab8a1baec3db7da45b1854b017f2aec37ba9735200815ad423cae7a3846b7",
       "name": "sqlite",
-      "pkg_version": "3.54.1"
+      "pkg_version": "3.55.0"
     },
     {
       "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
@@ -75,15 +75,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "0b0fc77cc05c1fb624fe87f8a58fb2763760062b59dd848fa129eee927545f88",
-  "size": 974529,
+  "sha256": "674823ba1dcc6ac1fa5f4c1487e0f43c17c94acad25b65d186579cef6b727bec",
+  "size": 974488,
   "source": {
     "filename": "ykman--5.9.2.sources.tar.gz",
-    "sha256": "8bd0491dba7099674e0ffae8ea91dc42185064fc2e41a6c9d14f2579120e43bb",
-    "size": 2060386
+    "sha256": "4be902a5c1f2150f62d1223485ec143635742e00bdbfbd1e37f3110a73b795d0",
+    "size": 2060409
   },
   "tag": "sequoia",
   "version": "5.9.2",
   "version_scheme": 0,
-  "workflow_commit": "eff3aec52a91d0fdcf537d8ad7e9a8a0149cad88"
+  "workflow_commit": "c0621535a4cdb27ec00cf747b43e1c6e491db64f"
 }
