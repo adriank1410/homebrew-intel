@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "d9f238c27481dac706d9cf7754673c170c7b676c",
+  "brew_commit": "2cc5a68daea07522b440bb5572df76ba67b83141",
   "cellar": "any",
-  "core_commit": "dd43805e3cd3f5c3281d0463eb4531dd15ab08ed",
+  "core_commit": "eab77d0be9ac678b40c42c7cd4204b743ecf0e9d",
   "filename": "qtserialport--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "bd18ec9715788ec0c1121d8cbe6558d019e42d4aabe65de6608ad6c8b5a5b166",
   "license": {
@@ -20,9 +20,9 @@
   "name": "qtserialport",
   "pkg_version": "6.12.1",
   "recipe_sha256": "f3cfe923639c7992dbafb23db5532a71adf16e4d628525c429b72458ca9c3ea3",
-  "release": "intel-47718676197-1-qtserialport",
+  "release": "intel-48355388029-1-qtserialport",
   "revision": 0,
-  "run_id": "47718676197",
+  "run_id": "48355388029",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -40,9 +40,9 @@
       "pkg_version": "1.18.6"
     },
     {
-      "formula_sha256": "9ee6281d3518015e77f2700b0b6dd72c4a0233db806fc2428c778f58523aaace",
+      "formula_sha256": "215cc3675ec32799f698af26f430e3163a0261e0eb8baae8d36dca320c6319eb",
       "name": "dbus",
-      "pkg_version": "1.16.4"
+      "pkg_version": "1.16.6"
     },
     {
       "formula_sha256": "f19782b9b72f4eb9d340dc7e733368c0545b21620fa4f6f60e1ac0f053f4ec4c",
@@ -191,15 +191,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "e7d94df17b22aee8115e2a73da6013c8f245860e7edfa6040969d63dc6657964",
+  "sha256": "c32266a6cb23af0b715a99146fb5c3b861dbe16b831d64350f5ba6961092324b",
   "size": 63883,
   "source": {
     "filename": "qtserialport--6.12.1.sources.tar.gz",
-    "sha256": "87d6f8b3c8a0ba8b5d66e40bd3f123dcc2efef376718e6f5a523d4adec4622c0",
-    "size": 299539
+    "sha256": "aa9a98c852635a4bfa920878f70adc179721bdffb9e16bcb55105daba03a4703",
+    "size": 299536
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "39216e03690697f623c3d9cccdff6b181c97b6f2"
+  "workflow_commit": "4198f6c1f90e6db3ccda81e827a88522c118ed3a"
 }
