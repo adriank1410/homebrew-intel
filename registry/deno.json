@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
+  "brew_commit": "620889dbac43742a96a82d30255b698796a75348",
   "cellar": "any",
-  "core_commit": "5070013854978560d932464f57436e46b5eab845",
+  "core_commit": "49451496e64b1e56a22513d1540a1f52b8ab9c87",
   "filename": "deno--2.9.8.sequoia.bottle.tar.gz",
   "formula_sha256": "c91bf6f4c1f623633310010b68d85d39a65a5d993e3c5b9aa9df99558fa580fe",
   "license": "MIT",
   "name": "deno",
   "pkg_version": "2.9.8",
   "recipe_sha256": "f309c34c36d3ba08847214324ff0c4e4b06d8a6b3f4340e38fcf66f9c85feaf6",
-  "release": "intel-47547048032-1-deno",
+  "release": "intel-48214099101-1-deno",
   "revision": 0,
-  "run_id": "47547048032",
+  "run_id": "48214099101",
   "runtime_dependencies": [
     {
       "formula_sha256": "efd55a1cf82ea85db05c7e23bd8140c9e68d759554f89768c36fa0ca15775cfe",
@@ -49,9 +49,9 @@
       "pkg_version": "8.3.6"
     },
     {
-      "formula_sha256": "d0c92c711c6d304aeae7b32a61bb8c1be414e21e439219ead49e5d072a32cf34",
+      "formula_sha256": "b63ab8a1baec3db7da45b1854b017f2aec37ba9735200815ad423cae7a3846b7",
       "name": "sqlite",
-      "pkg_version": "3.54.1"
+      "pkg_version": "3.55.0"
     },
     {
       "formula_sha256": "34677b519578961755505f160f15fa20cf7774e0d6c63640b58be033e8c9e154",
@@ -70,15 +70,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "1783e77ca6739899f1d8e43aed9ac5055d988382958a96685019d7fc30cf54c4",
-  "size": 47939361,
+  "sha256": "7f2159257b5c6264dc3b2a7dcc2dc9b6ffc0f71a61628907e22da7e9ee16c555",
+  "size": 47939344,
   "source": {
     "filename": "deno--2.9.8.sources.tar.gz",
-    "sha256": "847f8add8f74bab32a332eb24a5209643aaccf4c5e9f7b053479b3ff7f2217ad",
-    "size": 188247644
+    "sha256": "34e00fc8dd3c56dd5756c806f0719561dd9d256be25c6b09b95e122328cf8859",
+    "size": 188252492
   },
   "tag": "sequoia",
   "version": "2.9.8",
   "version_scheme": 0,
-  "workflow_commit": "91c61e6598d1939eb7fc607ae45432cc458e31e9"
+  "workflow_commit": "c0621535a4cdb27ec00cf747b43e1c6e491db64f"
 }
