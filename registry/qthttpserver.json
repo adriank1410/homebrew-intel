@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "aeb8a4a5532eff946cd04ee7cd26dcbfa601903d",
+  "brew_commit": "2cc5a68daea07522b440bb5572df76ba67b83141",
   "cellar": "any",
-  "core_commit": "0e822ad536242c3c6ef1e5f57a3f680db0b06c11",
+  "core_commit": "eab77d0be9ac678b40c42c7cd4204b743ecf0e9d",
   "filename": "qthttpserver--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "9c36e624742a619feafe6a9aaa29f9e86bd2051f6a1de9f127a643ae796ce9bd",
   "license": {
@@ -14,9 +14,9 @@
   "name": "qthttpserver",
   "pkg_version": "6.12.1",
   "recipe_sha256": "0e172e161808ede5ce42de5741cc6fa46732df8c6e4a53ed8a859092ad603488",
-  "release": "intel-47825238473-1-qthttpserver",
+  "release": "intel-48425131186-1-qthttpserver",
   "revision": 0,
-  "run_id": "47825238473",
+  "run_id": "48425131186",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -34,9 +34,9 @@
       "pkg_version": "1.18.6"
     },
     {
-      "formula_sha256": "9ee6281d3518015e77f2700b0b6dd72c4a0233db806fc2428c778f58523aaace",
+      "formula_sha256": "215cc3675ec32799f698af26f430e3163a0261e0eb8baae8d36dca320c6319eb",
       "name": "dbus",
-      "pkg_version": "1.16.4"
+      "pkg_version": "1.16.6"
     },
     {
       "formula_sha256": "f19782b9b72f4eb9d340dc7e733368c0545b21620fa4f6f60e1ac0f053f4ec4c",
@@ -200,15 +200,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "9aa18c56c9934feba0e0279cc1ff1aed19d4b847a36cd1dc55e7085320e0da30",
+  "sha256": "d20724bcb73c025e486f84e20e2f73ae3b11a241c2911cd851da8cee43267b11",
   "size": 128481,
   "source": {
     "filename": "qthttpserver--6.12.1.sources.tar.gz",
-    "sha256": "f7d2b01ef04d1c0cbe89893197dd6fd260d83582c512ff5ad25e1145669a866c",
-    "size": 216543
+    "sha256": "8dd797c19e875995cb378b6cb182b087a5fa339bdf9db8d52eea43eaa37bfd62",
+    "size": 216554
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "eff3aec52a91d0fdcf537d8ad7e9a8a0149cad88"
+  "workflow_commit": "32800beef662417772aab80b235694898b997ea7"
 }
