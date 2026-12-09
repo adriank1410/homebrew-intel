@@ -190,6 +190,17 @@ class FetchRetryTests(unittest.TestCase):
         self.assertIn('["core_commit"]', script)
         self.assertIn('INTELBREW_CORE_COMMIT:-$configured_core_commit', script)
 
+    def test_prepare_runner_tolerates_images_without_a_preseeded_core_tap(self):
+        script = (ROOT / "scripts/prepare-runner.sh").read_text()
+        guard = script.index('if [[ -e "$core_dir" || -L "$core_dir" ]];then')
+        origin = script.index('core_origin="$(/usr/bin/git -C "$core_dir" remote get-url origin)"')
+        move = script.index('/bin/mv "$core_dir" "$backup_dir/homebrew-core-preseeded"')
+        init = script.index('/usr/bin/git init "$core_dir"')
+        self.assertLess(guard, origin)
+        self.assertLess(origin, move)
+        self.assertLess(move, init)
+        self.assertIn('/bin/mkdir -p "$(dirname -- "$core_dir")"', script)
+
     def test_prepare_runner_ensures_prefix_libexec_exists_for_postinstall(self):
         script = (ROOT / "scripts/prepare-runner.sh").read_text()
         self.assertIn("/usr/bin/sudo /bin/mkdir -p /usr/local/libexec", script)
