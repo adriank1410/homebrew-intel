@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "5673bd68dfd17888bae4092df5814f8b20ad06bf",
+  "brew_commit": "747e68a2fce807fed8674b1f43245f44df8064a1",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "13c7ab3979a81b72c246584cee77d4d6b854db3b",
-  "filename": "neovim--0.12.7.sequoia.bottle.tar.gz",
-  "formula_sha256": "5f568cf86ce769bc6eb0d41898fd575fc5c3e5274b4906b2571d468ec86417cc",
+  "core_commit": "628549333f972fa71aa855a19fb21a47d0b4601f",
+  "filename": "neovim--0.13.0.sequoia.bottle.tar.gz",
+  "formula_sha256": "5deb62766046d285257fb8e32a536cd28a4510400cec24aa00bee0da37a84e8b",
   "license": "Apache-2.0",
   "name": "neovim",
-  "pkg_version": "0.12.7",
-  "recipe_sha256": "86038c02a24a7658da38f02051b0828f12ab33cde5fd84fb929f519e8e878bc6",
-  "release": "intel-46800347617-1-neovim",
+  "pkg_version": "0.13.0",
+  "recipe_sha256": "0d4ddb2435277d95ed2d554dfeae0d2ed39f401d0e850156a42a3723913be9fb",
+  "release": "intel-48468841533-1-neovim",
   "revision": 0,
-  "run_id": "46800347617",
+  "run_id": "48468841533",
   "runtime_dependencies": [
     {
       "formula_sha256": "8a73e85d8ff0a88024b482ccbe8332e323459cfb95702c926d07b1a1188e88e5",
@@ -65,15 +65,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "81196cd1ecdba48633b07ae5d14421824a3ae43dca18dd51df77b03756781db1",
-  "size": 8363606,
+  "sha256": "d8dcafb4c6d84cd3f4b1d99f129a560316314b63d753944ac101e91b34161138",
+  "size": 8799315,
   "source": {
-    "filename": "neovim--0.12.7.sources.tar.gz",
-    "sha256": "aa0261903288d991b40119ac292677be9b185ad2347fbf53392f610e8643bb7e",
-    "size": 14991272
+    "filename": "neovim--0.13.0.sources.tar.gz",
+    "sha256": "3eac4c8baf4a4db43028c31653d5edf999c8c4300167af4d1398b8dfc3f1083c",
+    "size": 16623902
   },
   "tag": "sequoia",
-  "version": "0.12.7",
+  "version": "0.13.0",
   "version_scheme": 0,
-  "workflow_commit": "1b67278e6bbe17bee9069637850450f294bc385d"
+  "workflow_commit": "7726193ef825aa164c66722e676401d641162f40"
 }
