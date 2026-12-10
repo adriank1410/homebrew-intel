@@ -236,6 +236,29 @@ class OperationTests(unittest.TestCase):
             self.assertIn('bottle-root.yml: gh failed', str(caught.exception))
             self.assertIn('bottles.yml: gh failed', str(caught.exception))
 
+    def test_mixed_signer_failures_end_after_one_round(self):
+        ambiguous = Error('gh failed (1): Error: verifying with issuer "sigstore.dev"')
+        failure = Error('gh failed (1): signature verification failed')
+        with patch('intelbrew.cli.shutil.which', return_value='/bin/gh'), \
+             patch('intelbrew.cli.run', side_effect=[ambiguous, failure]) as run, \
+             patch.dict(os.environ, {"INTELBREW_RETRY_DELAY": "2", "INTELBREW_RETRY_ATTEMPTS": "3"}), \
+             patch('intelbrew.core.time.sleep') as sleep:
+            with self.assertRaisesRegex(Error, 'signature verification failed'):
+                attest(Path('/file'), 'adriank1410/homebrew-intel', G)
+            self.assertEqual(run.call_count, 2)
+            sleep.assert_not_called()
+
+    def test_single_attempt_setting_disables_pair_retry(self):
+        ambiguous = Error('gh failed (1): Error: verifying with issuer "sigstore.dev"')
+        with patch('intelbrew.cli.shutil.which', return_value='/bin/gh'), \
+             patch('intelbrew.cli.run', side_effect=ambiguous) as run, \
+             patch.dict(os.environ, {"INTELBREW_RETRY_DELAY": "2", "INTELBREW_RETRY_ATTEMPTS": "1"}), \
+             patch('intelbrew.core.time.sleep') as sleep:
+            with self.assertRaises(Error):
+                attest(Path('/file'), 'adriank1410/homebrew-intel', G)
+            self.assertEqual(run.call_count, 2)
+            sleep.assert_not_called()
+
     def test_no_attestation_bypass_without_gh(self):
         with patch('intelbrew.cli.shutil.which',return_value=None),self.assertRaises(Error):attest(Path('/file'),'adriank1410/homebrew-intel',G)
     def test_ci_refuses_normal_machine(self):
