@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "747e68a2fce807fed8674b1f43245f44df8064a1",
+  "brew_commit": "555f92abda69866e29cc7944cb9b3c03d419aeff",
   "cellar": "any",
-  "core_commit": "628549333f972fa71aa855a19fb21a47d0b4601f",
+  "core_commit": "c778842545e1bcf39f9eea99ec99ae7056ae26ca",
   "filename": "dnsperf--2.16.0_1.sequoia.bottle.tar.gz",
   "formula_sha256": "a893b4c8b7404cb22eedd948bd935d5ba5b48b9f5c31a0e7f7c70bcbbd26c436",
   "license": "Apache-2.0",
   "name": "dnsperf",
   "pkg_version": "2.16.0_1",
   "recipe_sha256": "ec244f51ecfb986e7ee9a74afc89cc03b78594d60f40bc64c2af6c143e2241ff",
-  "release": "intel-48548738545-1-dnsperf",
+  "release": "intel-48627939449-1-dnsperf",
   "revision": 1,
-  "run_id": "48548738545",
+  "run_id": "48627939449",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -24,7 +24,7 @@
       "pkg_version": "0.7.2"
     },
     {
-      "formula_sha256": "45d05876ab6984112a762809532d70f772c78bb51126719c72992330a74e73aa",
+      "formula_sha256": "164618fbf0ef03d427b327257c0d164e879137fa17111c07d0bb02c71556c80c",
       "name": "ldns",
       "pkg_version": "1.9.2_1"
     },
@@ -75,15 +75,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "491ef4687cc9d5ad0efea355eebf080110848c1a2a16c0d4fdc84da837888cf1",
-  "size": 132794,
+  "sha256": "45ab42c04daec08f574655a8ab8d0308f1cf09db12b9740a162356f1b44836da",
+  "size": 132798,
   "source": {
     "filename": "dnsperf--2.16.0_1.sources.tar.gz",
-    "sha256": "e120d23316bfd94bcfafa69cfa016c8e2d124c6050f3bf0ac4c2fe9ff915edb8",
+    "sha256": "7b8f6548bd83ac5affcd02b58fdd508208ccedc4fefb6e96afa929cfe11e04dc",
     "size": 486615
   },
   "tag": "sequoia",
   "version": "2.16.0",
   "version_scheme": 0,
-  "workflow_commit": "fcac47ce52b87dab7ce571ebe759bef459de336d"
+  "workflow_commit": "5de0818c426b7047edce3388c514bd93a3329bfd"
 }
