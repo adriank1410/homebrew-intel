@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "620889dbac43742a96a82d30255b698796a75348",
+  "brew_commit": "747e68a2fce807fed8674b1f43245f44df8064a1",
   "cellar": "any_skip_relocation",
-  "core_commit": "49451496e64b1e56a22513d1540a1f52b8ab9c87",
-  "filename": "golangci-lint--2.15.0.sequoia.bottle.tar.gz",
-  "formula_sha256": "d65e669b2b7b82839a3cb2af78a67d061e7e383f35fa438466ef4aee19f537f5",
+  "core_commit": "628549333f972fa71aa855a19fb21a47d0b4601f",
+  "filename": "golangci-lint--2.16.0.sequoia.bottle.tar.gz",
+  "formula_sha256": "391563476042d28a57aee1ceda66d4e99317ae1c653fc6bcdc7e7568bee335c4",
   "license": "GPL-3.0-only",
   "name": "golangci-lint",
-  "pkg_version": "2.15.0",
-  "recipe_sha256": "686743794983be20b4c2dc5b6f5e10f5e920d5f29e9c51664828d75fc11fa783",
-  "release": "intel-48192871301-1-golangci-lint",
+  "pkg_version": "2.16.0",
+  "recipe_sha256": "b8f69540a6e2822736146bbfc29f48171d059ff9556ccfc72ce4e1f015795116",
+  "release": "intel-48468841533-1-golangci-lint",
   "revision": 0,
-  "run_id": "48192871301",
+  "run_id": "48468841533",
   "runtime_dependencies": [
     {
       "formula_sha256": "765be79660c3b41aa89feb5aae8fa707694dc61f526077b41e7c7f0c5a03b64c",
@@ -20,15 +20,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "0c4a5a0400e3bd1752415e3f03959b025fdd421e4b968f9e8e39dc442aa964dd",
-  "size": 17457799,
+  "sha256": "f3ba67f576fda4d24728cb76c3e0ae2152457fe3e45c8c9eacb3d3f63d9d84f1",
+  "size": 17565784,
   "source": {
-    "filename": "golangci-lint--2.15.0.sources.tar.gz",
-    "sha256": "0e4f36aa04c91dbb2aa9cf2da09c74fa7ee098229a47c765a858fcbec7001a89",
-    "size": 60419648
+    "filename": "golangci-lint--2.16.0.sources.tar.gz",
+    "sha256": "7011fc6ae6c7b3ba308e7803252ccf6140719ef793dcf20f2ea64ccb3945c74f",
+    "size": 60664965
   },
   "tag": "sequoia",
-  "version": "2.15.0",
+  "version": "2.16.0",
   "version_scheme": 0,
-  "workflow_commit": "bef28c0449556a5ff2662ee9d403dad041eef448"
+  "workflow_commit": "7726193ef825aa164c66722e676401d641162f40"
 }
