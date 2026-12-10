@@ -1,0 +1,39 @@
+{
+  "arch": "x86_64",
+  "brew_commit": "555f92abda69866e29cc7944cb9b3c03d419aeff",
+  "cellar": "any",
+  "core_commit": "c778842545e1bcf39f9eea99ec99ae7056ae26ca",
+  "filename": "watch--4.0.8.sequoia.bottle.tar.gz",
+  "formula_sha256": "ad27fffc70f384e96cf37afdc6675d85cb7676929ebbf1220da2e2cc29493330",
+  "license": {
+    "all_of": [
+      "GPL-2.0-or-later",
+      "LGPL-2.1-or-later"
+    ]
+  },
+  "name": "watch",
+  "pkg_version": "4.0.8",
+  "recipe_sha256": "ec3f146484a08e516e0d8c035e714dbd812bd8ba6683cdacbe7aa9e6da0796f0",
+  "release": "intel-48618469678-1-watch",
+  "revision": 0,
+  "run_id": "48618469678",
+  "runtime_dependencies": [
+    {
+      "formula_sha256": "ddcb15ab97430faec8d550f11869e26718d45b4b7805eaa6cc155bb0224823e2",
+      "name": "ncurses",
+      "pkg_version": "6.6"
+    }
+  ],
+  "schema": 1,
+  "sha256": "284ca2b8b70039128190fbb4092755d5bfa6a7a1d9286e91a690e14c8434060d",
+  "size": 50277,
+  "source": {
+    "filename": "watch--4.0.8.sources.tar.gz",
+    "sha256": "ad550eb1befd10570118874065ef0ca436f7254e3c8579a8dd7aedbb01e8aef5",
+    "size": 1658044
+  },
+  "tag": "sequoia",
+  "version": "4.0.8",
+  "version_scheme": 0,
+  "workflow_commit": "96e5ac41854aebeea8a789c29015fb6e2f888402"
+}
