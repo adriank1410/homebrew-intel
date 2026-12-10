@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "620889dbac43742a96a82d30255b698796a75348",
+  "brew_commit": "555f92abda69866e29cc7944cb9b3c03d419aeff",
   "cellar": "any",
-  "core_commit": "49451496e64b1e56a22513d1540a1f52b8ab9c87",
+  "core_commit": "c778842545e1bcf39f9eea99ec99ae7056ae26ca",
   "filename": "python-tk@3.13--3.13.18.sequoia.bottle.tar.gz",
   "formula_sha256": "8377650e9c78490b07277f86bb4dc7b27288d29c35bc20e36030081e30d91f47",
   "license": "Python-2.0",
   "name": "python-tk@3.13",
   "pkg_version": "3.13.18",
   "recipe_sha256": "b61607c5450bb71b7944d7e800aa250e26fc2433ce0e006cf52af64b40526364",
-  "release": "intel-48214099101-1-python-tk-at-3.13",
+  "release": "intel-48627939449-1-python-tk-at-3.13",
   "revision": 0,
-  "run_id": "48214099101",
+  "run_id": "48627939449",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -19,7 +19,7 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "2649e90856b67c3f905281b09747552ab1533f896590d10345177a95152de0e4",
+      "formula_sha256": "08401bf788c4c6c42b6e03b89520955a3cb88b23ea775703f60ec1256b74c55e",
       "name": "libtommath",
       "pkg_version": "1.3.0"
     },
@@ -60,15 +60,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "d309f0ff75d196f4ff5b1c2e895f80e27c57536fba6b1f23d31b65882898e670",
-  "size": 35261,
+  "sha256": "39a551588c70502c9141b741a2cc12ccd0fa9bfe2c89d27a10628ee76d4e4604",
+  "size": 35263,
   "source": {
     "filename": "python-tk@3.13--3.13.18.sources.tar.gz",
-    "sha256": "656b87dd0fbc7f8d33a9d0b0aa7715098ad3d384d78ab2dbda6613bd4b51e09a",
-    "size": 30080628
+    "sha256": "8ee540da30986e7f808dc54b16c317f7020e0999167e0b50176f8d8cf33dd21e",
+    "size": 30080633
   },
   "tag": "sequoia",
   "version": "3.13.18",
   "version_scheme": 0,
-  "workflow_commit": "c0621535a4cdb27ec00cf747b43e1c6e491db64f"
+  "workflow_commit": "5de0818c426b7047edce3388c514bd93a3329bfd"
 }
