@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "747e68a2fce807fed8674b1f43245f44df8064a1",
+  "brew_commit": "555f92abda69866e29cc7944cb9b3c03d419aeff",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "628549333f972fa71aa855a19fb21a47d0b4601f",
+  "core_commit": "c778842545e1bcf39f9eea99ec99ae7056ae26ca",
   "filename": "ffmpeg--9.1.sequoia.bottle.tar.gz",
   "formula_sha256": "073adf5442e10c663c4d24e74a46bb2f03b0c787b11491373912cae821699a9c",
   "license": "GPL-3.0-or-later",
   "name": "ffmpeg",
   "pkg_version": "9.1",
   "recipe_sha256": "055aea31f14cb42027de6d24ceb38ae4cfd9102892ab26bf8bfa23797f91bee5",
-  "release": "intel-48499213373-1-ffmpeg",
+  "release": "intel-48627939449-1-ffmpeg",
   "revision": 0,
-  "run_id": "48499213373",
+  "run_id": "48627939449",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -19,7 +19,7 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "4a9357adeece5f21a06072268a97c5620ed1b491421caef638292791fdb90b8e",
+      "formula_sha256": "8ea38d4dc7e72a462da9cb3c6edbe8b7990a2bb2c1481a7ea7ae14297c65d5b9",
       "name": "dav1d",
       "pkg_version": "1.5.5"
     },
@@ -29,7 +29,7 @@
       "pkg_version": "4.1"
     },
     {
-      "formula_sha256": "3389ca42a9f0b71c15fa628d79bdd391685e93b0b447bf603e080fee6ba436f3",
+      "formula_sha256": "c7ff6274e31de7887e713fecfbc497ebf72be7720c21bd220bf230ab4bc36482",
       "name": "libvmaf",
       "pkg_version": "3.2.1"
     },
@@ -85,15 +85,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "8e556c3190b87e8e8b4e86ffde8382cdd665bb162b10185628a9547e546606d4",
-  "size": 22700504,
+  "sha256": "2c6e232b874b48f4f45b8a1e74fae1bbac3fcd2c7682a925b82ba24ac8aa4940",
+  "size": 22700493,
   "source": {
     "filename": "ffmpeg--9.1.sources.tar.gz",
-    "sha256": "9196f3ad2ac8e358a87a449ce329a57636936a8dc6ac861d4c1df642d9d40ef8",
-    "size": 12594686
+    "sha256": "4948e714903874123645af1b73e64fd77f3c32947929f818330625f5dcc4a4e3",
+    "size": 12594681
   },
   "tag": "sequoia",
   "version": "9.1",
   "version_scheme": 0,
-  "workflow_commit": "e644b198893ecab9eddc6ffd54bc49c9653d3c83"
+  "workflow_commit": "5de0818c426b7047edce3388c514bd93a3329bfd"
 }
