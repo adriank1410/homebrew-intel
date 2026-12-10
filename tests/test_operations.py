@@ -201,6 +201,41 @@ class OperationTests(unittest.TestCase):
             self.assertEqual(run.call_count, 2)
             sleep.assert_not_called()
 
+    def test_attestation_retries_pair_when_both_signers_fail_ambiguously(self):
+        ambiguous = Error('gh failed (1): Error: verifying with issuer "sigstore.dev"')
+        with patch('intelbrew.cli.shutil.which', return_value='/bin/gh'), \
+             patch('intelbrew.cli.run', side_effect=[ambiguous, ambiguous, None]) as run, \
+             patch.dict(os.environ, {"INTELBREW_RETRY_DELAY": "2", "INTELBREW_RETRY_ATTEMPTS": "3"}), \
+             patch('intelbrew.core.time.sleep') as sleep:
+            attest(Path('/file'), 'adriank1410/homebrew-intel', G)
+            self.assertEqual(run.call_count, 3)
+            self.assertIn('adriank1410/homebrew-intel/.github/workflows/bottle-root.yml', run.call_args_list[2].args[0])
+            self.assertEqual([c.args for c in sleep.call_args_list], [(2,)])
+
+    def test_old_release_falls_back_without_waiting(self):
+        ambiguous = Error('gh failed (1): Error: verifying with issuer "sigstore.dev"')
+        with patch('intelbrew.cli.shutil.which', return_value='/bin/gh'), \
+             patch('intelbrew.cli.run', side_effect=[ambiguous, None]) as run, \
+             patch.dict(os.environ, {"INTELBREW_RETRY_DELAY": "2"}), \
+             patch('intelbrew.core.time.sleep') as sleep:
+            attest(Path('/file'), 'adriank1410/homebrew-intel', G)
+            self.assertEqual(run.call_count, 2)
+            self.assertIn('adriank1410/homebrew-intel/.github/workflows/bottles.yml', run.call_args_list[1].args[0])
+            sleep.assert_not_called()
+
+    def test_persistent_ambiguous_failure_stays_fail_closed_and_names_both_signers(self):
+        ambiguous = Error('gh failed (1): Error: verifying with issuer "sigstore.dev"')
+        with patch('intelbrew.cli.shutil.which', return_value='/bin/gh'), \
+             patch('intelbrew.cli.run', side_effect=ambiguous) as run, \
+             patch.dict(os.environ, {"INTELBREW_RETRY_DELAY": "2", "INTELBREW_RETRY_ATTEMPTS": "3"}), \
+             patch('intelbrew.core.time.sleep') as sleep:
+            with self.assertRaises(Error) as caught:
+                attest(Path('/file'), 'adriank1410/homebrew-intel', G)
+            self.assertEqual(run.call_count, 6)
+            self.assertEqual([c.args for c in sleep.call_args_list], [(2,), (4,)])
+            self.assertIn('bottle-root.yml: gh failed', str(caught.exception))
+            self.assertIn('bottles.yml: gh failed', str(caught.exception))
+
     def test_no_attestation_bypass_without_gh(self):
         with patch('intelbrew.cli.shutil.which',return_value=None),self.assertRaises(Error):attest(Path('/file'),'adriank1410/homebrew-intel',G)
     def test_ci_refuses_normal_machine(self):
