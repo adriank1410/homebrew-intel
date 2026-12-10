@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "555f92abda69866e29cc7944cb9b3c03d419aeff",
   "cellar": "any",
-  "core_commit": "2ecad2755b1cf8935ccdd90de1d57aef38981328",
+  "core_commit": "c778842545e1bcf39f9eea99ec99ae7056ae26ca",
   "filename": "cairo--1.18.6.sequoia.bottle.tar.gz",
   "formula_sha256": "91c9e715192961d98ab6a8b67f409fdc846d0f3838aedb699b621d4e94195c5a",
   "license": {
@@ -14,9 +14,9 @@
   "name": "cairo",
   "pkg_version": "1.18.6",
   "recipe_sha256": "31a78b5281a972ebb2384541828caf9b121e5582c4620ebdef77e1419f0c61f1",
-  "release": "intel-46184691989-1-cairo",
+  "release": "intel-48637965672-1-cairo",
   "revision": 0,
-  "run_id": "46184691989",
+  "run_id": "48637965672",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -69,7 +69,7 @@
       "pkg_version": "1.0.12"
     },
     {
-      "formula_sha256": "bb91f685a6bbdcf04412c0055a599fcb24fb0288820d526fbfeda76dd926b7cc",
+      "formula_sha256": "9ffe25586f41f00ff039dae961323617b2859aa1899de3054050704e7654cd88",
       "name": "libxcb",
       "pkg_version": "1.17.0"
     },
@@ -110,15 +110,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "a4dbd004f3b10815afb8bf4bfa9b80b33d8e19057f4850d80f2c715c8a98d1df",
-  "size": 1648640,
+  "sha256": "5a556afc126e6513f13857152f9ed6aa3c061e279fd536f1acdb1f6f5033e4e7",
+  "size": 1648653,
   "source": {
     "filename": "cairo--1.18.6.sources.tar.gz",
-    "sha256": "771642c2c857af26776f34bfecfe11cb124f32c8bed1a9913f65a413dff81a30",
-    "size": 32764210
+    "sha256": "a58657a66df183fefd3117471eb368d95d648e36fe0dcaac42c737550f084893",
+    "size": 32764211
   },
   "tag": "sequoia",
   "version": "1.18.6",
   "version_scheme": 0,
-  "workflow_commit": "04c31975a683130bc3c20378c8125a3d3765afed"
+  "workflow_commit": "3885cdc61e3eb5507189a21b5e5c53b5784cdbd9"
 }
