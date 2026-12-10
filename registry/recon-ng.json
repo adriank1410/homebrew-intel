@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "620889dbac43742a96a82d30255b698796a75348",
+  "brew_commit": "747e68a2fce807fed8674b1f43245f44df8064a1",
   "cellar": "any",
-  "core_commit": "49451496e64b1e56a22513d1540a1f52b8ab9c87",
+  "core_commit": "628549333f972fa71aa855a19fb21a47d0b4601f",
   "filename": "recon-ng--5.1.2_4.sequoia.bottle.tar.gz",
   "formula_sha256": "62f14836022f46bf334686b0d865551e307a1dfae552ef6065298481820ecbc8",
   "license": "GPL-3.0-only",
   "name": "recon-ng",
   "pkg_version": "5.1.2_4",
   "recipe_sha256": "7a89ba397c23d5dc2b446539124580aba5804ac5d76a24f012b77c8fb734ed49",
-  "release": "intel-48214099101-1-recon-ng",
+  "release": "intel-48499213373-1-recon-ng",
   "revision": 4,
-  "run_id": "48214099101",
+  "run_id": "48499213373",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -44,9 +44,9 @@
       "pkg_version": "4.1.1"
     },
     {
-      "formula_sha256": "75a937345ba05b51353f167440ce2d31bb1a0ed4aeeba7b05970d5276118008f",
+      "formula_sha256": "dc3f71e7ac0057b32a66d7da776deb73179508e9e343f9e06bf87a4ba17b9e3d",
       "name": "python@3.15",
-      "pkg_version": "3.15.2"
+      "pkg_version": "3.15.3"
     },
     {
       "formula_sha256": "fd64c83fb1998710ca1ec5a3e711061934c86315a73994370033ea2e7996a971",
@@ -75,15 +75,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "18d104a7d48960ea65ea737004f37c34600d122ac135f20553b5a071ba0cfa2e",
-  "size": 8729535,
+  "sha256": "31f08c3fcdb4a3634ccf4c1002646ae08ebd77da4809e95d56c30bd26ce3f4dc",
+  "size": 8729465,
   "source": {
     "filename": "recon-ng--5.1.2_4.sources.tar.gz",
-    "sha256": "185712214c82c8c09c3a892f47bf0820d26eb7bc2b10cd14675cb2e61e7a90cb",
-    "size": 89616266
+    "sha256": "8522befa01337c7fb6a53bccf1f3774200a284b507454974b3a4bebd133bf9bd",
+    "size": 89617384
   },
   "tag": "sequoia",
   "version": "5.1.2",
   "version_scheme": 0,
-  "workflow_commit": "c0621535a4cdb27ec00cf747b43e1c6e491db64f"
+  "workflow_commit": "e644b198893ecab9eddc6ffd54bc49c9653d3c83"
 }
