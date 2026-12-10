@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "747e68a2fce807fed8674b1f43245f44df8064a1",
+  "brew_commit": "555f92abda69866e29cc7944cb9b3c03d419aeff",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "628549333f972fa71aa855a19fb21a47d0b4601f",
+  "core_commit": "c778842545e1bcf39f9eea99ec99ae7056ae26ca",
   "filename": "gobject-introspection--1.86.0_6.sequoia.bottle.tar.gz",
   "formula_sha256": "8f9290249aeec520e49a148ef363c07361b24248416f73cf6f8e930251f8d746",
   "license": {
@@ -15,9 +15,9 @@
   "name": "gobject-introspection",
   "pkg_version": "1.86.0_6",
   "recipe_sha256": "93e086e34ae96b6b4c518b596940a30ed267fd51b1d68e6dbe88d35c0f30b626",
-  "release": "intel-48499213373-1-gobject-introspection",
+  "release": "intel-48658764233-1-gobject-introspection",
   "revision": 6,
-  "run_id": "48499213373",
+  "run_id": "48658764233",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -80,7 +80,7 @@
       "pkg_version": "1.0.12"
     },
     {
-      "formula_sha256": "bb91f685a6bbdcf04412c0055a599fcb24fb0288820d526fbfeda76dd926b7cc",
+      "formula_sha256": "9ffe25586f41f00ff039dae961323617b2859aa1899de3054050704e7654cd88",
       "name": "libxcb",
       "pkg_version": "1.17.0"
     },
@@ -166,15 +166,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "322acb2d1c6634498483977cde6eb67f87e5670aa781519ee5510e85d3219b62",
-  "size": 1372889,
+  "sha256": "42bead05abef4cab3b668383a1e2682eebb11b6ebb201c1d63acd0d236614c6e",
+  "size": 1372921,
   "source": {
     "filename": "gobject-introspection--1.86.0_6.sources.tar.gz",
-    "sha256": "67b4f2a0a59249979ca60bb895d504cd2ed6c3526ca482bf4cb236bfb7fe161a",
-    "size": 3405163
+    "sha256": "9b0f714b40bedbcf3ae4577fdfaee7a86edcd50a8c90d6bcd7b536164a7209fd",
+    "size": 3405165
   },
   "tag": "sequoia",
   "version": "1.86.0",
   "version_scheme": 0,
-  "workflow_commit": "e644b198893ecab9eddc6ffd54bc49c9653d3c83"
+  "workflow_commit": "e63cda9617327197b0cef17d57cbca5ba69b20d7"
 }
