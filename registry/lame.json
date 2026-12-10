@@ -1,0 +1,34 @@
+{
+  "arch": "x86_64",
+  "brew_commit": "747e68a2fce807fed8674b1f43245f44df8064a1",
+  "cellar": "any",
+  "core_commit": "628549333f972fa71aa855a19fb21a47d0b4601f",
+  "filename": "lame--4.1.sequoia.bottle.tar.gz",
+  "formula_sha256": "53b92bd85fcd75e05134087e2e4e2141a20a6574349a11ac6b68a49f6d7e9082",
+  "license": "LGPL-2.0-or-later",
+  "name": "lame",
+  "pkg_version": "4.1",
+  "recipe_sha256": "1de34a8ea09df9849dbd275762e726fee1648777f9349666aa22fd72cfcf2407",
+  "release": "intel-48468841533-1-lame",
+  "revision": 0,
+  "run_id": "48468841533",
+  "runtime_dependencies": [
+    {
+      "formula_sha256": "97e7436646ed80953cc0b0c2308ea90a94f22fca66d1299268951a615efecc6d",
+      "name": "mpg123",
+      "pkg_version": "1.34.1"
+    }
+  ],
+  "schema": 1,
+  "sha256": "2b870763a5ce3b4da19fef70407fb6ce18c09fd46ab34d41870807e79f2ced13",
+  "size": 728608,
+  "source": {
+    "filename": "lame--4.1.sources.tar.gz",
+    "sha256": "d7027c23e638c12ce2ba78ef499d33573fe6921c5846e5a4afe9b1215ee975cc",
+    "size": 3126660
+  },
+  "tag": "sequoia",
+  "version": "4.1",
+  "version_scheme": 0,
+  "workflow_commit": "7726193ef825aa164c66722e676401d641162f40"
+}

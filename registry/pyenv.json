@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "d9f238c27481dac706d9cf7754673c170c7b676c",
+  "brew_commit": "747e68a2fce807fed8674b1f43245f44df8064a1",
   "cellar": "any",
-  "core_commit": "dd43805e3cd3f5c3281d0463eb4531dd15ab08ed",
-  "filename": "pyenv--2.8.15.sequoia.bottle.tar.gz",
-  "formula_sha256": "987d39a4f1ca8b16d1e265382b10fadccd63f4fbcc2d55e43f5139a63529338a",
+  "core_commit": "628549333f972fa71aa855a19fb21a47d0b4601f",
+  "filename": "pyenv--2.9.0.sequoia.bottle.tar.gz",
+  "formula_sha256": "0994f3b9004844c9a9197e48f20b02c90fef06d18e8b2cc82aa8b551ee8b3acc",
   "license": "MIT",
   "name": "pyenv",
-  "pkg_version": "2.8.15",
-  "recipe_sha256": "7e2e4caa720594466c247aa2afcc6065b9551f51a78ea9fc447aa214823ea251",
-  "release": "intel-47706699127-1-pyenv",
+  "pkg_version": "2.9.0",
+  "recipe_sha256": "7a3c1bc74874f254d45a610bac41eb027f14b9051af548b9056594275b01fbfb",
+  "release": "intel-48468841533-1-pyenv",
   "revision": 0,
-  "run_id": "47706699127",
+  "run_id": "48468841533",
   "runtime_dependencies": [
     {
       "formula_sha256": "295ff4786343003d6cd37f000a3999572184b1d6ef6cd85a91c9febfccbd6355",
@@ -45,15 +45,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "4e11fa82096376395cd70efd4813ce65548b357ddde7be170cc12e6894d68851",
-  "size": 2190093,
+  "sha256": "36bd4b7f73defe22ab8ea568b736359a7da59e399a6060ded0efef68077981d5",
+  "size": 2269478,
   "source": {
-    "filename": "pyenv--2.8.15.sources.tar.gz",
-    "sha256": "c44fd6b965237188ab096cb929d07e3f1f4f049eb55ac25186c4bc7c6c92bac8",
-    "size": 2000612
+    "filename": "pyenv--2.9.0.sources.tar.gz",
+    "sha256": "010a5d0611b40ba0d79d56f403113f7defb25df1af9c94bf9a2d9cca0e9eeee8",
+    "size": 2077292
   },
   "tag": "sequoia",
-  "version": "2.8.15",
+  "version": "2.9.0",
   "version_scheme": 1,
-  "workflow_commit": "7a62b2905fc7824f249fffe1a9e8deb6287fccb0"
+  "workflow_commit": "7726193ef825aa164c66722e676401d641162f40"
 }
