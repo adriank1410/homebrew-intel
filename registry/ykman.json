@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "620889dbac43742a96a82d30255b698796a75348",
+  "brew_commit": "747e68a2fce807fed8674b1f43245f44df8064a1",
   "cellar": "any_skip_relocation",
-  "core_commit": "49451496e64b1e56a22513d1540a1f52b8ab9c87",
+  "core_commit": "628549333f972fa71aa855a19fb21a47d0b4601f",
   "filename": "ykman--5.9.2.sequoia.bottle.tar.gz",
   "formula_sha256": "4a59919e5793c019e60416f497500bf5c9b01e0e002f4d49dd74f6224bc40ad1",
   "license": "BSD-2-Clause",
   "name": "ykman",
   "pkg_version": "5.9.2",
   "recipe_sha256": "0c6dea0e2ab871ffea30bd4f5ced9311279a037a877408ef49c475e755e3c396",
-  "release": "intel-48214099101-1-ykman",
+  "release": "intel-48499213373-1-ykman",
   "revision": 0,
-  "run_id": "48214099101",
+  "run_id": "48499213373",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -49,9 +49,9 @@
       "pkg_version": "3.12"
     },
     {
-      "formula_sha256": "75a937345ba05b51353f167440ce2d31bb1a0ed4aeeba7b05970d5276118008f",
+      "formula_sha256": "dc3f71e7ac0057b32a66d7da776deb73179508e9e343f9e06bf87a4ba17b9e3d",
       "name": "python@3.15",
-      "pkg_version": "3.15.2"
+      "pkg_version": "3.15.3"
     },
     {
       "formula_sha256": "fd64c83fb1998710ca1ec5a3e711061934c86315a73994370033ea2e7996a971",
@@ -75,15 +75,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "674823ba1dcc6ac1fa5f4c1487e0f43c17c94acad25b65d186579cef6b727bec",
-  "size": 974488,
+  "sha256": "0afc9ff155cf24c3eaa3ae268753ce7487e76266f10e8e4acf07c7f4b267408d",
+  "size": 974527,
   "source": {
     "filename": "ykman--5.9.2.sources.tar.gz",
-    "sha256": "4be902a5c1f2150f62d1223485ec143635742e00bdbfbd1e37f3110a73b795d0",
-    "size": 2060409
+    "sha256": "810b2bb14443618536792d67601618801cff93c4b8ef67fc58f37a4eb3fd27dd",
+    "size": 2060403
   },
   "tag": "sequoia",
   "version": "5.9.2",
   "version_scheme": 0,
-  "workflow_commit": "c0621535a4cdb27ec00cf747b43e1c6e491db64f"
+  "workflow_commit": "e644b198893ecab9eddc6ffd54bc49c9653d3c83"
 }
