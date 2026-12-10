@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "620889dbac43742a96a82d30255b698796a75348",
+  "brew_commit": "747e68a2fce807fed8674b1f43245f44df8064a1",
   "cellar": "any",
-  "core_commit": "49451496e64b1e56a22513d1540a1f52b8ab9c87",
+  "core_commit": "628549333f972fa71aa855a19fb21a47d0b4601f",
   "filename": "yt-dlp--2026.12.6.sequoia.bottle.tar.gz",
   "formula_sha256": "caf686086aac738925815f5b4c86a26ead961a450bcc971afcce95f5a683cfda",
   "license": "Unlicense",
   "name": "yt-dlp",
   "pkg_version": "2026.12.6",
   "recipe_sha256": "b25d969271bf392a2da4ceaa16c8bb87aabf4a06ffa3cdc8a4e9a998335539df",
-  "release": "intel-48253137234-1-yt-dlp",
+  "release": "intel-48499213373-1-yt-dlp",
   "revision": 0,
-  "run_id": "48253137234",
+  "run_id": "48499213373",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -34,9 +34,9 @@
       "pkg_version": "2.4.2"
     },
     {
-      "formula_sha256": "c91bf6f4c1f623633310010b68d85d39a65a5d993e3c5b9aa9df99558fa580fe",
+      "formula_sha256": "6ef8d57a6caf09efc04374bbdde8444fadd998417c2a170bac9a28eb02560062",
       "name": "deno",
-      "pkg_version": "2.9.8"
+      "pkg_version": "2.9.9"
     },
     {
       "formula_sha256": "efd55a1cf82ea85db05c7e23bd8140c9e68d759554f89768c36fa0ca15775cfe",
@@ -84,9 +84,9 @@
       "pkg_version": "3.12"
     },
     {
-      "formula_sha256": "75a937345ba05b51353f167440ce2d31bb1a0ed4aeeba7b05970d5276118008f",
+      "formula_sha256": "dc3f71e7ac0057b32a66d7da776deb73179508e9e343f9e06bf87a4ba17b9e3d",
       "name": "python@3.15",
-      "pkg_version": "3.15.2"
+      "pkg_version": "3.15.3"
     },
     {
       "formula_sha256": "fd64c83fb1998710ca1ec5a3e711061934c86315a73994370033ea2e7996a971",
@@ -115,15 +115,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "a5a38ffb0d03c863853963895527b9bf4c7c1a93f001eae8e4c9e941169ee131",
-  "size": 5577119,
+  "sha256": "e3b66d3107978b89fb32aa140ead1428ea1d5f664de4bb8fd931a351ed2ca195",
+  "size": 5577334,
   "source": {
     "filename": "yt-dlp--2026.12.6.sources.tar.gz",
-    "sha256": "d2412cdfb166b4853ec1ead9c74b7fe55b6db941629fd62865a4fad2fd418a44",
-    "size": 18197316
+    "sha256": "1c53924b9daaf109465a0ba9a4b5dc77c7d9fc5cd19e05ad73ce941f2642b013",
+    "size": 18197324
   },
   "tag": "sequoia",
   "version": "2026.12.6",
   "version_scheme": 0,
-  "workflow_commit": "9c0753968faf8c8eba7c781bef19d04d0cd80d0a"
+  "workflow_commit": "e644b198893ecab9eddc6ffd54bc49c9653d3c83"
 }
