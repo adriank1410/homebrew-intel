@@ -199,7 +199,8 @@ class FetchRetryTests(unittest.TestCase):
         self.assertLess(guard, origin)
         self.assertLess(origin, move)
         self.assertLess(move, init)
-        self.assertIn('/bin/mkdir -p "$(dirname -- "$core_dir")"', script)
+        self.assertLess(script.index('/bin/mkdir -p "$(dirname -- "$core_dir")"'), init)
+        self.assertEqual(script.count('remote get-url origin)";[[ "$core_origin"'), 1)
 
     def test_prepare_runner_ensures_prefix_libexec_exists_for_postinstall(self):
         script = (ROOT / "scripts/prepare-runner.sh").read_text()

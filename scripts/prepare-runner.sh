@@ -17,7 +17,7 @@ backup_dir="$(/usr/bin/mktemp -d "${RUNNER_TEMP:?}/intelbrew-runner-backup.XXXXX
 # rollout is gradual, so both layouts occur. A preseeded tap must still be the
 # official repository before it is moved aside; a missing tap is simply created.
 if [[ -e "$core_dir" || -L "$core_dir" ]];then
-  core_origin="$(/usr/bin/git -C "$core_dir" remote get-url origin)";[[ "$core_origin" == https://github.com/Homebrew/homebrew-core || "$core_origin" == https://github.com/Homebrew/homebrew-core.git ]] || exit 1
+  core_origin="$(/usr/bin/git -C "$core_dir" remote get-url origin)";[[ "$core_origin" == https://github.com/Homebrew/homebrew-core || "$core_origin" == https://github.com/Homebrew/homebrew-core.git ]] || { echo "Refusing to move a homebrew/core tap whose origin is not the official repository: $core_dir" >&2; exit 1; }
   /bin/mv "$core_dir" "$backup_dir/homebrew-core-preseeded"
 else
   printf 'No preseeded homebrew/core tap at %s; creating it from the pinned commit.\n' "$core_dir"
