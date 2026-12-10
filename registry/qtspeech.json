@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "aeb8a4a5532eff946cd04ee7cd26dcbfa601903d",
+  "brew_commit": "747e68a2fce807fed8674b1f43245f44df8064a1",
   "cellar": "any",
-  "core_commit": "0e822ad536242c3c6ef1e5f57a3f680db0b06c11",
+  "core_commit": "628549333f972fa71aa855a19fb21a47d0b4601f",
   "filename": "qtspeech--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "74a5b2810ba767186028f9c0b05661fe0b8eb58f3f010e16d9e9fcf42e7b7cc2",
   "license": {
@@ -20,9 +20,9 @@
   "name": "qtspeech",
   "pkg_version": "6.12.1",
   "recipe_sha256": "5deb0ff60d143bef0791ffa650f21b5543a172d5ac5073864f799e8b58e161f4",
-  "release": "intel-47851237630-1-qtspeech",
+  "release": "intel-48468841533-1-qtspeech",
   "revision": 0,
-  "run_id": "47851237630",
+  "run_id": "48468841533",
   "runtime_dependencies": [
     {
       "formula_sha256": "c3ddd3bb2bfad8a11175df25c044458713a1d966ad8fb25bcbbfb00e7c65eb9e",
@@ -45,9 +45,9 @@
       "pkg_version": "1.18.6"
     },
     {
-      "formula_sha256": "9ee6281d3518015e77f2700b0b6dd72c4a0233db806fc2428c778f58523aaace",
+      "formula_sha256": "215cc3675ec32799f698af26f430e3163a0261e0eb8baae8d36dca320c6319eb",
       "name": "dbus",
-      "pkg_version": "1.16.4"
+      "pkg_version": "1.16.6"
     },
     {
       "formula_sha256": "f19782b9b72f4eb9d340dc7e733368c0545b21620fa4f6f60e1ac0f053f4ec4c",
@@ -226,15 +226,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "28434c0299da67e960e4d741f59aba8d88216f22907d77db19acad371f4c1aeb",
-  "size": 142786,
+  "sha256": "1344769296b3c68f0b5771d0c741fd4d2e4332483dcec5533a1c49e42ae0a6c1",
+  "size": 142781,
   "source": {
     "filename": "qtspeech--6.12.1.sources.tar.gz",
-    "sha256": "c244e67e43189e4d9a0be48f469ef75e63264bb0bd793bf451bc5010a61700c2",
-    "size": 289138
+    "sha256": "30083510f3c87f16edab18687093b94317ea9a3d96fe4e2d84a156295f95a150",
+    "size": 289149
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "1d0178e7ea7f0641b0dd650686ca8de5c45b627f"
+  "workflow_commit": "7726193ef825aa164c66722e676401d641162f40"
 }
