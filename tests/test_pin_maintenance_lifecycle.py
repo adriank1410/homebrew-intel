@@ -68,6 +68,7 @@ class PinMaintenanceLifecycleTests(unittest.TestCase):
             "PIN_TEST_CORE_COMMIT": NEXT_PINS["core_commit"],
             "PIN_TEST_REAL_GIT": shutil.which("git") or "git",
             "GH_TOKEN": "test-token",
+            "INTELBREW_RETRY_DELAY": "0",
         }
         (self.root / "home").mkdir()
         (self.root / "runner-temp").mkdir()
@@ -116,15 +117,27 @@ class PinMaintenanceLifecycleTests(unittest.TestCase):
             "    raise SystemExit(0)\n"
             "if args[:2] == ['pr', 'list']:\n"
             "    path = os.environ['PIN_TEST_PR_URL_FILE']\n"
+            "    marker = path + '.list-failed'\n"
+            "    if os.environ.get('PIN_TEST_FAIL_PR_LIST_ONCE') == '1' and not os.path.exists(marker):\n"
+            "        open(marker, 'w').close()\n"
+            "        print('HTTP 504: 504 Gateway Timeout (https://api.github.com/graphql)', file=sys.stderr)\n"
+            "        raise SystemExit(18)\n"
             "    if os.path.isfile(path):\n"
             "        print(open(path, encoding='utf-8').read(), end='')\n"
             "    raise SystemExit(0)\n"
             "if args[:2] == ['pr', 'create']:\n"
-            "    if os.environ.get('PIN_TEST_FAIL_PR_CREATE') == '1':\n"
-            "        print('simulated PR creation failure', file=sys.stderr)\n"
-            "        raise SystemExit(17)\n"
+            "    mode = os.environ.get('PIN_TEST_FAIL_PR_CREATE', '0')\n"
+            "    counter = os.environ['PIN_TEST_PR_URL_FILE'] + '.create-count'\n"
+            "    count = int(open(counter).read()) + 1 if os.path.isfile(counter) else 1\n"
+            "    open(counter, 'w').write(str(count))\n"
             "    url = 'https://github.com/example/homebrew-intel/pull/999'\n"
+            "    if mode == '1' or (mode == 'once' and count == 1):\n"
+            "        print('HTTP 504: 504 Gateway Timeout (https://api.github.com/graphql)', file=sys.stderr)\n"
+            "        raise SystemExit(17)\n"
             "    open(os.environ['PIN_TEST_PR_URL_FILE'], 'w', encoding='utf-8').write(url + '\\n')\n"
+            "    if mode == 'created-then-504' and count == 1:\n"
+            "        print('HTTP 504: 504 Gateway Timeout (https://api.github.com/graphql)', file=sys.stderr)\n"
+            "        raise SystemExit(17)\n"
             "    print(url)\n"
             "    raise SystemExit(0)\n"
             "if args[:2] == ['pr', 'edit']:\n"
@@ -168,9 +181,22 @@ class PinMaintenanceLifecycleTests(unittest.TestCase):
         self._configure_git(directory)
         return directory
 
-    def _run_workflow(self, name, *, fail_pr_create=False):
+    def _run_workflow(self, name, *, fail_pr_create=False, fail_pr_list_once=False, extra_env=None):
         directory = self._fresh_clone(name)
-        env = {**self.env, "PIN_TEST_FAIL_PR_CREATE": "1" if fail_pr_create else "0"}
+        if fail_pr_create is True:
+            mode = "1"
+        elif fail_pr_create:
+            mode = fail_pr_create
+        else:
+            mode = "0"
+        counter = Path(str(self.pr_url_file) + ".create-count")
+        if counter.exists():
+            counter.unlink()
+        list_marker = Path(str(self.pr_url_file) + ".list-failed")
+        if list_marker.exists():
+            list_marker.unlink()
+        env = {**self.env, "PIN_TEST_FAIL_PR_CREATE": mode,
+               "PIN_TEST_FAIL_PR_LIST_ONCE": "1" if fail_pr_list_once else "0", **(extra_env or {})}
         before = self._gh_calls()
         result = subprocess.run(
             ["bash", "-euo", "pipefail", "-c", self.script],
@@ -261,6 +287,53 @@ class PinMaintenanceLifecycleTests(unittest.TestCase):
         self.assertEqual(self._remote_tip(f"refs/heads/{BRANCH}"), branch_before_retry)
         self.assertTrue(any(call[:2] == ["pr", "list"] for call in second_calls))
         self.assertTrue(any(call[:2] == ["pr", "create"] for call in second_calls))
+
+    def test_persistent_pr_create_failure_is_retried_then_reported(self):
+        _, result, calls = self._run_workflow("persistent-504", fail_pr_create=True)
+
+        self.assertEqual(result.returncode, 17, result.stderr)
+        self.assertEqual(sum(call[:2] == ["pr", "create"] for call in calls), 4)
+        self.assertEqual(sum(call[:2] == ["pr", "list"] for call in calls), 4)
+        self.assertIn("retrying (3/4)", result.stderr)
+
+    def test_transient_pr_create_failure_is_retried_in_the_same_run(self):
+        _, result, calls = self._run_workflow("transient-504", fail_pr_create="once")
+
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(sum(call[:2] == ["pr", "create"] for call in calls), 2)
+        self.assertIn("retrying (1/4)", result.stderr)
+        self.assertEqual(self.pr_url_file.read_text().strip(),
+                         "https://github.com/example/homebrew-intel/pull/999")
+
+    def test_pr_created_despite_error_is_edited_not_created_twice(self):
+        _, result, calls = self._run_workflow("created-then-504", fail_pr_create="created-then-504")
+
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(sum(call[:2] == ["pr", "create"] for call in calls), 1)
+        self.assertEqual(sum(call[:2] == ["pr", "edit"] for call in calls), 1)
+        pr_calls = [call[:2] for call in calls if call[0] == "pr"]
+        self.assertEqual(pr_calls, [["pr", "list"], ["pr", "create"], ["pr", "list"], ["pr", "edit"]])
+
+    def test_failed_pr_lookup_is_retried_and_never_falls_through_to_create(self):
+        _, result, calls = self._run_workflow("list-504", fail_pr_list_once=True)
+
+        self.assertEqual(result.returncode, 0, result.stderr)
+        pr_calls = [call[:2] for call in calls if call[0] == "pr"]
+        self.assertEqual(pr_calls, [["pr", "list"], ["pr", "list"], ["pr", "create"]])
+        self.assertIn("exit 18", result.stderr)
+
+    def test_malformed_retry_settings_stop_before_any_pr_call(self):
+        for value in ("08x", "4x", "1 2", "abc", "0"):
+            with self.subTest(value=value):
+                _, result, calls = self._run_workflow(
+                    "bad-" + value.replace(" ", "-"), fail_pr_create=True,
+                    extra_env={"INTELBREW_RETRY_ATTEMPTS": value})
+                self.assertEqual(result.returncode, 2, result.stderr)
+                self.assertIn("Invalid INTELBREW_RETRY_ATTEMPTS", result.stderr)
+                self.assertFalse(any(call[0] == "pr" for call in calls))
+
+    def test_pr_lookup_ignores_cross_repository_heads(self):
+        self.assertIn("select(.isCrossRepository | not)", self.script)
 
     def test_existing_proposal_with_script_change_is_rejected_before_update(self):
         self._run_workflow("first")
