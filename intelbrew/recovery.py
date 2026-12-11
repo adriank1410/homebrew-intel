@@ -93,6 +93,23 @@ def _publication_attempt(jobs: list[dict[str, Any]], root: str,
     return attempt
 
 
+# Steps of the publish job in bottle-root.yml that create the attestation the
+# recovery validator requires.  A publication whose job reports steps but none
+# of these succeeded has no attestation, so recovering it can only fail.
+ATTESTATION_STEP_NAMES = frozenset({
+    "Attest verified bottle and accompanying source bundle",
+    "Retry the attestation",
+})
+
+
+def _attestation_missing(job: dict[str, Any]) -> bool:
+    steps = job.get("steps")
+    if not isinstance(steps, list):
+        return False
+    return not any(isinstance(step, dict) and step.get("name") in ATTESTATION_STEP_NAMES
+                   and step.get("conclusion") == "success" for step in steps)
+
+
 def _job_roots(jobs: list[dict[str, Any]], stage: str,
                conclusion: str | set[str]) -> set[str]:
     conclusions = {conclusion} if isinstance(conclusion, str) else conclusion
@@ -153,6 +170,10 @@ def discover_recovery_roots(repository: str, source_run: str | int) -> list[str]
         raise Error("Recovery root count exceeds bound")
     for root in failed:
         _publication_attempt(jobs, root, source_attempt)
+    unattested = {root for root in failed
+                  for job in jobs
+                  if _job_root(job.get("name"), "publish") == root and _attestation_missing(job)}
+    failed -= unattested
     if not failed:
         return []
     verified = _job_roots(jobs, "verify", "success")

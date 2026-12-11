@@ -157,6 +157,12 @@ class RootWorkflowTests(unittest.TestCase):
                          if "intelbrew.publish" in step.get("run", ""))
         self.assertEqual(operation["env"]["GH_TOKEN"], "${{ steps.app-token.outputs.token }}")
 
+    def test_recovery_recognises_every_attestation_step_by_name(self):
+        from intelbrew.recovery import ATTESTATION_STEP_NAMES
+        steps = workflow("bottle-root.yml")["jobs"]["publish"]["steps"]
+        names = {step["name"] for step in steps if step.get("uses", "").startswith("actions/attest@")}
+        self.assertEqual(names, ATTESTATION_STEP_NAMES)
+
     def test_publish_attestation_retries_twice_and_the_last_attempt_fails_the_job(self):
         steps = workflow("bottle-root.yml")["jobs"]["publish"]["steps"]
         attests = [step for step in steps if step.get("uses", "").startswith("actions/attest@")]

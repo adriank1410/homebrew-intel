@@ -207,6 +207,62 @@ class RecoveryValidationTests(unittest.TestCase):
         with patch("intelbrew.recovery.gh_json", side_effect=fake):
             self.assertEqual(discover_recovery_roots(REPOSITORY, RUN_ID), [ROOT])
 
+    def test_discovery_skips_publications_whose_attestation_never_succeeded(self):
+        run = self.run_payload(conclusion="failure")
+        attest = "Attest verified bottle and accompanying source bundle"
+        unattested = self.reusable_job("publish", "other", conclusion="failure", attempt=1)
+        unattested["steps"] = [
+            {"name": "Validate bounded data only; never source downloaded files", "conclusion": "success"},
+            {"name": attest, "conclusion": "failure"},
+            {"name": "Retry the attestation", "conclusion": "failure"},
+            {"name": attest, "conclusion": "failure"},
+            {"name": "Fail the job when the attestation did not succeed", "conclusion": "failure"},
+        ]
+        retried = self.reusable_job("publish", conclusion="failure", attempt=1)
+        retried["steps"] = [
+            {"name": attest, "conclusion": "failure"},
+            {"name": "Retry the attestation", "conclusion": "success"},
+            {"name": "Publish immutable release and attested registry PR", "conclusion": "failure"},
+        ]
+        lost = self.reusable_job("publish", "lost", conclusion="failure", attempt=1)
+        lost["steps"] = []
+        jobs = [unattested, retried, lost,
+                self.reusable_job("verify"), self.reusable_job("verify", "other"),
+                self.reusable_job("verify", "lost")]
+        artifacts = [{"name": f"verified-{root}", "expired": False} for root in (ROOT, "other", "lost")]
+
+        def fake(arguments):
+            if arguments == ["api", f"repos/{REPOSITORY}/actions/runs/{RUN_ID}"]:
+                return run
+            jobs_endpoint = f"repos/{REPOSITORY}/actions/runs/{RUN_ID}/jobs?filter=latest&per_page=100"
+            if arguments == ["api", "--paginate", "--slurp", jobs_endpoint]:
+                return [{"jobs": jobs}]
+            artifacts_endpoint = f"repos/{REPOSITORY}/actions/runs/{RUN_ID}/artifacts?per_page=100"
+            if arguments == ["api", "--paginate", "--slurp", artifacts_endpoint]:
+                return [{"artifacts": artifacts}]
+            raise AssertionError(arguments)
+
+        with patch("intelbrew.recovery.gh_json", side_effect=fake):
+            self.assertEqual(discover_recovery_roots(REPOSITORY, RUN_ID), [ROOT])
+
+    def test_discovery_returns_nothing_when_every_attestation_failed(self):
+        run = self.run_payload(conclusion="failure")
+        publisher = self.reusable_job("publish", conclusion="failure", attempt=1)
+        publisher["steps"] = [{"name": "Attest verified bottle and accompanying source bundle",
+                               "conclusion": "failure"}]
+        jobs = [publisher, self.reusable_job("verify")]
+
+        def fake(arguments):
+            if arguments == ["api", f"repos/{REPOSITORY}/actions/runs/{RUN_ID}"]:
+                return run
+            jobs_endpoint = f"repos/{REPOSITORY}/actions/runs/{RUN_ID}/jobs?filter=latest&per_page=100"
+            if arguments == ["api", "--paginate", "--slurp", jobs_endpoint]:
+                return [{"jobs": jobs}]
+            raise AssertionError(arguments)
+
+        with patch("intelbrew.recovery.gh_json", side_effect=fake):
+            self.assertEqual(discover_recovery_roots(REPOSITORY, RUN_ID), [])
+
     def test_reusable_workflow_job_prefix_must_match_stage_root(self):
         jobs = [self.reusable_job("verify"),
                 {"name": "root-pipeline (other) / publish (tool)",
