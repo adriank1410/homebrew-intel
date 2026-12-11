@@ -160,8 +160,13 @@ class RootWorkflowTests(unittest.TestCase):
     def test_recovery_recognises_every_attestation_step_by_name(self):
         from intelbrew.recovery import ATTESTATION_STEP_NAMES
         steps = workflow("bottle-root.yml")["jobs"]["publish"]["steps"]
-        names = {step["name"] for step in steps if step.get("uses", "").startswith("actions/attest@")}
-        self.assertEqual(names, ATTESTATION_STEP_NAMES)
+        attests = [step for step in steps if step.get("uses", "").startswith("actions/attest@")]
+        self.assertEqual({step["name"] for step in attests}, ATTESTATION_STEP_NAMES)
+        # Recovery reads a "failure" conclusion as "no attestation"; GitHub only
+        # reports one for a step without continue-on-error, so only the last
+        # attempt may run without it.
+        self.assertEqual([step.get("continue-on-error", False) for step in attests],
+                         [True] * (len(attests) - 1) + [False])
 
     def test_publish_attestation_retries_twice_and_the_last_attempt_fails_the_job(self):
         steps = workflow("bottle-root.yml")["jobs"]["publish"]["steps"]

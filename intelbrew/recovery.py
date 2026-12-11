@@ -94,8 +94,11 @@ def _publication_attempt(jobs: list[dict[str, Any]], root: str,
 
 
 # Steps of the publish job in bottle-root.yml that create the attestation the
-# recovery validator requires.  A publication whose job reports steps but none
-# of these succeeded has no attestation, so recovering it can only fail.
+# recovery validator requires.  Only the last of them runs without
+# continue-on-error; GitHub reports a failed continue-on-error step with the
+# conclusion "success", so a "failure" can only come from that last attempt (or
+# from the single attestation step of older workflow revisions) and means no
+# attestation was created.
 ATTESTATION_STEP_NAMES = frozenset({
     "Attest verified bottle and accompanying source bundle",
     "Retry the attestation",
@@ -103,11 +106,29 @@ ATTESTATION_STEP_NAMES = frozenset({
 
 
 def _attestation_missing(job: dict[str, Any]) -> bool:
+    """Whether a publish job's steps show that it created no attestation.
+
+    A job without a step list is left to the validator.  An empty step list
+    (for example a lost runner) cannot have attested.
+    """
     steps = job.get("steps")
     if not isinstance(steps, list):
         return False
-    return not any(isinstance(step, dict) and step.get("name") in ATTESTATION_STEP_NAMES
-                   and step.get("conclusion") == "success" for step in steps)
+    conclusions = [step.get("conclusion") for step in steps
+                   if isinstance(step, dict) and step.get("name") in ATTESTATION_STEP_NAMES]
+    return "failure" in conclusions or "success" not in conclusions
+
+
+def _unattested_roots(jobs: list[dict[str, Any]], roots: set[str]) -> set[str]:
+    return {root for job in jobs
+            if (root := _job_root(job.get("name"), "publish")) in roots
+            and _attestation_missing(job)}
+
+
+def _attested_roots(jobs: list[dict[str, Any]], roots: set[str]) -> set[str]:
+    return {root for job in jobs
+            if (root := _job_root(job.get("name"), "publish")) in roots
+            and isinstance(job.get("steps"), list) and not _attestation_missing(job)}
 
 
 def _job_roots(jobs: list[dict[str, Any]], stage: str,
@@ -145,7 +166,9 @@ def _artifact_roots(payload: Any) -> set[str]:
 def discover_recovery_roots(repository: str, source_run: str | int) -> list[str]:
     """Find failed publication roots with retained verified artifacts.
 
-    This is a read-only discovery pass for the ``workflow_run`` trigger.  The
+    This is a read-only discovery pass for the ``workflow_run`` trigger.  Roots
+    whose publish job never created an attestation in any attempt are skipped
+    with a notice, because the validator requires that attestation.  The
     per-root validator remains authoritative before any release is created.
     """
     run_id = _number(source_run, "source run id")
@@ -170,9 +193,16 @@ def discover_recovery_roots(repository: str, source_run: str | int) -> list[str]
         raise Error("Recovery root count exceeds bound")
     for root in failed:
         _publication_attempt(jobs, root, source_attempt)
-    unattested = {root for root in failed
-                  for job in jobs
-                  if _job_root(job.get("name"), "publish") == root and _attestation_missing(job)}
+    # An earlier attempt's attestation still satisfies the validator, so a root
+    # is skipped only when no attempt of its publish job attested.
+    unattested = _unattested_roots(jobs, failed)
+    for previous in range(source_attempt - 1, 0, -1):
+        if not unattested:
+            break
+        unattested -= _attested_roots(_attempt_jobs(repository, run_id, previous), unattested)
+    for root in sorted(unattested):
+        print(f"::notice::Not recovering {root}: its publish job created no attestation; "
+              "re-run that publish job or rebuild the root.", flush=True)
     failed -= unattested
     if not failed:
         return []
