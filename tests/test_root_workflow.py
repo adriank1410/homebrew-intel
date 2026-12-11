@@ -157,6 +157,39 @@ class RootWorkflowTests(unittest.TestCase):
                          if "intelbrew.publish" in step.get("run", ""))
         self.assertEqual(operation["env"]["GH_TOKEN"], "${{ steps.app-token.outputs.token }}")
 
+    def test_publish_attestation_retries_twice_and_the_last_attempt_fails_the_job(self):
+        steps = workflow("bottle-root.yml")["jobs"]["publish"]["steps"]
+        attests = [step for step in steps if step.get("uses", "").startswith("actions/attest@")]
+        self.assertEqual([step["id"] for step in attests], ["attest-1", "attest-2", "attest-3"])
+        for step in attests:
+            self.assertEqual(step["uses"], attests[0]["uses"])
+            self.assertEqual(step["with"], attests[0]["with"])
+        self.assertEqual(attests[0]["if"], "steps.validate.outputs.has_bottles == 'true'")
+        names = [step.get("name") for step in steps]
+        first_wait = steps[names.index("Wait before retrying the attestation")]
+        last_wait = steps[names.index("Wait before the last attestation")]
+        self.assertEqual((first_wait["if"], first_wait["run"]),
+                         ("steps.attest-1.outcome == 'failure'", "sleep 20"))
+        self.assertEqual((last_wait["if"], last_wait["run"]),
+                         ("steps.attest-2.outcome == 'failure'", "sleep 40"))
+        order = [steps.index(attests[0]), steps.index(first_wait), steps.index(attests[1]),
+                 steps.index(last_wait), steps.index(attests[2])]
+        self.assertEqual(order, sorted(order))
+        self.assertTrue(attests[0]["continue-on-error"])
+        self.assertTrue(attests[1]["continue-on-error"])
+        self.assertNotIn("continue-on-error", attests[2])
+        self.assertEqual(attests[1]["if"], "steps.attest-1.outcome == 'failure'")
+        self.assertEqual(attests[2]["if"],
+                         "steps.attest-1.outcome == 'failure' && steps.attest-2.outcome != 'success'")
+        fail = next(step for step in steps
+                    if step.get("name") == "Fail the job when the attestation did not succeed")
+        self.assertIn("steps.validate.outputs.has_bottles == 'true'", fail["if"])
+        for number in (1, 2, 3):
+            self.assertIn(f"steps.attest-{number}.outcome != 'success'", fail["if"])
+        self.assertEqual(fail["run"], "exit 1")
+        self.assertLess(names.index("Fail the job when the attestation did not succeed"),
+                        names.index("Publish immutable release and attested registry PR"))
+
     def test_artifact_uploads_retry_twice_and_the_last_attempt_fails_the_job(self):
         document = workflow("bottle-root.yml")
         expected = {

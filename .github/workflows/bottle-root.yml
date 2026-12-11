@@ -211,13 +211,48 @@ jobs:
       - name: Validate bounded data only; never source downloaded files
         id: validate
         run: python3 -m intelbrew.ci validate --root "$ROOT_FORMULA" --candidate "$RUNNER_TEMP/verified"
+      # Sigstore's transparency log intermittently answers 500 ("error
+      # creating tlog entry"). recover.yml cannot recover a failed
+      # attestation automatically, because it requires the original
+      # provenance, so retry it here before leaving a verified bottle
+      # unpublished. An extra attestation
+      # for the same digests is harmless: verification accepts any one that
+      # matches the pinned signer and commit.
       - name: Attest verified bottle and accompanying source bundle
+        id: attest-1
         if: steps.validate.outputs.has_bottles == 'true'
+        continue-on-error: true
         uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4
         with:
           subject-path: |
             ${{ runner.temp }}/verified/*.tar.gz
             ${{ runner.temp }}/verified/manifest.json
+      - name: Wait before retrying the attestation
+        if: steps.attest-1.outcome == 'failure'
+        run: sleep 20
+      - name: Retry the attestation
+        id: attest-2
+        if: steps.attest-1.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4
+        with:
+          subject-path: |
+            ${{ runner.temp }}/verified/*.tar.gz
+            ${{ runner.temp }}/verified/manifest.json
+      - name: Wait before the last attestation
+        if: steps.attest-2.outcome == 'failure'
+        run: sleep 40
+      - name: Attest verified bottle and accompanying source bundle
+        id: attest-3
+        if: steps.attest-1.outcome == 'failure' && steps.attest-2.outcome != 'success'
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4
+        with:
+          subject-path: |
+            ${{ runner.temp }}/verified/*.tar.gz
+            ${{ runner.temp }}/verified/manifest.json
+      - name: Fail the job when the attestation did not succeed
+        if: steps.validate.outputs.has_bottles == 'true' && steps.attest-1.outcome != 'success' && steps.attest-2.outcome != 'success' && steps.attest-3.outcome != 'success'
+        run: exit 1
       - name: Issue a short-lived token for this repository only
         id: app-token
         if: steps.validate.outputs.has_bottles == 'true'
