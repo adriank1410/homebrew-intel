@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "ba41f89489b77fc35a39b28ed19ff2fe80231673",
+  "brew_commit": "dce22a65272062be7090045528e9b448c5e82e19",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "520c499942ab12449b06073ae7926e83c7dc4c91",
-  "filename": "ghostscript--10.08.0.sequoia.bottle.tar.gz",
-  "formula_sha256": "1e99e0c721baf0617cf9d6a835a16512584c305f87195bab76f5ca1c871f50f0",
+  "core_commit": "fa83eb30ba27a101c6b44ef750392dd719cd16a4",
+  "filename": "ghostscript--10.08.1.sequoia.bottle.tar.gz",
+  "formula_sha256": "e16969fcb0974925a255fe748e3f6f97d338748aedbecad187aeb51760b7f095",
   "license": "AGPL-3.0-or-later",
   "name": "ghostscript",
-  "pkg_version": "10.08.0",
-  "recipe_sha256": "f5f3954efa8a9a852b720514f095ad52d58f74173449442e2fe4231d5fe46d82",
-  "release": "intel-47624965329-1-ghostscript",
+  "pkg_version": "10.08.1",
+  "recipe_sha256": "27580ee6a48755ebdeb2846b82b87884364ee221fbec5a7d8664e9d011c4e024",
+  "release": "intel-48771344871-1-ghostscript",
   "revision": 0,
-  "run_id": "47624965329",
+  "run_id": "48771344871",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -139,7 +139,7 @@
       "pkg_version": "1.0.12"
     },
     {
-      "formula_sha256": "bb91f685a6bbdcf04412c0055a599fcb24fb0288820d526fbfeda76dd926b7cc",
+      "formula_sha256": "9ffe25586f41f00ff039dae961323617b2859aa1899de3054050704e7654cd88",
       "name": "libxcb",
       "pkg_version": "1.17.0"
     },
@@ -220,15 +220,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "ef3b068fefcd0488cf3533adb47bf0684d2f6cb12319543e529365a136d6211d",
-  "size": 43801863,
+  "sha256": "672dec78fb5b1916290c8a09c09d74534151bcc214d6076d440547117fe562d4",
+  "size": 43824578,
   "source": {
-    "filename": "ghostscript--10.08.0.sources.tar.gz",
-    "sha256": "652be7881c84d3c25b10dfe230c1a7346312679dbfdc9ffc6b0dda6995a9d016",
-    "size": 78495496
+    "filename": "ghostscript--10.08.1.sources.tar.gz",
+    "sha256": "9db8e0d468079c2af3976259cde33e393844dea76062fbd5f95873ccca07ca4d",
+    "size": 79042373
   },
   "tag": "sequoia",
-  "version": "10.08.0",
+  "version": "10.08.1",
   "version_scheme": 0,
-  "workflow_commit": "9b1fe2aff50e1c0073ee06b441592638f06d469a"
+  "workflow_commit": "61b318f4a79751c8a0bd69d1970615ad6834e117"
 }
