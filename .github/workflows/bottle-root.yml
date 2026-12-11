@@ -212,9 +212,10 @@ jobs:
         id: validate
         run: python3 -m intelbrew.ci validate --root "$ROOT_FORMULA" --candidate "$RUNNER_TEMP/verified"
       # Sigstore's transparency log intermittently answers 500 ("error
-      # creating tlog entry"). A failed attestation cannot be recovered by
-      # recover.yml, which requires the original provenance, so retry it
-      # here instead of discarding a verified bottle. An extra attestation
+      # creating tlog entry"). recover.yml cannot recover a failed
+      # attestation automatically, because it requires the original
+      # provenance, so retry it here before leaving a verified bottle
+      # unpublished. An extra attestation
       # for the same digests is harmless: verification accepts any one that
       # matches the pinned signer and commit.
       - name: Attest verified bottle and accompanying source bundle
