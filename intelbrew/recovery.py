@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import os
+import re
 from pathlib import Path
 from typing import Any
 
@@ -130,24 +131,43 @@ def _unattested_roots(jobs: list[dict[str, Any]], roots: set[str]) -> set[str]:
             and _attestation_missing(job)}
 
 
-def _attested_roots(jobs: list[dict[str, Any]], roots: set[str]) -> set[str]:
-    return {root for job in jobs
-            if (root := _job_root(job.get("name"), "publish")) in roots
-            and isinstance(job.get("steps"), list) and not _attestation_missing(job)}
+_TIMESTAMP = re.compile(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z")
 
 
-def _verify_attempts(jobs: list[dict[str, Any]]) -> dict[str, int]:
-    """The attempt in which each root's verify job (and its artifact) last ran."""
-    attempts: dict[str, int] = {}
+def _timestamp(value: Any) -> str | None:
+    """A GitHub ISO-8601 UTC timestamp; these compare correctly as strings."""
+    return value if isinstance(value, str) and _TIMESTAMP.fullmatch(value) else None
+
+
+def _verify_completions(jobs: list[dict[str, Any]]) -> dict[str, str]:
+    """When each root's verify job (and its artifact upload) last completed.
+
+    GitHub stamps jobs carried over into a re-run attempt with the new attempt
+    number but keeps their original start and completion times, so only the
+    timestamps tell whether verify ran again.
+    """
+    completions: dict[str, str] = {}
     for job in jobs:
         root = _job_root(job.get("name"), "verify")
-        if root is None:
+        completed = _timestamp(job.get("completed_at"))
+        if root is not None and completed is not None:
+            completions[root] = completed
+    return completions
+
+
+def _attested_roots(jobs: list[dict[str, Any]], roots: set[str],
+                    verify_completions: dict[str, str]) -> set[str]:
+    """Roots whose publish job attested the artifact that verify last uploaded."""
+    attested: set[str] = set()
+    for job in jobs:
+        root = _job_root(job.get("name"), "publish")
+        if root not in roots or not isinstance(job.get("steps"), list) or _attestation_missing(job):
             continue
-        try:
-            attempts[root] = int(_number(job.get("run_attempt"), "verify job attempt"))
-        except Error:
-            continue
-    return attempts
+        started = _timestamp(job.get("started_at"))
+        verified = verify_completions.get(root)
+        if started is not None and verified is not None and verified <= started:
+            attested.add(root)
+    return attested
 
 
 def _job_roots(jobs: list[dict[str, Any]], stage: str,
@@ -215,17 +235,15 @@ def discover_recovery_roots(repository: str, source_run: str | int) -> list[str]
     # An earlier attempt's attestation still satisfies the validator, so a root
     # is skipped only when no attempt of its publish job attested.  That holds
     # only while the verified artifact is the one the earlier attempt signed:
-    # if verify ran again in a later attempt, the artifact was replaced and the
-    # old attestation covers other digests.
+    # if verify ran again after that publish job started, the artifact was
+    # replaced and the old attestation covers other digests.
     unattested = _unattested_roots(jobs, failed)
-    verify_attempts = _verify_attempts(jobs) if unattested else {}
+    verify_completions = _verify_completions(jobs) if unattested else {}
     for previous in range(source_attempt - 1, 0, -1):
         if not unattested:
             break
-        current = {root for root in unattested
-                   if verify_attempts.get(root, source_attempt + 1) <= previous}
-        if current:
-            unattested -= _attested_roots(_attempt_jobs(repository, run_id, previous), current)
+        unattested -= _attested_roots(_attempt_jobs(repository, run_id, previous),
+                                      unattested, verify_completions)
     for root in sorted(unattested):
         print(f"::notice::Not recovering {root}: its publish job created no attestation; "
               "re-run that publish job or rebuild the root.", flush=True)

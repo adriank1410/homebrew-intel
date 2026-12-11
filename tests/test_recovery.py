@@ -271,45 +271,48 @@ class RecoveryValidationTests(unittest.TestCase):
             "re-run that publish job or rebuild the root."
             for root in ("legacy", "lost", "other")])
 
-    def test_discovery_keeps_a_root_attested_by_an_earlier_attempt(self):
+    @staticmethod
+    def timed(job, started, completed):
+        job["started_at"] = started
+        job["completed_at"] = completed
+        return job
+
+    def earlier_attempt_case(self, verify_started, verify_completed):
+        """Attempt 1 attested and then failed to publish; a re-run of the failed
+        jobs (attempt 2) failed every attestation.  GitHub lists the carried-over
+        verify job with run_attempt 2 but keeps its original timestamps."""
         run = self.run_payload(conclusion="failure", run_attempt=2)
-        latest = [self.publisher_with_steps(ROOT, ("success", "success", "failure"), attempt=2),
-                  self.reusable_job("verify", attempt=1)]
-        prior = [self.publisher_with_steps(ROOT, ("success", "skipped", "skipped"), publish="failure")]
+        latest = [self.timed(self.publisher_with_steps(ROOT, ("success", "success", "failure"), attempt=2),
+                             "2026-12-06T06:02:04Z", "2026-12-06T06:03:30Z"),
+                  self.timed(self.reusable_job("verify", attempt=2), verify_started, verify_completed)]
+        prior = [self.timed(self.publisher_with_steps(ROOT, ("success", "skipped", "skipped"), publish="failure"),
+                            "2026-12-06T05:07:00Z", "2026-12-06T05:09:00Z")]
         artifacts = [{"name": "verified-tool", "expired": False}]
+        output = io.StringIO()
         with patch("intelbrew.recovery.gh_json",
                    side_effect=self.discovery_fixture(run, latest, artifacts, prior)), \
-             patch("sys.stdout", io.StringIO()) as output:
-            self.assertEqual(discover_recovery_roots(REPOSITORY, RUN_ID), [ROOT])
-        self.assertEqual(output.getvalue(), "")
+             patch("sys.stdout", output):
+            roots = discover_recovery_roots(REPOSITORY, RUN_ID)
+        return roots, output.getvalue()
+
+    def test_discovery_keeps_a_root_attested_by_an_earlier_attempt(self):
+        roots, output = self.earlier_attempt_case("2026-12-06T04:50:02Z", "2026-12-06T05:06:28Z")
+        self.assertEqual(roots, [ROOT])
+        self.assertEqual(output, "")
 
     def test_discovery_ignores_an_earlier_attestation_after_verify_ran_again(self):
-        # A full re-run rebuilt and re-verified the root in attempt 2, so the
-        # artifact differs from the one attempt 1 attested.
-        run = self.run_payload(conclusion="failure", run_attempt=2)
-        latest = [self.publisher_with_steps(ROOT, ("success", "success", "failure"), attempt=2),
-                  self.reusable_job("verify", attempt=2)]
-        prior = [self.publisher_with_steps(ROOT, ("success", "skipped", "skipped"), publish="failure")]
+        # A full re-run re-executed verify after attempt 1 attested, replacing
+        # the artifact that attestation covered.
+        roots, output = self.earlier_attempt_case("2026-12-06T06:02:04Z", "2026-12-06T06:16:47Z")
+        self.assertEqual(roots, [])
+        self.assertIn(f"Not recovering {ROOT}:", output)
 
-        def fake(arguments):
-            if arguments[-1].endswith("/attempts/1/jobs?per_page=100"):
-                raise AssertionError("an earlier attempt must not be consulted")
-            return self.discovery_fixture(run, latest, [], prior)(arguments)
-
-        with patch("intelbrew.recovery.gh_json", side_effect=fake), \
-             patch("sys.stdout", io.StringIO()) as output:
-            self.assertEqual(discover_recovery_roots(REPOSITORY, RUN_ID), [])
-        self.assertIn(f"Not recovering {ROOT}:", output.getvalue())
-
-    def test_discovery_needs_the_verify_attempt_to_trust_an_earlier_attestation(self):
-        run = self.run_payload(conclusion="failure", run_attempt=2)
-        latest = [self.publisher_with_steps(ROOT, ("success", "success", "failure"), attempt=2),
-                  self.reusable_job("verify")]
-        prior = [self.publisher_with_steps(ROOT, ("success", "skipped", "skipped"), publish="failure")]
-        with patch("intelbrew.recovery.gh_json",
-                   side_effect=self.discovery_fixture(run, latest, [], prior)), \
-             patch("sys.stdout", io.StringIO()):
-            self.assertEqual(discover_recovery_roots(REPOSITORY, RUN_ID), [])
+    def test_discovery_needs_timestamps_to_trust_an_earlier_attestation(self):
+        for started, completed in ((None, None), ("2026-12-06T04:50:02Z", "05:06"),
+                                   ("2026-12-06T04:50:02Z", 1765000000)):
+            with self.subTest(completed=completed):
+                roots, _ = self.earlier_attempt_case(started, completed)
+                self.assertEqual(roots, [])
 
     def test_discovery_skips_a_publication_stopped_during_attestation(self):
         run = self.run_payload(conclusion="failure")
