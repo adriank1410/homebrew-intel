@@ -109,14 +109,19 @@ def _attestation_missing(job: dict[str, Any]) -> bool:
     """Whether a publish job's steps show that it created no attestation.
 
     A job without a step list is left to the validator.  An empty step list
-    (for example a lost runner) cannot have attested.
+    (for example a lost runner) cannot have attested.  Any attestation step
+    that neither succeeded nor was skipped (failed, cancelled, timed out or
+    never concluded) means the job stopped before a successful attempt: a
+    retry step only runs after a (masked) failure, and a successful attempt
+    skips every later one.
     """
     steps = job.get("steps")
     if not isinstance(steps, list):
         return False
     conclusions = [step.get("conclusion") for step in steps
                    if isinstance(step, dict) and step.get("name") in ATTESTATION_STEP_NAMES]
-    return "failure" in conclusions or "success" not in conclusions
+    return ("success" not in conclusions
+            or any(conclusion not in {"success", "skipped"} for conclusion in conclusions))
 
 
 def _unattested_roots(jobs: list[dict[str, Any]], roots: set[str]) -> set[str]:
@@ -129,6 +134,20 @@ def _attested_roots(jobs: list[dict[str, Any]], roots: set[str]) -> set[str]:
     return {root for job in jobs
             if (root := _job_root(job.get("name"), "publish")) in roots
             and isinstance(job.get("steps"), list) and not _attestation_missing(job)}
+
+
+def _verify_attempts(jobs: list[dict[str, Any]]) -> dict[str, int]:
+    """The attempt in which each root's verify job (and its artifact) last ran."""
+    attempts: dict[str, int] = {}
+    for job in jobs:
+        root = _job_root(job.get("name"), "verify")
+        if root is None:
+            continue
+        try:
+            attempts[root] = int(_number(job.get("run_attempt"), "verify job attempt"))
+        except Error:
+            continue
+    return attempts
 
 
 def _job_roots(jobs: list[dict[str, Any]], stage: str,
@@ -194,12 +213,19 @@ def discover_recovery_roots(repository: str, source_run: str | int) -> list[str]
     for root in failed:
         _publication_attempt(jobs, root, source_attempt)
     # An earlier attempt's attestation still satisfies the validator, so a root
-    # is skipped only when no attempt of its publish job attested.
+    # is skipped only when no attempt of its publish job attested.  That holds
+    # only while the verified artifact is the one the earlier attempt signed:
+    # if verify ran again in a later attempt, the artifact was replaced and the
+    # old attestation covers other digests.
     unattested = _unattested_roots(jobs, failed)
+    verify_attempts = _verify_attempts(jobs) if unattested else {}
     for previous in range(source_attempt - 1, 0, -1):
         if not unattested:
             break
-        unattested -= _attested_roots(_attempt_jobs(repository, run_id, previous), unattested)
+        current = {root for root in unattested
+                   if verify_attempts.get(root, source_attempt + 1) <= previous}
+        if current:
+            unattested -= _attested_roots(_attempt_jobs(repository, run_id, previous), current)
     for root in sorted(unattested):
         print(f"::notice::Not recovering {root}: its publish job created no attestation; "
               "re-run that publish job or rebuild the root.", flush=True)
