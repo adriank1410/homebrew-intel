@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "555f92abda69866e29cc7944cb9b3c03d419aeff",
+  "brew_commit": "dce22a65272062be7090045528e9b448c5e82e19",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "c778842545e1bcf39f9eea99ec99ae7056ae26ca",
+  "core_commit": "fa83eb30ba27a101c6b44ef750392dd719cd16a4",
   "filename": "zbar--0.23.95.sequoia.bottle.tar.gz",
   "formula_sha256": "cf1fec4792fbe98d23fb8a7b32d6a53ef65e5eafbaa7a148ebe822b9520a80dc",
   "license": "LGPL-2.1-only",
   "name": "zbar",
   "pkg_version": "0.23.95",
   "recipe_sha256": "2f6e7840c3b1485ecc7431fd30a32b998407a13e45d87f8a2fd3613b67513b07",
-  "release": "intel-48693488475-1-zbar",
+  "release": "intel-48845886907-1-zbar",
   "revision": 0,
-  "run_id": "48693488475",
+  "run_id": "48845886907",
   "runtime_dependencies": [
     {
       "formula_sha256": "7e8cab4ee52f9731282d51a697c91b548d37c9f58b61d2eed53a69b8391d6c60",
@@ -69,7 +69,7 @@
       "pkg_version": "1.1.3"
     },
     {
-      "formula_sha256": "1b3281d0a44f5e430f04aaa9f0581dfc0fde7ccb83e961879ef89a5da27876b0",
+      "formula_sha256": "4e1821dbf457e0b8aef80f4368b5da8c9ec14bf04320a67fda5af786c56af5cb",
       "name": "libheif",
       "pkg_version": "1.23.7"
     },
@@ -150,15 +150,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "90957564b00af9de7de945f657729321fb7b71dc2b5f455d08d19a7d831209b0",
-  "size": 324359,
+  "sha256": "cbda22f5be84a2eac2fc1ff075f6ccbe53bd4f362629d1ae53586f5c837d8951",
+  "size": 324368,
   "source": {
     "filename": "zbar--0.23.95.sources.tar.gz",
-    "sha256": "daa23a5566c29409f866d00afcfa9c73f73293ab0800463b636bcd67b7e8ae75",
-    "size": 1031910
+    "sha256": "cc6ed4e557f202f0c632cdd4eba3f5c49e42bb59ec7508ecb466d1e838fc9a7e",
+    "size": 1031909
   },
   "tag": "sequoia",
   "version": "0.23.95",
   "version_scheme": 0,
-  "workflow_commit": "0004041973c803d32b924b0405a4885701d3c562"
+  "workflow_commit": "ff91de313df9e04433ce291cf75541d0577a6557"
 }
