@@ -277,7 +277,8 @@ class RecoveryValidationTests(unittest.TestCase):
         job["completed_at"] = completed
         return job
 
-    def earlier_attempt_case(self, verify_started, verify_completed):
+    def earlier_attempt_case(self, verify_started, verify_completed,
+                             publish_started="2026-12-06T05:07:00Z"):
         """Attempt 1 attested and then failed to publish; a re-run of the failed
         jobs (attempt 2) failed every attestation.  GitHub lists the carried-over
         verify job with run_attempt 2 but keeps its original timestamps."""
@@ -286,7 +287,7 @@ class RecoveryValidationTests(unittest.TestCase):
                              "2026-12-06T06:02:04Z", "2026-12-06T06:03:30Z"),
                   self.timed(self.reusable_job("verify", attempt=2), verify_started, verify_completed)]
         prior = [self.timed(self.publisher_with_steps(ROOT, ("success", "skipped", "skipped"), publish="failure"),
-                            "2026-12-06T05:07:00Z", "2026-12-06T05:09:00Z")]
+                            publish_started, "2026-12-06T05:09:00Z")]
         artifacts = [{"name": "verified-tool", "expired": False}]
         output = io.StringIO()
         with patch("intelbrew.recovery.gh_json",
@@ -312,6 +313,11 @@ class RecoveryValidationTests(unittest.TestCase):
                                    ("2026-12-06T04:50:02Z", 1765000000)):
             with self.subTest(completed=completed):
                 roots, _ = self.earlier_attempt_case(started, completed)
+                self.assertEqual(roots, [])
+        for publish_started in (None, "", "2026-12-06 05:07:00", "2026-12-06T05:07:00+00:00"):
+            with self.subTest(publish_started=publish_started):
+                roots, _ = self.earlier_attempt_case("2026-12-06T04:50:02Z", "2026-12-06T05:06:28Z",
+                                                     publish_started)
                 self.assertEqual(roots, [])
 
     def test_discovery_skips_a_publication_stopped_during_attestation(self):
