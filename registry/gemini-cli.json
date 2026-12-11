@@ -1,25 +1,25 @@
 {
   "arch": "x86_64",
-  "brew_commit": "747e68a2fce807fed8674b1f43245f44df8064a1",
+  "brew_commit": "555f92abda69866e29cc7944cb9b3c03d419aeff",
   "cellar": "any_skip_relocation",
-  "core_commit": "628549333f972fa71aa855a19fb21a47d0b4601f",
+  "core_commit": "c778842545e1bcf39f9eea99ec99ae7056ae26ca",
   "filename": "gemini-cli--0.73.0.sequoia.bottle.tar.gz",
   "formula_sha256": "4981b6b177418b753fb80cf871ba99674b130394d253aaf7087da8545e8fc4a2",
   "license": "Apache-2.0",
   "name": "gemini-cli",
   "pkg_version": "0.73.0",
   "recipe_sha256": "7ddad61b8b7654d81afcacaea222802d18ef35e86904974fc818958204fcd202",
-  "release": "intel-48548738545-1-gemini-cli",
+  "release": "intel-48693488475-1-gemini-cli",
   "revision": 0,
-  "run_id": "48548738545",
+  "run_id": "48693488475",
   "runtime_dependencies": [
     {
-      "formula_sha256": "663560c5e804e5a3de8de56112b5015d6e8e68db9c417f59e5027270709021ef",
+      "formula_sha256": "089c2109e8674aab071006a057f93617373fe00607d0b1a171005cbe668c9ccc",
       "name": "abseil",
       "pkg_version": "20260817.0"
     },
     {
-      "formula_sha256": "2cec676a7b0c3f07bb2c942458310db0cc219f18b6693e8be3fbfc451288609c",
+      "formula_sha256": "f199b98d863f09781cc28ae91bd8263ceca7d521af536a9a59e82b31099e54e3",
       "name": "ada-url",
       "pkg_version": "4.1.1_1"
     },
@@ -69,7 +69,7 @@
       "pkg_version": "1.53.0"
     },
     {
-      "formula_sha256": "ef3bfd512a57536a1eaaf6e93e11cbefba44e429890cc0cd27e956abb8d6efb6",
+      "formula_sha256": "f3f54994d95e8491ae29c8384446dec83d9ed8af5c9fe68c4aaf5628012d5dc4",
       "name": "llhttp",
       "pkg_version": "9.5.0"
     },
@@ -135,15 +135,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "45019a52dec28343b48e9b672b8742db7b90f8037d8df1c2a1043703b56c4ce5",
-  "size": 21596651,
+  "sha256": "14baae215fdbf801f1dc79d0fbfcba73b681aeb70a3235c1559c3d2cbb304670",
+  "size": 21596739,
   "source": {
     "filename": "gemini-cli--0.73.0.sources.tar.gz",
-    "sha256": "77c1200f1abee736174adcd72fb9eb93639c86376216354c5a0f10b03ad85cfe",
-    "size": 20908730
+    "sha256": "9df52a7ca51e6774aafa729720b87c3685ecbf3ebbe7db564ae71b2b5efb4bd0",
+    "size": 20908734
   },
   "tag": "sequoia",
   "version": "0.73.0",
   "version_scheme": 0,
-  "workflow_commit": "fcac47ce52b87dab7ce571ebe759bef459de336d"
+  "workflow_commit": "0004041973c803d32b924b0405a4885701d3c562"
 }
