@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "a90e60b7ab6acf063fd586d4cf4236f0103c0639",
+  "brew_commit": "555f92abda69866e29cc7944cb9b3c03d419aeff",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "40282308baf83e7dab3e4a52f3e281c74afa8e4a",
+  "core_commit": "c778842545e1bcf39f9eea99ec99ae7056ae26ca",
   "filename": "poppler--26.12.0.sequoia.bottle.tar.gz",
   "formula_sha256": "4a7839bd7ae7214a9e48d50d9032ad7f66c08a04f0da0a101802f88638c2db77",
   "license": {
@@ -14,9 +14,9 @@
   "name": "poppler",
   "pkg_version": "26.12.0",
   "recipe_sha256": "85e635566693837ed1c5959ec3bfe6d5c9148cf0923d8d6da89acc27721f84b8",
-  "release": "intel-48068015252-1-poppler",
+  "release": "intel-48702469423-1-poppler",
   "revision": 0,
-  "run_id": "48068015252",
+  "run_id": "48702469423",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -169,7 +169,7 @@
       "pkg_version": "1.0.12"
     },
     {
-      "formula_sha256": "bb91f685a6bbdcf04412c0055a599fcb24fb0288820d526fbfeda76dd926b7cc",
+      "formula_sha256": "9ffe25586f41f00ff039dae961323617b2859aa1899de3054050704e7654cd88",
       "name": "libxcb",
       "pkg_version": "1.17.0"
     },
@@ -275,15 +275,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "8407535f17794723009d6781d099e7397009b2de5fc1baa77c6d5970ebabf0a7",
-  "size": 10054939,
+  "sha256": "46884d5c5b0422829b58d7526d79a1aa79afa4498551fe5b5c0e71b5ee984a48",
+  "size": 10054882,
   "source": {
     "filename": "poppler--26.12.0.sources.tar.gz",
-    "sha256": "226a0e5f33743655a1b6a4745d7a3ec98f443efb0c45c78f302c47f98b0b763c",
-    "size": 6511429
+    "sha256": "7e830c9768a10b0b90add79ebe06068ce0f60901e18b9be310720e6208d11818",
+    "size": 6511428
   },
   "tag": "sequoia",
   "version": "26.12.0",
   "version_scheme": 0,
-  "workflow_commit": "4d4192de893597e7489fef35b0567b02c1c29d60"
+  "workflow_commit": "20560e7e8d362e015018a6935c8a0ecfa0a4029e"
 }
