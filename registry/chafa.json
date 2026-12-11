@@ -1,20 +1,20 @@
 {
   "arch": "x86_64",
-  "brew_commit": "747e68a2fce807fed8674b1f43245f44df8064a1",
+  "brew_commit": "dce22a65272062be7090045528e9b448c5e82e19",
   "cellar": "any",
-  "core_commit": "628549333f972fa71aa855a19fb21a47d0b4601f",
+  "core_commit": "fa83eb30ba27a101c6b44ef750392dd719cd16a4",
   "filename": "chafa--1.18.3_1.sequoia.bottle.tar.gz",
   "formula_sha256": "6d9b1d7b83f433e84edaa6256144c3b8a52f28b83e3999dd079434721d35ec20",
   "license": "LGPL-3.0-or-later",
   "name": "chafa",
   "pkg_version": "1.18.3_1",
   "recipe_sha256": "c1b5ac197ce0e9a98993d1c3315bf081cb8059e41009399baf1f2922fc04035a",
-  "release": "intel-48566109154-1-chafa",
+  "release": "intel-48771344871-1-chafa",
   "revision": 1,
-  "run_id": "48566109154",
+  "run_id": "48771344871",
   "runtime_dependencies": [
     {
-      "formula_sha256": "ad84a874abb643daff4ecda98fe1be0f0f204f150702a912b50d38aadec5e4d3",
+      "formula_sha256": "7e8cab4ee52f9731282d51a697c91b548d37c9f58b61d2eed53a69b8391d6c60",
       "name": "aom",
       "pkg_version": "3.15.3"
     },
@@ -29,7 +29,7 @@
       "pkg_version": "1.18.6"
     },
     {
-      "formula_sha256": "4a9357adeece5f21a06072268a97c5620ed1b491421caef638292791fdb90b8e",
+      "formula_sha256": "8ea38d4dc7e72a462da9cb3c6edbe8b7990a2bb2c1481a7ea7ae14297c65d5b9",
       "name": "dav1d",
       "pkg_version": "1.5.5"
     },
@@ -149,7 +149,7 @@
       "pkg_version": "1.5"
     },
     {
-      "formula_sha256": "3389ca42a9f0b71c15fa628d79bdd391685e93b0b447bf603e080fee6ba436f3",
+      "formula_sha256": "c7ff6274e31de7887e713fecfbc497ebf72be7720c21bd220bf230ab4bc36482",
       "name": "libvmaf",
       "pkg_version": "3.2.1"
     },
@@ -164,7 +164,7 @@
       "pkg_version": "1.0.12"
     },
     {
-      "formula_sha256": "bb91f685a6bbdcf04412c0055a599fcb24fb0288820d526fbfeda76dd926b7cc",
+      "formula_sha256": "9ffe25586f41f00ff039dae961323617b2859aa1899de3054050704e7654cd88",
       "name": "libxcb",
       "pkg_version": "1.17.0"
     },
@@ -245,15 +245,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "3bd948441e290a1d0fadc2af37c6f82068b377ea2674dbda830ca98654967a84",
-  "size": 535100,
+  "sha256": "e52e796ba6082ac34ead8a2e7116757341467aa3fd2efdc6b2d4f18a0104f055",
+  "size": 535058,
   "source": {
     "filename": "chafa--1.18.3_1.sources.tar.gz",
-    "sha256": "39013097d93378fe938ba30405d294e3cb23aac8cb9ce73951293ef2760be419",
-    "size": 1091736
+    "sha256": "fd74a5ba5ed43eebd2430e18448573edeb6964099f2ed47202f1575553f328fa",
+    "size": 1091745
   },
   "tag": "sequoia",
   "version": "1.18.3",
   "version_scheme": 0,
-  "workflow_commit": "55363c9c18cdfe30589be16f55228e39807f0589"
+  "workflow_commit": "61b318f4a79751c8a0bd69d1970615ad6834e117"
 }
