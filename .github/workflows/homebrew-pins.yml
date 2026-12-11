@@ -89,7 +89,8 @@ jobs:
           # second proposal or fails on "a pull request already exists".
           open_or_update_pr() {
             local pr_url
-            pr_url="$(gh pr list --repo "$GITHUB_REPOSITORY" --head "$branch" --state open --json url --jq '.[0].url // empty')" || return
+            pr_url="$(gh pr list --repo "$GITHUB_REPOSITORY" --head "$branch" --state open \
+              --json url,isCrossRepository --jq '[.[] | select(.isCrossRepository | not)][0].url // empty')" || return
             if [[ -n "$pr_url" ]]; then
               gh pr edit "$pr_url" --title 'chore: update Homebrew pins' --body-file "$body_file"
             else
@@ -99,7 +100,13 @@ jobs:
           }
           max_attempts="${INTELBREW_RETRY_ATTEMPTS:-4}"
           base_delay="${INTELBREW_RETRY_DELAY:-10}"
-          for (( attempt=1; ; attempt++ )); do
+          if ! [[ "$max_attempts" =~ ^[0-9]+$ && "$base_delay" =~ ^[0-9]+$ ]]; then
+            echo "Invalid INTELBREW_RETRY_ATTEMPTS or INTELBREW_RETRY_DELAY" >&2
+            exit 2
+          fi
+          max_attempts=$((10#$max_attempts)); base_delay=$((10#$base_delay))
+          (( max_attempts >= 1 )) || { echo "Invalid INTELBREW_RETRY_ATTEMPTS or INTELBREW_RETRY_DELAY" >&2; exit 2; }
+          for (( attempt=1; attempt<=max_attempts; attempt++ )); do
             if open_or_update_pr; then break; else pr_status=$?; fi
             if (( attempt >= max_attempts )); then exit "$pr_status"; fi
             delay=$(( base_delay * (1 << (attempt - 1)) ))
