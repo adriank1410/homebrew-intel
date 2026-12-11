@@ -49,6 +49,9 @@ planning and runner preparation use exactly that pair; an explicit mismatched
 `INTELBREW_CORE_COMMIT` is rejected. Published records retain their original pins.
 
 `homebrew-pins.yml` runs every three hours at minute 25 UTC and supports manual dispatch on `main`.
+GitHub delays and drops scheduled runs under load, so every completed `Sequoia Intel bottles`
+run on `main` also triggers it; such a run proceeds only when the pins on `main` last changed
+at least three hours earlier.
 It proposes current upstream main commits together on `automation/homebrew-pins`,
 refreshes an existing proposal from repository main, and opens or updates a PR
 using the scoped App token. Registry maintenance squash-merges that pull request after the required `tests` check
