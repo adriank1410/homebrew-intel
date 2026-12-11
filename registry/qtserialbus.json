@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "2cc5a68daea07522b440bb5572df76ba67b83141",
+  "brew_commit": "dce22a65272062be7090045528e9b448c5e82e19",
   "cellar": "any",
-  "core_commit": "eab77d0be9ac678b40c42c7cd4204b743ecf0e9d",
+  "core_commit": "fa83eb30ba27a101c6b44ef750392dd719cd16a4",
   "filename": "qtserialbus--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "5f02be67f26150cf6fd5a37692ceb9b6b06d04c0bdbc62faeec54dd3ce9bad9c",
   "license": {
@@ -25,9 +25,9 @@
   "name": "qtserialbus",
   "pkg_version": "6.12.1",
   "recipe_sha256": "77ac2e013553b15ce338597e812480ec5a277970ba9da5303046d2dffbf57662",
-  "release": "intel-48376896669-1-qtserialbus",
+  "release": "intel-48800637821-1-qtserialbus",
   "revision": 0,
-  "run_id": "48376896669",
+  "run_id": "48800637821",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -125,7 +125,7 @@
       "pkg_version": "1.0.12"
     },
     {
-      "formula_sha256": "bb91f685a6bbdcf04412c0055a599fcb24fb0288820d526fbfeda76dd926b7cc",
+      "formula_sha256": "9ffe25586f41f00ff039dae961323617b2859aa1899de3054050704e7654cd88",
       "name": "libxcb",
       "pkg_version": "1.17.0"
     },
@@ -201,15 +201,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "4535275c2eb89cd076c4c789296138559a1d83020c23453cdaed920a42fc46c3",
-  "size": 316203,
+  "sha256": "e5fdbdac4eb8cb82a1f07623b1d330924aed2a70c5e57f1e7aa4b4fff188afe0",
+  "size": 316207,
   "source": {
     "filename": "qtserialbus--6.12.1.sources.tar.gz",
-    "sha256": "a6c4b8fcc8b999f5ecdd7753877ebac02820f37cedc5b94b42a051ef9d49f219",
-    "size": 572042
+    "sha256": "fd5f88b1dee0eecea9153517b3c6a9da44615f2734c099e72502cef706092d3d",
+    "size": 572046
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "90255619a44c72d27c06f6112861b320e80a7d24"
+  "workflow_commit": "7ab7dbc9c1a4da67a1f9b60d39489293d787e7f8"
 }
