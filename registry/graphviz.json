@@ -1,20 +1,20 @@
 {
   "arch": "x86_64",
-  "brew_commit": "ba41f89489b77fc35a39b28ed19ff2fe80231673",
+  "brew_commit": "dce22a65272062be7090045528e9b448c5e82e19",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "520c499942ab12449b06073ae7926e83c7dc4c91",
+  "core_commit": "fa83eb30ba27a101c6b44ef750392dd719cd16a4",
   "filename": "graphviz--16.1.2.sequoia.bottle.tar.gz",
   "formula_sha256": "87e15cf6ba482ac83df940d67a18eb54e707e396fb7f5ef7330dc8222fd7958d",
   "license": "EPL-1.0",
   "name": "graphviz",
   "pkg_version": "16.1.2",
   "recipe_sha256": "c255b0b37ed4db7c50d22ae0db79a1ff1ca598012837342245d20d7f0244286b",
-  "release": "intel-47624965329-1-graphviz",
+  "release": "intel-48800637821-1-graphviz",
   "revision": 0,
-  "run_id": "47624965329",
+  "run_id": "48800637821",
   "runtime_dependencies": [
     {
-      "formula_sha256": "ad84a874abb643daff4ecda98fe1be0f0f204f150702a912b50d38aadec5e4d3",
+      "formula_sha256": "7e8cab4ee52f9731282d51a697c91b548d37c9f58b61d2eed53a69b8391d6c60",
       "name": "aom",
       "pkg_version": "3.15.3"
     },
@@ -29,7 +29,7 @@
       "pkg_version": "1.18.6"
     },
     {
-      "formula_sha256": "4a9357adeece5f21a06072268a97c5620ed1b491421caef638292791fdb90b8e",
+      "formula_sha256": "8ea38d4dc7e72a462da9cb3c6edbe8b7990a2bb2c1481a7ea7ae14297c65d5b9",
       "name": "dav1d",
       "pkg_version": "1.5.5"
     },
@@ -94,7 +94,7 @@
       "pkg_version": "79.1"
     },
     {
-      "formula_sha256": "c376bb9a121ef9cba58c39cefebe73b79f04c53d552a85abd2d5d1f507ad9924",
+      "formula_sha256": "9945be8d53f007dcbb21f23d855bab29383e1011120e1a4eb8bb2ee06aca16f7",
       "name": "jasper",
       "pkg_version": "4.2.9"
     },
@@ -149,7 +149,7 @@
       "pkg_version": "1.5"
     },
     {
-      "formula_sha256": "3389ca42a9f0b71c15fa628d79bdd391685e93b0b447bf603e080fee6ba436f3",
+      "formula_sha256": "c7ff6274e31de7887e713fecfbc497ebf72be7720c21bd220bf230ab4bc36482",
       "name": "libvmaf",
       "pkg_version": "3.2.1"
     },
@@ -164,7 +164,7 @@
       "pkg_version": "1.0.12"
     },
     {
-      "formula_sha256": "bb91f685a6bbdcf04412c0055a599fcb24fb0288820d526fbfeda76dd926b7cc",
+      "formula_sha256": "9ffe25586f41f00ff039dae961323617b2859aa1899de3054050704e7654cd88",
       "name": "libxcb",
       "pkg_version": "1.17.0"
     },
@@ -240,15 +240,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "d88856e09388288d4c31e6de8ad518990cf3f68782fc265ff05bdc7ccf9c51d5",
-  "size": 3253062,
+  "sha256": "5219a9d3cb060a091def5171284087fb514d961f01bc7f6e06d073df490f2941",
+  "size": 3253073,
   "source": {
     "filename": "graphviz--16.1.2.sources.tar.gz",
-    "sha256": "9c3ef659d011efa679226fdcf1e187d5125a0f4fb489ddc08e212db2947624d1",
-    "size": 21062109
+    "sha256": "65fa9773f53f18e560ad6735789f490a60a0977c4f8a1ab994b9398b781dd636",
+    "size": 21062112
   },
   "tag": "sequoia",
   "version": "16.1.2",
   "version_scheme": 1,
-  "workflow_commit": "9b1fe2aff50e1c0073ee06b441592638f06d469a"
+  "workflow_commit": "7ab7dbc9c1a4da67a1f9b60d39489293d787e7f8"
 }
