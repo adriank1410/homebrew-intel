@@ -83,10 +83,26 @@ jobs:
           merge. Registry maintenance squash-merges this pull request after that
           check succeeds for this exact head. It does not queue GitHub auto-merge.
           EOF
-          pr_url="$(gh pr list --repo "$GITHUB_REPOSITORY" --head "$branch" --state open --json url --jq '.[0].url // empty')"
-          if [[ -n "$pr_url" ]]; then
-            gh pr edit "$pr_url" --title 'chore: update Homebrew pins' --body-file "$body_file"
-          else
-            gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$branch" \
-              --title 'chore: update Homebrew pins' --body-file "$body_file"
-          fi
+          # GitHub's API can answer 502/504 after the branch push, and even
+          # after it has created the PR. Each attempt therefore looks the PR
+          # up again before choosing edit or create, so a retry never opens a
+          # second proposal or fails on "a pull request already exists".
+          open_or_update_pr() {
+            local pr_url
+            pr_url="$(gh pr list --repo "$GITHUB_REPOSITORY" --head "$branch" --state open --json url --jq '.[0].url // empty')" || return
+            if [[ -n "$pr_url" ]]; then
+              gh pr edit "$pr_url" --title 'chore: update Homebrew pins' --body-file "$body_file"
+            else
+              gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$branch" \
+                --title 'chore: update Homebrew pins' --body-file "$body_file"
+            fi
+          }
+          max_attempts="${INTELBREW_RETRY_ATTEMPTS:-4}"
+          base_delay="${INTELBREW_RETRY_DELAY:-10}"
+          for (( attempt=1; ; attempt++ )); do
+            if open_or_update_pr; then break; else pr_status=$?; fi
+            if (( attempt >= max_attempts )); then exit "$pr_status"; fi
+            delay=$(( base_delay * (1 << (attempt - 1)) ))
+            echo "Pin PR update failed (exit $pr_status); retrying ($attempt/$max_attempts) in ${delay}s..." >&2
+            sleep "$delay"
+          done
