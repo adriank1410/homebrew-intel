@@ -1,20 +1,20 @@
 {
   "arch": "x86_64",
-  "brew_commit": "747e68a2fce807fed8674b1f43245f44df8064a1",
+  "brew_commit": "555f92abda69866e29cc7944cb9b3c03d419aeff",
   "cellar": "any",
-  "core_commit": "628549333f972fa71aa855a19fb21a47d0b4601f",
+  "core_commit": "c778842545e1bcf39f9eea99ec99ae7056ae26ca",
   "filename": "img2pdf--0.6.3_1.sequoia.bottle.tar.gz",
-  "formula_sha256": "12ea9d08e4f3e973206079cc8dcaa06d9098714783ec77c52906a4853b929e58",
+  "formula_sha256": "b16e8b2a853fbde45c756abe972009239b770d85fee813e8fd8029c0142d2633",
   "license": "LGPL-3.0-or-later",
   "name": "img2pdf",
   "pkg_version": "0.6.3_1",
-  "recipe_sha256": "090f19d724578f6de713cd90b39c5627775418d0f69580a6576450a20496aa9e",
-  "release": "intel-48499213373-1-img2pdf",
+  "recipe_sha256": "0490d64f6890c2a2809f08cab1bb0bfcbfe45fa4782a81d17c0a67c1ea283b34",
+  "release": "intel-48712005165-1-img2pdf",
   "revision": 1,
-  "run_id": "48499213373",
+  "run_id": "48712005165",
   "runtime_dependencies": [
     {
-      "formula_sha256": "ad84a874abb643daff4ecda98fe1be0f0f204f150702a912b50d38aadec5e4d3",
+      "formula_sha256": "7e8cab4ee52f9731282d51a697c91b548d37c9f58b61d2eed53a69b8391d6c60",
       "name": "aom",
       "pkg_version": "3.15.3"
     },
@@ -34,7 +34,7 @@
       "pkg_version": "1.18.6"
     },
     {
-      "formula_sha256": "4a9357adeece5f21a06072268a97c5620ed1b491421caef638292791fdb90b8e",
+      "formula_sha256": "8ea38d4dc7e72a462da9cb3c6edbe8b7990a2bb2c1481a7ea7ae14297c65d5b9",
       "name": "dav1d",
       "pkg_version": "1.5.5"
     },
@@ -124,7 +124,7 @@
       "pkg_version": "1.5"
     },
     {
-      "formula_sha256": "3389ca42a9f0b71c15fa628d79bdd391685e93b0b447bf603e080fee6ba436f3",
+      "formula_sha256": "c7ff6274e31de7887e713fecfbc497ebf72be7720c21bd220bf230ab4bc36482",
       "name": "libvmaf",
       "pkg_version": "3.2.1"
     },
@@ -139,7 +139,7 @@
       "pkg_version": "1.0.12"
     },
     {
-      "formula_sha256": "bb91f685a6bbdcf04412c0055a599fcb24fb0288820d526fbfeda76dd926b7cc",
+      "formula_sha256": "9ffe25586f41f00ff039dae961323617b2859aa1899de3054050704e7654cd88",
       "name": "libxcb",
       "pkg_version": "1.17.0"
     },
@@ -245,15 +245,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "0dfba5dc4d0834d3e51e1d1db18287066c9336a8cfb75a36f4538801093b6da3",
-  "size": 2593272,
+  "sha256": "7d2bf8d8f3dd68436a26eed66bd34ba3e422c345a378b065ff33323ad4e0a8a9",
+  "size": 2593225,
   "source": {
     "filename": "img2pdf--0.6.3_1.sources.tar.gz",
-    "sha256": "81809bb2ab320c678affe1cefe7d52a14a81a1c071d67d8ba26fb065e175098a",
-    "size": 14626819
+    "sha256": "69e8f74d082f3f0ad5d26b188ce02759139571aec9e7ecc0948284b44a3eb62b",
+    "size": 14626885
   },
   "tag": "sequoia",
   "version": "0.6.3",
   "version_scheme": 0,
-  "workflow_commit": "e644b198893ecab9eddc6ffd54bc49c9653d3c83"
+  "workflow_commit": "7b09f0e155ee29aa54c2a9c689342838aa1e72ff"
 }
