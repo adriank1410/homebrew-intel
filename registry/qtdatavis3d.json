@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "2cc5a68daea07522b440bb5572df76ba67b83141",
+  "brew_commit": "dce22a65272062be7090045528e9b448c5e82e19",
   "cellar": "any",
-  "core_commit": "eab77d0be9ac678b40c42c7cd4204b743ecf0e9d",
+  "core_commit": "fa83eb30ba27a101c6b44ef750392dd719cd16a4",
   "filename": "qtdatavis3d--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "bd9fdebb284252589910a734bdc33daaba1f771dec944375514f51d686968bb8",
   "license": {
@@ -14,9 +14,9 @@
   "name": "qtdatavis3d",
   "pkg_version": "6.12.1",
   "recipe_sha256": "cefd65c16ebf3d9e0e281d04a6f90e8a1a11982142f5d0b26a9f730bd670097e",
-  "release": "intel-48409116915-1-qtdatavis3d",
+  "release": "intel-48800637821-1-qtdatavis3d",
   "revision": 0,
-  "run_id": "48409116915",
+  "run_id": "48800637821",
   "runtime_dependencies": [
     {
       "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
@@ -114,7 +114,7 @@
       "pkg_version": "1.0.12"
     },
     {
-      "formula_sha256": "bb91f685a6bbdcf04412c0055a599fcb24fb0288820d526fbfeda76dd926b7cc",
+      "formula_sha256": "9ffe25586f41f00ff039dae961323617b2859aa1899de3054050704e7654cd88",
       "name": "libxcb",
       "pkg_version": "1.17.0"
     },
@@ -195,15 +195,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "9c26036170a24b1d226f1dff9db9bd5e66b2f0f035abd881b179fce924a2671e",
-  "size": 768416,
+  "sha256": "d93fc882c6f31a126871b148fea284cfe475827ca703896b11a3e0a8b4ab80df",
+  "size": 768438,
   "source": {
     "filename": "qtdatavis3d--6.12.1.sources.tar.gz",
-    "sha256": "debdc2c33d0e37bd7118e0691089f35441f8be09814a8b565f8b26de6c3f9916",
-    "size": 3966695
+    "sha256": "3361fb11699ce7c8f29acd949455426b2f367358f68cf601c553236ac565791c",
+    "size": 3966693
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "d0e71ad696ec65373495ef577fe305eaf688f125"
+  "workflow_commit": "7ab7dbc9c1a4da67a1f9b60d39489293d787e7f8"
 }
