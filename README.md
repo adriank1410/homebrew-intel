@@ -130,7 +130,7 @@ additions to the target list. Zero eligible additions does not mean that every
 monitored formula has a current bottle.
 
 Homebrew pin maintenance checks the engine and core commits together every
-three hours. It proposes a paired-pin PR, which merges only after native
+three hours, on a schedule and after bottle runs, because GitHub delays scheduled runs. It proposes a paired-pin PR, which merges only after native
 compatibility checks pass for that exact head. A merged pin update immediately
 requests a full bottle sweep; publication and dependency waves still take time.
 

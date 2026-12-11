@@ -1,8 +1,10 @@
 # SPDX-License-Identifier: BSD-2-Clause
 import importlib.util
 import json
+import os
 import subprocess
 import tempfile
+import time
 import unittest
 from pathlib import Path
 from unittest.mock import Mock, patch
@@ -23,6 +25,56 @@ class HomebrewPinUpdateTests(unittest.TestCase):
             str(ROOT / ".github/workflows/homebrew-pins.yml")], text=True))
         triggers = workflow.get("on", workflow.get("true"))
         self.assertEqual(triggers["schedule"], [{"cron": "25 */3 * * *"}])
+
+    @staticmethod
+    def _workflow():
+        return json.loads(subprocess.check_output([
+            "ruby", "-ryaml", "-rjson", "-e",
+            "puts JSON.generate(YAML.load_file(ARGV[0]))",
+            str(ROOT / ".github/workflows/homebrew-pins.yml")], text=True))
+
+    def test_completed_bottle_runs_on_main_also_trigger_pin_maintenance(self):
+        workflow = self._workflow()
+        triggers = workflow.get("on", workflow.get("true"))
+        self.assertEqual(triggers["workflow_run"],
+                         {"workflows": ["Sequoia Intel bottles"], "types": ["completed"]})
+        condition = workflow["jobs"]["refresh"]["if"]
+        self.assertIn("github.event.workflow_run.head_branch == 'main'", condition)
+        self.assertIn("github.event.workflow_run.head_repository.full_name == github.repository",
+                      condition)
+        steps = workflow["jobs"]["refresh"]["steps"]
+        names = [step.get("id") or step.get("name") for step in steps]
+        self.assertLess(names.index("due"), names.index("app-token"))
+        for step in steps[names.index("due") + 1:]:
+            self.assertEqual(step.get("if"), "steps.due.outputs.due == 'true'")
+
+    def _due(self, event, pinned_hours_ago):
+        steps = self._workflow()["jobs"]["refresh"]["steps"]
+        script = next(step["run"] for step in steps if step.get("id") == "due")
+        with tempfile.TemporaryDirectory() as temporary:
+            repo = Path(temporary)
+            env = {**os.environ, "GIT_AUTHOR_NAME": "t", "GIT_AUTHOR_EMAIL": "t@example.invalid",
+                   "GIT_COMMITTER_NAME": "t", "GIT_COMMITTER_EMAIL": "t@example.invalid"}
+            subprocess.run(["git", "init", "-q", "-b", "main"], cwd=repo, check=True, env=env)
+            (repo / "policy").mkdir()
+            (repo / "policy/config.json").write_text("{}\n")
+            subprocess.run(["git", "add", "policy/config.json"], cwd=repo, check=True, env=env)
+            when = f"@{int(time.time() - pinned_hours_ago * 3600)} +0000"
+            subprocess.run(["git", "commit", "-q", "-m", "pins"], cwd=repo, check=True,
+                           env={**env, "GIT_COMMITTER_DATE": when, "GIT_AUTHOR_DATE": when})
+            subprocess.run(["git", "update-ref", "refs/remotes/origin/main", "HEAD"],
+                           cwd=repo, check=True, env=env)
+            output = repo / "output"
+            output.write_text("")
+            subprocess.run(["bash", "-c", script], cwd=repo, check=True, capture_output=True,
+                           env={**env, "EVENT_NAME": event, "GITHUB_OUTPUT": str(output)})
+            return output.read_text().strip()
+
+    def test_sweep_triggered_checks_keep_the_three_hour_cadence(self):
+        self.assertEqual(self._due("workflow_run", 1), "due=false")
+        self.assertEqual(self._due("workflow_run", 3.1), "due=true")
+        self.assertEqual(self._due("schedule", 0.1), "due=true")
+        self.assertEqual(self._due("workflow_dispatch", 0.1), "due=true")
 
     def test_maintenance_workflow_updates_a_current_branch_with_app_auth(self):
         workflow = json.loads(subprocess.check_output([

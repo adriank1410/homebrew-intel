@@ -3,6 +3,14 @@ on:
   schedule:
     - cron: '25 */3 * * *'
   workflow_dispatch:
+  # GitHub delays and drops scheduled runs under load: between 27 November and
+  # 11 December 2026 this cron fired only two or three times a day, and not at
+  # all from 10:56 to 21:44 UTC on 11 December, so the pinned core fell hours
+  # behind the API that clients read. Sweeps finish many times a day, so each
+  # completion also triggers a check, throttled below to the cron's cadence.
+  workflow_run:
+    workflows: [Sequoia Intel bottles]
+    types: [completed]
 permissions:
   contents: read
 concurrency:
@@ -10,7 +18,13 @@ concurrency:
   cancel-in-progress: false
 jobs:
   refresh:
-    if: github.repository == 'adriank1410/homebrew-intel' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    if: >-
+      github.repository == 'adriank1410/homebrew-intel' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' ||
+       (github.event_name == 'workflow_run' &&
+        github.event.workflow_run.head_branch == 'main' &&
+        github.event.workflow_run.head_repository.full_name == github.repository))
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:
@@ -21,7 +35,33 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 0
+      - name: Check whether a sweep-triggered pin check is due
+        id: due
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          # Schedules and manual dispatches always check. A sweep completion
+          # checks only when main's pins are at least three hours old, which
+          # keeps the cron's cadence without depending on its delivery.
+          if [[ "$EVENT_NAME" != workflow_run ]]; then
+            echo 'due=true' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          pinned_at="$(git log -1 --format=%ct origin/main -- policy/config.json)"
+          if ! [[ "$pinned_at" =~ ^[0-9]+$ ]]; then
+            echo 'Cannot read when the pins last changed on main' >&2
+            exit 1
+          fi
+          age=$(( $(date +%s) - pinned_at ))
+          if (( age >= 3 * 3600 )); then
+            echo 'due=true' >> "$GITHUB_OUTPUT"
+          else
+            echo "Pins changed ${age}s ago; the next sweep-triggered check waits for three hours."
+            echo 'due=false' >> "$GITHUB_OUTPUT"
+          fi
       - id: app-token
+        if: steps.due.outputs.due == 'true'
         uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
         with:
           client-id: ${{ vars.INTELBREW_APP_CLIENT_ID }}
@@ -32,6 +72,7 @@ jobs:
           permission-pull-requests: write
           permission-workflows: write
       - name: Open or update the reviewed pin PR
+        if: steps.due.outputs.due == 'true'
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
         run: |
