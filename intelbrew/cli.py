@@ -10,6 +10,7 @@ import platform
 import shutil
 import sys
 import tempfile
+import time
 from collections import Counter
 from pathlib import Path
 
@@ -18,11 +19,13 @@ from typing import Any
 from . import __version__
 from .core import (LOCAL_BLOCKS, Error, Planner, artifact_url, brew_env, check_bottle,
                    download, ensure_complete, load_config, matching_record,
-                   native, read_json, registry, require_sha, retry_transient, run, write_json_new)
+                   native, read_json, registry, require_sha, retry_settings, retry_transient, run,
+                   write_json_new)
 from .formatting import (BOLD, BOLD_BLUE, BOLD_CYAN, BOLD_GREEN, BOLD_RED,
                          BOLD_YELLOW, DIM, is_color_enabled, ohai, onoe, opoo, style)
 
 HOMEBREW_PREFIX = Path("/usr/local")
+_AMBIGUOUS_SIGSTORE_FAILURE = 'verifying with issuer "sigstore.dev"'
 
 
 def attest(path: Path, repository: str, workflow_commit: str, *, token: str | None = None,
@@ -36,21 +39,34 @@ def attest(path: Path, repository: str, workflow_commit: str, *, token: str | No
         env["GH_TOKEN"] = token
     # Reusable workflows are the signer, while old releases retain the
     # original top-level signer. Both must match the exact source commit.
-    for workflow in ("bottle-root.yml", "bottles.yml"):
-        args = ["gh", "attestation", "verify", str(path), "--repo", repository,
-                "--signer-workflow", f"{repository}/.github/workflows/{workflow}",
-                "--source-ref", "refs/heads/main", "--source-digest", workflow_commit,
-                "--signer-digest", workflow_commit, "--deny-self-hosted-runners"]
-        try:
-            # gh initializes Sigstore's public-good verifier in each
-            # process. A transient trust-root/network initialization
-            # failure is safe to retry; signature and identity failures
-            # remain fail-closed and are never retried.
-            retry_transient(lambda: run(args, env=env, echo=verbose))
-            return
-        except Error:
-            if workflow == "bottles.yml":
-                raise
+    attempts, delay = retry_settings()
+    for round_number in range(attempts):
+        if round_number > 0 and delay > 0:
+            time.sleep(delay * (2 ** (round_number - 1)))
+        failures: list[tuple[str, Error]] = []
+        for workflow in ("bottle-root.yml", "bottles.yml"):
+            args = ["gh", "attestation", "verify", str(path), "--repo", repository,
+                    "--signer-workflow", f"{repository}/.github/workflows/{workflow}",
+                    "--source-ref", "refs/heads/main", "--source-digest", workflow_commit,
+                    "--signer-digest", workflow_commit, "--deny-self-hosted-runners"]
+            try:
+                # gh initializes Sigstore's public-good verifier in each
+                # process. A transient trust-root/network initialization
+                # failure is safe to retry here.
+                retry_transient(lambda: run(args, env=env, echo=verbose))
+                return
+            except Error as exc:
+                failures.append((workflow, exc))
+        # gh reports every bundle that did not verify as the bare
+        # 'verifying with issuer "sigstore.dev"' and drops the cause, so a
+        # transient verifier fault looks like an identity mismatch. The first
+        # workflow always fails that way for an old release, so the message is
+        # not transient on its own; only when both signers fail with it is the
+        # pair verified again. A retry is fail-closed: the bottle is accepted
+        # only if a later verification genuinely succeeds.
+        if not all(_AMBIGUOUS_SIGSTORE_FAILURE in str(exc) for _, exc in failures):
+            break
+    raise Error("; ".join(f"{workflow}: {exc}" for workflow, exc in failures)) from failures[-1][1]
 
 
 
