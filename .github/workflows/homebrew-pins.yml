@@ -48,7 +48,9 @@ jobs:
             echo 'due=true' >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          pinned_at="$(git log -1 --format=%ct origin/main -- policy/config.json)"
+          # Only a change to the pinned pair resets the clock; other edits to
+          # the policy file do not.
+          pinned_at="$(git log -1 --format=%ct -G '"(brew|core)_commit"' origin/main -- policy/config.json)"
           if ! [[ "$pinned_at" =~ ^[0-9]+$ ]]; then
             echo 'Cannot read when the pins last changed on main' >&2
             exit 1

@@ -48,7 +48,7 @@ class HomebrewPinUpdateTests(unittest.TestCase):
         for step in steps[names.index("due") + 1:]:
             self.assertEqual(step.get("if"), "steps.due.outputs.due == 'true'")
 
-    def _due(self, event, pinned_hours_ago):
+    def _due(self, event, pinned_hours_ago, *, later_edit_hours_ago=None, pinned=True):
         steps = self._workflow()["jobs"]["refresh"]["steps"]
         script = next(step["run"] for step in steps if step.get("id") == "due")
         with tempfile.TemporaryDirectory() as temporary:
@@ -57,17 +57,26 @@ class HomebrewPinUpdateTests(unittest.TestCase):
                    "GIT_COMMITTER_NAME": "t", "GIT_COMMITTER_EMAIL": "t@example.invalid"}
             subprocess.run(["git", "init", "-q", "-b", "main"], cwd=repo, check=True, env=env)
             (repo / "policy").mkdir()
-            (repo / "policy/config.json").write_text("{}\n")
-            subprocess.run(["git", "add", "policy/config.json"], cwd=repo, check=True, env=env)
-            when = f"@{int(time.time() - pinned_hours_ago * 3600)} +0000"
-            subprocess.run(["git", "commit", "-q", "-m", "pins"], cwd=repo, check=True,
-                           env={**env, "GIT_COMMITTER_DATE": when, "GIT_AUTHOR_DATE": when})
+
+            def commit(content, hours_ago):
+                (repo / "policy/config.json").write_text(content)
+                subprocess.run(["git", "add", "policy/config.json"], cwd=repo, check=True, env=env)
+                when = f"@{int(time.time() - hours_ago * 3600)} +0000"
+                subprocess.run(["git", "commit", "-q", "-m", "policy"], cwd=repo, check=True,
+                               env={**env, "GIT_COMMITTER_DATE": when, "GIT_AUTHOR_DATE": when})
+
+            pair = '  "brew_commit": "aaa",\n  "core_commit": "bbb",\n' if pinned else ""
+            commit("{\n" + pair + '  "x": 1\n}\n', pinned_hours_ago)
+            if later_edit_hours_ago is not None:
+                commit("{\n" + pair + '  "x": 2\n}\n', later_edit_hours_ago)
             subprocess.run(["git", "update-ref", "refs/remotes/origin/main", "HEAD"],
                            cwd=repo, check=True, env=env)
             output = repo / "output"
             output.write_text("")
-            subprocess.run(["bash", "-c", script], cwd=repo, check=True, capture_output=True,
-                           env={**env, "EVENT_NAME": event, "GITHUB_OUTPUT": str(output)})
+            result = subprocess.run(["bash", "-c", script], cwd=repo, capture_output=True, text=True,
+                                    env={**env, "EVENT_NAME": event, "GITHUB_OUTPUT": str(output)})
+            if result.returncode:
+                return f"exit {result.returncode}: {result.stderr.strip()}"
             return output.read_text().strip()
 
     def test_sweep_triggered_checks_keep_the_three_hour_cadence(self):
@@ -75,6 +84,14 @@ class HomebrewPinUpdateTests(unittest.TestCase):
         self.assertEqual(self._due("workflow_run", 3.1), "due=true")
         self.assertEqual(self._due("schedule", 0.1), "due=true")
         self.assertEqual(self._due("workflow_dispatch", 0.1), "due=true")
+        self.assertEqual(self._due("workflow_run", 2.9), "due=false")
+
+    def test_only_a_pin_change_resets_the_sweep_triggered_clock(self):
+        self.assertEqual(self._due("workflow_run", 5, later_edit_hours_ago=0.5), "due=true")
+
+    def test_sweep_triggered_check_fails_without_a_pin_history(self):
+        self.assertEqual(self._due("workflow_run", 5, pinned=False),
+                         "exit 1: Cannot read when the pins last changed on main")
 
     def test_maintenance_workflow_updates_a_current_branch_with_app_auth(self):
         workflow = json.loads(subprocess.check_output([
