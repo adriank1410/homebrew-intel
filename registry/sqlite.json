@@ -1,34 +1,34 @@
 {
   "arch": "x86_64",
-  "brew_commit": "620889dbac43742a96a82d30255b698796a75348",
+  "brew_commit": "844d01722115dce24ae216a637b7820e33ba4be2",
   "cellar": "any",
-  "core_commit": "49451496e64b1e56a22513d1540a1f52b8ab9c87",
+  "core_commit": "75d975ace1223a19fb79c36262ab891932387716",
   "filename": "sqlite--3.55.0.sequoia.bottle.tar.gz",
   "formula_sha256": "b63ab8a1baec3db7da45b1854b017f2aec37ba9735200815ad423cae7a3846b7",
   "license": "blessing",
   "name": "sqlite",
   "pkg_version": "3.55.0",
   "recipe_sha256": "a01736a7ef5cfc24d2f7828b16e759909b28854b991a42b3acc31cc12c3a273d",
-  "release": "intel-48189320904-1-sqlite",
+  "release": "intel-48925180425-1-sqlite",
   "revision": 0,
-  "run_id": "48189320904",
+  "run_id": "48925180425",
   "runtime_dependencies": [
     {
-      "formula_sha256": "fd64c83fb1998710ca1ec5a3e711061934c86315a73994370033ea2e7996a971",
+      "formula_sha256": "acc766d0e99685a772b79a4400bf7d0021fb019720080635c111d57b4cbef47b",
       "name": "readline",
       "pkg_version": "8.3.6"
     }
   ],
   "schema": 1,
-  "sha256": "348902748db83c7f46207860ca98cd0f9b35eedf9a9ae2c132b29e30ee0eb214",
-  "size": 1900502,
+  "sha256": "75337ae0ff46edb928a70b6af66d17020716d505170f031101328e592fe02fa6",
+  "size": 1900508,
   "source": {
     "filename": "sqlite--3.55.0.sources.tar.gz",
-    "sha256": "718fa3f66a313e2d0e48e4409cf93f699822078b048a612d0686982d288bca48",
-    "size": 3425842
+    "sha256": "45b60c2a74dfeb1d91fab821fa34677c8697a05577c1eab9d45398224c34e223",
+    "size": 3425836
   },
   "tag": "sequoia",
   "version": "3.55.0",
   "version_scheme": 0,
-  "workflow_commit": "faee7d22ac749f8a4c961aaf76bc9e62fc2e3db9"
+  "workflow_commit": "962c7fe4695fc8520ae99ff76c50fdfe383d4c72"
 }
