@@ -1,49 +1,49 @@
 {
   "arch": "x86_64",
-  "brew_commit": "4487694e4e830b9306b395546b075c0673907b71",
+  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
   "cellar": "any",
-  "core_commit": "4efbbf09f857d63d116c435273f1dc79d44753c3",
+  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
   "filename": "boost--1.92.0_1.sequoia.bottle.tar.gz",
-  "formula_sha256": "8c4919a983fcf521f8bb2ff689c1130208856dd97ed98e283a6baa23b8f7c687",
+  "formula_sha256": "12170b50f59aec0720dead6d027cf31ce2c871f85a20b73d292f717bb55441f9",
   "license": "BSL-1.0",
   "name": "boost",
   "pkg_version": "1.92.0_1",
   "recipe_sha256": "2aa6533404be26245347f79918c925c716397623f167f16a0f7665be14f7f6ef",
-  "release": "intel-47411033926-1-boost",
+  "release": "intel-48941458044-1-boost",
   "revision": 1,
-  "run_id": "47411033926",
+  "run_id": "48941458044",
   "runtime_dependencies": [
     {
-      "formula_sha256": "a9af6f84f74b1ec3464369bee4ace1f6b6bc843b1acb08e11781da898c32b15b",
+      "formula_sha256": "00add91cbd5ebf8dd93081ed2be5c0d02e32b77af3da6a4c58c518bc4bb1b32b",
       "name": "icu4c@79",
       "pkg_version": "79.1"
     },
     {
-      "formula_sha256": "75292ba5186536dd958c784412a10c8591149e8c541879669159684385721a3b",
+      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
       "name": "lz4",
       "pkg_version": "1.11.1"
     },
     {
-      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
+      "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
       "name": "xz",
       "pkg_version": "5.8.5"
     },
     {
-      "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
+      "formula_sha256": "251b593100be783a35c73a2dadc2d95cc70353e0eaa3c06bb58cc2069a59291a",
       "name": "zstd",
       "pkg_version": "1.6.0"
     }
   ],
   "schema": 1,
-  "sha256": "0bfc5d63b7ff09eb16ca4579de653fd74e02244ffdf09cafa57e7348056adbd0",
-  "size": 61980981,
+  "sha256": "ac37ff33ee7e17eeba94547bdb039570aa6be4f259ba45ca74fd6af9ae796ef7",
+  "size": 61982223,
   "source": {
     "filename": "boost--1.92.0_1.sources.tar.gz",
-    "sha256": "f110d69b436d77a037f372be810e33ab5d6e27950008836ca0473ad610784a14",
-    "size": 52664608
+    "sha256": "e1f53496ab7fb79bab8ae3fefc1c6dbaf20ddd249eca8cf3030657a71cd082e7",
+    "size": 52664601
   },
   "tag": "sequoia",
   "version": "1.92.0",
   "version_scheme": 0,
-  "workflow_commit": "9f30c50d13e40cdd987fc13f402b1a4598de0dc9"
+  "workflow_commit": "eb6a46092a0dd43b021d6b6dc50f82f77d845b08"
 }
