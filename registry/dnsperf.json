@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "555f92abda69866e29cc7944cb9b3c03d419aeff",
+  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
   "cellar": "any",
-  "core_commit": "c778842545e1bcf39f9eea99ec99ae7056ae26ca",
+  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
   "filename": "dnsperf--2.16.0_1.sequoia.bottle.tar.gz",
-  "formula_sha256": "a893b4c8b7404cb22eedd948bd935d5ba5b48b9f5c31a0e7f7c70bcbbd26c436",
+  "formula_sha256": "acb0a22e9b8e7f622fbab52434fd11cf0f66e85856cb54f4561467d8f7d9d403",
   "license": "Apache-2.0",
   "name": "dnsperf",
   "pkg_version": "2.16.0_1",
   "recipe_sha256": "ec244f51ecfb986e7ee9a74afc89cc03b78594d60f40bc64c2af6c143e2241ff",
-  "release": "intel-48627939449-1-dnsperf",
+  "release": "intel-49009115832-1-dnsperf",
   "revision": 1,
-  "run_id": "48627939449",
+  "run_id": "49009115832",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -19,32 +19,32 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "8c9a250c86e5c73aba5d1fcd45fe5d79d7a219f7be68a937f20ac110d6370442",
+      "formula_sha256": "aa0f7bfbf18ccbc6a78e347a00e76fa49bdb05c3bfc5a38f2653051b7f86e8ea",
       "name": "concurrencykit",
       "pkg_version": "0.7.2"
     },
     {
-      "formula_sha256": "164618fbf0ef03d427b327257c0d164e879137fa17111c07d0bb02c71556c80c",
+      "formula_sha256": "9993b4f4871b98ec4a1c854d0f546ecb7b9c49df586823bf1f48963452e57031",
       "name": "ldns",
       "pkg_version": "1.9.2_1"
     },
     {
-      "formula_sha256": "ba6babc8d541ae73fd185d5cae7757cd4ab46fd47ce4ec87290eca5b8d72f1c9",
+      "formula_sha256": "07fa3d1da160d1022c75b125ad19ce021f8c1d799d4fb22dd62e5ec492cf6fd1",
       "name": "libnghttp2",
       "pkg_version": "1.71.0"
     },
     {
-      "formula_sha256": "75292ba5186536dd958c784412a10c8591149e8c541879669159684385721a3b",
+      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
       "name": "lz4",
       "pkg_version": "1.11.1"
     },
     {
-      "formula_sha256": "298ce48275ac18f3443a05eaa38f6ee6e3db231c33c0a94e905db2c1dc65543e",
+      "formula_sha256": "1cd4d8e1c2961504b43468530b4ec7afc258fc7cf5d6eb84fd424304e1d23536",
       "name": "mpdecimal",
       "pkg_version": "4.0.1"
     },
     {
-      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
+      "formula_sha256": "e63f3e21781499456a7be555443f4bc80b6db82f76922ec625f731c767e04b7a",
       "name": "openssl@4",
       "pkg_version": "4.1.1"
     },
@@ -54,7 +54,7 @@
       "pkg_version": "3.15.3"
     },
     {
-      "formula_sha256": "fd64c83fb1998710ca1ec5a3e711061934c86315a73994370033ea2e7996a971",
+      "formula_sha256": "acc766d0e99685a772b79a4400bf7d0021fb019720080635c111d57b4cbef47b",
       "name": "readline",
       "pkg_version": "8.3.6"
     },
@@ -64,26 +64,26 @@
       "pkg_version": "3.55.0"
     },
     {
-      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
+      "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
       "name": "xz",
       "pkg_version": "5.8.5"
     },
     {
-      "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
+      "formula_sha256": "251b593100be783a35c73a2dadc2d95cc70353e0eaa3c06bb58cc2069a59291a",
       "name": "zstd",
       "pkg_version": "1.6.0"
     }
   ],
   "schema": 1,
-  "sha256": "45ab42c04daec08f574655a8ab8d0308f1cf09db12b9740a162356f1b44836da",
-  "size": 132798,
+  "sha256": "5078cbc9101846d4a9c41d8ff1dec730e8493bc6fa15cebd454034b5f356a84c",
+  "size": 132796,
   "source": {
     "filename": "dnsperf--2.16.0_1.sources.tar.gz",
-    "sha256": "7b8f6548bd83ac5affcd02b58fdd508208ccedc4fefb6e96afa929cfe11e04dc",
-    "size": 486615
+    "sha256": "73ec47118827eb6c2f384165c26923ae1fda1993a848b6f3a7f67d1cd223db33",
+    "size": 486632
   },
   "tag": "sequoia",
   "version": "2.16.0",
   "version_scheme": 0,
-  "workflow_commit": "5de0818c426b7047edce3388c514bd93a3329bfd"
+  "workflow_commit": "8a3e0bd59f5ea8e2d1d66aa3f795e09ceaeb2021"
 }
