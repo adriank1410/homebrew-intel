@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "555f92abda69866e29cc7944cb9b3c03d419aeff",
+  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "c778842545e1bcf39f9eea99ec99ae7056ae26ca",
+  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
   "filename": "openssh--10.6p2.sequoia.bottle.tar.gz",
-  "formula_sha256": "805ef385f7786857e03c69d0a5bafba33ce240eb2d43fd66166b616b207f431a",
+  "formula_sha256": "907bde022b968601a3e362715a537388a7877fbfac7e68a0f0179770289da66f",
   "license": "SSH-OpenSSH",
   "name": "openssh",
   "pkg_version": "10.6p2",
   "recipe_sha256": "63b2b3c76355b783dbc83998cd232411d8707431d0cd751cf816dc60c92acd64",
-  "release": "intel-48627939449-1-openssh",
+  "release": "intel-49009115832-1-openssh",
   "revision": 0,
-  "run_id": "48627939449",
+  "run_id": "49009115832",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -19,32 +19,32 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "164618fbf0ef03d427b327257c0d164e879137fa17111c07d0bb02c71556c80c",
+      "formula_sha256": "9993b4f4871b98ec4a1c854d0f546ecb7b9c49df586823bf1f48963452e57031",
       "name": "ldns",
       "pkg_version": "1.9.2_1"
     },
     {
-      "formula_sha256": "566af523c00872cb5727f2084b1de492610289c1a4a75dba043628b1e93821a3",
+      "formula_sha256": "7af2fe33b6ac72f8e3d483ba1940ca31771396b69535d45c2214307eaba75607",
       "name": "libcbor",
       "pkg_version": "0.15.1"
     },
     {
-      "formula_sha256": "8adfef79df46c5ab40e0f33c17d5b2c972e6ac6a33f897e2bd22fd0703a0e0c1",
+      "formula_sha256": "4c5e57059cf73c0988b97c4a2ca1cf0b4b79c99a01b7b36c1586d927189e6be5",
       "name": "libfido2",
       "pkg_version": "1.17.0_2"
     },
     {
-      "formula_sha256": "75292ba5186536dd958c784412a10c8591149e8c541879669159684385721a3b",
+      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
       "name": "lz4",
       "pkg_version": "1.11.1"
     },
     {
-      "formula_sha256": "298ce48275ac18f3443a05eaa38f6ee6e3db231c33c0a94e905db2c1dc65543e",
+      "formula_sha256": "1cd4d8e1c2961504b43468530b4ec7afc258fc7cf5d6eb84fd424304e1d23536",
       "name": "mpdecimal",
       "pkg_version": "4.0.1"
     },
     {
-      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
+      "formula_sha256": "e63f3e21781499456a7be555443f4bc80b6db82f76922ec625f731c767e04b7a",
       "name": "openssl@4",
       "pkg_version": "4.1.1"
     },
@@ -54,7 +54,7 @@
       "pkg_version": "3.15.3"
     },
     {
-      "formula_sha256": "fd64c83fb1998710ca1ec5a3e711061934c86315a73994370033ea2e7996a971",
+      "formula_sha256": "acc766d0e99685a772b79a4400bf7d0021fb019720080635c111d57b4cbef47b",
       "name": "readline",
       "pkg_version": "8.3.6"
     },
@@ -64,26 +64,26 @@
       "pkg_version": "3.55.0"
     },
     {
-      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
+      "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
       "name": "xz",
       "pkg_version": "5.8.5"
     },
     {
-      "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
+      "formula_sha256": "251b593100be783a35c73a2dadc2d95cc70353e0eaa3c06bb58cc2069a59291a",
       "name": "zstd",
       "pkg_version": "1.6.0"
     }
   ],
   "schema": 1,
-  "sha256": "3b53fdd2358a39a0775c58a38e9c7d9dad3cac959e97421045545bf4bcdfdb4c",
-  "size": 3284292,
+  "sha256": "dc4f541d33084fc4021965a15c717472c60a8106cde6477e99b0515540627024",
+  "size": 3284289,
   "source": {
     "filename": "openssh--10.6p2.sources.tar.gz",
-    "sha256": "73f6bc899938a38bb374a87491b00e4bba767ee40a0b6c87bbf93dbe5b70e587",
-    "size": 2361755
+    "sha256": "f451d452f80648681c8623ed037c3524c681e89610e06f2fe8860b2ee8feed27",
+    "size": 2361761
   },
   "tag": "sequoia",
   "version": "10.6p2",
   "version_scheme": 0,
-  "workflow_commit": "5de0818c426b7047edce3388c514bd93a3329bfd"
+  "workflow_commit": "8a3e0bd59f5ea8e2d1d66aa3f795e09ceaeb2021"
 }

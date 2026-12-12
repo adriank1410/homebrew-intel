@@ -1,0 +1,34 @@
+{
+  "arch": "x86_64",
+  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
+  "cellar": "any",
+  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
+  "filename": "ghc--9.14.1.sequoia.bottle.tar.gz",
+  "formula_sha256": "32e52e363bb6fc523684006019bd7e1fcd3d463553ea6145a740ed74cf84f654",
+  "license": "BSD-3-Clause",
+  "name": "ghc",
+  "pkg_version": "9.14.1",
+  "recipe_sha256": "f7ec60c8e4fc292e5b3224914b7c9e9869d0ecf636eafd473b90dde5d7bd622b",
+  "release": "intel-49009115832-1-ghc",
+  "revision": 0,
+  "run_id": "49009115832",
+  "runtime_dependencies": [
+    {
+      "formula_sha256": "43e9e89b184b05a01a54d9782a448ec5555e5bf867a5ecfd4b71a6774e1abdbe",
+      "name": "gmp",
+      "pkg_version": "6.3.0"
+    }
+  ],
+  "schema": 1,
+  "sha256": "3b35fa25762d85063b0a52c9be64503a39c06d98a9e06ecbdbba0f82465159a3",
+  "size": 181790227,
+  "source": {
+    "filename": "ghc--9.14.1.sources.tar.gz",
+    "sha256": "7040bf2bdf38930e105631314b02b03ee6251b54c6aafca21c004b709a0fd7c8",
+    "size": 351250513
+  },
+  "tag": "sequoia",
+  "version": "9.14.1",
+  "version_scheme": 0,
+  "workflow_commit": "8a3e0bd59f5ea8e2d1d66aa3f795e09ceaeb2021"
+}
