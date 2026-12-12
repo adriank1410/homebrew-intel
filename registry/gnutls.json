@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "50a67431c7490558a79f20fa351e7d5319282629",
+  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
   "cellar": "any",
-  "core_commit": "e2b5ab27ef45056784cfb28fd3409f29918ad082",
+  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
   "filename": "gnutls--3.8.14.sequoia.bottle.tar.gz",
-  "formula_sha256": "6d57b8e58e59852ef85ad395b38338dee691a5c1be1d9e3bc3d95298f037b2d4",
+  "formula_sha256": "f3be9005c12213404b6005c90ac7f8424e58f3d1d959d13f0555648055d1e1f7",
   "license": {
     "all_of": [
       "LGPL-2.1-or-later",
@@ -14,9 +14,9 @@
   "name": "gnutls",
   "pkg_version": "3.8.14",
   "recipe_sha256": "c0ca455623824d4334308a850b7767a163582de82cbe9436e442623c47fb941a",
-  "release": "intel-47741025011-1-gnutls",
+  "release": "intel-49009115832-1-gnutls",
   "revision": 0,
-  "run_id": "47741025011",
+  "run_id": "49009115832",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -24,56 +24,56 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "8a73e85d8ff0a88024b482ccbe8332e323459cfb95702c926d07b1a1188e88e5",
+      "formula_sha256": "986b3428f770ba24979581b182aa391504faa86ac8830317fb725faef6b1a05a",
       "name": "gettext",
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "60659e5a21da08e05c3ac0b7a924aa6af769ea3952aafddaa39078d5924a1f90",
+      "formula_sha256": "43e9e89b184b05a01a54d9782a448ec5555e5bf867a5ecfd4b71a6774e1abdbe",
       "name": "gmp",
       "pkg_version": "6.3.0"
     },
     {
-      "formula_sha256": "f61243b94980d609475e48ad3c9bd2c2a308125acc8fdbb031fa28163c8b4c48",
+      "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
       "name": "json-c",
       "pkg_version": "0.19"
     },
     {
-      "formula_sha256": "1cc5293447570e7996182dce79af594354dc6eaf8c6aea14d98ebafa36103167",
+      "formula_sha256": "5d7bd6a6c54bb16a982555fb09587e2de7021323fe762c1ee08db4ffafb33487",
       "name": "libidn2",
       "pkg_version": "2.3.8"
     },
     {
-      "formula_sha256": "7610ff43d6190b8df4ed308faf777bda98bf84ede69966f270c62df31597b724",
+      "formula_sha256": "1c85fa0f4e6301ef7a1f6b6b45b0e5bf27ad5efd82c83c508203c7d4a53e7925",
       "name": "libtasn1",
       "pkg_version": "4.21.0"
     },
     {
-      "formula_sha256": "a5f9474431a9422be5a7fe744dde97f0ccd4eac10092aa17562265be2e956b5f",
+      "formula_sha256": "25282125c2d26985c8021a48b44710911842fc5084e521a303c84126750324a6",
       "name": "libunistring",
       "pkg_version": "1.5"
     },
     {
-      "formula_sha256": "322cb951b5853e3463dd8fb4f8d45aed93448e277ebb0fb1d5ddf3aaf7489747",
+      "formula_sha256": "c774ad5528ae4500769404e95a34cebedac06e1e87002cbce5b050c16c9ffc61",
       "name": "nettle",
       "pkg_version": "4.0"
     },
     {
-      "formula_sha256": "d90dde59bba23694ada1aef1cabcb5f7037db64a4415542fea66a86db4d2b5cf",
+      "formula_sha256": "402ddbc93fcf1ee4b079cc348d8ba5eb711c4233d8b0d863be55522dd6524d81",
       "name": "p11-kit",
       "pkg_version": "0.26.6"
     }
   ],
   "schema": 1,
-  "sha256": "2226a7a6b932a39d3291415db24d9b93c739505f351333cf7b6ac00b5233bc87",
-  "size": 3220295,
+  "sha256": "5cb7c1a87bfb01b025449c95b0c5c90d66aefb8df4d41af97bfe1fbcc5d143f4",
+  "size": 3220496,
   "source": {
     "filename": "gnutls--3.8.14.sources.tar.gz",
-    "sha256": "bf8c5df3bc514426082a6b625b7a223e5b25273b7d781529afdaff8b85bd5cf1",
-    "size": 7404151
+    "sha256": "3c316d4eee2954a4068e90e5676ae41f20e936288aee2199b967c0de54274ec7",
+    "size": 7404139
   },
   "tag": "sequoia",
   "version": "3.8.14",
   "version_scheme": 0,
-  "workflow_commit": "770e268fbf1ee66e69f76327e4a5d146cbfcf1cc"
+  "workflow_commit": "8a3e0bd59f5ea8e2d1d66aa3f795e09ceaeb2021"
 }
