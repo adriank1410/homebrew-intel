@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "555f92abda69866e29cc7944cb9b3c03d419aeff",
+  "brew_commit": "844d01722115dce24ae216a637b7820e33ba4be2",
   "cellar": "any",
-  "core_commit": "c778842545e1bcf39f9eea99ec99ae7056ae26ca",
+  "core_commit": "75d975ace1223a19fb79c36262ab891932387716",
   "filename": "libgit2--1.9.7_3.sequoia.bottle.tar.gz",
-  "formula_sha256": "abf1f42f8a20f7cfcf578ca12fc56c42fb8562e57582c8a0240c4c30107542c3",
+  "formula_sha256": "33f3b965a08b3e90dfb1dd20c16f935e223a029037b408c27af048581b88c696",
   "license": {
     "GPL-2.0-only": {
       "with": "GCC-exception-2.0"
@@ -13,9 +13,9 @@
   "name": "libgit2",
   "pkg_version": "1.9.7_3",
   "recipe_sha256": "cc1f9e0adddacab6e6a1bdc1d9d40083de6a830a0bbc822c9e7ef5d228004fba",
-  "release": "intel-48627939449-1-libgit2",
+  "release": "intel-48925180425-1-libgit2",
   "revision": 3,
-  "run_id": "48627939449",
+  "run_id": "48925180425",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -23,31 +23,31 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "16b13b6bba34f49314ff0f55d7f43eb8f0e128273f64f59f35661db65beaa7ac",
+      "formula_sha256": "9667372f6015a5138de4e8365c32d282961822d34fb0726b8e1afaaa0f4853c0",
       "name": "libssh2",
       "pkg_version": "1.11.1_7"
     },
     {
-      "formula_sha256": "f3f54994d95e8491ae29c8384446dec83d9ed8af5c9fe68c4aaf5628012d5dc4",
+      "formula_sha256": "bdfc443c4c437751dcf9f8f6489891023f3a90968e6570902e7dd5e494d5b35c",
       "name": "llhttp",
       "pkg_version": "9.5.0"
     },
     {
-      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
+      "formula_sha256": "e63f3e21781499456a7be555443f4bc80b6db82f76922ec625f731c767e04b7a",
       "name": "openssl@4",
       "pkg_version": "4.1.1"
     }
   ],
   "schema": 1,
-  "sha256": "44c74ba3d3ec5c3b37b09096b089ad7eff5e85089c8b4b8040f133968acf2dfd",
-  "size": 2008345,
+  "sha256": "a0da9498c455a1af236787bae2235ab68ace1cd2474bfe96ab3fb96170b18676",
+  "size": 2008322,
   "source": {
     "filename": "libgit2--1.9.7_3.sources.tar.gz",
-    "sha256": "75438f297bcb8b54d08bde1438f6fd194304fa4aadb13aa8198692632abf37b9",
-    "size": 7767774
+    "sha256": "88493644a1e6f39e217c4f8ed25f535867537d12f466cf34f2983bd68a6f73b9",
+    "size": 7767779
   },
   "tag": "sequoia",
   "version": "1.9.7",
   "version_scheme": 0,
-  "workflow_commit": "5de0818c426b7047edce3388c514bd93a3329bfd"
+  "workflow_commit": "962c7fe4695fc8520ae99ff76c50fdfe383d4c72"
 }
