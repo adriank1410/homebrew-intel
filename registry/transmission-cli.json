@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "620889dbac43742a96a82d30255b698796a75348",
+  "brew_commit": "844d01722115dce24ae216a637b7820e33ba4be2",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "49451496e64b1e56a22513d1540a1f52b8ab9c87",
+  "core_commit": "75d975ace1223a19fb79c36262ab891932387716",
   "filename": "transmission-cli--4.1.5.sequoia.bottle.tar.gz",
   "formula_sha256": "40adfa286918be9500ac3f97dad4ee17e14bd436e575dcdf23520a94b430f069",
   "license": {
@@ -14,9 +14,9 @@
   "name": "transmission-cli",
   "pkg_version": "4.1.5",
   "recipe_sha256": "b328bddda7baac5a97c0a66eaa670041744feb76be8dac2b3f0896d842c7d604",
-  "release": "intel-48189320904-1-transmission-cli",
+  "release": "intel-48925180425-1-transmission-cli",
   "revision": 0,
-  "run_id": "48189320904",
+  "run_id": "48925180425",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -24,36 +24,36 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "13d5eb3cb8735f374ba6476f4799070b1f5f5ec28a63d2a7ab4c7ac8a73bbc32",
+      "formula_sha256": "56ce3b555999333287162489bd6d51d7bd7b5bc26f48eca838b430f198bde342",
       "name": "libevent",
       "pkg_version": "2.1.13_1"
     },
     {
-      "formula_sha256": "f3877754c8c8e38719d6a78c2e8bea61869536d3d908524ad0be6d36d62107b7",
+      "formula_sha256": "623bcfb30f766c02205e61020660dd4b3bc0c9fb0af2454959c5dea11665741a",
       "name": "libpsl",
       "pkg_version": "0.23.3"
     },
     {
-      "formula_sha256": "ae1ca49ee911cc04baddea4156d9fd54564f6d569112ea3444694135e9a1b7b7",
+      "formula_sha256": "38e24b09bb70ca7a476c9c13f3c5639171bc2c0c044b784ae23b48131b8ae70a",
       "name": "miniupnpc",
       "pkg_version": "2.3.5"
     },
     {
-      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
+      "formula_sha256": "e63f3e21781499456a7be555443f4bc80b6db82f76922ec625f731c767e04b7a",
       "name": "openssl@4",
       "pkg_version": "4.1.1"
     }
   ],
   "schema": 1,
-  "sha256": "8ae709282d4b6dc3aa609a26b8870b385de43622ae9b78ef808c9a59f0bfea45",
-  "size": 5831122,
+  "sha256": "74f24c661a3328152a2f08e2f5234d3cda5c34970bbe53bb3f7376072f41a922",
+  "size": 5831137,
   "source": {
     "filename": "transmission-cli--4.1.5.sources.tar.gz",
-    "sha256": "eb144d772668e999b18f1596efd28391aa43c9325770e06cdfbc97b8349f9906",
-    "size": 12245507
+    "sha256": "e1ad1b7caedfde6f4e1093ee2912445f25fd939360e69ace2244f6bfdda11c18",
+    "size": 12245526
   },
   "tag": "sequoia",
   "version": "4.1.5",
   "version_scheme": 0,
-  "workflow_commit": "faee7d22ac749f8a4c961aaf76bc9e62fc2e3db9"
+  "workflow_commit": "962c7fe4695fc8520ae99ff76c50fdfe383d4c72"
 }
