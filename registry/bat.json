@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f6daa52483fad3cf7dc41da4401438bc49d08f69",
+  "brew_commit": "3e0cba1dab41dab78e77a8ecc5e1a1da5cb3bbf7",
   "cellar": "any",
-  "core_commit": "2ecad2755b1cf8935ccdd90de1d57aef38981328",
+  "core_commit": "3cc5c1d5e10db2de9029cdc0c852e5a1bcad3487",
   "filename": "bat--0.27.0.sequoia.bottle.tar.gz",
-  "formula_sha256": "c9c852a2fcd69d257c3f5fe52ae2d3839a7d1a50a7fdbda98fb0e6d91f4864e6",
+  "formula_sha256": "51c8a99ecf4885f96fc0ae0865469a885c6112f6d8782af387574906a2161481",
   "license": {
     "any_of": [
       "Apache-2.0",
@@ -14,26 +14,26 @@
   "name": "bat",
   "pkg_version": "0.27.0",
   "recipe_sha256": "f44aca51ce9e253b5d9467242ec64e52354dd7ea404cd9f00d2f59aa45f0868a",
-  "release": "intel-46184691989-1-bat",
+  "release": "intel-49031572586-1-bat",
   "revision": 0,
-  "run_id": "46184691989",
+  "run_id": "49031572586",
   "runtime_dependencies": [
     {
-      "formula_sha256": "b17e3a83b3e364cc83219190610ec9633bb8909c1ebb4a7ad17a8668a25395fa",
+      "formula_sha256": "4963c587b9a995c82263810ada51abe04218c40e2b8c382e4c712ecb994d228d",
       "name": "oniguruma",
       "pkg_version": "6.9.10"
     }
   ],
   "schema": 1,
-  "sha256": "ce49292eb988ce6a9cd85ba01c8cba4d9a150fe3060e8a2ad78ac9641291fd6d",
-  "size": 3675555,
+  "sha256": "883ddfc233ebbb46752f902d92938e5fdf1b17f6356cbeef6ac248c4ee660b23",
+  "size": 3676258,
   "source": {
     "filename": "bat--0.27.0.sources.tar.gz",
-    "sha256": "9bf7a2715fbecffaedaa7eed62e838c92d7c21faf1015c672620fffecd70bc5c",
-    "size": 22189902
+    "sha256": "69b291401a0983e643539c4907c8e679e8b580e877b1a853beb3571cd6bd1c4b",
+    "size": 22194013
   },
   "tag": "sequoia",
   "version": "0.27.0",
   "version_scheme": 0,
-  "workflow_commit": "04c31975a683130bc3c20378c8125a3d3765afed"
+  "workflow_commit": "b4638489e80b06692676345a679cc3a9e55617a6"
 }
