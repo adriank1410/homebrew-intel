@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "a90e60b7ab6acf063fd586d4cf4236f0103c0639",
+  "brew_commit": "3e0cba1dab41dab78e77a8ecc5e1a1da5cb3bbf7",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "40282308baf83e7dab3e4a52f3e281c74afa8e4a",
+  "core_commit": "3cc5c1d5e10db2de9029cdc0c852e5a1bcad3487",
   "filename": "gnupg--2.5.24_1.sequoia.bottle.tar.gz",
-  "formula_sha256": "8a26f91ff56cf186dd00e1d558f5dc174be14196b16da4333fe3971087a80b3b",
+  "formula_sha256": "030f6430fe051f3c5502a03f6ccd4e964050b7cc3f05dccc1921682be0cea6bd",
   "license": "GPL-3.0-or-later",
   "name": "gnupg",
   "pkg_version": "2.5.24_1",
   "recipe_sha256": "cb39cf745dea2547a67bb6e78175a6b29c0faa6f4c7ea5f0ad367a7e01f44d00",
-  "release": "intel-48056149592-1-gnupg",
+  "release": "intel-49031572586-1-gnupg",
   "revision": 1,
-  "run_id": "48056149592",
+  "run_id": "49031572586",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -19,27 +19,27 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "8a73e85d8ff0a88024b482ccbe8332e323459cfb95702c926d07b1a1188e88e5",
+      "formula_sha256": "986b3428f770ba24979581b182aa391504faa86ac8830317fb725faef6b1a05a",
       "name": "gettext",
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "60659e5a21da08e05c3ac0b7a924aa6af769ea3952aafddaa39078d5924a1f90",
+      "formula_sha256": "43e9e89b184b05a01a54d9782a448ec5555e5bf867a5ecfd4b71a6774e1abdbe",
       "name": "gmp",
       "pkg_version": "6.3.0"
     },
     {
-      "formula_sha256": "6d57b8e58e59852ef85ad395b38338dee691a5c1be1d9e3bc3d95298f037b2d4",
+      "formula_sha256": "f3be9005c12213404b6005c90ac7f8424e58f3d1d959d13f0555648055d1e1f7",
       "name": "gnutls",
       "pkg_version": "3.8.14"
     },
     {
-      "formula_sha256": "f61243b94980d609475e48ad3c9bd2c2a308125acc8fdbb031fa28163c8b4c48",
+      "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
       "name": "json-c",
       "pkg_version": "0.19"
     },
     {
-      "formula_sha256": "08141963138b828dffaef6fe8eabaef17d7035354d80b044023aa0daa9df51e3",
+      "formula_sha256": "1ccddcee39e8e28d58926bba88560967d22ef554f70da149216601f9e9f2fed7",
       "name": "libassuan",
       "pkg_version": "3.0.2"
     },
@@ -49,12 +49,12 @@
       "pkg_version": "1.12.5"
     },
     {
-      "formula_sha256": "aaa7f2616d3b56bb63bebefa73b59820d736625713b67c565207d5cf88b28ee6",
+      "formula_sha256": "1da2b24e8c0914081bf072e3bca6573046e9b64a63e2d3f3390cad052b195b50",
       "name": "libgpg-error",
       "pkg_version": "1.62"
     },
     {
-      "formula_sha256": "1cc5293447570e7996182dce79af594354dc6eaf8c6aea14d98ebafa36103167",
+      "formula_sha256": "5d7bd6a6c54bb16a982555fb09587e2de7021323fe762c1ee08db4ffafb33487",
       "name": "libidn2",
       "pkg_version": "2.3.8"
     },
@@ -64,56 +64,56 @@
       "pkg_version": "1.9.2"
     },
     {
-      "formula_sha256": "7610ff43d6190b8df4ed308faf777bda98bf84ede69966f270c62df31597b724",
+      "formula_sha256": "1c85fa0f4e6301ef7a1f6b6b45b0e5bf27ad5efd82c83c508203c7d4a53e7925",
       "name": "libtasn1",
       "pkg_version": "4.21.0"
     },
     {
-      "formula_sha256": "a5f9474431a9422be5a7fe744dde97f0ccd4eac10092aa17562265be2e956b5f",
+      "formula_sha256": "25282125c2d26985c8021a48b44710911842fc5084e521a303c84126750324a6",
       "name": "libunistring",
       "pkg_version": "1.5"
     },
     {
-      "formula_sha256": "4ceff0771b07b6ccaf9bd350b52661731a4f04ffe3f67ec1e1c0d351d468b89a",
+      "formula_sha256": "9cd0a424c7c3cde14c3f218d8ee48faf290e7a5447550d73358b8c0372bbfa53",
       "name": "libusb",
       "pkg_version": "1.0.30"
     },
     {
-      "formula_sha256": "322cb951b5853e3463dd8fb4f8d45aed93448e277ebb0fb1d5ddf3aaf7489747",
+      "formula_sha256": "c774ad5528ae4500769404e95a34cebedac06e1e87002cbce5b050c16c9ffc61",
       "name": "nettle",
       "pkg_version": "4.0"
     },
     {
-      "formula_sha256": "73fcaff67843d1aecd8a47f4e24dd322dc90d3e8ded61c09da45a272a1519075",
+      "formula_sha256": "87f2976a07d277d473682b404201d8065abdd5b1ee359cb9f4b40af4b2d23dc9",
       "name": "npth",
       "pkg_version": "1.8"
     },
     {
-      "formula_sha256": "d90dde59bba23694ada1aef1cabcb5f7037db64a4415542fea66a86db4d2b5cf",
+      "formula_sha256": "402ddbc93fcf1ee4b079cc348d8ba5eb711c4233d8b0d863be55522dd6524d81",
       "name": "p11-kit",
       "pkg_version": "0.26.6"
     },
     {
-      "formula_sha256": "c8ac068d1e92e47e46ddcba664853709932938b4f5f2ba1f564e9af71d942259",
+      "formula_sha256": "70d74fa5fe03d2c264f1d505b7543f73e8472ac1e2eda492c1e3e280a6bdcbc5",
       "name": "pinentry",
       "pkg_version": "1.3.3"
     },
     {
-      "formula_sha256": "fd64c83fb1998710ca1ec5a3e711061934c86315a73994370033ea2e7996a971",
+      "formula_sha256": "acc766d0e99685a772b79a4400bf7d0021fb019720080635c111d57b4cbef47b",
       "name": "readline",
       "pkg_version": "8.3.6"
     }
   ],
   "schema": 1,
-  "sha256": "f030405795e031178b8c47493c8f958f6f5d33182cc79715372c498c96640316",
-  "size": 5773439,
+  "sha256": "7a62d0396472cff587024d6b01ae8e4dfac82e24ef79a1328350b8d96474e2e0",
+  "size": 5773396,
   "source": {
     "filename": "gnupg--2.5.24_1.sources.tar.gz",
-    "sha256": "30a1f9ffb858b22ecaab957572887731ead4ba48dc60c2886a97ac7f10c4aa25",
-    "size": 8458542
+    "sha256": "3e83a3e42db6ef2d42effe3c38ac16748fc73274f04677e8013d38ba5f41e7c2",
+    "size": 8458541
   },
   "tag": "sequoia",
   "version": "2.5.24",
   "version_scheme": 0,
-  "workflow_commit": "a36257b2ca1f72de512f4f4e39acde405027e61f"
+  "workflow_commit": "b4638489e80b06692676345a679cc3a9e55617a6"
 }
