@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "dce22a65272062be7090045528e9b448c5e82e19",
+  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
   "cellar": "any",
-  "core_commit": "fa83eb30ba27a101c6b44ef750392dd719cd16a4",
+  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
   "filename": "numpy--2.5.5.sequoia.bottle.tar.gz",
-  "formula_sha256": "4c162817bd5d2d06f69a02c40f0429825ad504732980236082751146e0ff56de",
+  "formula_sha256": "2d8546339dda024af24aefa067ae12692f7e7a15a7ef0603657d8a18c875145e",
   "license": {
     "all_of": [
       "BSD-3-Clause",
@@ -17,71 +17,71 @@
   "name": "numpy",
   "pkg_version": "2.5.5",
   "recipe_sha256": "bd996e2f07dec2452ce31a0a5a9794a797bea03c101162f907841c4a58d2d87c",
-  "release": "intel-48771344871-1-numpy",
+  "release": "intel-48948242306-1-numpy",
   "revision": 0,
-  "run_id": "48771344871",
+  "run_id": "48948242306",
   "runtime_dependencies": [
     {
-      "formula_sha256": "fe4dcf423d2d5c3201c893f7a7a07d8040b50b87f665e3f98436976ce3189f20",
+      "formula_sha256": "474a0d7f998346a17dd52bfea45c9c0fdde872c1112ddc2364ee7e8a0f4bde6b",
       "name": "gcc",
       "pkg_version": "16.2.0"
     },
     {
-      "formula_sha256": "60659e5a21da08e05c3ac0b7a924aa6af769ea3952aafddaa39078d5924a1f90",
+      "formula_sha256": "43e9e89b184b05a01a54d9782a448ec5555e5bf867a5ecfd4b71a6774e1abdbe",
       "name": "gmp",
       "pkg_version": "6.3.0"
     },
     {
-      "formula_sha256": "f57cd052677727e6934fe7723f0cde1a2629bda401346ac448d74fc6a70ea5c1",
+      "formula_sha256": "4095f8f329185823d4f39ec678c29fbae51dbabf90b39806b8f116f96ecf7b86",
       "name": "isl",
       "pkg_version": "0.28"
     },
     {
-      "formula_sha256": "5fccb67e14332b83e07e3d6fddc6119c88ad23c3a72fc20838732b99b168f13d",
+      "formula_sha256": "4c4061d56f347a8bb4149325a9b5ac74bf565ee2589514b7d1e2c4329129ecad",
       "name": "libmpc",
       "pkg_version": "1.4.1"
     },
     {
-      "formula_sha256": "6c9b78cf1605aeddce2f4a3f9c9e83105aef201865729e3d4f766e5f60d1ec01",
+      "formula_sha256": "2f0119177624eddbb5f8be420dd2607f77d286ce613487e4a3fe0fd2e267ccc1",
       "name": "libomp",
       "pkg_version": "23.1.7"
     },
     {
-      "formula_sha256": "75292ba5186536dd958c784412a10c8591149e8c541879669159684385721a3b",
+      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
       "name": "lz4",
       "pkg_version": "1.11.1"
     },
     {
-      "formula_sha256": "6153b8a0eb604abb1e39f058a3f822c0bce64a353091241f4b7985a4f30f44f8",
+      "formula_sha256": "3d9d67d57662499354cb8094a1ad1a060573a254eb4e53b9d4ed333353bfb4d8",
       "name": "mpfr",
       "pkg_version": "4.2.2"
     },
     {
-      "formula_sha256": "ef228e5f457206c22350e1600ae20bc71edffa0871c66ebdcfe46f5d601faf2c",
+      "formula_sha256": "5ede3e1c9ba19a7fd07f55aa154565b60aad1b6e8b9cf6e7fdb7eb1689d31785",
       "name": "openblas",
       "pkg_version": "0.3.34"
     },
     {
-      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
+      "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
       "name": "xz",
       "pkg_version": "5.8.5"
     },
     {
-      "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
+      "formula_sha256": "251b593100be783a35c73a2dadc2d95cc70353e0eaa3c06bb58cc2069a59291a",
       "name": "zstd",
       "pkg_version": "1.6.0"
     }
   ],
   "schema": 1,
-  "sha256": "a9dd0ea134978c9de21d7c061574b4ee4fa71c6617bf1a7fa91b3fc82b4a4dae",
-  "size": 11188406,
+  "sha256": "528930766b2ae2b031857e4e7521921ddbf6fbc980ff7e120d6a2e6e0b323dbb",
+  "size": 11188574,
   "source": {
     "filename": "numpy--2.5.5.sources.tar.gz",
-    "sha256": "776892763e02ee418bd5ad783a35d1d8be3f0566958416c38cc6018ee7b7e28c",
-    "size": 20859068
+    "sha256": "d1eaad600b33a5af29b41c43e90e6f07fd030cbfc0afd0b18b0146ae2cf331ef",
+    "size": 20859070
   },
   "tag": "sequoia",
   "version": "2.5.5",
   "version_scheme": 0,
-  "workflow_commit": "61b318f4a79751c8a0bd69d1970615ad6834e117"
+  "workflow_commit": "88b6f5ddfeaa79b8ed4840884dc77f4ab1840f69"
 }
