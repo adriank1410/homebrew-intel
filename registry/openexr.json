@@ -1,84 +1,84 @@
 {
   "arch": "x86_64",
-  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
+  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
   "cellar": "any",
-  "core_commit": "568943b08fdfd6c7a777fd04f1bc0646996b473f",
+  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
   "filename": "openexr--3.5.5.sequoia.bottle.tar.gz",
-  "formula_sha256": "92b7e8eec3257da45611aa5ee01902836066d2554fab076e1f0f109c7db14b91",
+  "formula_sha256": "e4bda3b500b5205abd54ebd3cc39c67aed8023632a6f4718ddd9a998d2ed52a1",
   "license": "BSD-3-Clause",
   "name": "openexr",
   "pkg_version": "3.5.5",
   "recipe_sha256": "6fa7ba582ab0d939cc6fc32148547a7532a49fd0cb9215c96415183fb9d62598",
-  "release": "intel-47450230723-1-openexr",
+  "release": "intel-49009115832-1-openexr",
   "revision": 0,
-  "run_id": "47450230723",
+  "run_id": "49009115832",
   "runtime_dependencies": [
     {
-      "formula_sha256": "efd55a1cf82ea85db05c7e23bd8140c9e68d759554f89768c36fa0ca15775cfe",
+      "formula_sha256": "0e3e874abe5a4b0f40df94bb416e338fbe13b6f1bcad4f6b417723178df10358",
       "name": "giflib",
       "pkg_version": "6.1.3"
     },
     {
-      "formula_sha256": "f1406bfe41aa41ab82d4d37158091faec9807cd7bcf8e5344163bff9cd1a4933",
+      "formula_sha256": "bc061b080f893535d6df061871af6df86020d29b75ccbf1ab31f351a9159ed2f",
       "name": "imath",
       "pkg_version": "3.2.3"
     },
     {
-      "formula_sha256": "0cb728004994d208d6f1019a42fe01842fa42d0f0a117bc529e94b058c7f1bf3",
+      "formula_sha256": "a87b8ca690e784e5439e4195bf71bb2ab9fa13e6cdfc1cffc13f89502038e25a",
       "name": "jpeg-turbo",
       "pkg_version": "3.2.1"
     },
     {
-      "formula_sha256": "0f0de3365e6076bdaeeb8fd9505e8297115a75859c3a0ed5d7ab85bda1d1e87f",
+      "formula_sha256": "e4bd5d412e3741dd9fed778d518974ab6dbd38679e416f854959c13dea21c35b",
       "name": "libdeflate",
       "pkg_version": "1.27"
     },
     {
-      "formula_sha256": "35e225a1296594d2b09cd433bd50b4950fd577ffd51889210ee13f52f31f72cc",
+      "formula_sha256": "d437cdaa42ced2e7bfcc899e0db5818d6c0392f472eb9c85b347bae2df116d20",
       "name": "libpng",
       "pkg_version": "1.6.59"
     },
     {
-      "formula_sha256": "d91ffbd6e6a71c90e05f16165dc78ddd2c2b2a41ebb38beb57c545138fab84cb",
+      "formula_sha256": "1d61267e646624d54eab3c9159265fb7941e0aea55b5efa2902d98c07f90a864",
       "name": "libtiff",
       "pkg_version": "4.7.2"
     },
     {
-      "formula_sha256": "75292ba5186536dd958c784412a10c8591149e8c541879669159684385721a3b",
+      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
       "name": "lz4",
       "pkg_version": "1.11.1"
     },
     {
-      "formula_sha256": "14a86e4494bbc4e1c80ad140871215e3050e44261fc10938c1fec29836496021",
+      "formula_sha256": "9dcb8eb159b8f2260e73e94dac92efd35100175ee26550fb63151ee42b764523",
       "name": "openjph",
       "pkg_version": "0.33.0"
     },
     {
-      "formula_sha256": "34677b519578961755505f160f15fa20cf7774e0d6c63640b58be033e8c9e154",
+      "formula_sha256": "19092e75788a76655e42a277fb6547975a000221c13768b5eab4e250eeb1b671",
       "name": "webp",
       "pkg_version": "1.6.0"
     },
     {
-      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
+      "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
       "name": "xz",
       "pkg_version": "5.8.5"
     },
     {
-      "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
+      "formula_sha256": "251b593100be783a35c73a2dadc2d95cc70353e0eaa3c06bb58cc2069a59291a",
       "name": "zstd",
       "pkg_version": "1.6.0"
     }
   ],
   "schema": 1,
-  "sha256": "309eb005ed92e5630f6eab9c2cbb3f13e183c228c94cc99e87173f85b5545ad2",
-  "size": 1181181,
+  "sha256": "87cb58f0b4f627d4037101a62ff1286dc36ccb81f59ae22da5e6afab0e37672e",
+  "size": 1181179,
   "source": {
     "filename": "openexr--3.5.5.sources.tar.gz",
-    "sha256": "e70e3cee4dd079c06a042ee8cf8b94995e405bf7c39896eae4606a3eb879426d",
-    "size": 26469589
+    "sha256": "81abffe9e5a21d65b417639a05e9f69830530678ef4ce461ea0ba67de6a0f2e3",
+    "size": 26469602
   },
   "tag": "sequoia",
   "version": "3.5.5",
   "version_scheme": 0,
-  "workflow_commit": "c6b51ce872f191410cd8c7dba8a262a5357f8bcf"
+  "workflow_commit": "8a3e0bd59f5ea8e2d1d66aa3f795e09ceaeb2021"
 }
