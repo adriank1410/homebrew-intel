@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "96c963e7eb934ecb61c3ee668b3f77d91be59131",
+  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "310a8735f63eb49df327d4a5251f96fb94cb3658",
+  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
   "filename": "fontconfig--2.18.4.sequoia.bottle.tar.gz",
-  "formula_sha256": "4b6e4cab1dba0182ed5aa9d556e20fa3d06071ec54473662bd332eb8b51b3dc4",
+  "formula_sha256": "dd461c799fdc2b9c5986f0d369414c4047fbd21c0de483ebb5d1752adb1021e2",
   "license": {
     "all_of": [
       "HPND-sell-variant",
@@ -17,51 +17,51 @@
   "name": "fontconfig",
   "pkg_version": "2.18.4",
   "recipe_sha256": "eeaa2c4247365c60b9a7d8f9e4334f5f718021f250f447117bb0e539f5f48d30",
-  "release": "intel-46114253316-1-fontconfig",
+  "release": "intel-48948242306-1-fontconfig",
   "revision": 0,
-  "run_id": "46114253316",
+  "run_id": "48948242306",
   "runtime_dependencies": [
     {
-      "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
+      "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
       "name": "brotli",
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "94ef1c31b0cb11704d66436f1a5529db8f73b15aead701c89162875cbaf79e4b",
+      "formula_sha256": "09345309904eb278754518b28c14fd9b20ca7e43e77f8cfeef0dbb30a56c05b0",
       "name": "freetype",
       "pkg_version": "2.15.0"
     },
     {
-      "formula_sha256": "8a73e85d8ff0a88024b482ccbe8332e323459cfb95702c926d07b1a1188e88e5",
+      "formula_sha256": "986b3428f770ba24979581b182aa391504faa86ac8830317fb725faef6b1a05a",
       "name": "gettext",
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "f61243b94980d609475e48ad3c9bd2c2a308125acc8fdbb031fa28163c8b4c48",
+      "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
       "name": "json-c",
       "pkg_version": "0.19"
     },
     {
-      "formula_sha256": "35e225a1296594d2b09cd433bd50b4950fd577ffd51889210ee13f52f31f72cc",
+      "formula_sha256": "d437cdaa42ced2e7bfcc899e0db5818d6c0392f472eb9c85b347bae2df116d20",
       "name": "libpng",
       "pkg_version": "1.6.59"
     },
     {
-      "formula_sha256": "a5f9474431a9422be5a7fe744dde97f0ccd4eac10092aa17562265be2e956b5f",
+      "formula_sha256": "25282125c2d26985c8021a48b44710911842fc5084e521a303c84126750324a6",
       "name": "libunistring",
       "pkg_version": "1.5"
     }
   ],
   "schema": 1,
-  "sha256": "5f047dfd1392710313449570b7718d0a451ccdd09c8483670c6eb6711f1c0234",
-  "size": 443266,
+  "sha256": "9a366705e25b02caea431f9db8ca9985f372d454af3f13964688f33039206008",
+  "size": 443268,
   "source": {
     "filename": "fontconfig--2.18.4.sources.tar.gz",
-    "sha256": "1035e366b8471921ed2fc8cdc878e047996962ba0acfd4e26914b2230df43128",
-    "size": 674910
+    "sha256": "bbd294b6ecfe58dc2abb3d3dcf1a0df3580c62f3cb0525fa3856ad1e77809153",
+    "size": 674900
   },
   "tag": "sequoia",
   "version": "2.18.4",
   "version_scheme": 0,
-  "workflow_commit": "edfdb414828de94dc17f22418120b54d82d22b9c"
+  "workflow_commit": "88b6f5ddfeaa79b8ed4840884dc77f4ab1840f69"
 }
