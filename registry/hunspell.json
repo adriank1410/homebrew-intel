@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "96c963e7eb934ecb61c3ee668b3f77d91be59131",
+  "brew_commit": "844d01722115dce24ae216a637b7820e33ba4be2",
   "cellar": "any",
-  "core_commit": "310a8735f63eb49df327d4a5251f96fb94cb3658",
+  "core_commit": "75d975ace1223a19fb79c36262ab891932387716",
   "filename": "hunspell--1.7.6.sequoia.bottle.tar.gz",
-  "formula_sha256": "31b473a9ce7472df6acc6bafc9f21f4bb4acc493a01b6c2669783e93ec5513a8",
+  "formula_sha256": "08cce91eadae6e753e0113b82a80f78ac46d7e16e192214a7f0c18113a45e82c",
   "license": {
     "any_of": [
       "MPL-1.1",
@@ -15,41 +15,41 @@
   "name": "hunspell",
   "pkg_version": "1.7.6",
   "recipe_sha256": "14d0cfd65d19afe6fed7e0bb1ff3e504aaae6d9a29eb845d0d58115ef2e4706f",
-  "release": "intel-46108518082-1-hunspell",
+  "release": "intel-48925180425-1-hunspell",
   "revision": 0,
-  "run_id": "46108518082",
+  "run_id": "48925180425",
   "runtime_dependencies": [
     {
-      "formula_sha256": "8a73e85d8ff0a88024b482ccbe8332e323459cfb95702c926d07b1a1188e88e5",
+      "formula_sha256": "986b3428f770ba24979581b182aa391504faa86ac8830317fb725faef6b1a05a",
       "name": "gettext",
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "f61243b94980d609475e48ad3c9bd2c2a308125acc8fdbb031fa28163c8b4c48",
+      "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
       "name": "json-c",
       "pkg_version": "0.19"
     },
     {
-      "formula_sha256": "a5f9474431a9422be5a7fe744dde97f0ccd4eac10092aa17562265be2e956b5f",
+      "formula_sha256": "25282125c2d26985c8021a48b44710911842fc5084e521a303c84126750324a6",
       "name": "libunistring",
       "pkg_version": "1.5"
     },
     {
-      "formula_sha256": "fd64c83fb1998710ca1ec5a3e711061934c86315a73994370033ea2e7996a971",
+      "formula_sha256": "acc766d0e99685a772b79a4400bf7d0021fb019720080635c111d57b4cbef47b",
       "name": "readline",
       "pkg_version": "8.3.6"
     }
   ],
   "schema": 1,
-  "sha256": "2308a6b61236e81389ec6f495559d38d0bf0bb9c9727d7d680c92539454c1072",
-  "size": 725280,
+  "sha256": "b1bc27341073e09ab39fb71b21e5985e9c8e846896707ab202f2f9496ca1f054",
+  "size": 725301,
   "source": {
     "filename": "hunspell--1.7.6.sources.tar.gz",
-    "sha256": "d0d68d116accbf45c465eb58ffb6ba87ceb1391365ebab798f34ee90e037798b",
-    "size": 1184898
+    "sha256": "b84f1ed4fdc0c0c26db572f455095b529d936f02a7bb33a5bb9554f1fdb19e87",
+    "size": 1184914
   },
   "tag": "sequoia",
   "version": "1.7.6",
   "version_scheme": 0,
-  "workflow_commit": "02f075d982a966c7dfead7d8c843c0e1ef79409f"
+  "workflow_commit": "962c7fe4695fc8520ae99ff76c50fdfe383d4c72"
 }
