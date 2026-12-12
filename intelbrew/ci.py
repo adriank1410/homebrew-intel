@@ -2,7 +2,7 @@
 """Build and verification stages. This module refuses to mutate non-CI hosts."""
 from __future__ import annotations
 import argparse, copy, hashlib, io, json, os, re, shutil, subprocess, sys, tarfile, tempfile
-from contextlib import nullcontext
+from contextlib import contextmanager, nullcontext
 from pathlib import Path, PurePosixPath
 from .archive_notices import archive_notices
 from .build_sources import MAX_FILES as MAX_BUILD_SOURCE_FILES, collect_build_sources
@@ -254,6 +254,48 @@ def transient_builds(plan:dict)->set[str]:
 def _brew_install_args(name:str,transient:set[str])->list[str]:
     mode="--build-from-source" if name in transient else "--build-bottle"
     return ["brew","install",mode,"--no-ask",f"homebrew/core/{name}"]
+
+
+BREW_PREFIX=Path("/usr/local")
+
+
+def _build_dependencies(name:str,nodes:dict)->set[str]:
+    """Return the kegs a source build of ``name`` may see: its declared dependencies and their runtime closures."""
+    allowed=set()
+    for dep in nodes[name]["dependencies"]:
+        allowed.add(dep);allowed.update(runtime_closure(dep,nodes))
+    return allowed
+
+
+@contextmanager
+def _hide_undeclared_kegs(name:str,plan:dict,env:dict):
+    """Unlink packages this job installed earlier that ``name`` does not declare, for the duration of its build.
+
+    On Intel the prefix is /usr/local, which the compiler and linker search by
+    default. A keg linked there by an earlier build in the same job is found
+    without being declared: python@3.15 linked gettext's libintl after gettext
+    was built for another package, and verification rejected the undeclared
+    linkage. Homebrew's own bottle builders start each formula from a clean
+    prefix; unlinking keeps the kegs (and their opt links) while removing them
+    from the default search paths. Only kegs Homebrew records as linked are
+    touched, so keg-only formulae are never force-linked afterwards.
+    """
+    nodes=plan["nodes"];allowed=_build_dependencies(name,nodes)
+    linked=BREW_PREFIX/"var/homebrew/linked"
+    earlier=plan["order"][:plan["order"].index(name)]
+    hidden=[dep for dep in earlier if dep not in allowed and (linked/dep).is_symlink()]
+    if hidden:print(f"intelbrew CI: hiding undeclared kegs while building {name}: {', '.join(hidden)}",flush=True)
+    unlinked=[]
+    try:
+        for dep in hidden:run(["brew","unlink",dep],capture=True,env=env);unlinked.append(dep)
+        yield hidden
+    finally:
+        failed=[]
+        for dep in unlinked:
+            try:run(["brew","link",dep],capture=True,env=env)
+            except Error:failed.append(dep)
+        if failed:print(f"::warning::Cannot relink {', '.join(failed)} after building {name}",file=sys.stderr,flush=True)
+        if failed and sys.exc_info()[0] is None:raise Error(f"Cannot relink kegs hidden while building {name}: {', '.join(failed)}")
 
 
 MAX_SEED_BYTES = 2_000_000_000
@@ -706,7 +748,8 @@ def build(root:str,output:Path)->None:
             if profile==OPENJDK_INTEL_BOOT_JDK_26:sources=_profile_sources(name,sources,cache)
             _prefetch_build_inputs(name, env)
             try:
-                run(_brew_install_args(name,transient),capture=True,echo=True,env=env)
+                with _hide_undeclared_kegs(name,plan,env):
+                    run(_brew_install_args(name,transient),capture=True,echo=True,env=env)
             except Error as exc:
                 _maybe_convert_repeatable_hold(root, plan, records, config, str(exc))
                 raise
