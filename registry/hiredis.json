@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "d9f238c27481dac706d9cf7754673c170c7b676c",
+  "brew_commit": "844d01722115dce24ae216a637b7820e33ba4be2",
   "cellar": "any",
-  "core_commit": "dd43805e3cd3f5c3281d0463eb4531dd15ab08ed",
+  "core_commit": "75d975ace1223a19fb79c36262ab891932387716",
   "filename": "hiredis--1.5.1.sequoia.bottle.tar.gz",
-  "formula_sha256": "0d79016fdff994dae833d24b3e5d5e18a4873e3f4fc7504d47338c80aed1a144",
+  "formula_sha256": "2e4e6e083b1dc8f09fb3fbd5e7227c41e9349abe44d961f3b2e61478c5bf138b",
   "license": "BSD-3-Clause",
   "name": "hiredis",
   "pkg_version": "1.5.1",
   "recipe_sha256": "c75083bc0b5987bd665509496092b80801ec8bf6c50df001fa430b30d8f6f38a",
-  "release": "intel-47706699127-1-hiredis",
+  "release": "intel-48918060991-1-hiredis",
   "revision": 0,
-  "run_id": "47706699127",
+  "run_id": "48918060991",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -19,21 +19,21 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
+      "formula_sha256": "e63f3e21781499456a7be555443f4bc80b6db82f76922ec625f731c767e04b7a",
       "name": "openssl@4",
       "pkg_version": "4.1.1"
     }
   ],
   "schema": 1,
-  "sha256": "618de8d9d53d8b89f0d017eec72d7d2752ef1f8130b960b6706f907ddc7fb80f",
-  "size": 172620,
+  "sha256": "52a7434c538d5ce4b6ff2e021979ed48bf2a2e88273201b395e349019441486e",
+  "size": 172624,
   "source": {
     "filename": "hiredis--1.5.1.sources.tar.gz",
-    "sha256": "a598fa550539ee32a4651b69a7287e805c3eb16fc2642c9434cc16119946e8ef",
-    "size": 188841
+    "sha256": "0adcf858c40b91a28af95a21d8fe8e08db8852161839d7e6a51c03b60a5ab3b2",
+    "size": 188844
   },
   "tag": "sequoia",
   "version": "1.5.1",
   "version_scheme": 0,
-  "workflow_commit": "7a62b2905fc7824f249fffe1a9e8deb6287fccb0"
+  "workflow_commit": "c599bef3aaebbb71c2ea3601fb3efdc1b03bf9c6"
 }
