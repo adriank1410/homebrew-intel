@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "555f92abda69866e29cc7944cb9b3c03d419aeff",
+  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "c778842545e1bcf39f9eea99ec99ae7056ae26ca",
+  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
   "filename": "ffmpeg--9.1.sequoia.bottle.tar.gz",
-  "formula_sha256": "073adf5442e10c663c4d24e74a46bb2f03b0c787b11491373912cae821699a9c",
+  "formula_sha256": "1403eecf9f3b427732393f1b4d50a75e8564691e267cee60e4ee2fdffae0c300",
   "license": "GPL-3.0-or-later",
   "name": "ffmpeg",
   "pkg_version": "9.1",
   "recipe_sha256": "055aea31f14cb42027de6d24ceb38ae4cfd9102892ab26bf8bfa23797f91bee5",
-  "release": "intel-48627939449-1-ffmpeg",
+  "release": "intel-49009115832-1-ffmpeg",
   "revision": 0,
-  "run_id": "48627939449",
+  "run_id": "49009115832",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -19,7 +19,7 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "8ea38d4dc7e72a462da9cb3c6edbe8b7990a2bb2c1481a7ea7ae14297c65d5b9",
+      "formula_sha256": "0093b10c4b08d8d5571876808c7e6d40c8a30b071ab8e01ac19073c5f083faae",
       "name": "dav1d",
       "pkg_version": "1.5.5"
     },
@@ -29,71 +29,71 @@
       "pkg_version": "4.1"
     },
     {
-      "formula_sha256": "c7ff6274e31de7887e713fecfbc497ebf72be7720c21bd220bf230ab4bc36482",
+      "formula_sha256": "200b1fdf02d70ac7a6b07c0eaf1f434b54dc901c7e962f357a3dc240230402bc",
       "name": "libvmaf",
       "pkg_version": "3.2.1"
     },
     {
-      "formula_sha256": "dee78834a488e187611115c347fe9f7b5db6f86b5b9e6a2c1b11985697014687",
+      "formula_sha256": "2a304461a7870abd3f6dfeaf0aed0fa0688b40f9b3b116312be71fc52b5ba77c",
       "name": "libvpx",
       "pkg_version": "1.17.0"
     },
     {
-      "formula_sha256": "97e7436646ed80953cc0b0c2308ea90a94f22fca66d1299268951a615efecc6d",
+      "formula_sha256": "251d74b664e9ef7d1b758f1d6d5682faea0b896d1053f0703cdf7555d74bc8ca",
       "name": "mpg123",
       "pkg_version": "1.34.1"
     },
     {
-      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
+      "formula_sha256": "e63f3e21781499456a7be555443f4bc80b6db82f76922ec625f731c767e04b7a",
       "name": "openssl@4",
       "pkg_version": "4.1.1"
     },
     {
-      "formula_sha256": "4d7c73759fa08d01078c286c33e9a4b3508db16d596fefa8c5d10ff191cb23c7",
+      "formula_sha256": "d6d4b82b1f4f335fe7339fcfce42cbc31cb294f5ce4d80d7e22698f548f45bb0",
       "name": "opus",
       "pkg_version": "1.6.1"
     },
     {
-      "formula_sha256": "71563a3a880457f6edc03994141e0ab88496a083cc4baf56be70f51f69ef0b12",
+      "formula_sha256": "1850f116ebddb33af988483b91cec1de4a7804aaff9be363124d53c593b5bca1",
       "name": "sdl2-compat",
-      "pkg_version": "2.32.74"
+      "pkg_version": "2.32.76"
     },
     {
-      "formula_sha256": "8445c9f5919e6f764f8ad99a77a3508b7ef52f4f236f4e07f41c064c0e484752",
+      "formula_sha256": "b1d4d32a9a9080a1e5a1b12dfd1d136423d06b6a9cd2e52f9c7bce1c1f61dfdc",
       "name": "sdl3",
       "pkg_version": "3.4.22"
     },
     {
-      "formula_sha256": "31ea8185b2bd02d28bf6f83734e9456e36816daeda775a85fb455c3277665a22",
+      "formula_sha256": "c4f3a501143f3d391ad414d8b2a95c993924077922f0ae27a443d1c03db5b55f",
       "name": "svt-av1",
       "pkg_version": "4.3.0"
     },
     {
-      "formula_sha256": "49cb2dc55377d0c7afea7735442ed792286f37868eb02b44ab6d75b6ee31843e",
+      "formula_sha256": "a5f2fd471e74af134a25be2d72d1b0b40939194802f4ea8441dc98c65b612d87",
       "name": "x264",
       "pkg_version": "r3222"
     },
     {
-      "formula_sha256": "e3c1f17766f18dd83480a259a5bdc343d6c9f80c601af82483300afb5403a8c6",
+      "formula_sha256": "352b7f86cb7ddafbaf41b1284cd5fa50f25b09c8b09c834c6ab705f9a380be22",
       "name": "x265",
       "pkg_version": "4.3"
     },
     {
-      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
+      "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
       "name": "xz",
       "pkg_version": "5.8.5"
     }
   ],
   "schema": 1,
-  "sha256": "2c6e232b874b48f4f45b8a1e74fae1bbac3fcd2c7682a925b82ba24ac8aa4940",
-  "size": 22700493,
+  "sha256": "cb8901f7a7ba2d015545023eec8b686ba3ac3032df0c42d88eb4f941218827a9",
+  "size": 22700553,
   "source": {
     "filename": "ffmpeg--9.1.sources.tar.gz",
-    "sha256": "4948e714903874123645af1b73e64fd77f3c32947929f818330625f5dcc4a4e3",
-    "size": 12594681
+    "sha256": "3f4cf854d00a4864f4e2cac72fc71b04aa746b2c888347ce7a7bc6c8ce972bec",
+    "size": 12594693
   },
   "tag": "sequoia",
   "version": "9.1",
   "version_scheme": 0,
-  "workflow_commit": "5de0818c426b7047edce3388c514bd93a3329bfd"
+  "workflow_commit": "8a3e0bd59f5ea8e2d1d66aa3f795e09ceaeb2021"
 }
