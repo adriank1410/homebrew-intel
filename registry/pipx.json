@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "555f92abda69866e29cc7944cb9b3c03d419aeff",
+  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
   "cellar": "any_skip_relocation",
-  "core_commit": "c778842545e1bcf39f9eea99ec99ae7056ae26ca",
-  "filename": "pipx--1.19.4.sequoia.bottle.tar.gz",
-  "formula_sha256": "8cd217c11a882952ae6e5dccf69796c69e8e5f31195f601f76fc54610b36df10",
+  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
+  "filename": "pipx--1.20.0.sequoia.bottle.tar.gz",
+  "formula_sha256": "4072f1ab6aae22830029f2f04df257da8e61d4593c87bf92a81431cd8df79028",
   "license": "MIT",
   "name": "pipx",
-  "pkg_version": "1.19.4",
-  "recipe_sha256": "f9deeb1676f5d35403ddd7fde55944f871489b53081a221d872b63d4f3787e12",
-  "release": "intel-48618469678-1-pipx",
+  "pkg_version": "1.20.0",
+  "recipe_sha256": "6b482299760a81ced5f6ac7959cbf7fed99433383f11097295045040e8c9a914",
+  "release": "intel-48948242306-1-pipx",
   "revision": 0,
-  "run_id": "48618469678",
+  "run_id": "48948242306",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -19,17 +19,17 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "75292ba5186536dd958c784412a10c8591149e8c541879669159684385721a3b",
+      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
       "name": "lz4",
       "pkg_version": "1.11.1"
     },
     {
-      "formula_sha256": "298ce48275ac18f3443a05eaa38f6ee6e3db231c33c0a94e905db2c1dc65543e",
+      "formula_sha256": "1cd4d8e1c2961504b43468530b4ec7afc258fc7cf5d6eb84fd424304e1d23536",
       "name": "mpdecimal",
       "pkg_version": "4.0.1"
     },
     {
-      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
+      "formula_sha256": "e63f3e21781499456a7be555443f4bc80b6db82f76922ec625f731c767e04b7a",
       "name": "openssl@4",
       "pkg_version": "4.1.1"
     },
@@ -39,7 +39,7 @@
       "pkg_version": "3.15.3"
     },
     {
-      "formula_sha256": "fd64c83fb1998710ca1ec5a3e711061934c86315a73994370033ea2e7996a971",
+      "formula_sha256": "acc766d0e99685a772b79a4400bf7d0021fb019720080635c111d57b4cbef47b",
       "name": "readline",
       "pkg_version": "8.3.6"
     },
@@ -49,26 +49,26 @@
       "pkg_version": "3.55.0"
     },
     {
-      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
+      "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
       "name": "xz",
       "pkg_version": "5.8.5"
     },
     {
-      "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
+      "formula_sha256": "251b593100be783a35c73a2dadc2d95cc70353e0eaa3c06bb58cc2069a59291a",
       "name": "zstd",
       "pkg_version": "1.6.0"
     }
   ],
   "schema": 1,
-  "sha256": "53fff2e40554f5191a18ccfb98849e0f603ec3074a6584e1ddb2d86b14e6af24",
-  "size": 908229,
+  "sha256": "5bddf472e72c165cae7a7cdd805c5bbe8f60133d3bb1fc25a0750b6103f8a787",
+  "size": 912382,
   "source": {
-    "filename": "pipx--1.19.4.sources.tar.gz",
-    "sha256": "455dbd9dd524171e5f8757ce1a06c10a8eda8a86a8c6d387627efe697c9cff6e",
-    "size": 2211311
+    "filename": "pipx--1.20.0.sources.tar.gz",
+    "sha256": "8713122c86622db533690be7864d7198e5ed8138677a27e3a8fd4b9ea30a0107",
+    "size": 2229735
   },
   "tag": "sequoia",
-  "version": "1.19.4",
+  "version": "1.20.0",
   "version_scheme": 0,
-  "workflow_commit": "96e5ac41854aebeea8a789c29015fb6e2f888402"
+  "workflow_commit": "88b6f5ddfeaa79b8ed4840884dc77f4ab1840f69"
 }
