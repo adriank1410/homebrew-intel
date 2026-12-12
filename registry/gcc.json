@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "4487694e4e830b9306b395546b075c0673907b71",
+  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "4efbbf09f857d63d116c435273f1dc79d44753c3",
+  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
   "filename": "gcc--16.2.0.sequoia.bottle.tar.gz",
-  "formula_sha256": "fe4dcf423d2d5c3201c893f7a7a07d8040b50b87f665e3f98436976ce3189f20",
+  "formula_sha256": "474a0d7f998346a17dd52bfea45c9c0fdde872c1112ddc2364ee7e8a0f4bde6b",
   "license": {
     "GPL-3.0-or-later": {
       "with": "GCC-exception-3.1"
@@ -13,56 +13,56 @@
   "name": "gcc",
   "pkg_version": "16.2.0",
   "recipe_sha256": "66942e0d8c9a7caac444d30c3dc1e5fbb0328b81f5073972c3158dffeab510f5",
-  "release": "intel-47411033926-1-gcc",
+  "release": "intel-48941458044-1-gcc",
   "revision": 0,
-  "run_id": "47411033926",
+  "run_id": "48941458044",
   "runtime_dependencies": [
     {
-      "formula_sha256": "60659e5a21da08e05c3ac0b7a924aa6af769ea3952aafddaa39078d5924a1f90",
+      "formula_sha256": "43e9e89b184b05a01a54d9782a448ec5555e5bf867a5ecfd4b71a6774e1abdbe",
       "name": "gmp",
       "pkg_version": "6.3.0"
     },
     {
-      "formula_sha256": "f57cd052677727e6934fe7723f0cde1a2629bda401346ac448d74fc6a70ea5c1",
+      "formula_sha256": "4095f8f329185823d4f39ec678c29fbae51dbabf90b39806b8f116f96ecf7b86",
       "name": "isl",
       "pkg_version": "0.28"
     },
     {
-      "formula_sha256": "5fccb67e14332b83e07e3d6fddc6119c88ad23c3a72fc20838732b99b168f13d",
+      "formula_sha256": "4c4061d56f347a8bb4149325a9b5ac74bf565ee2589514b7d1e2c4329129ecad",
       "name": "libmpc",
       "pkg_version": "1.4.1"
     },
     {
-      "formula_sha256": "75292ba5186536dd958c784412a10c8591149e8c541879669159684385721a3b",
+      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
       "name": "lz4",
       "pkg_version": "1.11.1"
     },
     {
-      "formula_sha256": "6153b8a0eb604abb1e39f058a3f822c0bce64a353091241f4b7985a4f30f44f8",
+      "formula_sha256": "3d9d67d57662499354cb8094a1ad1a060573a254eb4e53b9d4ed333353bfb4d8",
       "name": "mpfr",
       "pkg_version": "4.2.2"
     },
     {
-      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
+      "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
       "name": "xz",
       "pkg_version": "5.8.5"
     },
     {
-      "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
+      "formula_sha256": "251b593100be783a35c73a2dadc2d95cc70353e0eaa3c06bb58cc2069a59291a",
       "name": "zstd",
       "pkg_version": "1.6.0"
     }
   ],
   "schema": 1,
-  "sha256": "42d31991ee04faf4458ca4195da020f78a9b4d77fc61fa5550b6c5953bde94e6",
-  "size": 175593266,
+  "sha256": "b1ff527bd3c8f8b76c1d4236a9475341229f9d8d21174c2811470e1490b6e8ff",
+  "size": 175593500,
   "source": {
     "filename": "gcc--16.2.0.sources.tar.gz",
-    "sha256": "6a97be13cf539ccdde4d5bf55e5f3933e3024c748aded2211f8fdd847b4644cf",
-    "size": 107304569
+    "sha256": "c985d68ca3ff8533cec26ff057c1ebfec4efce26154d3c7874ad9d21a2abe99f",
+    "size": 107304563
   },
   "tag": "sequoia",
   "version": "16.2.0",
   "version_scheme": 0,
-  "workflow_commit": "9f30c50d13e40cdd987fc13f402b1a4598de0dc9"
+  "workflow_commit": "eb6a46092a0dd43b021d6b6dc50f82f77d845b08"
 }
