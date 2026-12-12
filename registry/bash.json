@@ -1,54 +1,54 @@
 {
   "arch": "x86_64",
-  "brew_commit": "96c963e7eb934ecb61c3ee668b3f77d91be59131",
+  "brew_commit": "844d01722115dce24ae216a637b7820e33ba4be2",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "310a8735f63eb49df327d4a5251f96fb94cb3658",
+  "core_commit": "75d975ace1223a19fb79c36262ab891932387716",
   "filename": "bash--5.3.20.sequoia.bottle.tar.gz",
-  "formula_sha256": "fad240859167757283eaa75e9ad409517e2537322ae973af50aa144aadd7e2e4",
+  "formula_sha256": "72cda8aed492c14ade258156f02e394d55623f560f89394451d037f4ca0c8185",
   "license": "GPL-3.0-or-later",
   "name": "bash",
   "pkg_version": "5.3.20",
   "recipe_sha256": "b8d43aa83ce49cf6a27f2dcb11425dddafc1e640d83c849febf7800c888d6c27",
-  "release": "intel-46108518082-1-bash",
+  "release": "intel-48918060991-1-bash",
   "revision": 0,
-  "run_id": "46108518082",
+  "run_id": "48918060991",
   "runtime_dependencies": [
     {
-      "formula_sha256": "8a73e85d8ff0a88024b482ccbe8332e323459cfb95702c926d07b1a1188e88e5",
+      "formula_sha256": "986b3428f770ba24979581b182aa391504faa86ac8830317fb725faef6b1a05a",
       "name": "gettext",
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "f61243b94980d609475e48ad3c9bd2c2a308125acc8fdbb031fa28163c8b4c48",
+      "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
       "name": "json-c",
       "pkg_version": "0.19"
     },
     {
-      "formula_sha256": "a5f9474431a9422be5a7fe744dde97f0ccd4eac10092aa17562265be2e956b5f",
+      "formula_sha256": "25282125c2d26985c8021a48b44710911842fc5084e521a303c84126750324a6",
       "name": "libunistring",
       "pkg_version": "1.5"
     },
     {
-      "formula_sha256": "ddcb15ab97430faec8d550f11869e26718d45b4b7805eaa6cc155bb0224823e2",
+      "formula_sha256": "c3d7586f72b7af949e6d0b325a4f71e3fbda057cbfe10fb8ed9175eb4fc23b81",
       "name": "ncurses",
       "pkg_version": "6.6"
     },
     {
-      "formula_sha256": "fd64c83fb1998710ca1ec5a3e711061934c86315a73994370033ea2e7996a971",
+      "formula_sha256": "acc766d0e99685a772b79a4400bf7d0021fb019720080635c111d57b4cbef47b",
       "name": "readline",
       "pkg_version": "8.3.6"
     }
   ],
   "schema": 1,
-  "sha256": "de02da8797e44fd2889884044c78a6b537122d339cbe34c4b4b5686a0abd7ad9",
-  "size": 3420936,
+  "sha256": "bccdbb7ce3d57e4c2a43627fada0b516d6b0636fe2ba51721b7407f4a73ec74d",
+  "size": 3421015,
   "source": {
     "filename": "bash--5.3.20.sources.tar.gz",
-    "sha256": "b190911e58426f783a3bfb4f8ddfa817b633aaf9c387a433c723ca5e87936ef8",
-    "size": 11397400
+    "sha256": "20f4859131f129d44099f7797a1a41dc94893a622eee6a0e6a255a8e839dc18f",
+    "size": 11397407
   },
   "tag": "sequoia",
   "version": "5.3.20",
   "version_scheme": 0,
-  "workflow_commit": "02f075d982a966c7dfead7d8c843c0e1ef79409f"
+  "workflow_commit": "c599bef3aaebbb71c2ea3601fb3efdc1b03bf9c6"
 }
