@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "dce22a65272062be7090045528e9b448c5e82e19",
+  "brew_commit": "844d01722115dce24ae216a637b7820e33ba4be2",
   "cellar": "any",
-  "core_commit": "fa83eb30ba27a101c6b44ef750392dd719cd16a4",
+  "core_commit": "75d975ace1223a19fb79c36262ab891932387716",
   "filename": "exiftool--13.68.sequoia.bottle.tar.gz",
   "formula_sha256": "d600c79971cab0e0e82d64781817a15d524708248d7653ccbfb633e480f456fe",
   "license": {
@@ -14,31 +14,31 @@
   "name": "exiftool",
   "pkg_version": "13.68",
   "recipe_sha256": "3f6f0bbee4f56665df3e39f200c6661a848edfafb21add87cad80d08ea68a6e1",
-  "release": "intel-48771344871-1-exiftool",
+  "release": "intel-48937522173-1-exiftool",
   "revision": 0,
-  "run_id": "48771344871",
+  "run_id": "48937522173",
   "runtime_dependencies": [
     {
-      "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
+      "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
       "name": "brotli",
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
+      "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
       "name": "xz",
       "pkg_version": "5.8.5"
     }
   ],
   "schema": 1,
-  "sha256": "dbef490bbae80a27f0ca5102066b96eaaa4ea8d38d0b3020f1dc82a843d21e91",
-  "size": 8622764,
+  "sha256": "d7229415b7c0b9c697abbb3d7d11e3b2162fbcc9ccc0bdfbbcc9ae70852ccda6",
+  "size": 8622763,
   "source": {
     "filename": "exiftool--13.68.sources.tar.gz",
-    "sha256": "01ef956540e494bbc89a5f60582ead4eed9972008df058d52d20cd370be7f167",
-    "size": 20716070
+    "sha256": "ee2137c9fbc0f3112abda22832bcaebd63fbe95cbb81699dfdefd5ee50925982",
+    "size": 20716064
   },
   "tag": "sequoia",
   "version": "13.68",
   "version_scheme": 0,
-  "workflow_commit": "61b318f4a79751c8a0bd69d1970615ad6834e117"
+  "workflow_commit": "39a29252721852e7ca18a74eef0bed7feeb62341"
 }

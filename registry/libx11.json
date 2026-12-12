@@ -1,49 +1,49 @@
 {
   "arch": "x86_64",
-  "brew_commit": "555f92abda69866e29cc7944cb9b3c03d419aeff",
+  "brew_commit": "844d01722115dce24ae216a637b7820e33ba4be2",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "c778842545e1bcf39f9eea99ec99ae7056ae26ca",
+  "core_commit": "75d975ace1223a19fb79c36262ab891932387716",
   "filename": "libx11--1.8.14.sequoia.bottle.tar.gz",
-  "formula_sha256": "a9f467f59bf11a130dd4c8922a5121fa1d594c3ba83bc6259b37a8aeed78a2ec",
+  "formula_sha256": "2cd00ae1abf3371a46be6f117b2df8157c909ca18b64c8e11041bdb2f7b8543a",
   "license": "MIT",
   "name": "libx11",
   "pkg_version": "1.8.14",
   "recipe_sha256": "981d2902e9761b397dcf6378f86a3afabc7c1fe89039fb71de93a42e5bd8c94e",
-  "release": "intel-48618469678-1-libx11",
+  "release": "intel-48937522173-1-libx11",
   "revision": 0,
-  "run_id": "48618469678",
+  "run_id": "48937522173",
   "runtime_dependencies": [
     {
-      "formula_sha256": "2f299e5a149cc0a3332691e6620d033e5be1cccce318b370555391bcc1a553c7",
+      "formula_sha256": "0eecfba688c17413034d6182dc0a3ccf1a2e6ece98fe97cc8f75cb7597e6139d",
       "name": "libxau",
       "pkg_version": "1.0.12"
     },
     {
-      "formula_sha256": "9ffe25586f41f00ff039dae961323617b2859aa1899de3054050704e7654cd88",
+      "formula_sha256": "b57435f81d6fd1bee01af8db9635333e4ecbea835e1e703a56dfc1ef0c30b20b",
       "name": "libxcb",
       "pkg_version": "1.17.0"
     },
     {
-      "formula_sha256": "d4913ccbc0963f18143d80f2f9987fdf3b8c57cb04637b06bf016f9e89d30ec9",
+      "formula_sha256": "879d08a02e9a1a132956685a802df281cfb6f258e6694b60163d24542faa50d0",
       "name": "libxdmcp",
       "pkg_version": "1.1.5"
     },
     {
-      "formula_sha256": "93c653e874403dae25612322b0faee2fe4fd2c2387c76b7ccf91e3b6738e5393",
+      "formula_sha256": "edd017d90bee1de4b7e6462f0c6c3e6a8accf00d46704ba641f9a212af4d1c7e",
       "name": "xorgproto",
       "pkg_version": "2026.1"
     }
   ],
   "schema": 1,
-  "sha256": "d4d1ff9bcd0146cd4eb607766f570a26f2df28a2656b5113aff7485bc8d296bc",
-  "size": 2344327,
+  "sha256": "9ae5a42b88185e14f05fc8be5631446a189ecbd1ce03283c622f41ce6857ab29",
+  "size": 2344346,
   "source": {
     "filename": "libx11--1.8.14.sources.tar.gz",
-    "sha256": "61f18660b3c3d3e40d2fa0b15b91db70db50d13ae27c32f53f259fdc9008bc8d",
-    "size": 3199860
+    "sha256": "4d45092f81af40012d77d6f62367fedcc15170af69b19901ef9f16da0b05e409",
+    "size": 3199867
   },
   "tag": "sequoia",
   "version": "1.8.14",
   "version_scheme": 0,
-  "workflow_commit": "96e5ac41854aebeea8a789c29015fb6e2f888402"
+  "workflow_commit": "39a29252721852e7ca18a74eef0bed7feeb62341"
 }
