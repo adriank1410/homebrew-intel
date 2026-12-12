@@ -1,49 +1,49 @@
 {
   "arch": "x86_64",
-  "brew_commit": "4487694e4e830b9306b395546b075c0673907b71",
+  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
   "cellar": "any",
-  "core_commit": "4efbbf09f857d63d116c435273f1dc79d44753c3",
+  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
   "filename": "libarchive--3.8.11.sequoia.bottle.tar.gz",
-  "formula_sha256": "74dac0368a01494523ff1410a1c25bc0cd37afe21e2d59533aee171ed042a18a",
+  "formula_sha256": "918ca37973aa9eea6586f3b70f1ba4750068df582a4f7e165d7b7f908868f6d8",
   "license": "BSD-2-Clause",
   "name": "libarchive",
   "pkg_version": "3.8.11",
   "recipe_sha256": "91d4febb6429d4d0c28ba8409ad0f91612da3370c3d5810c4664d7767246e5b4",
-  "release": "intel-47411033926-1-libarchive",
+  "release": "intel-48941458044-1-libarchive",
   "revision": 0,
-  "run_id": "47411033926",
+  "run_id": "48941458044",
   "runtime_dependencies": [
     {
-      "formula_sha256": "dd423aef3c66b0e36e69c4e4b458fa6f4d62ba2baaff0e09c1e8f18c784c8a69",
+      "formula_sha256": "fd781f1257ba49fd5729ffed6d95a6eee6e74ea1af57aed2ad8170b5f82505bd",
       "name": "libb2",
       "pkg_version": "0.98.1"
     },
     {
-      "formula_sha256": "75292ba5186536dd958c784412a10c8591149e8c541879669159684385721a3b",
+      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
       "name": "lz4",
       "pkg_version": "1.11.1"
     },
     {
-      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
+      "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
       "name": "xz",
       "pkg_version": "5.8.5"
     },
     {
-      "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
+      "formula_sha256": "251b593100be783a35c73a2dadc2d95cc70353e0eaa3c06bb58cc2069a59291a",
       "name": "zstd",
       "pkg_version": "1.6.0"
     }
   ],
   "schema": 1,
-  "sha256": "8caafc152883ae91133b1d0c477510f270c68a8b1d8b2bb59cef6127492c7f03",
-  "size": 1657466,
+  "sha256": "4a39ed73bb87428f92c5f235c64db3184f704f0a07d20e98ea7cfe3afa3f2197",
+  "size": 1657469,
   "source": {
     "filename": "libarchive--3.8.11.sources.tar.gz",
-    "sha256": "8391fb73b2191abed6f60d32cb3fa60bfbc2919943458648ac7352e6428a2f85",
-    "size": 6762207
+    "sha256": "ce006db70cae9ff1bb362fea19b3845492fb3d5c33d44cc4f721cd8f48a50ed0",
+    "size": 6762201
   },
   "tag": "sequoia",
   "version": "3.8.11",
   "version_scheme": 0,
-  "workflow_commit": "9f30c50d13e40cdd987fc13f402b1a4598de0dc9"
+  "workflow_commit": "eb6a46092a0dd43b021d6b6dc50f82f77d845b08"
 }
