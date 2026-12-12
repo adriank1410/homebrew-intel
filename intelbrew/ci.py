@@ -256,20 +256,51 @@ def _brew_install_args(name:str,transient:set[str])->list[str]:
     return ["brew","install",mode,"--no-ask",f"homebrew/core/{name}"]
 
 
+# Deliberately Intel-only: build() runs only on the Sequoia Intel runner
+# (require_ci_mac), where Homebrew's prefix is /usr/local.
 BREW_PREFIX=Path("/usr/local")
 
 
 def _build_dependencies(name:str,nodes:dict)->set[str]:
-    """Return the kegs a source build of ``name`` may see: its declared dependencies and their runtime closures."""
+    """Return the kegs a source build of ``name`` may see: its declared dependencies and their runtime closures.
+
+    A pinned Subversion source is exported with ``svn`` from the prefix, so
+    such a build also keeps subversion linked, whether the plan or the
+    bootstrap installed it.
+    """
     allowed=set()
     for dep in nodes[name]["dependencies"]:
         allowed.add(dep);allowed.update(runtime_closure(dep,nodes))
+    if nodes[name].get("pinned_svn_source") is True:allowed.add("subversion")
     return allowed
+
+
+def _linked_kegs()->set[str]:
+    linked=BREW_PREFIX/"var/homebrew/linked"
+    return {entry.name for entry in linked.iterdir() if entry.is_symlink()} if linked.is_dir() else set()
+
+
+def _relink_state(names:list[str],link:bool,env:dict)->list[str]:
+    """Link or unlink ``names`` in one brew call, falling back to one call per keg.
+
+    Returns the kegs still in the wrong state, as Homebrew's linked-keg
+    records show it.
+    """
+    verb="link" if link else "unlink"
+    def pending():
+        current=_linked_kegs();return [n for n in names if (n in current)!=link]
+    if not names:return []
+    try:run(["brew",verb,*names],capture=True,env=env)
+    except Error:
+        for dep in pending():
+            try:run(["brew",verb,dep],capture=True,env=env)
+            except Error:pass
+    return pending()
 
 
 @contextmanager
 def _hide_undeclared_kegs(name:str,plan:dict,env:dict):
-    """Unlink packages this job installed earlier that ``name`` does not declare, for the duration of its build.
+    """Unlink every linked keg that ``name`` does not declare, for the duration of its build.
 
     On Intel the prefix is /usr/local, which the compiler and linker search by
     default. A keg linked there by an earlier build in the same job is found
@@ -277,26 +308,24 @@ def _hide_undeclared_kegs(name:str,plan:dict,env:dict):
     was built for another package, and verification rejected the undeclared
     linkage. Homebrew's own bottle builders start each formula from a clean
     prefix; unlinking keeps the kegs (and their opt links) while removing them
-    from the default search paths. Only kegs Homebrew records as linked are
-    touched, so keg-only formulae are never force-linked afterwards.
+    from the default search paths. This covers bottles installed earlier in the
+    plan and bootstrap installs such as subversion as well as source builds.
+    Only kegs Homebrew records as linked are touched, so keg-only formulae are
+    never force-linked afterwards.
     """
-    nodes=plan["nodes"];allowed=_build_dependencies(name,nodes)
-    linked=BREW_PREFIX/"var/homebrew/linked"
-    earlier=plan["order"][:plan["order"].index(name)]
-    hidden=[dep for dep in earlier if dep not in allowed and (linked/dep).is_symlink()]
+    allowed=_build_dependencies(name,plan["nodes"])
+    hidden=sorted(_linked_kegs()-allowed-{name})
     if hidden:print(f"intelbrew CI: hiding undeclared kegs while building {name}: {', '.join(hidden)}",flush=True)
     unlinked=[]
     try:
-        for dep in hidden:run(["brew","unlink",dep],capture=True,env=env);unlinked.append(dep)
+        still_linked=_relink_state(hidden,False,env)
+        unlinked=[dep for dep in hidden if dep not in still_linked]
+        if still_linked:raise Error(f"Cannot unlink kegs undeclared by {name}: {', '.join(still_linked)}")
         yield hidden
     finally:
-        failed=[]
-        for dep in unlinked:
-            try:run(["brew","link",dep],capture=True,env=env)
-            except Error:failed.append(dep)
+        failed=_relink_state(unlinked,True,env)
         if failed:print(f"::warning::Cannot relink {', '.join(failed)} after building {name}",file=sys.stderr,flush=True)
         if failed and sys.exc_info()[0] is None:raise Error(f"Cannot relink kegs hidden while building {name}: {', '.join(failed)}")
-
 
 MAX_SEED_BYTES = 2_000_000_000
 

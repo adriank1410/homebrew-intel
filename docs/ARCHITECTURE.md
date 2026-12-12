@@ -37,10 +37,10 @@ formula loading and a real Cargo fetch hook whenever compatibility inputs change
 Build jobs have read-only repository permissions. Preseeded kegs and
 links are moved into a fresh runner-only backup so they cannot silently satisfy
 undeclared build dependencies. Every source-built dependency receives its own
-`--build-bottle` invocation. While it runs, packages this job installed earlier
-that it does not declare (directly or through a declared dependency's runtime
-closure) are unlinked from `/usr/local`, which the compiler and linker search by
-default, and relinked afterwards.
+`--build-bottle` invocation. While it runs, every linked keg it does not declare
+(directly or through a declared dependency's runtime closure) is unlinked from
+`/usr/local`, which the compiler and linker search by default, and relinked
+afterwards; a pinned Subversion source keeps `subversion` linked.
 
 The verifier starts with a fresh Cellar, installs only bottles, checks receipts,
 linkage and formula tests, then confirms idempotent installed state. Publication
