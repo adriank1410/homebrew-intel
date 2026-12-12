@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "e88a43298b9a8f26068f3cdc567fb6c20e168145",
+  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
   "cellar": "any",
-  "core_commit": "568943b08fdfd6c7a777fd04f1bc0646996b473f",
+  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
   "filename": "llvm@22--22.1.8.sequoia.bottle.tar.gz",
-  "formula_sha256": "1c4c883f81cdcfc68c7a69d911050ebee9437a656bdfc025c27e24c1304f6e04",
+  "formula_sha256": "3f120e4b6d39dbc164b87507d04c5f07452bf47b91e2e0b97e8005a8becdd278",
   "license": {
     "Apache-2.0": {
       "with": "LLVM-exception"
@@ -13,36 +13,36 @@
   "name": "llvm@22",
   "pkg_version": "22.1.8",
   "recipe_sha256": "ade60c3a92eba8e49dc83bc3c6104a67a9ba2f9376bdb8c5641b84b90adc6e0f",
-  "release": "intel-47440352313-1-llvm-at-22",
+  "release": "intel-48948242306-1-llvm-at-22",
   "revision": 0,
-  "run_id": "47440352313",
+  "run_id": "48948242306",
   "runtime_dependencies": [
     {
-      "formula_sha256": "75292ba5186536dd958c784412a10c8591149e8c541879669159684385721a3b",
+      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
       "name": "lz4",
       "pkg_version": "1.11.1"
     },
     {
-      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
+      "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
       "name": "xz",
       "pkg_version": "5.8.5"
     },
     {
-      "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
+      "formula_sha256": "251b593100be783a35c73a2dadc2d95cc70353e0eaa3c06bb58cc2069a59291a",
       "name": "zstd",
       "pkg_version": "1.6.0"
     }
   ],
   "schema": 1,
-  "sha256": "01a499c9ac56be3b9622fca384deb4cfdc028957bef5479e14782a45f6f48c17",
-  "size": 338658510,
+  "sha256": "a00b09fe2ea9c6fec9f951f7a10f9cacc7b55011aaf1796d9030f5d4e9ff21ea",
+  "size": 338657752,
   "source": {
     "filename": "llvm@22--22.1.8.sources.tar.gz",
-    "sha256": "56c09fb4caded9101e941277e55087cb8a48f6e3a597938dc01ea132e60d42c5",
-    "size": 167151913
+    "sha256": "2c3b71f7017f0b3c55b17ec69f840e48a025b1265d024e904d9fe2d07c06ad0a",
+    "size": 167151924
   },
   "tag": "sequoia",
   "version": "22.1.8",
   "version_scheme": 0,
-  "workflow_commit": "dbc958c92df9acf7ddc2d715702bf698318c36e4"
+  "workflow_commit": "88b6f5ddfeaa79b8ed4840884dc77f4ab1840f69"
 }
