@@ -1,20 +1,20 @@
 {
   "arch": "x86_64",
-  "brew_commit": "620889dbac43742a96a82d30255b698796a75348",
+  "brew_commit": "844d01722115dce24ae216a637b7820e33ba4be2",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "49451496e64b1e56a22513d1540a1f52b8ab9c87",
+  "core_commit": "75d975ace1223a19fb79c36262ab891932387716",
   "filename": "aria2--1.37.0_3.sequoia.bottle.tar.gz",
-  "formula_sha256": "55ec9efe9b21b7237c155de9e862fdae57adb73987f924a294c2bc2f6e572f13",
+  "formula_sha256": "c25ec53fc7a05d860d76fd8531a1a464293fa718e932f81a6eaab19bc999cbaa",
   "license": "GPL-2.0-or-later",
   "name": "aria2",
   "pkg_version": "1.37.0_3",
   "recipe_sha256": "e56d9531a03980d69b7c0da8aa356b1c0f176f991e3f36bdebbe706b1b7ed7d6",
-  "release": "intel-48192871301-1-aria2",
+  "release": "intel-48933378101-1-aria2",
   "revision": 3,
-  "run_id": "48192871301",
+  "run_id": "48933378101",
   "runtime_dependencies": [
     {
-      "formula_sha256": "45a76b45880b4887fe1331583c0d16be809e7cb9cabe6b7648873c2d40c843cd",
+      "formula_sha256": "0333215da48f7535df348dfae6457431446fdb7a2f3c1de375641a85469e3a9a",
       "name": "c-ares",
       "pkg_version": "1.34.9"
     },
@@ -24,32 +24,32 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "8a73e85d8ff0a88024b482ccbe8332e323459cfb95702c926d07b1a1188e88e5",
+      "formula_sha256": "986b3428f770ba24979581b182aa391504faa86ac8830317fb725faef6b1a05a",
       "name": "gettext",
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "f61243b94980d609475e48ad3c9bd2c2a308125acc8fdbb031fa28163c8b4c48",
+      "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
       "name": "json-c",
       "pkg_version": "0.19"
     },
     {
-      "formula_sha256": "16b13b6bba34f49314ff0f55d7f43eb8f0e128273f64f59f35661db65beaa7ac",
+      "formula_sha256": "9667372f6015a5138de4e8365c32d282961822d34fb0726b8e1afaaa0f4853c0",
       "name": "libssh2",
       "pkg_version": "1.11.1_7"
     },
     {
-      "formula_sha256": "a5f9474431a9422be5a7fe744dde97f0ccd4eac10092aa17562265be2e956b5f",
+      "formula_sha256": "25282125c2d26985c8021a48b44710911842fc5084e521a303c84126750324a6",
       "name": "libunistring",
       "pkg_version": "1.5"
     },
     {
-      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
+      "formula_sha256": "e63f3e21781499456a7be555443f4bc80b6db82f76922ec625f731c767e04b7a",
       "name": "openssl@4",
       "pkg_version": "4.1.1"
     },
     {
-      "formula_sha256": "fd64c83fb1998710ca1ec5a3e711061934c86315a73994370033ea2e7996a971",
+      "formula_sha256": "acc766d0e99685a772b79a4400bf7d0021fb019720080635c111d57b4cbef47b",
       "name": "readline",
       "pkg_version": "8.3.6"
     },
@@ -60,15 +60,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "eac8d67ecd9b94a49bfa228cf967c75e308cc17e8df373a9e413fc53f952e193",
-  "size": 1768846,
+  "sha256": "2b6b08ab1caf1b6b201491a069850e6e28fffc39f7bb41ec2afc604694de6430",
+  "size": 1768899,
   "source": {
     "filename": "aria2--1.37.0_3.sources.tar.gz",
-    "sha256": "5aaddc5aa45e586c819936064c35af76eb5d90deef6e71a5cc9609a54825371d",
-    "size": 1721007
+    "sha256": "ff1502b6231be76f4b6430a87f4a12143214fdb9ede2560ef6e5220c3db3c3f3",
+    "size": 1720993
   },
   "tag": "sequoia",
   "version": "1.37.0",
   "version_scheme": 0,
-  "workflow_commit": "bef28c0449556a5ff2662ee9d403dad041eef448"
+  "workflow_commit": "0599a5ec805aeecd18712bfb8097d17e6d3ff44b"
 }
