@@ -1,34 +1,34 @@
 {
   "arch": "x86_64",
-  "brew_commit": "96c963e7eb934ecb61c3ee668b3f77d91be59131",
+  "brew_commit": "844d01722115dce24ae216a637b7820e33ba4be2",
   "cellar": "any",
-  "core_commit": "a4c6b5013f3169085ce466b387f3c55c04f1e1e4",
+  "core_commit": "75d975ace1223a19fb79c36262ab891932387716",
   "filename": "vulkan-loader--1.4.363.0.sequoia.bottle.tar.gz",
-  "formula_sha256": "e5580650479608313394e63582f3a6f4c313655291fb438f7bf9b8a0259c19b6",
+  "formula_sha256": "ac8b0bc7feb00f6cab99b247914a6edab3f489c0ef18fc4ca1a32c4beac1fd6d",
   "license": "Apache-2.0",
   "name": "vulkan-loader",
   "pkg_version": "1.4.363.0",
   "recipe_sha256": "87ebe5451f96caa57e30dbd3b2f189ee01112fe5c99f093c465e37ccca5dcd44",
-  "release": "intel-46141256182-1-vulkan-loader",
+  "release": "intel-48925180425-1-vulkan-loader",
   "revision": 0,
-  "run_id": "46141256182",
+  "run_id": "48925180425",
   "runtime_dependencies": [
     {
-      "formula_sha256": "e2a27a65c4c27cf2bcfb881f570f8a417ec969cd5e9293be7a23ce286a40994e",
+      "formula_sha256": "f2d991dfc11ef382d742ec775b8c5b61a21e305edf97cc60de68ea62176cb190",
       "name": "vulkan-headers",
       "pkg_version": "1.4.363.0"
     }
   ],
   "schema": 1,
-  "sha256": "bf99eca2f67454af1dc32a8e1a01ee6c4ce325d6f2d5b865ac51bc8a055de4d5",
-  "size": 400445,
+  "sha256": "793263434b41b3816d948d3de0b35c292a5ba4c220e288818fa82b40971fd108",
+  "size": 400443,
   "source": {
     "filename": "vulkan-loader--1.4.363.0.sources.tar.gz",
-    "sha256": "0526308c1b1831432800d82c55a816a8975db6a9d5f88820bd9eb23fa2ce8ecf",
-    "size": 1865231
+    "sha256": "aee3c300710477957fcf90b61f418c7796ccd7b8752c0cfda9bc404df407374a",
+    "size": 1865241
   },
   "tag": "sequoia",
   "version": "1.4.363.0",
   "version_scheme": 0,
-  "workflow_commit": "f710d5999185719317c0c98aa1f3baf70bd97d22"
+  "workflow_commit": "962c7fe4695fc8520ae99ff76c50fdfe383d4c72"
 }
