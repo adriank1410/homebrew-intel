@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "844d01722115dce24ae216a637b7820e33ba4be2",
+  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
   "cellar": "any",
-  "core_commit": "75d975ace1223a19fb79c36262ab891932387716",
-  "filename": "sdl2-compat--2.32.74.sequoia.bottle.tar.gz",
-  "formula_sha256": "2e601d6944c0ec2041be81928b486a4424531627c5ec7e78dec5f058ec8eca88",
+  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
+  "filename": "sdl2-compat--2.32.76.sequoia.bottle.tar.gz",
+  "formula_sha256": "1850f116ebddb33af988483b91cec1de4a7804aaff9be363124d53c593b5bca1",
   "license": "Zlib",
   "name": "sdl2-compat",
-  "pkg_version": "2.32.74",
-  "recipe_sha256": "f56f32cc4c62b712c83499a2e99e9ff4e9333ad40349799868d14082d16b9faf",
-  "release": "intel-48933378101-1-sdl2-compat",
+  "pkg_version": "2.32.76",
+  "recipe_sha256": "db45da190a680156f664cb04dd413148e84289f3294acf3a0497a153bbd1f93d",
+  "release": "intel-48941458044-1-sdl2-compat",
   "revision": 0,
-  "run_id": "48933378101",
+  "run_id": "48941458044",
   "runtime_dependencies": [
     {
       "formula_sha256": "b1d4d32a9a9080a1e5a1b12dfd1d136423d06b6a9cd2e52f9c7bce1c1f61dfdc",
@@ -20,15 +20,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "fee2050738dc18c78a9656f41d7c65c215b7b431a875e5858f9c541b9cc1520b",
-  "size": 654782,
+  "sha256": "290b26e74590737a585f92ddc72af2dd4bf3886d56dbb7631c366ed408e1a76d",
+  "size": 655028,
   "source": {
-    "filename": "sdl2-compat--2.32.74.sources.tar.gz",
-    "sha256": "f97a711579d525ea572d24ce25ae728e56dc3dab4310154824d31c718047a6e7",
-    "size": 2740998
+    "filename": "sdl2-compat--2.32.76.sources.tar.gz",
+    "sha256": "5a81c733e12ee2ff4c12462c58f3cb5306e43f03b48e91dd3605ca18899c7b52",
+    "size": 2758025
   },
   "tag": "sequoia",
-  "version": "2.32.74",
+  "version": "2.32.76",
   "version_scheme": 0,
-  "workflow_commit": "0599a5ec805aeecd18712bfb8097d17e6d3ff44b"
+  "workflow_commit": "eb6a46092a0dd43b021d6b6dc50f82f77d845b08"
 }
