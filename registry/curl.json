@@ -1,20 +1,20 @@
 {
   "arch": "x86_64",
-  "brew_commit": "d9f238c27481dac706d9cf7754673c170c7b676c",
+  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
   "cellar": "any",
-  "core_commit": "dd43805e3cd3f5c3281d0463eb4531dd15ab08ed",
+  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
   "filename": "curl--8.23.0.sequoia.bottle.tar.gz",
-  "formula_sha256": "1a90143710fdc61038f66f37b80046a50f4d0bd38d17a134650336b256ce2f9a",
+  "formula_sha256": "00205dadbb5269321806f18e241ea450372afec35b7bf113d91f258f0b2d77bc",
   "license": "curl",
   "name": "curl",
   "pkg_version": "8.23.0",
   "recipe_sha256": "ebbb6ce519bce382f0ca692435ffa077858d58f5e8864a1af09e8b73fc2ab128",
-  "release": "intel-47718676197-1-curl",
+  "release": "intel-48941458044-1-curl",
   "revision": 0,
-  "run_id": "47718676197",
+  "run_id": "48941458044",
   "runtime_dependencies": [
     {
-      "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
+      "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
       "name": "brotli",
       "pkg_version": "1.2.1"
     },
@@ -24,61 +24,61 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "ba6babc8d541ae73fd185d5cae7757cd4ab46fd47ce4ec87290eca5b8d72f1c9",
+      "formula_sha256": "07fa3d1da160d1022c75b125ad19ce021f8c1d799d4fb22dd62e5ec492cf6fd1",
       "name": "libnghttp2",
       "pkg_version": "1.71.0"
     },
     {
-      "formula_sha256": "25954f4675c343fc36af721d47b5ee692089f0ea965432db5d77d7f5d15a10f7",
+      "formula_sha256": "a8f2c0aafd0b94d9db278838a67afda114a7b9ef0baf7e30f561ff93af35a29d",
       "name": "libnghttp3",
       "pkg_version": "1.19.0"
     },
     {
-      "formula_sha256": "010ca48d1924f4f11f906e59c9dd0e15a3d0e95efd15d42d0f96715a36972354",
+      "formula_sha256": "c3507256956f88039adc72b249a0041ce666e584162ff755ce5e727c2634b40f",
       "name": "libngtcp2",
       "pkg_version": "1.26.0"
     },
     {
-      "formula_sha256": "f3877754c8c8e38719d6a78c2e8bea61869536d3d908524ad0be6d36d62107b7",
+      "formula_sha256": "623bcfb30f766c02205e61020660dd4b3bc0c9fb0af2454959c5dea11665741a",
       "name": "libpsl",
       "pkg_version": "0.23.3"
     },
     {
-      "formula_sha256": "16b13b6bba34f49314ff0f55d7f43eb8f0e128273f64f59f35661db65beaa7ac",
+      "formula_sha256": "9667372f6015a5138de4e8365c32d282961822d34fb0726b8e1afaaa0f4853c0",
       "name": "libssh2",
       "pkg_version": "1.11.1_7"
     },
     {
-      "formula_sha256": "75292ba5186536dd958c784412a10c8591149e8c541879669159684385721a3b",
+      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
       "name": "lz4",
       "pkg_version": "1.11.1"
     },
     {
-      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
+      "formula_sha256": "e63f3e21781499456a7be555443f4bc80b6db82f76922ec625f731c767e04b7a",
       "name": "openssl@4",
       "pkg_version": "4.1.1"
     },
     {
-      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
+      "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
       "name": "xz",
       "pkg_version": "5.8.5"
     },
     {
-      "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
+      "formula_sha256": "251b593100be783a35c73a2dadc2d95cc70353e0eaa3c06bb58cc2069a59291a",
       "name": "zstd",
       "pkg_version": "1.6.0"
     }
   ],
   "schema": 1,
-  "sha256": "4d947c08e9a54021bd60c42a6f0b777390f077d5a31fd3cf746327a644078e9c",
-  "size": 1716245,
+  "sha256": "5713e98171e462f8fbf930e6a892bc8d91baf538391e86e678c3382ca0b7421e",
+  "size": 1716054,
   "source": {
     "filename": "curl--8.23.0.sources.tar.gz",
-    "sha256": "902181673f35a3c73b7e1824ee84cc2648f5924b3d5f529be03e443b09efb502",
-    "size": 3453514
+    "sha256": "9ae9d338c81df9367efec39023a56e7ab93b3a4efd3d89937999f41976614d30",
+    "size": 3453509
   },
   "tag": "sequoia",
   "version": "8.23.0",
   "version_scheme": 0,
-  "workflow_commit": "39216e03690697f623c3d9cccdff6b181c97b6f2"
+  "workflow_commit": "eb6a46092a0dd43b021d6b6dc50f82f77d845b08"
 }
