@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "d9f238c27481dac706d9cf7754673c170c7b676c",
+  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "dd43805e3cd3f5c3281d0463eb4531dd15ab08ed",
+  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
   "filename": "p11-kit--0.26.6.sequoia.bottle.tar.gz",
-  "formula_sha256": "d90dde59bba23694ada1aef1cabcb5f7037db64a4415542fea66a86db4d2b5cf",
+  "formula_sha256": "402ddbc93fcf1ee4b079cc348d8ba5eb711c4233d8b0d863be55522dd6524d81",
   "license": "BSD-3-Clause",
   "name": "p11-kit",
   "pkg_version": "0.26.6",
   "recipe_sha256": "66d6a587103c3e9987ef33382f5f2b23e809b039eeff5479fa53da5220c3d056",
-  "release": "intel-47718676197-1-p11-kit",
+  "release": "intel-48948242306-1-p11-kit",
   "revision": 0,
-  "run_id": "47718676197",
+  "run_id": "48948242306",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -19,21 +19,21 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "7610ff43d6190b8df4ed308faf777bda98bf84ede69966f270c62df31597b724",
+      "formula_sha256": "1c85fa0f4e6301ef7a1f6b6b45b0e5bf27ad5efd82c83c508203c7d4a53e7925",
       "name": "libtasn1",
       "pkg_version": "4.21.0"
     }
   ],
   "schema": 1,
-  "sha256": "011d7b622662436415841211aae5292e069d42f13c55a0908d60851160ce4e50",
-  "size": 1081016,
+  "sha256": "b481442322889d404419dba60cdb945ddee189073dfdf1e5e75047606dc8c409",
+  "size": 1081022,
   "source": {
     "filename": "p11-kit--0.26.6.sources.tar.gz",
-    "sha256": "a7931a7a0d0f4a9f1fdff46f721516f6c41988671c6bb8e59cdd810dd8c24128",
-    "size": 1155529
+    "sha256": "77451855e54fd100ecd3bb6f055030cc6942747d3d744e99c9a6ecdef02f4dfd",
+    "size": 1155515
   },
   "tag": "sequoia",
   "version": "0.26.6",
   "version_scheme": 0,
-  "workflow_commit": "39216e03690697f623c3d9cccdff6b181c97b6f2"
+  "workflow_commit": "88b6f5ddfeaa79b8ed4840884dc77f4ab1840f69"
 }
