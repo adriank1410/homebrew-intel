@@ -225,6 +225,11 @@ formula file alone:
 The published `openjdk` record is not changed and remains subject to the normal
 dependency drift checks.
 
+For a maintained JDK on Intel, `openjdk@25` is a monitored target. Its formula
+has no architecture requirement and its macOS `boot-jdk` resource has an
+`on_intel` archive, so it builds without a variant. Formulae that depend on
+unversioned `openjdk`, such as `epubcheck`, are not helped by it.
+
 ### hashcat: Metal assertion during verification
 
 `hashcat` 8.0.0 (homebrew-core
