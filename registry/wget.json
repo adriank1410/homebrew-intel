@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "d9f238c27481dac706d9cf7754673c170c7b676c",
+  "brew_commit": "844d01722115dce24ae216a637b7820e33ba4be2",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "dd43805e3cd3f5c3281d0463eb4531dd15ab08ed",
+  "core_commit": "75d975ace1223a19fb79c36262ab891932387716",
   "filename": "wget--1.25.0_2.sequoia.bottle.tar.gz",
-  "formula_sha256": "72e5762a4a5a89a412c729e9b274eb818d9a09dbfdb98a5a0bc32482498d4ccd",
+  "formula_sha256": "72e1b7056e2ea29648fa06d33ee921518448cb7271f773cd7f27d22f14293ee3",
   "license": "GPL-3.0-or-later",
   "name": "wget",
   "pkg_version": "1.25.0_2",
   "recipe_sha256": "b7f226a99cf6c3d973922434ab73eb3e847835d80ec158e0fbc6d5eb5c5845de",
-  "release": "intel-47706699127-1-wget",
+  "release": "intel-48925180425-1-wget",
   "revision": 2,
-  "run_id": "47706699127",
+  "run_id": "48925180425",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -19,46 +19,46 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "8a73e85d8ff0a88024b482ccbe8332e323459cfb95702c926d07b1a1188e88e5",
+      "formula_sha256": "986b3428f770ba24979581b182aa391504faa86ac8830317fb725faef6b1a05a",
       "name": "gettext",
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "f61243b94980d609475e48ad3c9bd2c2a308125acc8fdbb031fa28163c8b4c48",
+      "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
       "name": "json-c",
       "pkg_version": "0.19"
     },
     {
-      "formula_sha256": "1cc5293447570e7996182dce79af594354dc6eaf8c6aea14d98ebafa36103167",
+      "formula_sha256": "5d7bd6a6c54bb16a982555fb09587e2de7021323fe762c1ee08db4ffafb33487",
       "name": "libidn2",
       "pkg_version": "2.3.8"
     },
     {
-      "formula_sha256": "f3877754c8c8e38719d6a78c2e8bea61869536d3d908524ad0be6d36d62107b7",
+      "formula_sha256": "623bcfb30f766c02205e61020660dd4b3bc0c9fb0af2454959c5dea11665741a",
       "name": "libpsl",
       "pkg_version": "0.23.3"
     },
     {
-      "formula_sha256": "a5f9474431a9422be5a7fe744dde97f0ccd4eac10092aa17562265be2e956b5f",
+      "formula_sha256": "25282125c2d26985c8021a48b44710911842fc5084e521a303c84126750324a6",
       "name": "libunistring",
       "pkg_version": "1.5"
     },
     {
-      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
+      "formula_sha256": "e63f3e21781499456a7be555443f4bc80b6db82f76922ec625f731c767e04b7a",
       "name": "openssl@4",
       "pkg_version": "4.1.1"
     }
   ],
   "schema": 1,
-  "sha256": "33b44f459679396861d0832d0098ee803b7ddee8268d9924df80e0cd57037da1",
-  "size": 1615481,
+  "sha256": "c2e992c2ea6faf4b07b3f1d810b1d6c5acca0d83b3ba688a539acc8bae97228e",
+  "size": 1615449,
   "source": {
     "filename": "wget--1.25.0_2.sources.tar.gz",
-    "sha256": "d6beb6e0d0d985ad3e464f81c629f8ce566227ead4b603f0c5008fe3a3839a25",
-    "size": 5278821
+    "sha256": "3479c95d8f2c5ad9ec6b5459dd349dbaee318dbab8647995fa8a85e0e11a3668",
+    "size": 5278817
   },
   "tag": "sequoia",
   "version": "1.25.0",
   "version_scheme": 0,
-  "workflow_commit": "7a62b2905fc7824f249fffe1a9e8deb6287fccb0"
+  "workflow_commit": "962c7fe4695fc8520ae99ff76c50fdfe383d4c72"
 }
