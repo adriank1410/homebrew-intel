@@ -49,6 +49,9 @@ module IntelbrewNative
   def source_entries(f);entries=[["main",f.stable.resource]];f.resources.each{|r|entries<<["resource-#{r.name}",r]};f.patchlist.each_with_index{|p,i|entries<<["patch-#{i}",p.resource] if p.respond_to?(:resource)};entries;end
   def vcs_source?(f);source_entries(f).any?{|_,r|(r.download_strategy<=VCSDownloadStrategy)==true};end
   def pinned_git_source?(f);entries=source_entries(f).select{|_,r|(r.download_strategy<=VCSDownloadStrategy)==true};!entries.empty?&&entries.all?{|_,r|GitSources.supported?(r)};end
+  # A `depends_on arch:` requirement this host cannot meet (openjdk 27 needs
+  # arm64). Homebrew refuses such a formula before compiling anything.
+  def arch_unsupported?(f);f.requirements.any?{|r|r.is_a?(ArchRequirement)&&!r.satisfied?};end
   def pinned_svn_source?(f);entries=source_entries(f).select{|_,r|(r.download_strategy<=VCSDownloadStrategy)==true};!entries.empty?&&entries.all?{|_,r|SvnSources.supported?(r)};end
   def metadata(name)
     f=core_formula(name);deps={"runtime"=>[],"build"=>[],"test"=>[]}
@@ -61,7 +64,7 @@ module IntelbrewNative
       deps["runtime"] << df.name unless d.build? || d.test?
     end
     b=f.bottle_for_tag(Utils::Bottles.tag);official=b&&f.pour_bottle?&&b.compatible_locations? ? {"tag"=>b.tag.to_s,"sha256"=>b.resource.checksum.hexdigest,"url"=>b.url,"cellar"=>b.cellar.to_s}:nil;k=f.any_installed_keg;t=Tab.for_keg(k) if k;foreign=!!(t&&t.source["tap"]!="homebrew/core")
-    {"name"=>f.name,"tap"=>f.tap.name,"version"=>f.version.to_s,"revision"=>f.revision,"version_scheme"=>f.version_scheme,"pkg_version"=>f.pkg_version.to_s,"formula_sha256"=>formula_sha(f),"license"=>f.license,"official_bottle"=>official,"vcs_source"=>vcs_source?(f),"pinned_git_source"=>pinned_git_source?(f),"pinned_svn_source"=>pinned_svn_source?(f),"disabled"=>f.disabled?,"installed_current"=>f.latest_version_installed?&&!foreign,"installed_newer"=>!!(k&&(k.scheme_and_version<=>[f.version_scheme,f.pkg_version])==1),"installed_options"=>t ? t.used_options.to_a.map(&:to_s):[],"installed_head"=>!!(t&&t.spec==:head),"foreign_install"=>foreign,"pinned"=>f.pinned?,"installed_versions"=>installed_versions(f),"runtime"=>deps["runtime"].uniq.sort,"build"=>deps["build"].uniq.sort,"test"=>deps["test"].uniq.sort}
+    {"name"=>f.name,"tap"=>f.tap.name,"version"=>f.version.to_s,"revision"=>f.revision,"version_scheme"=>f.version_scheme,"pkg_version"=>f.pkg_version.to_s,"formula_sha256"=>formula_sha(f),"license"=>f.license,"official_bottle"=>official,"vcs_source"=>vcs_source?(f),"pinned_git_source"=>pinned_git_source?(f),"pinned_svn_source"=>pinned_svn_source?(f),"arch_unsupported"=>arch_unsupported?(f),"disabled"=>f.disabled?,"installed_current"=>f.latest_version_installed?&&!foreign,"installed_newer"=>!!(k&&(k.scheme_and_version<=>[f.version_scheme,f.pkg_version])==1),"installed_options"=>t ? t.used_options.to_a.map(&:to_s):[],"installed_head"=>!!(t&&t.spec==:head),"foreign_install"=>foreign,"pinned"=>f.pinned?,"installed_versions"=>installed_versions(f),"runtime"=>deps["runtime"].uniq.sort,"build"=>deps["build"].uniq.sort,"test"=>deps["test"].uniq.sort}
   end
   def receipt(name);f=core_formula(name);raise "Expected installed current version" unless f.latest_version_installed?;t=Tab.for_formula(f);{"name"=>f.name,"pkg_version"=>f.pkg_version.to_s,"tap"=>t.source["tap"],"poured_from_bottle"=>t.poured_from_bottle,"built_as_bottle"=>t.built_as_bottle,"installed_versions"=>installed_versions(f)};end
   def same_keg_link?(dst, src)

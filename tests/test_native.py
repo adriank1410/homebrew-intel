@@ -130,6 +130,22 @@ puts JSON.generate({{"planned" => planned, "installer" => installer.compute_depe
         self.assertEqual(Path(result["go_mod_cache"]), cache / "go_mod_cache")
         self.assertEqual(Path(result["cargo_cache"]), cache / "cargo_cache")
 
+    def test_arch_unsupported_reads_homebrew_arch_requirements(self):
+        script = f'''
+require "json"; require "stringio"
+$stdin = StringIO.new('{{"mode":"inspect","names":[]}}')
+load {json.dumps(str(ROOT / "libexec/native.rb"))}
+fixture = Struct.new(:requirements)
+puts JSON.generate([
+  IntelbrewNative.arch_unsupported?(fixture.new([ArchRequirement.new([:arm64])])),
+  IntelbrewNative.arch_unsupported?(fixture.new([ArchRequirement.new([:x86_64])])),
+  IntelbrewNative.arch_unsupported?(fixture.new([])),
+])
+'''
+        output = run(["brew", "ruby", "-e", script], env=brew_env())
+        # The native tests run on Intel, where only the arm64 requirement is unmet.
+        self.assertEqual(json.loads(output.splitlines()[-1]), [True, False, False])
+
     def test_installed_versions_use_homebrew_pkg_version_order(self):
         script = f'''
 require "json"; require "stringio"
@@ -150,6 +166,7 @@ puts JSON.generate(IntelbrewNative.installed_versions(formula))
         self.assertTrue(all(type(result[name]["vcs_source"]) is bool for name in result))
         self.assertTrue(all(type(result[name]["pinned_git_source"]) is bool for name in result))
         self.assertTrue(all(type(result[name]["pinned_svn_source"]) is bool for name in result))
+        self.assertTrue(all(type(result[name]["arch_unsupported"]) is bool for name in result))
 
     def test_real_vcs_roots_are_rejected_before_dependency_inspection(self):
         inspected = native({"mode": "inspect", "names": ["aom", "archi-steam-farm"]})
