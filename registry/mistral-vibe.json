@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "dce22a65272062be7090045528e9b448c5e82e19",
+  "brew_commit": "9e3fd9862107e439bf3ea5d6e41f461fb2aa81c4",
   "cellar": "any",
-  "core_commit": "fa83eb30ba27a101c6b44ef750392dd719cd16a4",
-  "filename": "mistral-vibe--3.2.2.sequoia.bottle.tar.gz",
-  "formula_sha256": "8125d2557c3745921dfaaa46eaad7c20ab7ebebf1a86066e235e7a832d94e948",
+  "core_commit": "47931290a8a63ac12024b1f46b48e2d239a825ff",
+  "filename": "mistral-vibe--3.2.3.sequoia.bottle.tar.gz",
+  "formula_sha256": "a1c7ca8cce99ff3efe2cf6bb1426d19125dc7f4a9de28dacd19e93946482ae4a",
   "license": "Apache-2.0",
   "name": "mistral-vibe",
-  "pkg_version": "3.2.2",
-  "recipe_sha256": "e56dd134cc4cb0a49fb4c4ff6cbc8cac5f55a59e43580b29b31999ad319de25d",
-  "release": "intel-48771344871-1-mistral-vibe",
+  "pkg_version": "3.2.3",
+  "recipe_sha256": "e1e2734cba6b1c73e8c21c2165ce6e4c82a51e4ec6fadf79dd233864746815bf",
+  "release": "intel-49085754169-1-mistral-vibe",
   "revision": 0,
-  "run_id": "48771344871",
+  "run_id": "49085754169",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -19,47 +19,47 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "af22f232df97633adcd5cb9f222240d5bdd5196dc970496596dbb02bf9d81103",
+      "formula_sha256": "42e53efeb9af9cc7b711571f099cd9529ccb0e243edc7aaceaac02d39cff055a",
       "name": "certifi",
       "pkg_version": "2026.11.20"
     },
     {
-      "formula_sha256": "be9784276c80b0258d83d77a41455cf8cbf01a995e16b61a8bb5ee550fe31b5c",
+      "formula_sha256": "8bad25619de305735e222cde4d68336daebedf2bebd4c38ad06d29416da8a897",
       "name": "cffi",
       "pkg_version": "2.1.1_1"
     },
     {
-      "formula_sha256": "3d68142598cb738f9666d27343716cdd3c16d26690d7ce8b511472dbbc57aa3d",
+      "formula_sha256": "2dad4184eb435554dd408c50ffd31eae5ebd5285cbcec9d9b73b977029847cbc",
       "name": "cryptography",
       "pkg_version": "51.0.1"
     },
     {
-      "formula_sha256": "0e6e343f6b705b39e000924796c535b055ad67334a10b7bf76b43d6bc2bbfaef",
+      "formula_sha256": "093c8db2cdf52afd2c0cce20d882348a36a0a18fbb377797237549a87b158bbe",
       "name": "libyaml",
       "pkg_version": "0.2.7"
     },
     {
-      "formula_sha256": "75292ba5186536dd958c784412a10c8591149e8c541879669159684385721a3b",
+      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
       "name": "lz4",
       "pkg_version": "1.11.1"
     },
     {
-      "formula_sha256": "298ce48275ac18f3443a05eaa38f6ee6e3db231c33c0a94e905db2c1dc65543e",
+      "formula_sha256": "1cd4d8e1c2961504b43468530b4ec7afc258fc7cf5d6eb84fd424304e1d23536",
       "name": "mpdecimal",
       "pkg_version": "4.0.1"
     },
     {
-      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
+      "formula_sha256": "e63f3e21781499456a7be555443f4bc80b6db82f76922ec625f731c767e04b7a",
       "name": "openssl@4",
       "pkg_version": "4.1.1"
     },
     {
-      "formula_sha256": "89735257c94bdbf7360bab6063538b89509a920cb57460b1238553c25aec6b85",
+      "formula_sha256": "7a372009eac78eed9339fe53d621f04c7a1a726fe911efb5e1e1001207bfa008",
       "name": "pycparser",
       "pkg_version": "3.12"
     },
     {
-      "formula_sha256": "2cdeff40b50b8503f8ed6c1f4fd5d36e1ade93b0dd158c1f88a78cd4c1c4e949",
+      "formula_sha256": "bbb9f4d54151f18ea6b1e91a773bc0382f770030be4ee624da0a92d22f212a03",
       "name": "pydantic",
       "pkg_version": "2.14.4"
     },
@@ -69,12 +69,12 @@
       "pkg_version": "3.15.3"
     },
     {
-      "formula_sha256": "fd64c83fb1998710ca1ec5a3e711061934c86315a73994370033ea2e7996a971",
+      "formula_sha256": "acc766d0e99685a772b79a4400bf7d0021fb019720080635c111d57b4cbef47b",
       "name": "readline",
       "pkg_version": "8.3.6"
     },
     {
-      "formula_sha256": "3fc4fa70527c61834185255983cfbf92ceffeff3c77e1b037d6efb25210e0128",
+      "formula_sha256": "6b5b1e26c3fa2c6b932e946344d2f7a51900bdcd06434bcdec4f60007214a56a",
       "name": "rpds-py",
       "pkg_version": "2026.9.1_1"
     },
@@ -84,26 +84,26 @@
       "pkg_version": "3.55.0"
     },
     {
-      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
+      "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
       "name": "xz",
       "pkg_version": "5.8.5"
     },
     {
-      "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
+      "formula_sha256": "251b593100be783a35c73a2dadc2d95cc70353e0eaa3c06bb58cc2069a59291a",
       "name": "zstd",
       "pkg_version": "1.6.0"
     }
   ],
   "schema": 1,
-  "sha256": "853be241d1d7e0a2b7634fe95eebff9af464efca7ca390ace082526e0f907ecc",
-  "size": 76828748,
+  "sha256": "3914127b9853f07f723cef11753ac72bd9a97087138165dd85b24468df9095e8",
+  "size": 77316596,
   "source": {
-    "filename": "mistral-vibe--3.2.2.sources.tar.gz",
-    "sha256": "2e77e6917a37b2167f40a689f85b8498c34216f78484a1d9f78659e36c91c628",
-    "size": 188215732
+    "filename": "mistral-vibe--3.2.3.sources.tar.gz",
+    "sha256": "db9bc51f78f1297b6df04b25a01b8094b649b854e2222d37f50c9af2150b792c",
+    "size": 188563282
   },
   "tag": "sequoia",
-  "version": "3.2.2",
+  "version": "3.2.3",
   "version_scheme": 0,
-  "workflow_commit": "61b318f4a79751c8a0bd69d1970615ad6834e117"
+  "workflow_commit": "faf656a4805206e999bede2d00a2c7df0c259f8f"
 }
