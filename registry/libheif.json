@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "dce22a65272062be7090045528e9b448c5e82e19",
+  "brew_commit": "3e0cba1dab41dab78e77a8ecc5e1a1da5cb3bbf7",
   "cellar": "any",
-  "core_commit": "fa83eb30ba27a101c6b44ef750392dd719cd16a4",
+  "core_commit": "3cc5c1d5e10db2de9029cdc0c852e5a1bcad3487",
   "filename": "libheif--1.23.7.sequoia.bottle.tar.gz",
-  "formula_sha256": "4e1821dbf457e0b8aef80f4368b5da8c9ec14bf04320a67fda5af786c56af5cb",
+  "formula_sha256": "e10fc1f05be113556726e89103973db8bda0e376bdb339c9518d6fa2aa2dae1e",
   "license": "LGPL-3.0-or-later",
   "name": "libheif",
   "pkg_version": "1.23.7",
   "recipe_sha256": "f5c3a64ebbe1ac71f2e5a70e0ad4a2738693eeee30065e2cac87e2b6a1da3448",
-  "release": "intel-48771344871-1-libheif",
+  "release": "intel-49031572586-1-libheif",
   "revision": 0,
-  "run_id": "48771344871",
+  "run_id": "49031572586",
   "runtime_dependencies": [
     {
       "formula_sha256": "7e8cab4ee52f9731282d51a697c91b548d37c9f58b61d2eed53a69b8391d6c60",
@@ -19,71 +19,71 @@
       "pkg_version": "3.15.3"
     },
     {
-      "formula_sha256": "efd55a1cf82ea85db05c7e23bd8140c9e68d759554f89768c36fa0ca15775cfe",
+      "formula_sha256": "0e3e874abe5a4b0f40df94bb416e338fbe13b6f1bcad4f6b417723178df10358",
       "name": "giflib",
       "pkg_version": "6.1.3"
     },
     {
-      "formula_sha256": "0cb728004994d208d6f1019a42fe01842fa42d0f0a117bc529e94b058c7f1bf3",
+      "formula_sha256": "a87b8ca690e784e5439e4195bf71bb2ab9fa13e6cdfc1cffc13f89502038e25a",
       "name": "jpeg-turbo",
       "pkg_version": "3.2.1"
     },
     {
-      "formula_sha256": "40471ede1d8177b5a0c7e457d6059a6d5ac17392e2d7bd0c3d65681f43704b8f",
+      "formula_sha256": "0309d01246c41f87773ff9262dc9f4e86f0e6984ab7577f439d90b65dbef83f4",
       "name": "libde265",
       "pkg_version": "1.1.3"
     },
     {
-      "formula_sha256": "35e225a1296594d2b09cd433bd50b4950fd577ffd51889210ee13f52f31f72cc",
+      "formula_sha256": "d437cdaa42ced2e7bfcc899e0db5818d6c0392f472eb9c85b347bae2df116d20",
       "name": "libpng",
       "pkg_version": "1.6.59"
     },
     {
-      "formula_sha256": "d91ffbd6e6a71c90e05f16165dc78ddd2c2b2a41ebb38beb57c545138fab84cb",
+      "formula_sha256": "1d61267e646624d54eab3c9159265fb7941e0aea55b5efa2902d98c07f90a864",
       "name": "libtiff",
       "pkg_version": "4.7.2"
     },
     {
-      "formula_sha256": "c7ff6274e31de7887e713fecfbc497ebf72be7720c21bd220bf230ab4bc36482",
+      "formula_sha256": "200b1fdf02d70ac7a6b07c0eaf1f434b54dc901c7e962f357a3dc240230402bc",
       "name": "libvmaf",
       "pkg_version": "3.2.1"
     },
     {
-      "formula_sha256": "75292ba5186536dd958c784412a10c8591149e8c541879669159684385721a3b",
+      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
       "name": "lz4",
       "pkg_version": "1.11.1"
     },
     {
-      "formula_sha256": "34677b519578961755505f160f15fa20cf7774e0d6c63640b58be033e8c9e154",
+      "formula_sha256": "19092e75788a76655e42a277fb6547975a000221c13768b5eab4e250eeb1b671",
       "name": "webp",
       "pkg_version": "1.6.0"
     },
     {
-      "formula_sha256": "e3c1f17766f18dd83480a259a5bdc343d6c9f80c601af82483300afb5403a8c6",
+      "formula_sha256": "352b7f86cb7ddafbaf41b1284cd5fa50f25b09c8b09c834c6ab705f9a380be22",
       "name": "x265",
       "pkg_version": "4.3"
     },
     {
-      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
+      "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
       "name": "xz",
       "pkg_version": "5.8.5"
     },
     {
-      "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
+      "formula_sha256": "251b593100be783a35c73a2dadc2d95cc70353e0eaa3c06bb58cc2069a59291a",
       "name": "zstd",
       "pkg_version": "1.6.0"
     }
   ],
   "schema": 1,
-  "sha256": "0c07da5a5ac08f98612b3387803a58a1ce4d14fcdfffed3902c1c6dbb19065d2",
-  "size": 3164563,
+  "sha256": "534719aecd6d3c4a4a1807ca56f61da7b43f1f2e6e78f24bba2965a036aa6e9e",
+  "size": 3164560,
   "source": {
     "filename": "libheif--1.23.7.sources.tar.gz",
-    "sha256": "f6e809b2df559c4697990752f04f7f6d5f2bab1dcc3a88cbad42ce91075784d1",
-    "size": 2457235
+    "sha256": "469b8f981d1d23d0f9e3166db5b29955402628883c672dfb87ce21401ae52f7d",
+    "size": 2457229
   },
   "tag": "sequoia",
   "version": "1.23.7",
   "version_scheme": 0,
-  "workflow_commit": "61b318f4a79751c8a0bd69d1970615ad6834e117"
+  "workflow_commit": "b4638489e80b06692676345a679cc3a9e55617a6"
 }
