@@ -48,7 +48,8 @@ Verify GitHub settings separately before treating them as a security boundary.
 planning and runner preparation use exactly that pair; an explicit mismatched
 `INTELBREW_CORE_COMMIT` is rejected. Published records retain their original pins.
 
-`homebrew-pins.yml` runs every three hours at minute 25 UTC and supports manual dispatch on `main`.
+`homebrew-pins.yml` is scheduled every three hours at minute 25 UTC and supports manual dispatch on `main`;
+automatic pin changes land at least three hours apart.
 GitHub delays and drops scheduled runs under load, so every completed `Sequoia Intel bottles`
 run on `main` also triggers it. A scheduled or sweep-triggered run proceeds only when the pins
 on `main` last changed at least three hours earlier; a manual dispatch always checks.
