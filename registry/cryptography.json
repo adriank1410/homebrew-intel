@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "50a67431c7490558a79f20fa351e7d5319282629",
+  "brew_commit": "9e3fd9862107e439bf3ea5d6e41f461fb2aa81c4",
   "cellar": "any",
-  "core_commit": "e2b5ab27ef45056784cfb28fd3409f29918ad082",
+  "core_commit": "b7a648dbf389a5d86d537ef77989cc2fa63b7a9e",
   "filename": "cryptography--51.0.1.sequoia.bottle.tar.gz",
-  "formula_sha256": "3d68142598cb738f9666d27343716cdd3c16d26690d7ce8b511472dbbc57aa3d",
+  "formula_sha256": "2dad4184eb435554dd408c50ffd31eae5ebd5285cbcec9d9b73b977029847cbc",
   "license": {
     "any_of": [
       "Apache-2.0",
@@ -14,9 +14,9 @@
   "name": "cryptography",
   "pkg_version": "51.0.1",
   "recipe_sha256": "83dcf48d6c95216546186819846f45bda159eb51efc7e91693994499f14e8a80",
-  "release": "intel-47770800106-1-cryptography",
+  "release": "intel-49069852851-1-cryptography",
   "revision": 0,
-  "run_id": "47770800106",
+  "run_id": "49069852851",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -24,31 +24,31 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "be9784276c80b0258d83d77a41455cf8cbf01a995e16b61a8bb5ee550fe31b5c",
+      "formula_sha256": "8bad25619de305735e222cde4d68336daebedf2bebd4c38ad06d29416da8a897",
       "name": "cffi",
       "pkg_version": "2.1.1_1"
     },
     {
-      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
+      "formula_sha256": "e63f3e21781499456a7be555443f4bc80b6db82f76922ec625f731c767e04b7a",
       "name": "openssl@4",
       "pkg_version": "4.1.1"
     },
     {
-      "formula_sha256": "89735257c94bdbf7360bab6063538b89509a920cb57460b1238553c25aec6b85",
+      "formula_sha256": "7a372009eac78eed9339fe53d621f04c7a1a726fe911efb5e1e1001207bfa008",
       "name": "pycparser",
       "pkg_version": "3.12"
     }
   ],
   "schema": 1,
-  "sha256": "36bd4643c5945ceaed130df00908cfd5079d8e79008f986d5470f13bf47f4576",
-  "size": 4145470,
+  "sha256": "cdc7161894f0e395971d2e72ae673669895d9d7325458ac2d200bed87af1ec3d",
+  "size": 4145471,
   "source": {
     "filename": "cryptography--51.0.1.sources.tar.gz",
-    "sha256": "272deb38665d669bb82106c9e4417ecf379248aa03352d2b91ee93fa934e61f1",
-    "size": 5726187
+    "sha256": "4d312c6d572a8957957730e008765b2ae11580616e1150af6fb1ab307b196acf",
+    "size": 5726311
   },
   "tag": "sequoia",
   "version": "51.0.1",
   "version_scheme": 0,
-  "workflow_commit": "e9940aa32c82225782d9aefc7c1d537083268583"
+  "workflow_commit": "709ec427d1cd23e4e5ee0cee10c3759706574313"
 }
