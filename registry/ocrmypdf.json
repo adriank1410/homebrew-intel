@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "dce22a65272062be7090045528e9b448c5e82e19",
+  "brew_commit": "62e3a41da2da6bf903db34cbfd317d976fff3719",
   "cellar": "any",
-  "core_commit": "fa83eb30ba27a101c6b44ef750392dd719cd16a4",
+  "core_commit": "4f8a87bf121c83733d8bf6ac716c652ab700b3b2",
   "filename": "ocrmypdf--17.15.1.sequoia.bottle.tar.gz",
   "formula_sha256": "842ffadd209bf734a741f75878d8e35e5516c7ff1445f0b45efcc8538b0936b3",
   "license": "MPL-2.0",
   "name": "ocrmypdf",
   "pkg_version": "17.15.1",
   "recipe_sha256": "987761770f049774db3767e8f3d2b64151f7654443bb7348d399a48b13fa4f5a",
-  "release": "intel-48845886907-1-ocrmypdf",
+  "release": "intel-49145328805-1-ocrmypdf",
   "revision": 0,
-  "run_id": "48845886907",
+  "run_id": "49145328805",
   "runtime_dependencies": [
     {
       "formula_sha256": "7e8cab4ee52f9731282d51a697c91b548d37c9f58b61d2eed53a69b8391d6c60",
@@ -19,7 +19,7 @@
       "pkg_version": "3.15.3"
     },
     {
-      "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
+      "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
       "name": "brotli",
       "pkg_version": "1.2.1"
     },
@@ -29,47 +29,47 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "91c9e715192961d98ab6a8b67f409fdc846d0f3838aedb699b621d4e94195c5a",
+      "formula_sha256": "d57150d557e94b3c991b00b1c04505cb3f8fde220d19f9b49700da09d47a73ff",
       "name": "cairo",
       "pkg_version": "1.18.6"
     },
     {
-      "formula_sha256": "be9784276c80b0258d83d77a41455cf8cbf01a995e16b61a8bb5ee550fe31b5c",
+      "formula_sha256": "8bad25619de305735e222cde4d68336daebedf2bebd4c38ad06d29416da8a897",
       "name": "cffi",
       "pkg_version": "2.1.1_1"
     },
     {
-      "formula_sha256": "3d68142598cb738f9666d27343716cdd3c16d26690d7ce8b511472dbbc57aa3d",
+      "formula_sha256": "2dad4184eb435554dd408c50ffd31eae5ebd5285cbcec9d9b73b977029847cbc",
       "name": "cryptography",
       "pkg_version": "51.0.1"
     },
     {
-      "formula_sha256": "8ea38d4dc7e72a462da9cb3c6edbe8b7990a2bb2c1481a7ea7ae14297c65d5b9",
+      "formula_sha256": "0093b10c4b08d8d5571876808c7e6d40c8a30b071ab8e01ac19073c5f083faae",
       "name": "dav1d",
       "pkg_version": "1.5.5"
     },
     {
-      "formula_sha256": "073adf5442e10c663c4d24e74a46bb2f03b0c787b11491373912cae821699a9c",
+      "formula_sha256": "1403eecf9f3b427732393f1b4d50a75e8564691e267cee60e4ee2fdffae0c300",
       "name": "ffmpeg",
       "pkg_version": "9.1"
     },
     {
-      "formula_sha256": "4b6e4cab1dba0182ed5aa9d556e20fa3d06071ec54473662bd332eb8b51b3dc4",
+      "formula_sha256": "dd461c799fdc2b9c5986f0d369414c4047fbd21c0de483ebb5d1752adb1021e2",
       "name": "fontconfig",
       "pkg_version": "2.18.4"
     },
     {
-      "formula_sha256": "94ef1c31b0cb11704d66436f1a5529db8f73b15aead701c89162875cbaf79e4b",
+      "formula_sha256": "09345309904eb278754518b28c14fd9b20ca7e43e77f8cfeef0dbb30a56c05b0",
       "name": "freetype",
       "pkg_version": "2.15.0"
     },
     {
-      "formula_sha256": "64ea59afcc210a04f774972860dcac44afc67c8728b2c133b2f36b64ddccf043",
+      "formula_sha256": "4f51d80deddbd0bb8b0351f8568c8a4214d464d8557b576abd0710107ea3b5e4",
       "name": "fribidi",
       "pkg_version": "1.0.18"
     },
     {
-      "formula_sha256": "8a73e85d8ff0a88024b482ccbe8332e323459cfb95702c926d07b1a1188e88e5",
+      "formula_sha256": "986b3428f770ba24979581b182aa391504faa86ac8830317fb725faef6b1a05a",
       "name": "gettext",
       "pkg_version": "1.0"
     },
@@ -79,52 +79,52 @@
       "pkg_version": "10.08.1"
     },
     {
-      "formula_sha256": "efd55a1cf82ea85db05c7e23bd8140c9e68d759554f89768c36fa0ca15775cfe",
+      "formula_sha256": "0e3e874abe5a4b0f40df94bb416e338fbe13b6f1bcad4f6b417723178df10358",
       "name": "giflib",
       "pkg_version": "6.1.3"
     },
     {
-      "formula_sha256": "b1047aae6c243d65972a48f3fe0462f220abc2f7b9e899d877ddb4d622532727",
+      "formula_sha256": "fca8aea6df4ac62e133eebc6d1d62d83e53a22d3074b153839dcebafc848e086",
       "name": "glib",
       "pkg_version": "2.90.2"
     },
     {
-      "formula_sha256": "e23323d9e155283d55fb3a38bc440d7d76be54e750743b87359878ab891987c0",
+      "formula_sha256": "b419fbbeeb3ea3fd5dc84b1a4710ffa2a25a0fb3f33bc414c2f86cd03fb38624",
       "name": "graphite2",
       "pkg_version": "1.3.15"
     },
     {
-      "formula_sha256": "dda1fd32588b3ea65479dafe7be926a6ed034746ee49fa0085a46e03c32f6cb0",
+      "formula_sha256": "6041835b4231c3e0b952dae22a3508492651582d768e841dfc175c0f674edd39",
       "name": "harfbuzz",
       "pkg_version": "15.2.0"
     },
     {
-      "formula_sha256": "a9af6f84f74b1ec3464369bee4ace1f6b6bc843b1acb08e11781da898c32b15b",
+      "formula_sha256": "00add91cbd5ebf8dd93081ed2be5c0d02e32b77af3da6a4c58c518bc4bb1b32b",
       "name": "icu4c@79",
       "pkg_version": "79.1"
     },
     {
-      "formula_sha256": "b16e8b2a853fbde45c756abe972009239b770d85fee813e8fd8029c0142d2633",
+      "formula_sha256": "7fb2a60109b05daff8b7272a0d7aa372dbdc6811c31b3d5b7ac5f3008bfaebc2",
       "name": "img2pdf",
       "pkg_version": "0.6.3_1"
     },
     {
-      "formula_sha256": "4a4dc6a0851a9d7392786d4a48f3067e0e725b4e4844dfc6158d9129caa88fe8",
+      "formula_sha256": "6ec6d2eed4c1f9ee0a9ef1f22b82214dfd03d1f1db3870fde8222aad62e891ac",
       "name": "jbig2dec",
       "pkg_version": "0.20"
     },
     {
-      "formula_sha256": "9d428c8498d17bbc9990a0a5a260e98a29620378b512f2ec49f4b7d6c639ca30",
+      "formula_sha256": "79317da25efbe8747e7333ac3a64cf228a6c138f0a3c3f481df01bb0b365eeda",
       "name": "jbig2enc",
       "pkg_version": "0.32"
     },
     {
-      "formula_sha256": "0cb728004994d208d6f1019a42fe01842fa42d0f0a117bc529e94b058c7f1bf3",
+      "formula_sha256": "a87b8ca690e784e5439e4195bf71bb2ab9fa13e6cdfc1cffc13f89502038e25a",
       "name": "jpeg-turbo",
       "pkg_version": "3.2.1"
     },
     {
-      "formula_sha256": "f61243b94980d609475e48ad3c9bd2c2a308125acc8fdbb031fa28163c8b4c48",
+      "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
       "name": "json-c",
       "pkg_version": "0.19"
     },
@@ -134,152 +134,152 @@
       "pkg_version": "4.1"
     },
     {
-      "formula_sha256": "81af616e3702bf3eae198158dfecce5e7d39539d7b04b6a7f8655a9e3b353829",
+      "formula_sha256": "3d961979a80779d8244055a8dc778829f384626fc343160dd3f9f8584608e784",
       "name": "leptonica",
       "pkg_version": "1.87.0"
     },
     {
-      "formula_sha256": "74dac0368a01494523ff1410a1c25bc0cd37afe21e2d59533aee171ed042a18a",
+      "formula_sha256": "918ca37973aa9eea6586f3b70f1ba4750068df582a4f7e165d7b7f908868f6d8",
       "name": "libarchive",
       "pkg_version": "3.8.11"
     },
     {
-      "formula_sha256": "355b3f795fcc3ff156d57d873368cef36c2291c1ab57409560562b50275431b9",
+      "formula_sha256": "ac6c8f46b82a27e627fc54e04e7445cdccade92fb299c51750ed1441eb1b1d00",
       "name": "libavif",
       "pkg_version": "1.4.2"
     },
     {
-      "formula_sha256": "dd423aef3c66b0e36e69c4e4b458fa6f4d62ba2baaff0e09c1e8f18c784c8a69",
+      "formula_sha256": "fd781f1257ba49fd5729ffed6d95a6eee6e74ea1af57aed2ad8170b5f82505bd",
       "name": "libb2",
       "pkg_version": "0.98.1"
     },
     {
-      "formula_sha256": "55464139acf22a09050fb41fae9663bbb087a767fdde97801afa645946671bec",
+      "formula_sha256": "e186b788b6b175e6a262cb956dd9500bf0919df0ede6c25d27b5ba553e0f0ff5",
       "name": "libdatrie",
       "pkg_version": "0.2.14"
     },
     {
-      "formula_sha256": "40471ede1d8177b5a0c7e457d6059a6d5ac17392e2d7bd0c3d65681f43704b8f",
+      "formula_sha256": "0309d01246c41f87773ff9262dc9f4e86f0e6984ab7577f439d90b65dbef83f4",
       "name": "libde265",
       "pkg_version": "1.1.3"
     },
     {
-      "formula_sha256": "4e1821dbf457e0b8aef80f4368b5da8c9ec14bf04320a67fda5af786c56af5cb",
+      "formula_sha256": "e10fc1f05be113556726e89103973db8bda0e376bdb339c9518d6fa2aa2dae1e",
       "name": "libheif",
       "pkg_version": "1.23.7"
     },
     {
-      "formula_sha256": "ecce26b6ce0f8af35888469f8b40d166d9496449b5bfe0109d34b480f04d0692",
+      "formula_sha256": "77e45f266724239f0ed6c43319c241debbf7b95c6c2a05abc55e28819616c1f9",
       "name": "libidn",
       "pkg_version": "1.44"
     },
     {
-      "formula_sha256": "ba41cd26b9874b47cee3780212e9e6d1f44a7d8e4356578711b36460db9ee26b",
+      "formula_sha256": "be1e7351d4c498ea6c85d7e5c97481f6275ce4e214a5dbca867323f8db03b7b0",
       "name": "libimagequant",
       "pkg_version": "4.4.1"
     },
     {
-      "formula_sha256": "35e225a1296594d2b09cd433bd50b4950fd577ffd51889210ee13f52f31f72cc",
+      "formula_sha256": "d437cdaa42ced2e7bfcc899e0db5818d6c0392f472eb9c85b347bae2df116d20",
       "name": "libpng",
       "pkg_version": "1.6.59"
     },
     {
-      "formula_sha256": "c31f863225144b50ceb51710d5eef478dd1307407b7e4bb865d321e1cfbde15d",
+      "formula_sha256": "c5d675fd1d9d2a5ba59cd6f04320b3c081cebdf5a62ecc63cbcdb544cf4c2c1c",
       "name": "libraqm",
       "pkg_version": "0.11.0"
     },
     {
-      "formula_sha256": "94e8173a76194c280c1655e32d325f4987a33e12196ee8ce716d6df3bf0005fd",
+      "formula_sha256": "c1c0caabc9eaa1b3ac275b16bc94c6d1ebab9db346c473afca1df70b11f2f58f",
       "name": "libthai",
       "pkg_version": "0.1.30"
     },
     {
-      "formula_sha256": "d91ffbd6e6a71c90e05f16165dc78ddd2c2b2a41ebb38beb57c545138fab84cb",
+      "formula_sha256": "1d61267e646624d54eab3c9159265fb7941e0aea55b5efa2902d98c07f90a864",
       "name": "libtiff",
       "pkg_version": "4.7.2"
     },
     {
-      "formula_sha256": "a5f9474431a9422be5a7fe744dde97f0ccd4eac10092aa17562265be2e956b5f",
+      "formula_sha256": "25282125c2d26985c8021a48b44710911842fc5084e521a303c84126750324a6",
       "name": "libunistring",
       "pkg_version": "1.5"
     },
     {
-      "formula_sha256": "c7ff6274e31de7887e713fecfbc497ebf72be7720c21bd220bf230ab4bc36482",
+      "formula_sha256": "200b1fdf02d70ac7a6b07c0eaf1f434b54dc901c7e962f357a3dc240230402bc",
       "name": "libvmaf",
       "pkg_version": "3.2.1"
     },
     {
-      "formula_sha256": "dee78834a488e187611115c347fe9f7b5db6f86b5b9e6a2c1b11985697014687",
+      "formula_sha256": "2a304461a7870abd3f6dfeaf0aed0fa0688b40f9b3b116312be71fc52b5ba77c",
       "name": "libvpx",
       "pkg_version": "1.17.0"
     },
     {
-      "formula_sha256": "a9f467f59bf11a130dd4c8922a5121fa1d594c3ba83bc6259b37a8aeed78a2ec",
+      "formula_sha256": "2cd00ae1abf3371a46be6f117b2df8157c909ca18b64c8e11041bdb2f7b8543a",
       "name": "libx11",
       "pkg_version": "1.8.14"
     },
     {
-      "formula_sha256": "2f299e5a149cc0a3332691e6620d033e5be1cccce318b370555391bcc1a553c7",
+      "formula_sha256": "0eecfba688c17413034d6182dc0a3ccf1a2e6ece98fe97cc8f75cb7597e6139d",
       "name": "libxau",
       "pkg_version": "1.0.12"
     },
     {
-      "formula_sha256": "9ffe25586f41f00ff039dae961323617b2859aa1899de3054050704e7654cd88",
+      "formula_sha256": "b57435f81d6fd1bee01af8db9635333e4ecbea835e1e703a56dfc1ef0c30b20b",
       "name": "libxcb",
       "pkg_version": "1.17.0"
     },
     {
-      "formula_sha256": "d4913ccbc0963f18143d80f2f9987fdf3b8c57cb04637b06bf016f9e89d30ec9",
+      "formula_sha256": "879d08a02e9a1a132956685a802df281cfb6f258e6694b60163d24542faa50d0",
       "name": "libxdmcp",
       "pkg_version": "1.1.5"
     },
     {
-      "formula_sha256": "9c87c7bdfb2b0a2223a26f17f5c04662e3e18d86390a54a3257e9c0f5eabca80",
+      "formula_sha256": "31aa660ac9f05eebcc758c4629bb855eb1c3603e6758030b6786b7e07036d4c6",
       "name": "libxext",
       "pkg_version": "1.3.7"
     },
     {
-      "formula_sha256": "b3ee663d19ff67b9567323513162f9d57052c04766a21e2aa40a8b1f379507cb",
+      "formula_sha256": "5f6ee5a0a2bbdf430be188f8677b412c5be5e354b1c373ac55b7182f5eb108b9",
       "name": "libxrender",
       "pkg_version": "0.9.13"
     },
     {
-      "formula_sha256": "bb36a13e06ed48ab8fcd096fa9c0391489de8e6b2745d0fe932746ebc62e7f8a",
+      "formula_sha256": "ed678ca6d193638f8a95213b6d98b7b33b0a13c8bc278bcfa4f8e7bcd704c202",
       "name": "little-cms2",
       "pkg_version": "2.20"
     },
     {
-      "formula_sha256": "75292ba5186536dd958c784412a10c8591149e8c541879669159684385721a3b",
+      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
       "name": "lz4",
       "pkg_version": "1.11.1"
     },
     {
-      "formula_sha256": "3bf3da8d98b9fe285e3923279363b59b0d184e411b8e51cc614c88cbff800c10",
+      "formula_sha256": "83f4698f2b3a644d6a87d5f9a6b59a6f4e2e7b7447c3b87a60cfc1f272d869d5",
       "name": "lzo",
       "pkg_version": "2.10"
     },
     {
-      "formula_sha256": "298ce48275ac18f3443a05eaa38f6ee6e3db231c33c0a94e905db2c1dc65543e",
+      "formula_sha256": "1cd4d8e1c2961504b43468530b4ec7afc258fc7cf5d6eb84fd424304e1d23536",
       "name": "mpdecimal",
       "pkg_version": "4.0.1"
     },
     {
-      "formula_sha256": "97e7436646ed80953cc0b0c2308ea90a94f22fca66d1299268951a615efecc6d",
+      "formula_sha256": "251d74b664e9ef7d1b758f1d6d5682faea0b896d1053f0703cdf7555d74bc8ca",
       "name": "mpg123",
       "pkg_version": "1.34.1"
     },
     {
-      "formula_sha256": "5cd77e91a9f790bf969812e3c2ab560297fa4841a3de030b46a932c82b6de992",
+      "formula_sha256": "527fe79a2cfe5c912ca259ff61613f9954b44d69cb31cdc4e5e9743cc4a003fb",
       "name": "openjpeg",
       "pkg_version": "2.5.4_1"
     },
     {
-      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
+      "formula_sha256": "e63f3e21781499456a7be555443f4bc80b6db82f76922ec625f731c767e04b7a",
       "name": "openssl@4",
       "pkg_version": "4.1.1"
     },
     {
-      "formula_sha256": "4d7c73759fa08d01078c286c33e9a4b3508db16d596fefa8c5d10ff191cb23c7",
+      "formula_sha256": "d6d4b82b1f4f335fe7339fcfce42cbc31cb294f5ce4d80d7e22698f548f45bb0",
       "name": "opus",
       "pkg_version": "1.6.1"
     },
@@ -289,37 +289,37 @@
       "pkg_version": "1.59.0"
     },
     {
-      "formula_sha256": "00be3a25fd559acfe901c0aa451ded5f46ab071b9b8e387536c867b94aa9f738",
+      "formula_sha256": "26a9ff2c38c5a3d0c085daffd82378536d8a7fb04fa02b9fa567f39182a8e982",
       "name": "pcre2",
       "pkg_version": "10.49"
     },
     {
-      "formula_sha256": "24166abaf872e68366a670893b1d7eaaf4758ce13c395af7c3813895f23c5780",
+      "formula_sha256": "86ebd8e5f838d7bdb3d2866e8d6418180e3632e8afdf4e101de6e6a760811237",
       "name": "pillow",
       "pkg_version": "13.0.0"
     },
     {
-      "formula_sha256": "36b31b4b2b5a683112bf82e4b3a5e7b4435fda6ab0e0f206a2e6933b66460164",
+      "formula_sha256": "df10c069353232de8b00c464e006cc69c176a834becf853c13cb9f44b932daa7",
       "name": "pixman",
       "pkg_version": "0.46.4"
     },
     {
-      "formula_sha256": "a637a96bed64f250b33fd0ae48b12145a66bdcd529c4541298a45bf7be43eff2",
+      "formula_sha256": "545f0ad3870c62b93ac6ddf68377f03214bcca3066c738361eb6861981a2522b",
       "name": "pngquant",
       "pkg_version": "3.0.3"
     },
     {
-      "formula_sha256": "d8a3d15fae5920fc22f69a2bac14bcd97b81c786cc6f49fea5a045d89a554dea",
+      "formula_sha256": "8341e36e64538dbc6eef58d1a0eff2b57432d6564f5ec2539759eb21f44da70f",
       "name": "pybind11",
       "pkg_version": "3.1.0_1"
     },
     {
-      "formula_sha256": "89735257c94bdbf7360bab6063538b89509a920cb57460b1238553c25aec6b85",
+      "formula_sha256": "7a372009eac78eed9339fe53d621f04c7a1a726fe911efb5e1e1001207bfa008",
       "name": "pycparser",
       "pkg_version": "3.12"
     },
     {
-      "formula_sha256": "2cdeff40b50b8503f8ed6c1f4fd5d36e1ade93b0dd158c1f88a78cd4c1c4e949",
+      "formula_sha256": "bbb9f4d54151f18ea6b1e91a773bc0382f770030be4ee624da0a92d22f212a03",
       "name": "pydantic",
       "pkg_version": "2.14.4"
     },
@@ -329,27 +329,27 @@
       "pkg_version": "3.15.3"
     },
     {
-      "formula_sha256": "bb32073cf73d464e4ab0060386114c039ab11b3dc73db5bd1a5add223a6c28c3",
+      "formula_sha256": "701fa811099c13e810fa8a4e1a52baedb375cf388ef221ac3dada16bb31fe27a",
       "name": "qpdf",
       "pkg_version": "12.4.3"
     },
     {
-      "formula_sha256": "fd64c83fb1998710ca1ec5a3e711061934c86315a73994370033ea2e7996a971",
+      "formula_sha256": "acc766d0e99685a772b79a4400bf7d0021fb019720080635c111d57b4cbef47b",
       "name": "readline",
       "pkg_version": "8.3.6"
     },
     {
-      "formula_sha256": "3fc4fa70527c61834185255983cfbf92ceffeff3c77e1b037d6efb25210e0128",
+      "formula_sha256": "6b5b1e26c3fa2c6b932e946344d2f7a51900bdcd06434bcdec4f60007214a56a",
       "name": "rpds-py",
       "pkg_version": "2026.9.1_1"
     },
     {
-      "formula_sha256": "71563a3a880457f6edc03994141e0ab88496a083cc4baf56be70f51f69ef0b12",
+      "formula_sha256": "1850f116ebddb33af988483b91cec1de4a7804aaff9be363124d53c593b5bca1",
       "name": "sdl2-compat",
-      "pkg_version": "2.32.74"
+      "pkg_version": "2.32.76"
     },
     {
-      "formula_sha256": "8445c9f5919e6f764f8ad99a77a3508b7ef52f4f236f4e07f41c064c0e484752",
+      "formula_sha256": "b1d4d32a9a9080a1e5a1b12dfd1d136423d06b6a9cd2e52f9c7bce1c1f61dfdc",
       "name": "sdl3",
       "pkg_version": "3.4.22"
     },
@@ -359,61 +359,61 @@
       "pkg_version": "3.55.0"
     },
     {
-      "formula_sha256": "31ea8185b2bd02d28bf6f83734e9456e36816daeda775a85fb455c3277665a22",
+      "formula_sha256": "c4f3a501143f3d391ad414d8b2a95c993924077922f0ae27a443d1c03db5b55f",
       "name": "svt-av1",
       "pkg_version": "4.3.0"
     },
     {
-      "formula_sha256": "783750c4fc8625d8f64480ee98a10af1c70b9832244f2729c97def27c3fdd95c",
+      "formula_sha256": "7c6223ecc368f8ed42e96cd3829e6c6a5bfaa8243af1529cbc937308f4618db9",
       "name": "tesseract",
       "pkg_version": "5.5.5"
     },
     {
-      "formula_sha256": "04109e137cf74554943d3713d085139bd504046a41259185c2fe58dc6e37174c",
+      "formula_sha256": "2a086fd67336c26f7a03c4fb61b40c61ee9a053fae0820ce70759a8c507fcbbe",
       "name": "unpaper",
       "pkg_version": "7.0.0_4"
     },
     {
-      "formula_sha256": "34677b519578961755505f160f15fa20cf7774e0d6c63640b58be033e8c9e154",
+      "formula_sha256": "19092e75788a76655e42a277fb6547975a000221c13768b5eab4e250eeb1b671",
       "name": "webp",
       "pkg_version": "1.6.0"
     },
     {
-      "formula_sha256": "49cb2dc55377d0c7afea7735442ed792286f37868eb02b44ab6d75b6ee31843e",
+      "formula_sha256": "a5f2fd471e74af134a25be2d72d1b0b40939194802f4ea8441dc98c65b612d87",
       "name": "x264",
       "pkg_version": "r3222"
     },
     {
-      "formula_sha256": "e3c1f17766f18dd83480a259a5bdc343d6c9f80c601af82483300afb5403a8c6",
+      "formula_sha256": "352b7f86cb7ddafbaf41b1284cd5fa50f25b09c8b09c834c6ab705f9a380be22",
       "name": "x265",
       "pkg_version": "4.3"
     },
     {
-      "formula_sha256": "93c653e874403dae25612322b0faee2fe4fd2c2387c76b7ccf91e3b6738e5393",
+      "formula_sha256": "edd017d90bee1de4b7e6462f0c6c3e6a8accf00d46704ba641f9a212af4d1c7e",
       "name": "xorgproto",
       "pkg_version": "2026.1"
     },
     {
-      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
+      "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
       "name": "xz",
       "pkg_version": "5.8.5"
     },
     {
-      "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
+      "formula_sha256": "251b593100be783a35c73a2dadc2d95cc70353e0eaa3c06bb58cc2069a59291a",
       "name": "zstd",
       "pkg_version": "1.6.0"
     }
   ],
   "schema": 1,
-  "sha256": "24973afe755c689364cc7837870d211a26a2c61abdb0418e5c53f1dda1f4c485",
-  "size": 18336134,
+  "sha256": "9eabb87a152698a944fc5c63e2d71ee035ac1a01bde8ca9e714c15b0b3e64bab",
+  "size": 18336198,
   "source": {
     "filename": "ocrmypdf--17.15.1.sources.tar.gz",
-    "sha256": "b960b9816da227c2a1ae6ef3df62d69dffd3c1a826b3c6be5f2f470bb14e715f",
-    "size": 82545332
+    "sha256": "d6185ef3a5a1bf09557aa5365eacaf481def79dee5bc32a80b52f85ef21990b4",
+    "size": 82545304
   },
   "tag": "sequoia",
   "version": "17.15.1",
   "version_scheme": 0,
-  "workflow_commit": "ff91de313df9e04433ce291cf75541d0577a6557"
+  "workflow_commit": "579ae61d815bb8c70ee347cffba20a3bb877e4cc"
 }
