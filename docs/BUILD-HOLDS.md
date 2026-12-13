@@ -225,6 +225,17 @@ formula file alone:
 The published `openjdk` record is not changed and remains subject to the normal
 dependency drift checks.
 
+Each new `openjdk` recipe expired the hold and turned a sweep red again: on
+13 December 2026 `openjdk` (run 49109242039) and `epubcheck` through its
+`openjdk` dependency (run 49135636919) failed at the same requirement check.
+Native inspection now reports `arch_unsupported` for a formula with a
+`depends_on arch:` requirement the Intel host cannot meet, and the planner
+reports a root that would have to compile such a formula as blocked ("Requires
+another CPU architecture (depends_on arch)") instead of scheduling a build that
+can only fail. This follows Homebrew's own requirement metadata, so it needs
+no per-version hold and lifts itself when upstream drops the requirement. It
+applies only to source builds; a published or official bottle is still used.
+
 For a maintained JDK on Intel, `openjdk@25` is a monitored target. Its formula
 has no architecture requirement and its macOS `boot-jdk` resource has an
 `on_intel` archive, so it builds without a variant. Formulae that depend on
@@ -248,8 +259,8 @@ The hold is the `hashcat` 8.0.0 formula file alone:
 Each hold matches only that exact formula file. Any change to `openjdk.rb` or
 `hashcat.rb` picked up by pin maintenance, including a bottle-block update,
 expires the hold and the next run builds the root normally. For `openjdk`
-that retry fails the same way while upstream keeps the arm64 requirement; in
-that case add a hold for the new file hash rather than weakening the recipe.
+no new hold is needed: while upstream keeps the arm64 requirement, the planner
+blocks it, and every root that would compile it, before any build starts.
 To lift a hold early, delete its entry from `source_build_holds` in
 `policy/config.json` (or revert the pull request that added it). Once the
 recipe file changes or a matching bottle is published, delete the stale
