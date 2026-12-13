@@ -35,16 +35,17 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 0
-      - name: Check whether a sweep-triggered pin check is due
+      - name: Check whether a pin check is due
         id: due
         env:
           EVENT_NAME: ${{ github.event_name }}
         run: |
           set -euo pipefail
-          # Schedules and manual dispatches always check. A sweep completion
-          # checks only when main's pins are at least three hours old, which
-          # keeps the cron's cadence without depending on its delivery.
-          if [[ "$EVENT_NAME" != workflow_run ]]; then
+          # A manual dispatch always checks. A schedule or a sweep completion
+          # checks only when main's pins are at least three hours old, so the
+          # two triggers together keep the three-hour cadence: each pin change
+          # makes every root with a changed dependency rebuild.
+          if [[ "$EVENT_NAME" == workflow_dispatch ]]; then
             echo 'due=true' >> "$GITHUB_OUTPUT"
             exit 0
           fi
@@ -59,7 +60,7 @@ jobs:
           if (( age >= 3 * 3600 )); then
             echo 'due=true' >> "$GITHUB_OUTPUT"
           else
-            echo "Pins changed ${age}s ago; the next sweep-triggered check waits for three hours."
+            echo "Pins changed ${age}s ago; the next check waits for three hours."
             echo 'due=false' >> "$GITHUB_OUTPUT"
           fi
       - id: app-token

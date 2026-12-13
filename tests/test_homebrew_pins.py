@@ -82,9 +82,16 @@ class HomebrewPinUpdateTests(unittest.TestCase):
     def test_sweep_triggered_checks_keep_the_three_hour_cadence(self):
         self.assertEqual(self._due("workflow_run", 1), "due=false")
         self.assertEqual(self._due("workflow_run", 3.1), "due=true")
-        self.assertEqual(self._due("schedule", 0.1), "due=true")
         self.assertEqual(self._due("workflow_dispatch", 0.1), "due=true")
         self.assertEqual(self._due("workflow_run", 2.9), "due=false")
+
+    def test_scheduled_checks_keep_the_same_three_hour_cadence(self):
+        # Pins changed at 22:04 and again at 22:52 UTC on 12 December because
+        # the 22:28 scheduled run ignored the sweep-triggered change.
+        self.assertEqual(self._due("schedule", 0.8), "due=false")
+        self.assertEqual(self._due("schedule", 2.9), "due=false")
+        self.assertEqual(self._due("schedule", 3.1), "due=true")
+        self.assertEqual(self._due("schedule", 5, later_edit_hours_ago=0.5), "due=true")
 
     def test_only_a_pin_change_resets_the_sweep_triggered_clock(self):
         self.assertEqual(self._due("workflow_run", 5, later_edit_hours_ago=0.5), "due=true")
