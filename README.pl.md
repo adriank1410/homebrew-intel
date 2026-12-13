@@ -132,8 +132,9 @@ Podsumowanie `Coverage` opisuje monitorowane zainstalowane formuły i możliwe
 dodatki do listy celów. Zero nowych dodatków nie oznacza, że wszystkie
 monitorowane formuły mają butelkę dla bieżącej wersji.
 
-Automat sprawdza przypięte commity silnika Homebrew i core razem co trzy
-godziny. Zgłasza PR aktualizujący oba piny; merge następuje dopiero po natywnych
+Automat sprawdza przypięte commity silnika Homebrew i core razem według
+harmonogramu oraz po zakończeniu przebiegów budowania, bo GitHub opóźnia
+zaplanowane uruchomienia, i zmienia je najwyżej raz na sześć godzin. Zgłasza PR aktualizujący oba piny; merge następuje dopiero po natywnych
 testach zgodności dokładnie tego commita. Po scaleniu aktualizacji pinów od razu
 zlecany jest pełny przebieg budowania. Publikacja i kolejne fale zależności nadal
 wymagają czasu.
