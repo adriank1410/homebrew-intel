@@ -1,20 +1,20 @@
 {
   "arch": "x86_64",
-  "brew_commit": "aeb8a4a5532eff946cd04ee7cd26dcbfa601903d",
+  "brew_commit": "9e3fd9862107e439bf3ea5d6e41f461fb2aa81c4",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "0e822ad536242c3c6ef1e5f57a3f680db0b06c11",
+  "core_commit": "47931290a8a63ac12024b1f46b48e2d239a825ff",
   "filename": "ccache--4.14.4.sequoia.bottle.tar.gz",
-  "formula_sha256": "b633898d2044abfa676176196c958b1f22d0693f00a8856517e6a90dafbb2f88",
+  "formula_sha256": "10aa7e6630db07ea0bf0fbf9a062fa7c9d01b210207433d5e72186d7feb42037",
   "license": "GPL-3.0-or-later",
   "name": "ccache",
   "pkg_version": "4.14.4",
   "recipe_sha256": "e65fcbfcacfbe3ab012c2de39de91ec78dbef4fca3b72f6aa88aca139e38c57a",
-  "release": "intel-47825238473-1-ccache",
+  "release": "intel-49085754169-1-ccache",
   "revision": 0,
-  "run_id": "47825238473",
+  "run_id": "49085754169",
   "runtime_dependencies": [
     {
-      "formula_sha256": "533ecb7d2e768495ee63530eeca94c10330265d7670a78491481a71c75fa0335",
+      "formula_sha256": "15e5b22906722a26cde32e80dfe0509e19cceaf74648d712d4a9436d921cba08",
       "name": "blake3",
       "pkg_version": "1.8.9"
     },
@@ -24,51 +24,51 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "c1dc2e5d9900dae26e4da28468a8c857018d773a0b12695b1386798056f160c0",
+      "formula_sha256": "0c8fc47244c21ded906f4bc3b35bd6190fce94b25b9b787be892d9cf6a4848e6",
       "name": "fmt",
       "pkg_version": "12.2.1"
     },
     {
-      "formula_sha256": "0d79016fdff994dae833d24b3e5d5e18a4873e3f4fc7504d47338c80aed1a144",
+      "formula_sha256": "2e4e6e083b1dc8f09fb3fbd5e7227c41e9349abe44d961f3b2e61478c5bf138b",
       "name": "hiredis",
       "pkg_version": "1.5.1"
     },
     {
-      "formula_sha256": "75292ba5186536dd958c784412a10c8591149e8c541879669159684385721a3b",
+      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
       "name": "lz4",
       "pkg_version": "1.11.1"
     },
     {
-      "formula_sha256": "e513b35f94cb9c6a4a6652a3e2fd4a083585fb4006810a6dc5ce6b0a9e73114f",
+      "formula_sha256": "e63f3e21781499456a7be555443f4bc80b6db82f76922ec625f731c767e04b7a",
       "name": "openssl@4",
       "pkg_version": "4.1.1"
     },
     {
-      "formula_sha256": "9e5b762346bd281e9fc42e53dcdfacb274a7f5509d601340a903f3214cacd347",
+      "formula_sha256": "59acf826adcd57edec86be434ba00f9c07cd187279634d4497db48acc2665a4a",
       "name": "xxhash",
       "pkg_version": "0.8.4"
     },
     {
-      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
+      "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
       "name": "xz",
       "pkg_version": "5.8.5"
     },
     {
-      "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
+      "formula_sha256": "251b593100be783a35c73a2dadc2d95cc70353e0eaa3c06bb58cc2069a59291a",
       "name": "zstd",
       "pkg_version": "1.6.0"
     }
   ],
   "schema": 1,
-  "sha256": "4c4258eb9d7b90643dd8f7eb9094c389aebfce4db5388e766e0b4db342434246",
-  "size": 712033,
+  "sha256": "1dd46b8362839fa84c8b8d9ce2f8be222adf3d72dbac6d858b8e6b8baa4da873",
+  "size": 712043,
   "source": {
     "filename": "ccache--4.14.4.sources.tar.gz",
-    "sha256": "7eb65bbed830b1e1fced73c27a25ff0d64e07046257ff4081de2dfd451c50c41",
-    "size": 590209
+    "sha256": "97a32778e9b78374cc14abbb49769fc9469e636086929a63bb702e864bfa003a",
+    "size": 590195
   },
   "tag": "sequoia",
   "version": "4.14.4",
   "version_scheme": 0,
-  "workflow_commit": "eff3aec52a91d0fdcf537d8ad7e9a8a0149cad88"
+  "workflow_commit": "faf656a4805206e999bede2d00a2c7df0c259f8f"
 }
