@@ -45,7 +45,7 @@ It applied only when a published package would be built from that exact pair.
 Other Qt modules are not individually excluded. A complete, matching bottle
 graph is still installed.
 
-Pin maintenance checks upstream every three hours and moves `core_commit`
+Pin maintenance moves `core_commit` at most once every six hours
 through the reviewed native gate when Homebrew's main branch moves.
 The next bottle run then sees the new recipe files. If either hash differs,
 the hold does not match and `qtbase` is built with the normal scheduler. No
