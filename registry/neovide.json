@@ -1,50 +1,50 @@
 {
   "arch": "x86_64",
-  "brew_commit": "747e68a2fce807fed8674b1f43245f44df8064a1",
+  "brew_commit": "9e3fd9862107e439bf3ea5d6e41f461fb2aa81c4",
   "cellar": "any_skip_relocation",
-  "core_commit": "628549333f972fa71aa855a19fb21a47d0b4601f",
+  "core_commit": "47931290a8a63ac12024b1f46b48e2d239a825ff",
   "filename": "neovide--0.17.7.sequoia.bottle.tar.gz",
   "formula_sha256": "502a6dee4803b3908410c4ef5a0f9c03e339a6a60e46c726652daae96f25b616",
   "license": "MIT",
   "name": "neovide",
   "pkg_version": "0.17.7",
   "recipe_sha256": "c2454d281038cdd37428bf3dc2d669f2abf86313746b0bc7d13b40e8a8a7319a",
-  "release": "intel-48499213373-1-neovide",
+  "release": "intel-49085754169-1-neovide",
   "revision": 0,
-  "run_id": "48499213373",
+  "run_id": "49085754169",
   "runtime_dependencies": [
     {
-      "formula_sha256": "8a73e85d8ff0a88024b482ccbe8332e323459cfb95702c926d07b1a1188e88e5",
+      "formula_sha256": "986b3428f770ba24979581b182aa391504faa86ac8830317fb725faef6b1a05a",
       "name": "gettext",
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "f61243b94980d609475e48ad3c9bd2c2a308125acc8fdbb031fa28163c8b4c48",
+      "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
       "name": "json-c",
       "pkg_version": "0.19"
     },
     {
-      "formula_sha256": "a5f9474431a9422be5a7fe744dde97f0ccd4eac10092aa17562265be2e956b5f",
+      "formula_sha256": "25282125c2d26985c8021a48b44710911842fc5084e521a303c84126750324a6",
       "name": "libunistring",
       "pkg_version": "1.5"
     },
     {
-      "formula_sha256": "1f434a29891ef89b8b8bdb6e29009156d6a795540f7006d346da20a7a5e97eff",
+      "formula_sha256": "aa56e2d28e1c8661d3ffae3afd6ea3d7727d03c93b5acfe15f45fc55af680a70",
       "name": "libuv",
       "pkg_version": "1.53.0"
     },
     {
-      "formula_sha256": "7ae3ac35c9e8f99fd8069816cf51a402da72770ce71b36c5ca2bc5316bb2cbac",
+      "formula_sha256": "4753dcb837c75f5255b37e942d524cd5788aa7b85def892d08e6734d737cdafc",
       "name": "lpeg",
       "pkg_version": "1.1.0_2"
     },
     {
-      "formula_sha256": "a560ef105628b74801d043edb1b38ec76fc818c20f60fda47c999c98b9e3c8a3",
+      "formula_sha256": "ce6ae0c70abea49238db69e21e9b4fa068374b8980f8368eb64bd5835f93eabc",
       "name": "luajit",
       "pkg_version": "2.1.1795877850"
     },
     {
-      "formula_sha256": "a9eecebb8e264c102e5f9e420b62c3d28b57d248f45d6ef4f46070a0a84e718e",
+      "formula_sha256": "1d38f22fbb1043d268b8d288d335e71adddcf99bd5147dfd26d22a721be530b7",
       "name": "luv",
       "pkg_version": "1.53.0-1"
     },
@@ -54,31 +54,31 @@
       "pkg_version": "0.13.0"
     },
     {
-      "formula_sha256": "92899516791782677b07e69bb62f3edb89bd0c1ad821f9af33657f48a5aef29c",
+      "formula_sha256": "6cfd0118597434ae0aebf7ff3d4c5d1baae2e9e033cfa7368fbcbdf7de7a1f0f",
       "name": "tree-sitter",
       "pkg_version": "0.27.2"
     },
     {
-      "formula_sha256": "9b80f05a70f5f83c24685da8e2b65649b9fa934fde564fcbd62fb3cdba8b04c4",
+      "formula_sha256": "2290b3f31fa7493dc97e8433b2164e6a95ea2ac8fe3fba64418f79497bc988e4",
       "name": "unibilium",
       "pkg_version": "2.1.4"
     },
     {
-      "formula_sha256": "69d881d0cca82ac22fc6906ec9d9824364894eb324024ba776de3f6c72ddf53a",
+      "formula_sha256": "82a15157b4d08cf07efcb4365b04af08134c057cc7802aa52c5955a1d10c5fbc",
       "name": "utf8proc",
       "pkg_version": "2.12.0"
     }
   ],
   "schema": 1,
-  "sha256": "4f6b850639fec12ada5ef69d95f09ce8bba38dd04f687556f9cabcd6e188c73a",
-  "size": 8700112,
+  "sha256": "9cf9c0401346b91216dcee847af46119483d02f91a26dddf42ba25134ab6fac8",
+  "size": 8700123,
   "source": {
     "filename": "neovide--0.17.7.sources.tar.gz",
-    "sha256": "61ec900ca8c0637d059d796b757fb0663475f6f67af2de9ba3ef981dd252639c",
-    "size": 68689475
+    "sha256": "24de12498988484c8539cf1711e53691707835e1fde3fe7821963046a597a81e",
+    "size": 68690668
   },
   "tag": "sequoia",
   "version": "0.17.7",
   "version_scheme": 0,
-  "workflow_commit": "e644b198893ecab9eddc6ffd54bc49c9653d3c83"
+  "workflow_commit": "faf656a4805206e999bede2d00a2c7df0c259f8f"
 }
