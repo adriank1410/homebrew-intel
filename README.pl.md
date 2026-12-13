@@ -188,8 +188,11 @@ W szczególności `qtwebengine` (silnik Chromium liczący ~40 000 jednostek komp
 wymagający ponad 35 GB miejsca na dysku i 8–10 godzin czasu procesora) oraz formuły od niego zależne
 (`qt`, `qtwebview`) nie mogą być budowane na standardowych runnerach.
 
-`source_build_holds` wstrzymuje plik formuły `openjdk` 27.0.1.1 (upstream wymaga
-teraz Arm na macOS) oraz plik formuły `hashcat` 8.0.0 (jego test Metal przerywa
+Pakiety, które musiałyby kompilować formułę z wymogiem `depends_on arch:`
+niemożliwym do spełnienia na Intelu, jak `openjdk` 27 (upstream wymaga teraz Arm
+na macOS) i zależny od niej `epubcheck`, są blokowane już na etapie planowania,
+zanim ruszy budowanie. `source_build_holds` nadal zawiera wcześniejszy plik
+formuły `openjdk` 27.0.1.1 i wstrzymuje plik formuły `hashcat` 8.0.0 (jego test Metal przerywa
 się na runnerze Intel). Wstrzymuje też plik formuły `archi-steam-farm` 6.3.11.7
 razem z plikiem formuły `dotnet` 11.0.100 (analizatory .NET 11 przerywają
 budowanie błędami CA1307). Każde wstrzymanie wygasa, gdy zmieni się któryś z
