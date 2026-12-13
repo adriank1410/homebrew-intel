@@ -1,0 +1,40 @@
+{
+  "arch": "x86_64",
+  "brew_commit": "9e3fd9862107e439bf3ea5d6e41f461fb2aa81c4",
+  "cellar": "any",
+  "core_commit": "47931290a8a63ac12024b1f46b48e2d239a825ff",
+  "filename": "mtr--0.96_1.sequoia.bottle.tar.gz",
+  "formula_sha256": "8617618125e52aee0b377aff3e0ba5bb7252a75c870d4500deabe8948e486c5c",
+  "license": {
+    "all_of": [
+      "GPL-2.0-only",
+      "BSD-3-Clause",
+      "LGPL-2.0-only"
+    ]
+  },
+  "name": "mtr",
+  "pkg_version": "0.96_1",
+  "recipe_sha256": "34fe92fad5225f46bb67f0e305f239345a20116437271630f4e394977e92f0b2",
+  "release": "intel-49085754169-1-mtr",
+  "revision": 1,
+  "run_id": "49085754169",
+  "runtime_dependencies": [
+    {
+      "formula_sha256": "a16d2aafd74b65e9fdf305f2494f9962e294ff7a1788f641ca533147bd849e19",
+      "name": "jansson",
+      "pkg_version": "2.15.1"
+    }
+  ],
+  "schema": 1,
+  "sha256": "818db8e8aae1df1bda3a284a3a3394694bb985ec8b15463db428b9b2b9ddbae1",
+  "size": 82209,
+  "source": {
+    "filename": "mtr--0.96_1.sources.tar.gz",
+    "sha256": "e5bf0c1c9eb0e557fccc07c93b9cde7e5d70c59b85e31fd0d9b1e183f23015ae",
+    "size": 171203
+  },
+  "tag": "sequoia",
+  "version": "0.96",
+  "version_scheme": 0,
+  "workflow_commit": "faf656a4805206e999bede2d00a2c7df0c259f8f"
+}
