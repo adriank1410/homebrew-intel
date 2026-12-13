@@ -17,7 +17,7 @@ native_plan = importlib.util.module_from_spec(native_spec)
 native_spec.loader.exec_module(native_plan)
 
 
-def synthetic_meta(name, *, official=False, runtime=(), build=(), test=(), license="MIT"):
+def synthetic_meta(name, *, official=False, runtime=(), build=(), test=(), license="MIT", **extra):
     return {
         "name": name,
         "tap": "homebrew/core",
@@ -32,6 +32,7 @@ def synthetic_meta(name, *, official=False, runtime=(), build=(), test=(), licen
         "official_bottle": official,
         "license": license,
         "vcs_source": False,
+        **extra,
     }
 
 
@@ -232,6 +233,23 @@ class BuildReportingTests(unittest.TestCase):
         self.assertIn("has_work=true", out_lines)
         self.assertIn("coverage_complete=false", out_lines)
         self.assertEqual(run["stdout"]["counts"]["blocked"], 1)
+
+    def test_coverage_blocks_roots_needing_another_architecture(self):
+        # Mirrors openjdk 27 (`depends_on arch: :arm64`) and epubcheck, which
+        # failed their build jobs in runs 49109242039 and 49135636919.
+        items = {
+            "openjdk": synthetic_meta("openjdk", arch_unsupported=True),
+            "epubcheck": synthetic_meta("epubcheck", runtime=("openjdk",)),
+            "valid-formula": synthetic_meta("valid-formula"),
+        }
+        coverage = native_plan.evaluate_roots_coverage(
+            ["epubcheck", "openjdk", "valid-formula"], SyntheticInspector(items), {}, base_config()
+        )
+        self.assertEqual(coverage["selected_roots"], ["valid-formula"])
+        self.assertEqual(coverage["blocked_roots"], {
+            "epubcheck": "Requires another CPU architecture (depends_on arch): openjdk",
+            "openjdk": "Requires another CPU architecture (depends_on arch): openjdk",
+        })
 
     def test_coverage_shared_dependency_deferral(self):
         items = {
