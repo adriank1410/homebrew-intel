@@ -1,79 +1,79 @@
 {
   "arch": "x86_64",
-  "brew_commit": "747e68a2fce807fed8674b1f43245f44df8064a1",
+  "brew_commit": "9e3fd9862107e439bf3ea5d6e41f461fb2aa81c4",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "628549333f972fa71aa855a19fb21a47d0b4601f",
+  "core_commit": "b7a648dbf389a5d86d537ef77989cc2fa63b7a9e",
   "filename": "neovim--0.13.0.sequoia.bottle.tar.gz",
   "formula_sha256": "5deb62766046d285257fb8e32a536cd28a4510400cec24aa00bee0da37a84e8b",
   "license": "Apache-2.0",
   "name": "neovim",
   "pkg_version": "0.13.0",
   "recipe_sha256": "0d4ddb2435277d95ed2d554dfeae0d2ed39f401d0e850156a42a3723913be9fb",
-  "release": "intel-48468841533-1-neovim",
+  "release": "intel-49069852851-1-neovim",
   "revision": 0,
-  "run_id": "48468841533",
+  "run_id": "49069852851",
   "runtime_dependencies": [
     {
-      "formula_sha256": "8a73e85d8ff0a88024b482ccbe8332e323459cfb95702c926d07b1a1188e88e5",
+      "formula_sha256": "986b3428f770ba24979581b182aa391504faa86ac8830317fb725faef6b1a05a",
       "name": "gettext",
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "f61243b94980d609475e48ad3c9bd2c2a308125acc8fdbb031fa28163c8b4c48",
+      "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
       "name": "json-c",
       "pkg_version": "0.19"
     },
     {
-      "formula_sha256": "a5f9474431a9422be5a7fe744dde97f0ccd4eac10092aa17562265be2e956b5f",
+      "formula_sha256": "25282125c2d26985c8021a48b44710911842fc5084e521a303c84126750324a6",
       "name": "libunistring",
       "pkg_version": "1.5"
     },
     {
-      "formula_sha256": "1f434a29891ef89b8b8bdb6e29009156d6a795540f7006d346da20a7a5e97eff",
+      "formula_sha256": "aa56e2d28e1c8661d3ffae3afd6ea3d7727d03c93b5acfe15f45fc55af680a70",
       "name": "libuv",
       "pkg_version": "1.53.0"
     },
     {
-      "formula_sha256": "7ae3ac35c9e8f99fd8069816cf51a402da72770ce71b36c5ca2bc5316bb2cbac",
+      "formula_sha256": "4753dcb837c75f5255b37e942d524cd5788aa7b85def892d08e6734d737cdafc",
       "name": "lpeg",
       "pkg_version": "1.1.0_2"
     },
     {
-      "formula_sha256": "a560ef105628b74801d043edb1b38ec76fc818c20f60fda47c999c98b9e3c8a3",
+      "formula_sha256": "ce6ae0c70abea49238db69e21e9b4fa068374b8980f8368eb64bd5835f93eabc",
       "name": "luajit",
       "pkg_version": "2.1.1795877850"
     },
     {
-      "formula_sha256": "a9eecebb8e264c102e5f9e420b62c3d28b57d248f45d6ef4f46070a0a84e718e",
+      "formula_sha256": "1d38f22fbb1043d268b8d288d335e71adddcf99bd5147dfd26d22a721be530b7",
       "name": "luv",
       "pkg_version": "1.53.0-1"
     },
     {
-      "formula_sha256": "92899516791782677b07e69bb62f3edb89bd0c1ad821f9af33657f48a5aef29c",
+      "formula_sha256": "6cfd0118597434ae0aebf7ff3d4c5d1baae2e9e033cfa7368fbcbdf7de7a1f0f",
       "name": "tree-sitter",
       "pkg_version": "0.27.2"
     },
     {
-      "formula_sha256": "9b80f05a70f5f83c24685da8e2b65649b9fa934fde564fcbd62fb3cdba8b04c4",
+      "formula_sha256": "2290b3f31fa7493dc97e8433b2164e6a95ea2ac8fe3fba64418f79497bc988e4",
       "name": "unibilium",
       "pkg_version": "2.1.4"
     },
     {
-      "formula_sha256": "69d881d0cca82ac22fc6906ec9d9824364894eb324024ba776de3f6c72ddf53a",
+      "formula_sha256": "82a15157b4d08cf07efcb4365b04af08134c057cc7802aa52c5955a1d10c5fbc",
       "name": "utf8proc",
       "pkg_version": "2.12.0"
     }
   ],
   "schema": 1,
-  "sha256": "d8dcafb4c6d84cd3f4b1d99f129a560316314b63d753944ac101e91b34161138",
-  "size": 8799315,
+  "sha256": "42ab1499af389048585dd8e1e4ffc6187ea26e1810acbffbca55c2fc5e581d4f",
+  "size": 8799203,
   "source": {
     "filename": "neovim--0.13.0.sources.tar.gz",
-    "sha256": "3eac4c8baf4a4db43028c31653d5edf999c8c4300167af4d1398b8dfc3f1083c",
-    "size": 16623902
+    "sha256": "aba4369c4cf3f523dc6d015f78b99b3d73d53fe7326de49d73fd95f165ec1c50",
+    "size": 16623900
   },
   "tag": "sequoia",
   "version": "0.13.0",
   "version_scheme": 0,
-  "workflow_commit": "7726193ef825aa164c66722e676401d641162f40"
+  "workflow_commit": "709ec427d1cd23e4e5ee0cee10c3759706574313"
 }
