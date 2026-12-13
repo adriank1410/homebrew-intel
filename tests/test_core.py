@@ -610,6 +610,21 @@ class PlannerTests(unittest.TestCase):
     def test_string_pinned_svn_flag_cannot_enable_source_build(self):
         with self.assertRaisesRegex(Error,'VCS source needs review'):
             self.plan({'tool':meta(vcs_source=True,pinned_svn_source='true')},build=True)
+    def test_source_build_needing_another_architecture_is_blocked_before_scheduling(self):
+        # openjdk 27 declares `depends_on arch: :arm64`; on Intel the build job
+        # could only fail (run 49135636919, epubcheck through openjdk).
+        nodes={'tool':meta(runtime=['jdk']),'jdk':meta('jdk',arch_unsupported=True)}
+        with self.assertRaisesRegex(Error,r'Requires another CPU architecture \(depends_on arch\): jdk'):
+            self.plan(nodes,build=True)
+        with self.assertRaisesRegex(Error,'Requires another CPU architecture'):
+            self.plan(nodes,roots=('jdk',),build=True)
+    def test_architecture_block_applies_only_to_source_builds(self):
+        nodes={'tool':meta(runtime=['jdk']),'jdk':meta('jdk',official=True,arch_unsupported=True)}
+        self.assertEqual(self.plan(nodes,build=True)['nodes']['jdk']['provider'],'official')
+        self.assertEqual(self.plan({'tool':meta(arch_unsupported=True)})['nodes']['tool']['provider'],'missing')
+        with self.assertRaisesRegex(Error,'Invalid architecture metadata: tool'):
+            self.plan({'tool':meta(arch_unsupported='true')},build=True)
+        self.assertEqual(self.plan({'tool':meta()},build=True)['nodes']['tool']['provider'],'build')
     def test_alias_not_accepted(self):
         with self.assertRaises(Error):self.plan({'tool':meta('canonical')})
     def test_root_dedup(self):self.assertEqual(self.plan({'tool':meta(official=True)},roots=['tool','homebrew/core/tool'])['roots'],['tool'])
