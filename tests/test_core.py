@@ -622,7 +622,9 @@ class PlannerTests(unittest.TestCase):
         nodes={'tool':meta(runtime=['jdk']),'jdk':meta('jdk',official=True,arch_unsupported=True)}
         self.assertEqual(self.plan(nodes,build=True)['nodes']['jdk']['provider'],'official')
         self.assertEqual(self.plan({'tool':meta(arch_unsupported=True)})['nodes']['tool']['provider'],'missing')
-        self.assertEqual(self.plan({'tool':meta(arch_unsupported='true')},build=True)['nodes']['tool']['provider'],'build')
+        with self.assertRaisesRegex(Error,'Invalid architecture metadata: tool'):
+            self.plan({'tool':meta(arch_unsupported='true')},build=True)
+        self.assertEqual(self.plan({'tool':meta()},build=True)['nodes']['tool']['provider'],'build')
     def test_alias_not_accepted(self):
         with self.assertRaises(Error):self.plan({'tool':meta('canonical')})
     def test_root_dedup(self):self.assertEqual(self.plan({'tool':meta(official=True)},roots=['tool','homebrew/core/tool'])['roots'],['tool'])

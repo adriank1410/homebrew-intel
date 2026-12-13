@@ -327,6 +327,7 @@ class Planner:
                 if provider=='build' and m['vcs_source'] and m.get('pinned_git_source') is not True and m.get('pinned_svn_source') is not True:raise Error(f'VCS source needs review: {name}')
                 # Homebrew refuses `depends_on arch:` it cannot meet before compiling, so such
                 # a build can only fail; report it as blocked instead of scheduling it.
+                if self.build and 'arch_unsupported' in m and type(m['arch_unsupported']) is not bool:raise Error(f'Invalid architecture metadata: {name}')
                 if provider=='build' and m.get('arch_unsupported') is True:raise Error(f'Requires another CPU architecture (depends_on arch): {name}')
                 deps=set(m.get('runtime',[]))
                 if provider=='build':deps.update(m.get('build',[]));deps.update(m.get('test',[]))
