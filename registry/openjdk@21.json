@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "555f92abda69866e29cc7944cb9b3c03d419aeff",
+  "brew_commit": "9e3fd9862107e439bf3ea5d6e41f461fb2aa81c4",
   "cellar": "any",
-  "core_commit": "c778842545e1bcf39f9eea99ec99ae7056ae26ca",
+  "core_commit": "f805fc31c6078f817ead4041827efac6dad41e39",
   "filename": "openjdk@21--21.0.13.1.sequoia.bottle.tar.gz",
-  "formula_sha256": "28cee9174b7a6cc9f1637a598dea28ce2655afd22211438264890bd5ee52ed7d",
+  "formula_sha256": "44ed88a6ca91f62ca1452f3fb3ab2c1e516bc81648f366e4e7d5ea6257dbf94c",
   "license": {
     "GPL-2.0-only": {
       "with": "Classpath-exception-2.0"
@@ -12,172 +12,172 @@
   },
   "name": "openjdk@21",
   "pkg_version": "21.0.13.1",
-  "recipe_sha256": "5b2ec1d4b6c8ab189ad859e3ddb2285592972ddb968dc41fcb92428c0f116b10",
-  "release": "intel-48702469423-1-openjdk-at-21",
+  "recipe_sha256": "232d621cea68d2f55a8f74f55f9ff3141428ab0c0d0b211ebfd31fd13e30dc2f",
+  "release": "intel-49109242039-1-openjdk-at-21",
   "revision": 0,
-  "run_id": "48702469423",
+  "run_id": "49109242039",
   "runtime_dependencies": [
     {
-      "formula_sha256": "1514b6c42d18d1f4f0458ed4479cbb55fa35d76b571f330d55a01f97424562d0",
+      "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
       "name": "brotli",
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "91c9e715192961d98ab6a8b67f409fdc846d0f3838aedb699b621d4e94195c5a",
+      "formula_sha256": "d57150d557e94b3c991b00b1c04505cb3f8fde220d19f9b49700da09d47a73ff",
       "name": "cairo",
       "pkg_version": "1.18.6"
     },
     {
-      "formula_sha256": "4b6e4cab1dba0182ed5aa9d556e20fa3d06071ec54473662bd332eb8b51b3dc4",
+      "formula_sha256": "dd461c799fdc2b9c5986f0d369414c4047fbd21c0de483ebb5d1752adb1021e2",
       "name": "fontconfig",
       "pkg_version": "2.18.4"
     },
     {
-      "formula_sha256": "94ef1c31b0cb11704d66436f1a5529db8f73b15aead701c89162875cbaf79e4b",
+      "formula_sha256": "09345309904eb278754518b28c14fd9b20ca7e43e77f8cfeef0dbb30a56c05b0",
       "name": "freetype",
       "pkg_version": "2.15.0"
     },
     {
-      "formula_sha256": "8a73e85d8ff0a88024b482ccbe8332e323459cfb95702c926d07b1a1188e88e5",
+      "formula_sha256": "986b3428f770ba24979581b182aa391504faa86ac8830317fb725faef6b1a05a",
       "name": "gettext",
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "efd55a1cf82ea85db05c7e23bd8140c9e68d759554f89768c36fa0ca15775cfe",
+      "formula_sha256": "0e3e874abe5a4b0f40df94bb416e338fbe13b6f1bcad4f6b417723178df10358",
       "name": "giflib",
       "pkg_version": "6.1.3"
     },
     {
-      "formula_sha256": "b1047aae6c243d65972a48f3fe0462f220abc2f7b9e899d877ddb4d622532727",
+      "formula_sha256": "fca8aea6df4ac62e133eebc6d1d62d83e53a22d3074b153839dcebafc848e086",
       "name": "glib",
       "pkg_version": "2.90.2"
     },
     {
-      "formula_sha256": "e23323d9e155283d55fb3a38bc440d7d76be54e750743b87359878ab891987c0",
+      "formula_sha256": "b419fbbeeb3ea3fd5dc84b1a4710ffa2a25a0fb3f33bc414c2f86cd03fb38624",
       "name": "graphite2",
       "pkg_version": "1.3.15"
     },
     {
-      "formula_sha256": "dda1fd32588b3ea65479dafe7be926a6ed034746ee49fa0085a46e03c32f6cb0",
+      "formula_sha256": "6041835b4231c3e0b952dae22a3508492651582d768e841dfc175c0f674edd39",
       "name": "harfbuzz",
       "pkg_version": "15.2.0"
     },
     {
-      "formula_sha256": "a9af6f84f74b1ec3464369bee4ace1f6b6bc843b1acb08e11781da898c32b15b",
+      "formula_sha256": "00add91cbd5ebf8dd93081ed2be5c0d02e32b77af3da6a4c58c518bc4bb1b32b",
       "name": "icu4c@79",
       "pkg_version": "79.1"
     },
     {
-      "formula_sha256": "0cb728004994d208d6f1019a42fe01842fa42d0f0a117bc529e94b058c7f1bf3",
+      "formula_sha256": "a87b8ca690e784e5439e4195bf71bb2ab9fa13e6cdfc1cffc13f89502038e25a",
       "name": "jpeg-turbo",
       "pkg_version": "3.2.1"
     },
     {
-      "formula_sha256": "f61243b94980d609475e48ad3c9bd2c2a308125acc8fdbb031fa28163c8b4c48",
+      "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
       "name": "json-c",
       "pkg_version": "0.19"
     },
     {
-      "formula_sha256": "35e225a1296594d2b09cd433bd50b4950fd577ffd51889210ee13f52f31f72cc",
+      "formula_sha256": "d437cdaa42ced2e7bfcc899e0db5818d6c0392f472eb9c85b347bae2df116d20",
       "name": "libpng",
       "pkg_version": "1.6.59"
     },
     {
-      "formula_sha256": "d91ffbd6e6a71c90e05f16165dc78ddd2c2b2a41ebb38beb57c545138fab84cb",
+      "formula_sha256": "1d61267e646624d54eab3c9159265fb7941e0aea55b5efa2902d98c07f90a864",
       "name": "libtiff",
       "pkg_version": "4.7.2"
     },
     {
-      "formula_sha256": "a5f9474431a9422be5a7fe744dde97f0ccd4eac10092aa17562265be2e956b5f",
+      "formula_sha256": "25282125c2d26985c8021a48b44710911842fc5084e521a303c84126750324a6",
       "name": "libunistring",
       "pkg_version": "1.5"
     },
     {
-      "formula_sha256": "a9f467f59bf11a130dd4c8922a5121fa1d594c3ba83bc6259b37a8aeed78a2ec",
+      "formula_sha256": "2cd00ae1abf3371a46be6f117b2df8157c909ca18b64c8e11041bdb2f7b8543a",
       "name": "libx11",
       "pkg_version": "1.8.14"
     },
     {
-      "formula_sha256": "2f299e5a149cc0a3332691e6620d033e5be1cccce318b370555391bcc1a553c7",
+      "formula_sha256": "0eecfba688c17413034d6182dc0a3ccf1a2e6ece98fe97cc8f75cb7597e6139d",
       "name": "libxau",
       "pkg_version": "1.0.12"
     },
     {
-      "formula_sha256": "9ffe25586f41f00ff039dae961323617b2859aa1899de3054050704e7654cd88",
+      "formula_sha256": "b57435f81d6fd1bee01af8db9635333e4ecbea835e1e703a56dfc1ef0c30b20b",
       "name": "libxcb",
       "pkg_version": "1.17.0"
     },
     {
-      "formula_sha256": "d4913ccbc0963f18143d80f2f9987fdf3b8c57cb04637b06bf016f9e89d30ec9",
+      "formula_sha256": "879d08a02e9a1a132956685a802df281cfb6f258e6694b60163d24542faa50d0",
       "name": "libxdmcp",
       "pkg_version": "1.1.5"
     },
     {
-      "formula_sha256": "9c87c7bdfb2b0a2223a26f17f5c04662e3e18d86390a54a3257e9c0f5eabca80",
+      "formula_sha256": "31aa660ac9f05eebcc758c4629bb855eb1c3603e6758030b6786b7e07036d4c6",
       "name": "libxext",
       "pkg_version": "1.3.7"
     },
     {
-      "formula_sha256": "b3ee663d19ff67b9567323513162f9d57052c04766a21e2aa40a8b1f379507cb",
+      "formula_sha256": "5f6ee5a0a2bbdf430be188f8677b412c5be5e354b1c373ac55b7182f5eb108b9",
       "name": "libxrender",
       "pkg_version": "0.9.13"
     },
     {
-      "formula_sha256": "bb36a13e06ed48ab8fcd096fa9c0391489de8e6b2745d0fe932746ebc62e7f8a",
+      "formula_sha256": "ed678ca6d193638f8a95213b6d98b7b33b0a13c8bc278bcfa4f8e7bcd704c202",
       "name": "little-cms2",
       "pkg_version": "2.20"
     },
     {
-      "formula_sha256": "75292ba5186536dd958c784412a10c8591149e8c541879669159684385721a3b",
+      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
       "name": "lz4",
       "pkg_version": "1.11.1"
     },
     {
-      "formula_sha256": "3bf3da8d98b9fe285e3923279363b59b0d184e411b8e51cc614c88cbff800c10",
+      "formula_sha256": "83f4698f2b3a644d6a87d5f9a6b59a6f4e2e7b7447c3b87a60cfc1f272d869d5",
       "name": "lzo",
       "pkg_version": "2.10"
     },
     {
-      "formula_sha256": "00be3a25fd559acfe901c0aa451ded5f46ab071b9b8e387536c867b94aa9f738",
+      "formula_sha256": "26a9ff2c38c5a3d0c085daffd82378536d8a7fb04fa02b9fa567f39182a8e982",
       "name": "pcre2",
       "pkg_version": "10.49"
     },
     {
-      "formula_sha256": "36b31b4b2b5a683112bf82e4b3a5e7b4435fda6ab0e0f206a2e6933b66460164",
+      "formula_sha256": "df10c069353232de8b00c464e006cc69c176a834becf853c13cb9f44b932daa7",
       "name": "pixman",
       "pkg_version": "0.46.4"
     },
     {
-      "formula_sha256": "34677b519578961755505f160f15fa20cf7774e0d6c63640b58be033e8c9e154",
+      "formula_sha256": "19092e75788a76655e42a277fb6547975a000221c13768b5eab4e250eeb1b671",
       "name": "webp",
       "pkg_version": "1.6.0"
     },
     {
-      "formula_sha256": "93c653e874403dae25612322b0faee2fe4fd2c2387c76b7ccf91e3b6738e5393",
+      "formula_sha256": "edd017d90bee1de4b7e6462f0c6c3e6a8accf00d46704ba641f9a212af4d1c7e",
       "name": "xorgproto",
       "pkg_version": "2026.1"
     },
     {
-      "formula_sha256": "76ba4537e17a0cbbe1384b9dda877e59c60cbfaf0a50fc1951bccac9097040ae",
+      "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
       "name": "xz",
       "pkg_version": "5.8.5"
     },
     {
-      "formula_sha256": "428ad5db144f1ab51b39eca7e2d79180957644af5ddbfd8f882b2b8e47367c60",
+      "formula_sha256": "251b593100be783a35c73a2dadc2d95cc70353e0eaa3c06bb58cc2069a59291a",
       "name": "zstd",
       "pkg_version": "1.6.0"
     }
   ],
   "schema": 1,
-  "sha256": "4bc6573a0f2a2cea684ec88b47706c7e67ed6498e0224bff7f94cfec2aa38e99",
-  "size": 202498439,
+  "sha256": "d61ca5f4a609e2bfb301af6907dfd5d3e53ee485cc65b3968b61f5c849685e7b",
+  "size": 202498470,
   "source": {
     "filename": "openjdk@21--21.0.13.1.sources.tar.gz",
-    "sha256": "baf4cfc9dc327089086e8f8401abde07294d5145c5276f67c97a2bea9175788e",
-    "size": 309841640
+    "sha256": "e8d619db7b0d2961fe3bfb35062a6eb02fef23b225689a859a96f98fe4931548",
+    "size": 309841827
   },
   "tag": "sequoia",
   "version": "21.0.13.1",
   "version_scheme": 0,
-  "workflow_commit": "20560e7e8d362e015018a6935c8a0ecfa0a4029e"
+  "workflow_commit": "1b2f0277660bdd6a3832b9397c4785d6b8b353bd"
 }
