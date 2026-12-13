@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "3e0cba1dab41dab78e77a8ecc5e1a1da5cb3bbf7",
+  "brew_commit": "9e3fd9862107e439bf3ea5d6e41f461fb2aa81c4",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "3cc5c1d5e10db2de9029cdc0c852e5a1bcad3487",
+  "core_commit": "f805fc31c6078f817ead4041827efac6dad41e39",
   "filename": "gobject-introspection--1.86.0_6.sequoia.bottle.tar.gz",
-  "formula_sha256": "ddc5d42f4038096f97b55aea2e43cb91d302cb03ebca32fc12801f93dd330f9a",
+  "formula_sha256": "c484d952ddd73bcef94e04af6439d15e06821e0477b3ebafeac45ebafef07784",
   "license": {
     "all_of": [
       "GPL-2.0-or-later",
@@ -14,10 +14,10 @@
   },
   "name": "gobject-introspection",
   "pkg_version": "1.86.0_6",
-  "recipe_sha256": "93e086e34ae96b6b4c518b596940a30ed267fd51b1d68e6dbe88d35c0f30b626",
-  "release": "intel-49031572586-1-gobject-introspection",
+  "recipe_sha256": "25fce5bde4b9cc00466453fd3d7c292492667ce4c8e4325151c30e6642e3e5fc",
+  "release": "intel-49098761477-1-gobject-introspection",
   "revision": 6,
-  "run_id": "49031572586",
+  "run_id": "49098761477",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -166,15 +166,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "74fb1f7710cf916fd81d96796a27f40ff1301cda6d016ea0573cfcfeac1d2e18",
-  "size": 1372924,
+  "sha256": "091b6d3ce07b238a20b9a357bc15e0eee03c56faf017b1353092e1cfaef70a7d",
+  "size": 1373003,
   "source": {
     "filename": "gobject-introspection--1.86.0_6.sources.tar.gz",
-    "sha256": "ed1fe7e0cf02ae82261b8852bbaccf14ade963e4dd065547ea7d889386525458",
-    "size": 3405149
+    "sha256": "b90374766231170b028a3f941250dd215cb1748befdab9f795169db7f5eb2934",
+    "size": 3405190
   },
   "tag": "sequoia",
   "version": "1.86.0",
   "version_scheme": 0,
-  "workflow_commit": "b4638489e80b06692676345a679cc3a9e55617a6"
+  "workflow_commit": "552f3e47bf01270b14d8504a1486eb29de433cff"
 }
