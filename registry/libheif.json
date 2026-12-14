@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "3e0cba1dab41dab78e77a8ecc5e1a1da5cb3bbf7",
+  "brew_commit": "386b59f4a673057c7c34b4b6fa139b48d4720ef0",
   "cellar": "any",
-  "core_commit": "3cc5c1d5e10db2de9029cdc0c852e5a1bcad3487",
-  "filename": "libheif--1.23.7.sequoia.bottle.tar.gz",
-  "formula_sha256": "e10fc1f05be113556726e89103973db8bda0e376bdb339c9518d6fa2aa2dae1e",
+  "core_commit": "193dbdbe498f9ed4ef1ac455a2b50873703da973",
+  "filename": "libheif--1.23.7_1.sequoia.bottle.tar.gz",
+  "formula_sha256": "61f3d3a45eb1012fce815cb35c9ee51551f17d1fbda10b5d0e9f85c19146dc2d",
   "license": "LGPL-3.0-or-later",
   "name": "libheif",
-  "pkg_version": "1.23.7",
-  "recipe_sha256": "f5c3a64ebbe1ac71f2e5a70e0ad4a2738693eeee30065e2cac87e2b6a1da3448",
-  "release": "intel-49031572586-1-libheif",
-  "revision": 0,
-  "run_id": "49031572586",
+  "pkg_version": "1.23.7_1",
+  "recipe_sha256": "09a966b60161e8c2c6ec9a4c324115390a9057a1de1f5908ce07561bc8c41948",
+  "release": "intel-49223454144-1-libheif",
+  "revision": 1,
+  "run_id": "49223454144",
   "runtime_dependencies": [
     {
       "formula_sha256": "7e8cab4ee52f9731282d51a697c91b548d37c9f58b61d2eed53a69b8391d6c60",
@@ -59,9 +59,9 @@
       "pkg_version": "1.6.0"
     },
     {
-      "formula_sha256": "352b7f86cb7ddafbaf41b1284cd5fa50f25b09c8b09c834c6ab705f9a380be22",
+      "formula_sha256": "a40a8072e578caf2cdd71f8989056227fc0187596a0becec88d17990eec41ce1",
       "name": "x265",
-      "pkg_version": "4.3"
+      "pkg_version": "4.4"
     },
     {
       "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
@@ -75,15 +75,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "534719aecd6d3c4a4a1807ca56f61da7b43f1f2e6e78f24bba2965a036aa6e9e",
-  "size": 3164560,
+  "sha256": "aed97ac307198aa435a077af30839ff739fd7ab33bad8cc47d50c03b1e35bc91",
+  "size": 3164576,
   "source": {
-    "filename": "libheif--1.23.7.sources.tar.gz",
-    "sha256": "469b8f981d1d23d0f9e3166db5b29955402628883c672dfb87ce21401ae52f7d",
-    "size": 2457229
+    "filename": "libheif--1.23.7_1.sources.tar.gz",
+    "sha256": "9a6b0d2563153bf9bb8b5d332b9c6c3a7483dd78e6a05401a1ba7cd948a4bf31",
+    "size": 2457243
   },
   "tag": "sequoia",
   "version": "1.23.7",
   "version_scheme": 0,
-  "workflow_commit": "b4638489e80b06692676345a679cc3a9e55617a6"
+  "workflow_commit": "e4f1b580c42720e8971db00f1fdf108082886cb6"
 }
