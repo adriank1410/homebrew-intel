@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
+  "brew_commit": "58900d567224df37668523db54af9ba703e98c0d",
   "cellar": "any",
-  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
+  "core_commit": "25f13923dba50d77f180c234cb6dba2e268f7015",
   "filename": "numpy--2.5.5.sequoia.bottle.tar.gz",
   "formula_sha256": "2d8546339dda024af24aefa067ae12692f7e7a15a7ef0603657d8a18c875145e",
   "license": {
@@ -17,9 +17,9 @@
   "name": "numpy",
   "pkg_version": "2.5.5",
   "recipe_sha256": "bd996e2f07dec2452ce31a0a5a9794a797bea03c101162f907841c4a58d2d87c",
-  "release": "intel-48948242306-1-numpy",
+  "release": "intel-49651644426-1-numpy",
   "revision": 0,
-  "run_id": "48948242306",
+  "run_id": "49651644426",
   "runtime_dependencies": [
     {
       "formula_sha256": "474a0d7f998346a17dd52bfea45c9c0fdde872c1112ddc2364ee7e8a0f4bde6b",
@@ -42,9 +42,9 @@
       "pkg_version": "1.4.1"
     },
     {
-      "formula_sha256": "2f0119177624eddbb5f8be420dd2607f77d286ce613487e4a3fe0fd2e267ccc1",
+      "formula_sha256": "201eb2b60e8ad300676855428cb292cafa46d0fdab5c86fe48510100e5c04644",
       "name": "libomp",
-      "pkg_version": "23.1.7"
+      "pkg_version": "23.1.8"
     },
     {
       "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
@@ -73,15 +73,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "528930766b2ae2b031857e4e7521921ddbf6fbc980ff7e120d6a2e6e0b323dbb",
-  "size": 11188574,
+  "sha256": "e5a446b20d193396d59700af971c640513e26e68cbddeaa4d7329069fe444e41",
+  "size": 11188236,
   "source": {
     "filename": "numpy--2.5.5.sources.tar.gz",
-    "sha256": "d1eaad600b33a5af29b41c43e90e6f07fd030cbfc0afd0b18b0146ae2cf331ef",
-    "size": 20859070
+    "sha256": "67527de0ccc06ddf2681bcd709588b7d56f10e98e46889d5643c9fee4825e850",
+    "size": 20859074
   },
   "tag": "sequoia",
   "version": "2.5.5",
   "version_scheme": 0,
-  "workflow_commit": "88b6f5ddfeaa79b8ed4840884dc77f4ab1840f69"
+  "workflow_commit": "ae79c388fa51b7925ebe836d19a43311542b405b"
 }
