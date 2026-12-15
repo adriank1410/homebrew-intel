@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
+  "brew_commit": "58900d567224df37668523db54af9ba703e98c0d",
   "cellar": "any",
-  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
+  "core_commit": "25f13923dba50d77f180c234cb6dba2e268f7015",
   "filename": "rust--1.100.1.sequoia.bottle.tar.gz",
   "formula_sha256": "fab04101761b851744eedcf68b431ffae55fe31dfc040e2ae227bbd783b62f0a",
   "license": {
@@ -14,9 +14,9 @@
   "name": "rust",
   "pkg_version": "1.100.1",
   "recipe_sha256": "e9801622f35e6007f9ecc3ce1d07a6a4aefdb0b96c4154b07fa58e64a6bc0561",
-  "release": "intel-49009115832-1-rust",
+  "release": "intel-49651644426-1-rust",
   "revision": 0,
-  "run_id": "49009115832",
+  "run_id": "49651644426",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -24,9 +24,9 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "33f3b965a08b3e90dfb1dd20c16f935e223a029037b408c27af048581b88c696",
+      "formula_sha256": "d4768659809b0cd1f29ee1031e5705ba42fd2895f2244d4d0ac996df98dfb4ff",
       "name": "libgit2",
-      "pkg_version": "1.9.7_3"
+      "pkg_version": "1.9.8"
     },
     {
       "formula_sha256": "9667372f6015a5138de4e8365c32d282961822d34fb0726b8e1afaaa0f4853c0",
@@ -85,15 +85,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "06a26e6ee4ea9908d7c540ef842832fd30aec008f95d2ed5b04066a33c34bc83",
-  "size": 104046568,
+  "sha256": "3ea88a85578101785ab9383cb09f3fd272f7d7c21135e16463c0f64934b10dd6",
+  "size": 104046555,
   "source": {
     "filename": "rust--1.100.1.sources.tar.gz",
-    "sha256": "6167997b7e9449f0c333f12dc79176cb5523396d6afd6019403a567b03b814cf",
-    "size": 655021882
+    "sha256": "e461e445e4cc0a503335b141b49d44916adba3436b26f65cb3b6d828c9fcd6b0",
+    "size": 655021971
   },
   "tag": "sequoia",
   "version": "1.100.1",
   "version_scheme": 0,
-  "workflow_commit": "8a3e0bd59f5ea8e2d1d66aa3f795e09ceaeb2021"
+  "workflow_commit": "ae79c388fa51b7925ebe836d19a43311542b405b"
 }
