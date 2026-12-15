@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "386b59f4a673057c7c34b4b6fa139b48d4720ef0",
+  "brew_commit": "8f167ec0ba031bff6c488166b7a10a3fe117c4f2",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "193dbdbe498f9ed4ef1ac455a2b50873703da973",
+  "core_commit": "cb65535aefc7f612de1a6c652129e35d0ecb5fe2",
   "filename": "neovim--0.13.0.sequoia.bottle.tar.gz",
   "formula_sha256": "5deb62766046d285257fb8e32a536cd28a4510400cec24aa00bee0da37a84e8b",
   "license": "Apache-2.0",
   "name": "neovim",
   "pkg_version": "0.13.0",
   "recipe_sha256": "0d4ddb2435277d95ed2d554dfeae0d2ed39f401d0e850156a42a3723913be9fb",
-  "release": "intel-49223454144-1-neovim",
+  "release": "intel-49532779930-1-neovim",
   "revision": 0,
-  "run_id": "49223454144",
+  "run_id": "49532779930",
   "runtime_dependencies": [
     {
       "formula_sha256": "986b3428f770ba24979581b182aa391504faa86ac8830317fb725faef6b1a05a",
@@ -34,7 +34,7 @@
       "pkg_version": "1.53.0"
     },
     {
-      "formula_sha256": "4753dcb837c75f5255b37e942d524cd5788aa7b85def892d08e6734d737cdafc",
+      "formula_sha256": "1496b84fac331a77ca59639d54ba673f6bf10ecb920245425180d9ae02ac8f56",
       "name": "lpeg",
       "pkg_version": "1.1.0_2"
     },
@@ -65,15 +65,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "5170a5e41c522b8e308a0cab08c1c3ae321b72163171673995c6ecbec9f6293d",
-  "size": 8799199,
+  "sha256": "2a2bafacef1a318231eab3f4ded4ec22cd3e3082bf5305cdd57f796c9e7fdb51",
+  "size": 8799335,
   "source": {
     "filename": "neovim--0.13.0.sources.tar.gz",
-    "sha256": "37ff212c039294043cf545fa8a141c763a5b103a69ff75f154e6404aebac8b28",
-    "size": 16623901
+    "sha256": "18d2ea8dc30adac1da24e08e86f6754069d08a2b7086add0c9d6066a1668fba7",
+    "size": 16623907
   },
   "tag": "sequoia",
   "version": "0.13.0",
   "version_scheme": 0,
-  "workflow_commit": "e4f1b580c42720e8971db00f1fdf108082886cb6"
+  "workflow_commit": "a3f619386749dc4bbe59efef0d78f05dd2df8dc5"
 }
