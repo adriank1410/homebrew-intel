@@ -1,21 +1,21 @@
 {
   "arch": "x86_64",
-  "brew_commit": "844d01722115dce24ae216a637b7820e33ba4be2",
+  "brew_commit": "58900d567224df37668523db54af9ba703e98c0d",
   "cellar": "any",
-  "core_commit": "75d975ace1223a19fb79c36262ab891932387716",
-  "filename": "libgit2--1.9.7_3.sequoia.bottle.tar.gz",
-  "formula_sha256": "33f3b965a08b3e90dfb1dd20c16f935e223a029037b408c27af048581b88c696",
+  "core_commit": "25f13923dba50d77f180c234cb6dba2e268f7015",
+  "filename": "libgit2--1.9.8.sequoia.bottle.tar.gz",
+  "formula_sha256": "d4768659809b0cd1f29ee1031e5705ba42fd2895f2244d4d0ac996df98dfb4ff",
   "license": {
     "GPL-2.0-only": {
       "with": "GCC-exception-2.0"
     }
   },
   "name": "libgit2",
-  "pkg_version": "1.9.7_3",
-  "recipe_sha256": "cc1f9e0adddacab6e6a1bdc1d9d40083de6a830a0bbc822c9e7ef5d228004fba",
-  "release": "intel-48925180425-1-libgit2",
-  "revision": 3,
-  "run_id": "48925180425",
+  "pkg_version": "1.9.8",
+  "recipe_sha256": "b2ad109170074b2961a904c2868c8123d75b4e4eb9b1c29825f786e9a7111904",
+  "release": "intel-49647180037-1-libgit2",
+  "revision": 0,
+  "run_id": "49647180037",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -39,15 +39,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "a0da9498c455a1af236787bae2235ab68ace1cd2474bfe96ab3fb96170b18676",
-  "size": 2008322,
+  "sha256": "a683e54d711aa34fb46f89dba13e9109b996eaed6c348c955a3b40f217468bae",
+  "size": 2034557,
   "source": {
-    "filename": "libgit2--1.9.7_3.sources.tar.gz",
-    "sha256": "88493644a1e6f39e217c4f8ed25f535867537d12f466cf34f2983bd68a6f73b9",
-    "size": 7767779
+    "filename": "libgit2--1.9.8.sources.tar.gz",
+    "sha256": "f2d49dca5866dcb372bfd1f0f85ef9438dda40217e09aacd5ed9e3437b2655b6",
+    "size": 7806111
   },
   "tag": "sequoia",
-  "version": "1.9.7",
+  "version": "1.9.8",
   "version_scheme": 0,
-  "workflow_commit": "962c7fe4695fc8520ae99ff76c50fdfe383d4c72"
+  "workflow_commit": "f270248049700a14ad4be0cd6b5b0a859194fab0"
 }
