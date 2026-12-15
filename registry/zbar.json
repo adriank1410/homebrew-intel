@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "386b59f4a673057c7c34b4b6fa139b48d4720ef0",
+  "brew_commit": "58900d567224df37668523db54af9ba703e98c0d",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "193dbdbe498f9ed4ef1ac455a2b50873703da973",
+  "core_commit": "25f13923dba50d77f180c234cb6dba2e268f7015",
   "filename": "zbar--0.23.95.sequoia.bottle.tar.gz",
   "formula_sha256": "9c1e5baa0b29316a9accdfc48acc9c753073c8fb39242ee1a77842c6c1f6d763",
   "license": "LGPL-2.1-only",
   "name": "zbar",
   "pkg_version": "0.23.95",
   "recipe_sha256": "2f6e7840c3b1485ecc7431fd30a32b998407a13e45d87f8a2fd3613b67513b07",
-  "release": "intel-49237464443-1-zbar",
+  "release": "intel-49651644426-1-zbar",
   "revision": 0,
-  "run_id": "49237464443",
+  "run_id": "49651644426",
   "runtime_dependencies": [
     {
       "formula_sha256": "7e8cab4ee52f9731282d51a697c91b548d37c9f58b61d2eed53a69b8391d6c60",
@@ -79,9 +79,9 @@
       "pkg_version": "0.4.3"
     },
     {
-      "formula_sha256": "2f0119177624eddbb5f8be420dd2607f77d286ce613487e4a3fe0fd2e267ccc1",
+      "formula_sha256": "201eb2b60e8ad300676855428cb292cafa46d0fdab5c86fe48510100e5c04644",
       "name": "libomp",
-      "pkg_version": "23.1.7"
+      "pkg_version": "23.1.8"
     },
     {
       "formula_sha256": "d437cdaa42ced2e7bfcc899e0db5818d6c0392f472eb9c85b347bae2df116d20",
@@ -150,15 +150,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "84c3077dca940e68346d1406250687ed1cf27eb8922d76d342ae5c106d249bda",
-  "size": 324356,
+  "sha256": "5cf74a671220f8d6d0512f7e43fcbb595426e2575a5a8b1d59ec73508e8fe0e3",
+  "size": 324361,
   "source": {
     "filename": "zbar--0.23.95.sources.tar.gz",
-    "sha256": "2dd633ca6d2b848bfc7802fdd3b52c9454cc17e97f1c3c57e74571bd50f6ab06",
-    "size": 1031922
+    "sha256": "2d722ef3f77c243338ff435e244bece45c7dbd87c5aafd3511cbfb81620c76af",
+    "size": 1031921
   },
   "tag": "sequoia",
   "version": "0.23.95",
   "version_scheme": 0,
-  "workflow_commit": "a615c06112c54b2fb8ddf0d8e3c1580f53dfd463"
+  "workflow_commit": "ae79c388fa51b7925ebe836d19a43311542b405b"
 }
