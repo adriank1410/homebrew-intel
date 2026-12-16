@@ -614,6 +614,37 @@ class RegistryPullRequestTests(unittest.TestCase):
         self.assertIn("--squash", merge)
         self.assertIn(HEAD, merge)
 
+    def test_pr_created_despite_reported_failure_is_adopted(self):
+        pr = pull_request()
+        fake, manifest_bytes = self._gh_fixture(pr)
+        lists = []
+        def flaky(args, **kwargs):
+            if args[:2] == ["pr", "create"]:
+                raise Error("gh failed (1): pull request create failed: GraphQL: Something went wrong")
+            if args[:3] == ["pr", "list", "--repo"]:
+                lists.append(args)
+                return "[]" if len(lists) == 1 else json.dumps([pr])
+            return fake(args, **kwargs)
+        with patch("intelbrew.registry_pr.gh", side_effect=flaky) as gh_mock, \
+             patch("intelbrew.registry_pr.download", side_effect=lambda url, target, digest, size: target.write_bytes(manifest_bytes)), \
+             patch("intelbrew.registry_pr.attest"):
+            self.assertEqual(ensure_pr(REPOSITORY, BRANCH, RELEASE)["number"], 7)
+        calls = [call.args[0] for call in gh_mock.call_args_list]
+        self.assertIn(["workflow", "run", "checks.yml", "--repo", REPOSITORY, "--ref", BRANCH], calls)
+
+    def test_failed_pr_create_without_pr_still_fails(self):
+        pr = pull_request()
+        fake, _ = self._gh_fixture(pr)
+        def failing(args, **kwargs):
+            if args[:2] == ["pr", "create"]:
+                raise Error("gh failed (1): pull request create failed")
+            if args[:3] == ["pr", "list", "--repo"]:
+                return "[]"
+            return fake(args, **kwargs)
+        with patch("intelbrew.registry_pr.gh", side_effect=failing):
+            with self.assertRaisesRegex(Error, "pull request create failed"):
+                ensure_pr(REPOSITORY, BRANCH, RELEASE)
+
     def test_gh_retries_transient_error_and_succeeds(self):
         transient = Error("gh failed (1): HTTP 502: Bad Gateway")
         with patch("intelbrew.registry_pr.run", side_effect=[transient, '{"success": true}']) as run_mock:
