@@ -492,12 +492,22 @@ def ensure_pr(repository: str, branch: str, release: str, *, title: str | None =
         raise Error("Invalid registry branch or release")
     pr = _find_pr(repository, branch)
     if pr is None:
-        gh(["pr", "create", "--repo", repository, "--base", MAIN, "--head", branch,
-            "--title", title or f"Publish Intel bottles: {release}",
-            "--body", body or "Automated registry update; attested manifest and protected-branch checks required."], capture=False)
-        pr = _find_pr(repository, branch)
-        if pr is None:
-            raise Error("PR creation succeeded but the open PR was not found")
+        try:
+            gh(["pr", "create", "--repo", repository, "--base", MAIN, "--head", branch,
+                "--title", title or f"Publish Intel bottles: {release}",
+                "--body", body or "Automated registry update; attested manifest and protected-branch checks required."])
+        except Error as exc:
+            # GitHub can report a failure after it has created the PR (and a
+            # retry then fails because the PR exists); continue with that PR.
+            pr = _find_pr(repository, branch)
+            if pr is None:
+                raise
+            print(f"::warning::Adopting PR #{pr.get('number')} for {branch} after a reported create failure: {exc}",
+                  file=sys.stderr)
+        else:
+            pr = _find_pr(repository, branch)
+            if pr is None:
+                raise Error("PR creation succeeded but the open PR was not found")
     pr = _disable_existing_auto_merge(repository, pr)
     validate_pr(repository, pr)
     state = _dispatch_checks(repository, branch, pr)
