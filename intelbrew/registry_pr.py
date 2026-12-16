@@ -496,12 +496,14 @@ def ensure_pr(repository: str, branch: str, release: str, *, title: str | None =
             gh(["pr", "create", "--repo", repository, "--base", MAIN, "--head", branch,
                 "--title", title or f"Publish Intel bottles: {release}",
                 "--body", body or "Automated registry update; attested manifest and protected-branch checks required."])
-        except Error:
+        except Error as exc:
             # GitHub can report a failure after it has created the PR (and a
             # retry then fails because the PR exists); continue with that PR.
             pr = _find_pr(repository, branch)
             if pr is None:
                 raise
+            print(f"::warning::Adopting PR #{pr.get('number')} for {branch} after a reported create failure: {exc}",
+                  file=sys.stderr)
         else:
             pr = _find_pr(repository, branch)
             if pr is None:
