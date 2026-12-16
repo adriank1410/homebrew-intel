@@ -123,6 +123,29 @@ class CoverageSyncTests(unittest.TestCase):
         self.assertEqual(url, "https://github.com/adriank1410/homebrew-intel/pull/12")
         gh_call.assert_not_called()
 
+    def test_publish_adopts_pr_created_despite_reported_failure(self):
+        pr = {"number": 13, "url": "https://github.com/adriank1410/homebrew-intel/pull/13"}
+        def fake_gh(args, **kwargs):
+            if args[:2] == ["repo", "clone"]:
+                policy = Path(args[3]) / "policy"
+                policy.mkdir(parents=True)
+                (policy / "targets.json").write_text(json.dumps({"schema": 1, "formulae": []}))
+                return ""
+            if args[:2] == ["pr", "create"]:
+                raise Error("gh failed (1): pull request create failed: GraphQL: Something went wrong")
+            raise AssertionError(args)
+        for found, expected in (([None, pr, pr], pr["url"]), ([None, None], None)):
+            with self.subTest(adopted=expected is not None), \
+                 patch("intelbrew.coverage_sync.gh_json", return_value={"login": "adriank1410"}), \
+                 patch("intelbrew.coverage_sync._find_pr", side_effect=found), \
+                 patch("intelbrew.coverage_sync._git", return_value=""), \
+                 patch("intelbrew.coverage_sync.gh", side_effect=fake_gh):
+                if expected is None:
+                    with self.assertRaisesRegex(Error, "pull request create failed"):
+                        _publish("adriank1410/homebrew-intel", [], ["good"])
+                else:
+                    self.assertEqual(_publish("adriank1410/homebrew-intel", [], ["good"]), expected)
+
     def test_target_policy_must_be_regular_blob(self):
         head = "a" * 40; tree = "b" * 40; policy = "c" * 40
         def api(args):
