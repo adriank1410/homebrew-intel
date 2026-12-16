@@ -452,6 +452,9 @@ class ValidationTests(unittest.TestCase):
         self.assertTrue(is_transient_error(Error("fatal: the remote end hung up unexpectedly")))
         self.assertTrue(is_transient_error(Error("error: RPC failed; HTTP 500 curl 22")))
         self.assertTrue(is_transient_error(Error("gh failed (1): public good verifier is not available")))
+        self.assertTrue(is_transient_error(Error(
+            "gh failed (1): pull request create failed: GraphQL: Something went wrong while executing your "
+            "query on 2026-12-16T18:03:59Z. Please include `1BC1:1D09BA` when reporting this issue.")))
 
     def test_is_transient_error_treats_incomplete_read_as_transient(self):
         import http.client
