@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "3e0cba1dab41dab78e77a8ecc5e1a1da5cb3bbf7",
+  "brew_commit": "58900d567224df37668523db54af9ba703e98c0d",
   "cellar": "any",
-  "core_commit": "3cc5c1d5e10db2de9029cdc0c852e5a1bcad3487",
+  "core_commit": "25f13923dba50d77f180c234cb6dba2e268f7015",
   "filename": "cargo-c--0.10.28.sequoia.bottle.tar.gz",
   "formula_sha256": "9d0ad417433b77b56d943d466f24930654d5ffb3f548d06f7b6d9ea5b38eefce",
   "license": "MIT",
   "name": "cargo-c",
   "pkg_version": "0.10.28",
   "recipe_sha256": "693c51584003350e647467f7e778af8e92dec924f822f16684522fc7f185e3b7",
-  "release": "intel-49031572586-1-cargo-c",
+  "release": "intel-49679318147-1-cargo-c",
   "revision": 0,
-  "run_id": "49031572586",
+  "run_id": "49679318147",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -19,9 +19,9 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "33f3b965a08b3e90dfb1dd20c16f935e223a029037b408c27af048581b88c696",
+      "formula_sha256": "d4768659809b0cd1f29ee1031e5705ba42fd2895f2244d4d0ac996df98dfb4ff",
       "name": "libgit2",
-      "pkg_version": "1.9.7_3"
+      "pkg_version": "1.9.8"
     },
     {
       "formula_sha256": "9667372f6015a5138de4e8365c32d282961822d34fb0726b8e1afaaa0f4853c0",
@@ -40,15 +40,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "1fab7e5b74ffe2ef3dfa34d49bef86e6cf7cb607e7b00669ec11ce8103720d25",
-  "size": 45350069,
+  "sha256": "411dec2d49cab353d4795c7a17b57b377c9f7d9fd15ad261119768bd3e9c88fa",
+  "size": 45286448,
   "source": {
     "filename": "cargo-c--0.10.28.sources.tar.gz",
-    "sha256": "6c491b3934daf879ba55d67e2e07470349060fdff229fe851a66b31280ed539f",
-    "size": 47931471
+    "sha256": "f743a09271ac9161c5240885b61592afaf33743558cc07bf6a91cded1ddd00f6",
+    "size": 47580139
   },
   "tag": "sequoia",
   "version": "0.10.28",
   "version_scheme": 0,
-  "workflow_commit": "b4638489e80b06692676345a679cc3a9e55617a6"
+  "workflow_commit": "45891115884efeb7fe0a0fd1f01089ff752db5b5"
 }
