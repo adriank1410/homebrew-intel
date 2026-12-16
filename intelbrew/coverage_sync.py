@@ -144,9 +144,14 @@ def _publish(repository: str, targets: list[str], additions: list[str]) -> str |
         lease = f"--force-with-lease=refs/heads/{BRANCH}:{lease_head}"
         _git(["push", lease, "origin", f"HEAD:refs/heads/{BRANCH}"], directory)
     if not existing:
-        gh(["pr", "create", "--repo", repository, "--base", MAIN, "--head", BRANCH,
-            "--title", "Add installed Intel formulae to coverage",
-            "--body", "Automated additive target update from local installed-core coverage. Protected checks must pass before merge."])
+        try:
+            gh(["pr", "create", "--repo", repository, "--base", MAIN, "--head", BRANCH,
+                "--title", "Add installed Intel formulae to coverage",
+                "--body", "Automated additive target update from local installed-core coverage. Protected checks must pass before merge."])
+        except Error:
+            # GitHub can report a failure after it has created the PR.
+            if _find_pr(repository, BRANCH) is None:
+                raise
     pr = _find_pr(repository, BRANCH)
     if pr is None or not isinstance(pr.get("url"), str):
         # Older gh field sets used by tests/workflows may omit URL.
