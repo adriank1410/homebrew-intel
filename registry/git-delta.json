@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "3e0cba1dab41dab78e77a8ecc5e1a1da5cb3bbf7",
+  "brew_commit": "58900d567224df37668523db54af9ba703e98c0d",
   "cellar": "any",
-  "core_commit": "3cc5c1d5e10db2de9029cdc0c852e5a1bcad3487",
+  "core_commit": "25f13923dba50d77f180c234cb6dba2e268f7015",
   "filename": "git-delta--0.23.0.sequoia.bottle.tar.gz",
   "formula_sha256": "3fc0ca90dfba1a37c59d6e18a84010fb54d38de5c4c59109989e9e3d5c53be20",
   "license": "MIT",
   "name": "git-delta",
   "pkg_version": "0.23.0",
   "recipe_sha256": "fd06c392a894f29da3bf0b343cecac954ada53bb4c4ca20009fe993fa4299f91",
-  "release": "intel-49031572586-1-git-delta",
+  "release": "intel-49679318147-1-git-delta",
   "revision": 0,
-  "run_id": "49031572586",
+  "run_id": "49679318147",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -19,9 +19,9 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "33f3b965a08b3e90dfb1dd20c16f935e223a029037b408c27af048581b88c696",
+      "formula_sha256": "d4768659809b0cd1f29ee1031e5705ba42fd2895f2244d4d0ac996df98dfb4ff",
       "name": "libgit2",
-      "pkg_version": "1.9.7_3"
+      "pkg_version": "1.9.8"
     },
     {
       "formula_sha256": "9667372f6015a5138de4e8365c32d282961822d34fb0726b8e1afaaa0f4853c0",
@@ -45,15 +45,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "e653aac5eb86c4fb5267fb47a66e48650b78d9a8712788995c219d22ecf3049e",
-  "size": 5018996,
+  "sha256": "10972fc9782a04ba71bb491bbf8a74164464f6038fac94dab2ec802eb56c69ef",
+  "size": 5018973,
   "source": {
     "filename": "git-delta--0.23.0.sources.tar.gz",
-    "sha256": "28dee7ebb8d296568bc2ccdf4f90695a04aab007806ef53fb6afe43e30b4bcb7",
-    "size": 30622752
+    "sha256": "6866d938e0ccd7b1a985e7c815d7f00d64c0003f95cf7686b87939b18d0c9cd3",
+    "size": 30623267
   },
   "tag": "sequoia",
   "version": "0.23.0",
   "version_scheme": 0,
-  "workflow_commit": "b4638489e80b06692676345a679cc3a9e55617a6"
+  "workflow_commit": "45891115884efeb7fe0a0fd1f01089ff752db5b5"
 }
