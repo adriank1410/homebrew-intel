@@ -83,7 +83,10 @@ def is_transient_error(exc: Exception | str) -> bool:
         "http error 618", "jwt:expired",
         "502 bad gateway", "503 service unavailable", "504 gateway time-out", "504 gateway timeout",
         "bad gateway", "service unavailable", "gateway time-out", "gateway timeout",
-        "internal server error"
+        "internal server error",
+        # GitHub GraphQL's generic server-side failure (it carries a request
+        # id); the same query succeeds when sent again.
+        "something went wrong while executing your query"
     )
     return any(pattern in msg for pattern in transient_patterns)
 
