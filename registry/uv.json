@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "2c01a698fbf5bfb7b5bca2c510ebf179097263fb",
+  "brew_commit": "7aec2e5b89d28b2bdbde2aca373a2cc268fed650",
   "cellar": "any_skip_relocation",
-  "core_commit": "15159e5b3be2e761ace303cfe55747c2706d0256",
-  "filename": "uv--0.13.16.sequoia.bottle.tar.gz",
-  "formula_sha256": "55a47cfc97139e278ca5e6263ac7b2421cf66ec3cfced5d596ae92ee8f2a7028",
+  "core_commit": "b75dc6b4e222d8d98dbf7318d66655e8506c2bf4",
+  "filename": "uv--0.13.17.sequoia.bottle.tar.gz",
+  "formula_sha256": "fd404d73b7e9f7579cd0824b9c834f3bb8be327d9beb6b58ecfe37161d275e8b",
   "license": {
     "any_of": [
       "Apache-2.0",
@@ -12,22 +12,22 @@
     ]
   },
   "name": "uv",
-  "pkg_version": "0.13.16",
-  "recipe_sha256": "25d4052c86df0af997b17d65da6d164cb044ede86c732fea9d976e51cf0d4fa3",
-  "release": "intel-49745195875-1-uv",
+  "pkg_version": "0.13.17",
+  "recipe_sha256": "a5a218920d2c2f4eac6c55b2662a8a5241098c9b394d212280f4bb118f2fcd44",
+  "release": "intel-50000149693-1-uv",
   "revision": 0,
-  "run_id": "49745195875",
+  "run_id": "50000149693",
   "runtime_dependencies": [],
   "schema": 1,
-  "sha256": "8eb884a96e1b58b4f7fa1ba3b66c6e7a20be77d63547900741f649b62f25cc4f",
-  "size": 17523406,
+  "sha256": "d374352bbcb5f0421e605f57f68be691a703eda7dac7817d10cdb9a226748fde",
+  "size": 17541403,
   "source": {
-    "filename": "uv--0.13.16.sources.tar.gz",
-    "sha256": "85bb4f6a9cbfac7e0b41636e91a0c36a6caa99e57bfc41ac34ac5083fd978a65",
-    "size": 65911648
+    "filename": "uv--0.13.17.sources.tar.gz",
+    "sha256": "191bf982962aa600c89d2067c39ec3a682cd3d156a104d2b0497f3c21f8296f9",
+    "size": 65924499
   },
   "tag": "sequoia",
-  "version": "0.13.16",
+  "version": "0.13.17",
   "version_scheme": 0,
-  "workflow_commit": "5d0402123e68e4179e380b6de8d0aadff6015803"
+  "workflow_commit": "634b25c3b576c9e814c6c20c883fb21c189c71b7"
 }
