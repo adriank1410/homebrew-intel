@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "62e3a41da2da6bf903db34cbfd317d976fff3719",
+  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
   "cellar": "any",
-  "core_commit": "4f8a87bf121c83733d8bf6ac716c652ab700b3b2",
+  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
   "filename": "qtsensors--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "e5f7397e550426d3d0e8adb1eaa1383df33757d097a374db4fbe25841179f993",
   "license": {
@@ -20,9 +20,9 @@
   "name": "qtsensors",
   "pkg_version": "6.12.1",
   "recipe_sha256": "6b3974bd79653b2905fde2346fd8a2f0d39d3c7fd825be66a828f1ae0280de45",
-  "release": "intel-49145328805-1-qtsensors",
+  "release": "intel-50321174082-1-qtsensors",
   "revision": 0,
-  "run_id": "49145328805",
+  "run_id": "50321174082",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -85,9 +85,9 @@
       "pkg_version": "79.1"
     },
     {
-      "formula_sha256": "a87b8ca690e784e5439e4195bf71bb2ab9fa13e6cdfc1cffc13f89502038e25a",
+      "formula_sha256": "520268b719bb3888d31c7a723ea6307e1c05379ec4fff32c9485016489b32828",
       "name": "jpeg-turbo",
-      "pkg_version": "3.2.1"
+      "pkg_version": "3.2.2"
     },
     {
       "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
@@ -201,15 +201,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "8d0be9f82ccc02638365be01251930f2a073f719a580fd5b5c92ed7af875d4cd",
-  "size": 227624,
+  "sha256": "a9803ae718bfc32b1c477b11a2db5542f01632eb106dbc8240caecd0271d6ddd",
+  "size": 227638,
   "source": {
     "filename": "qtsensors--6.12.1.sources.tar.gz",
-    "sha256": "bc309aeab784f2a0011fa864d5fa09efc1dc3356ae3c0331d40f98670b1a02e5",
-    "size": 1529072
+    "sha256": "badf89c41203bdf3eef40b7ac86df7226f5cc29fb4cd2521dc644c62e1b3556f",
+    "size": 1529064
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "579ae61d815bb8c70ee347cffba20a3bb877e4cc"
+  "workflow_commit": "73c627835eb7a82aead02ba11af1ce7330de13a8"
 }
