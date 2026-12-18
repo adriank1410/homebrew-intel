@@ -1,18 +1,23 @@
 {
   "arch": "x86_64",
-  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
+  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
   "cellar": "any",
-  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
-  "filename": "libmediainfo--26.10.sequoia.bottle.tar.gz",
-  "formula_sha256": "51ab2ce3f03d1f05af478e1a290b22aacd848bd7b0a51b748fd58c92080a6034",
+  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
+  "filename": "libmediainfo--26.12.sequoia.bottle.tar.gz",
+  "formula_sha256": "6665af2444ce6af6ba377c9efd1d4d1448b12bc19c3e881232b2ca67c71c0922",
   "license": "BSD-2-Clause",
   "name": "libmediainfo",
-  "pkg_version": "26.10",
-  "recipe_sha256": "d493725934007de69a4d604b193e9e12fe72ed1b01f9a634d056262874bbfddf",
-  "release": "intel-49009115832-1-libmediainfo",
+  "pkg_version": "26.12",
+  "recipe_sha256": "233f4fbb70aceb3f4be63a47d687e2de67df4602c262915d948d77c3b324e676",
+  "release": "intel-50321174082-1-libmediainfo",
   "revision": 0,
-  "run_id": "49009115832",
+  "run_id": "50321174082",
   "runtime_dependencies": [
+    {
+      "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
+      "name": "brotli",
+      "pkg_version": "1.2.1"
+    },
     {
       "formula_sha256": "986b3428f770ba24979581b182aa391504faa86ac8830317fb725faef6b1a05a",
       "name": "gettext",
@@ -39,9 +44,9 @@
       "pkg_version": "1.5"
     },
     {
-      "formula_sha256": "c75020621205d8f0c8e50bdb8379dca1f3994b31bd592a1590c1aec5b25db5db",
+      "formula_sha256": "575e9b2b8a64f2b0be8797cede12e49e25e937c77ba747b0b46eee2d47d1c63d",
       "name": "libzen",
-      "pkg_version": "0.4.41_1"
+      "pkg_version": "0.4.42"
     },
     {
       "formula_sha256": "26a9ff2c38c5a3d0c085daffd82378536d8a7fb04fa02b9fa567f39182a8e982",
@@ -50,15 +55,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "5b5ed218caad09b468fcf6efa75e1d88a2421ece0efcdcd994916353d59959a7",
-  "size": 3363573,
+  "sha256": "a17098761ca8e0f11f517d42f91876f8c0c18af357d75487a2e5ba2602c4cb5c",
+  "size": 4612591,
   "source": {
-    "filename": "libmediainfo--26.10.sources.tar.gz",
-    "sha256": "c431b7b223617915d67b1f41eb8ec87051b1082f019ac09914bca07f32abedd3",
-    "size": 2353515
+    "filename": "libmediainfo--26.12.sources.tar.gz",
+    "sha256": "98a3844f222d17ba6a973fd4f566c87181d6ff3e9a8b8eb72f03f7c0c44181b3",
+    "size": 2869087
   },
   "tag": "sequoia",
-  "version": "26.10",
+  "version": "26.12",
   "version_scheme": 0,
-  "workflow_commit": "8a3e0bd59f5ea8e2d1d66aa3f795e09ceaeb2021"
+  "workflow_commit": "73c627835eb7a82aead02ba11af1ce7330de13a8"
 }
