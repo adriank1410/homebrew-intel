@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9e3fd9862107e439bf3ea5d6e41f461fb2aa81c4",
+  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
   "cellar": "any",
-  "core_commit": "47931290a8a63ac12024b1f46b48e2d239a825ff",
+  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
   "filename": "gpgmepp--2.2.0.sequoia.bottle.tar.gz",
   "formula_sha256": "bb0c5487cfe2cb3f76f6224b382860bae15e31620df06329d00fa8d8b2bff308",
   "license": "LGPL-2.1-or-later",
   "name": "gpgmepp",
   "pkg_version": "2.2.0",
   "recipe_sha256": "b7a441aff9864d1efb0365edec2934e3f8a1b6b2bb8fe9a202aeaffa8de52ae7",
-  "release": "intel-49085754169-1-gpgmepp",
+  "release": "intel-50375385808-1-gpgmepp",
   "revision": 0,
-  "run_id": "49085754169",
+  "run_id": "50375385808",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -29,9 +29,9 @@
       "pkg_version": "6.3.0"
     },
     {
-      "formula_sha256": "030f6430fe051f3c5502a03f6ccd4e964050b7cc3f05dccc1921682be0cea6bd",
+      "formula_sha256": "878e74f460f94c5938e164042135952250720f53219918ff56e481633cb16fe2",
       "name": "gnupg",
-      "pkg_version": "2.5.24_1"
+      "pkg_version": "2.5.24_2"
     },
     {
       "formula_sha256": "f3be9005c12213404b6005c90ac7f8424e58f3d1d959d13f0555648055d1e1f7",
@@ -115,15 +115,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "e5909223a19a7b3e70b26de6209c564b6ded4daeecbe01854fc0d5b8a09e0c81",
-  "size": 206302,
+  "sha256": "8c8a9917c1bb0f3b96388856d914bcb1924360bc7ce54aecb4148e9cfca7ee8f",
+  "size": 206311,
   "source": {
     "filename": "gpgmepp--2.2.0.sources.tar.gz",
-    "sha256": "22aa2eb8f90d6ed608e4a0549af2879c38c3a1283fac01d46aea82a96e2bdb7f",
-    "size": 142563
+    "sha256": "10bd7a698c73a601008dd6c48f2722f3b898c10c52325c43395ac347d113defe",
+    "size": 142564
   },
   "tag": "sequoia",
   "version": "2.2.0",
   "version_scheme": 0,
-  "workflow_commit": "faf656a4805206e999bede2d00a2c7df0c259f8f"
+  "workflow_commit": "4025c88747f6d374680c567123eb185a96e78f17"
 }
