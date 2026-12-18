@@ -78,7 +78,7 @@ def delete_tag(tag: str) -> None:
         raise
 
 
-def delete_release(tag: str) -> None:
+def delete_release(tag: str, *, draft: bool = False) -> None:
     """Delete a release and its tag, also when GitHub deleted it behind an error.
 
     gh's output is captured so that a 5xx answer is retried. GitHub can
@@ -88,7 +88,9 @@ def delete_release(tag: str) -> None:
     try:
         gh(["release", "delete", tag, "--repo", REPOSITORY, "--yes", "--cleanup-tag"])
     except Error as exc:
-        if release_exists(tag):
+        # releases/tags/<tag> finds only published releases, so a draft that
+        # still exists would look gone; a failed draft delete stays an error.
+        if draft or release_exists(tag):
             raise
         print(f"::warning::Release {tag} is gone although its delete reported a failure; "
               f"removing its tag: {str(exc).splitlines()[0]}", file=sys.stderr)
@@ -117,7 +119,7 @@ def main() -> int:
         tag = release["tagName"]
         print(tag)
         if apply_mode:
-            delete_release(tag)
+            delete_release(tag, draft=bool(release.get("isDraft")))
     return 0
 
 

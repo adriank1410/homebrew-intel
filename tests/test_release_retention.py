@@ -223,6 +223,18 @@ class RetentionSafetyTests(unittest.TestCase):
             with self.assertRaisesRegex(Error, "HTTP 502"):
                 retention_script.delete_release("intel-1-1-tool")
 
+    def test_failed_draft_delete_is_not_taken_for_a_completed_one(self):
+        calls = []
+        def fake_gh(arguments, **kwargs):
+            calls.append(arguments)
+            if arguments[0] == "release":
+                raise Error("gh failed (1): HTTP 500: Server Error")
+            raise Error("gh failed (1): gh: Not Found (HTTP 404)")
+        with patch.object(retention_script, "gh", side_effect=fake_gh):
+            with self.assertRaisesRegex(Error, "HTTP 500"):
+                retention_script.delete_release("intel-1-1-tool", draft=True)
+        self.assertEqual(len(calls), 1)
+
     def test_main_summary_pluralization(self):
         import io, sys
         for count, expected in [(1, "DRY-RUN: 1 release selected for deletion"),
