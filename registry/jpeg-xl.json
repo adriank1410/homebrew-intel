@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "3e0cba1dab41dab78e77a8ecc5e1a1da5cb3bbf7",
+  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
   "cellar": "any",
-  "core_commit": "3cc5c1d5e10db2de9029cdc0c852e5a1bcad3487",
+  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
   "filename": "jpeg-xl--0.13.0.sequoia.bottle.tar.gz",
   "formula_sha256": "e775f88241aecd936f6f046a2335488ad3c599bc23c502f2dd20129b1a70be40",
   "license": "BSD-3-Clause",
   "name": "jpeg-xl",
   "pkg_version": "0.13.0",
   "recipe_sha256": "9948bb4fab9e7ca54d8d763de518210cda37afbb44b1429b593ef50b692f6830",
-  "release": "intel-49031572586-1-jpeg-xl",
+  "release": "intel-50359716523-1-jpeg-xl",
   "revision": 0,
-  "run_id": "49031572586",
+  "run_id": "50359716523",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -34,9 +34,9 @@
       "pkg_version": "3.2.3"
     },
     {
-      "formula_sha256": "a87b8ca690e784e5439e4195bf71bb2ab9fa13e6cdfc1cffc13f89502038e25a",
+      "formula_sha256": "520268b719bb3888d31c7a723ea6307e1c05379ec4fff32c9485016489b32828",
       "name": "jpeg-turbo",
-      "pkg_version": "3.2.1"
+      "pkg_version": "3.2.2"
     },
     {
       "formula_sha256": "e4bd5d412e3741dd9fed778d518974ab6dbd38679e416f854959c13dea21c35b",
@@ -90,15 +90,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "11c3bcdcce6de7048ac1615cd90687bc32a69690568402c2cb002875a99f048b",
-  "size": 18767393,
+  "sha256": "60bb099d89eee0c15fb9a7d1cc0ca573ccabd0201da22e526c7b0885ecaec5f4",
+  "size": 18767369,
   "source": {
     "filename": "jpeg-xl--0.13.0.sources.tar.gz",
-    "sha256": "20635b68fa8c1121619ee6bf70572fd9f90d2d648d1ac483492ad7d8d8515f7c",
-    "size": 4255835
+    "sha256": "fb91d4b213557daac9d1f0a5b4b40aaaf3f2dbda66f0c4761c9ae929bfc00077",
+    "size": 4255851
   },
   "tag": "sequoia",
   "version": "0.13.0",
   "version_scheme": 0,
-  "workflow_commit": "b4638489e80b06692676345a679cc3a9e55617a6"
+  "workflow_commit": "8e4390ba894e8a6e358bf53bc70302a1fb8d655f"
 }
