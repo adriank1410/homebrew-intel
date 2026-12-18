@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9e3fd9862107e439bf3ea5d6e41f461fb2aa81c4",
+  "brew_commit": "16317aa35d83d63c3a96381bccda31750b422a97",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "f805fc31c6078f817ead4041827efac6dad41e39",
+  "core_commit": "6bb186fb2959410556217fe51f4a4ad941bf45d4",
   "filename": "poppler--26.12.0.sequoia.bottle.tar.gz",
   "formula_sha256": "b0f1605ef67f7af04d579f4df163f92360100272fbf936e01d6d7ff1ea9b44af",
   "license": {
@@ -14,9 +14,9 @@
   "name": "poppler",
   "pkg_version": "26.12.0",
   "recipe_sha256": "85e635566693837ed1c5959ec3bfe6d5c9148cf0923d8d6da89acc27721f84b8",
-  "release": "intel-49109242039-1-poppler",
+  "release": "intel-50404533504-1-poppler",
   "revision": 0,
-  "run_id": "49109242039",
+  "run_id": "50404533504",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -64,9 +64,9 @@
       "pkg_version": "6.3.0"
     },
     {
-      "formula_sha256": "030f6430fe051f3c5502a03f6ccd4e964050b7cc3f05dccc1921682be0cea6bd",
+      "formula_sha256": "878e74f460f94c5938e164042135952250720f53219918ff56e481633cb16fe2",
       "name": "gnupg",
-      "pkg_version": "2.5.24_1"
+      "pkg_version": "2.5.24_2"
     },
     {
       "formula_sha256": "f3be9005c12213404b6005c90ac7f8424e58f3d1d959d13f0555648055d1e1f7",
@@ -99,9 +99,9 @@
       "pkg_version": "79.1"
     },
     {
-      "formula_sha256": "a87b8ca690e784e5439e4195bf71bb2ab9fa13e6cdfc1cffc13f89502038e25a",
+      "formula_sha256": "520268b719bb3888d31c7a723ea6307e1c05379ec4fff32c9485016489b32828",
       "name": "jpeg-turbo",
-      "pkg_version": "3.2.1"
+      "pkg_version": "3.2.2"
     },
     {
       "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
@@ -275,15 +275,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "4ac3b4e70285d454636b674a6b00c4c291acf9abe6b1d562dd8be97fbee1e7c6",
-  "size": 10054819,
+  "sha256": "949fa80ceab3b91ebb52abd07ffa2244db64a5dc22adeb6fff8bf4bef62406bc",
+  "size": 10054904,
   "source": {
     "filename": "poppler--26.12.0.sources.tar.gz",
-    "sha256": "6fb4234bd021136134993ace45ffb752c13772bdea091b63207b64ea8ff26ecd",
-    "size": 6511441
+    "sha256": "42a7c66b3610d74bf9fa7b137d606b891243a2256117f6acf3c733fd368306f9",
+    "size": 6511430
   },
   "tag": "sequoia",
   "version": "26.12.0",
   "version_scheme": 0,
-  "workflow_commit": "1b2f0277660bdd6a3832b9397c4785d6b8b353bd"
+  "workflow_commit": "7fd14531e31bcaa563a84e461ee38cccf208c546"
 }
