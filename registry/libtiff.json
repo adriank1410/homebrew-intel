@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
+  "brew_commit": "bd35fb4f8fc91c4eecb9210aa74f875b81eca22a",
   "cellar": "any",
-  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
+  "core_commit": "c27f1ff2af1ae66399c7488b962f1361bd8e5284",
   "filename": "libtiff--4.7.2.sequoia.bottle.tar.gz",
   "formula_sha256": "1d61267e646624d54eab3c9159265fb7941e0aea55b5efa2902d98c07f90a864",
   "license": "libtiff",
   "name": "libtiff",
   "pkg_version": "4.7.2",
   "recipe_sha256": "fc00430585b1c694cc6c2749f0479a910cbc0a4dcc0e5dcb0d77efd5db6fa8ae",
-  "release": "intel-48941458044-1-libtiff",
+  "release": "intel-50288623847-1-libtiff",
   "revision": 0,
-  "run_id": "48941458044",
+  "run_id": "50288623847",
   "runtime_dependencies": [
     {
       "formula_sha256": "0e3e874abe5a4b0f40df94bb416e338fbe13b6f1bcad4f6b417723178df10358",
@@ -19,9 +19,9 @@
       "pkg_version": "6.1.3"
     },
     {
-      "formula_sha256": "a87b8ca690e784e5439e4195bf71bb2ab9fa13e6cdfc1cffc13f89502038e25a",
+      "formula_sha256": "520268b719bb3888d31c7a723ea6307e1c05379ec4fff32c9485016489b32828",
       "name": "jpeg-turbo",
-      "pkg_version": "3.2.1"
+      "pkg_version": "3.2.2"
     },
     {
       "formula_sha256": "d437cdaa42ced2e7bfcc899e0db5818d6c0392f472eb9c85b347bae2df116d20",
@@ -50,15 +50,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "ea360bb602b53211efe7a92718cd1eb928361807d29bb955acf12005e9f73cf3",
-  "size": 1995595,
+  "sha256": "49e654a999260ce60c855910a9b5b4182e45f61421e66c0932634bf3d8af795c",
+  "size": 1995609,
   "source": {
     "filename": "libtiff--4.7.2.sources.tar.gz",
-    "sha256": "34d2533b75151e0e0836b784418bd4dcfd90a02aa021fa2fbbe5123fa26e2f58",
-    "size": 4085560
+    "sha256": "afbb0f403f3b1feb517ca05cdc70e3adbf73507c33bef2702624db7c0430936a",
+    "size": 4085559
   },
   "tag": "sequoia",
   "version": "4.7.2",
   "version_scheme": 0,
-  "workflow_commit": "eb6a46092a0dd43b021d6b6dc50f82f77d845b08"
+  "workflow_commit": "763e4e589afa827c53b41d692aa98db544f54df2"
 }
