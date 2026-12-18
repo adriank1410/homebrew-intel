@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "62e3a41da2da6bf903db34cbfd317d976fff3719",
+  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
   "cellar": "any",
-  "core_commit": "4f8a87bf121c83733d8bf6ac716c652ab700b3b2",
+  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
   "filename": "qtgraphs--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "a84f8ee2bb99c97a563bee3b756352b66ae1acb95279499af1c3b499e1a984db",
   "license": {
@@ -14,9 +14,9 @@
   "name": "qtgraphs",
   "pkg_version": "6.12.1",
   "recipe_sha256": "24e666032f1df902438d023e35cd9f4c6e8ef7389b7d1a1930a07cf04161f5d9",
-  "release": "intel-49168350489-1-qtgraphs",
+  "release": "intel-50375385808-1-qtgraphs",
   "revision": 0,
-  "run_id": "49168350489",
+  "run_id": "50375385808",
   "runtime_dependencies": [
     {
       "formula_sha256": "694cf9a6a8a36b0244afce282d6309b3308d1d2abc876ebb0c7eec52c292ed4c",
@@ -84,9 +84,9 @@
       "pkg_version": "79.1"
     },
     {
-      "formula_sha256": "a87b8ca690e784e5439e4195bf71bb2ab9fa13e6cdfc1cffc13f89502038e25a",
+      "formula_sha256": "520268b719bb3888d31c7a723ea6307e1c05379ec4fff32c9485016489b32828",
       "name": "jpeg-turbo",
-      "pkg_version": "3.2.1"
+      "pkg_version": "3.2.2"
     },
     {
       "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
@@ -215,15 +215,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "afe45bddf5393a9d84884af300a560833fd7724315d9d3cc86d0d848c448545c",
-  "size": 1324097,
+  "sha256": "9bf1217886723a627e8dd7249e2340ebd88d3ea0035f6ea36b8d888406869c83",
+  "size": 1324099,
   "source": {
     "filename": "qtgraphs--6.12.1.sources.tar.gz",
-    "sha256": "628c4426055805d8aead93dcdfefd5b7ae2e9259eebf8c43a7c81a3129542ce0",
-    "size": 9352711
+    "sha256": "34e7f8981c8e8a544603fe3814fd4510c5b88d6fdc026cf9156a7a219e8953cb",
+    "size": 9352717
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "8dda7ecb1a5cd4b05a30a8af22742d0ecac411f8"
+  "workflow_commit": "4025c88747f6d374680c567123eb185a96e78f17"
 }
