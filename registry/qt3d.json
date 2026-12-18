@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "62e3a41da2da6bf903db34cbfd317d976fff3719",
+  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
   "cellar": "any",
-  "core_commit": "4f8a87bf121c83733d8bf6ac716c652ab700b3b2",
+  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
   "filename": "qt3d--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "5ca22542cbd1388f5759eaf0d2eb61bd5e71bc5e87b64797cdbf30ad8e0b7181",
   "license": {
@@ -21,9 +21,9 @@
   "name": "qt3d",
   "pkg_version": "6.12.1",
   "recipe_sha256": "19c1dcb7e8e0f440507cfdade10a0454c321a022e37ec9cfffb37f336c76a4bc",
-  "release": "intel-49145328805-1-qt3d",
+  "release": "intel-50321174082-1-qt3d",
   "revision": 0,
-  "run_id": "49145328805",
+  "run_id": "50321174082",
   "runtime_dependencies": [
     {
       "formula_sha256": "694cf9a6a8a36b0244afce282d6309b3308d1d2abc876ebb0c7eec52c292ed4c",
@@ -91,9 +91,9 @@
       "pkg_version": "79.1"
     },
     {
-      "formula_sha256": "a87b8ca690e784e5439e4195bf71bb2ab9fa13e6cdfc1cffc13f89502038e25a",
+      "formula_sha256": "520268b719bb3888d31c7a723ea6307e1c05379ec4fff32c9485016489b32828",
       "name": "jpeg-turbo",
-      "pkg_version": "3.2.1"
+      "pkg_version": "3.2.2"
     },
     {
       "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
@@ -212,15 +212,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "c6fdbf79c425e6e37c70540fc19df30dea616b4ead4c87ff28971568bfcd3daf",
-  "size": 3770477,
+  "sha256": "5cfa25cca53e6401a9611d5c3b8fe6e06a909bfd58bb8642764d416a878d2665",
+  "size": 3770425,
   "source": {
     "filename": "qt3d--6.12.1.sources.tar.gz",
-    "sha256": "739cef32a4dbd8b23086b4cb764459f617ebaf43d9586a7b1b051cf1f4014155",
-    "size": 141984014
+    "sha256": "e985614f677835e99f9626d12e75f9e452778cd6691c9607c36708e83540aa6d",
+    "size": 141984002
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "579ae61d815bb8c70ee347cffba20a3bb877e4cc"
+  "workflow_commit": "73c627835eb7a82aead02ba11af1ce7330de13a8"
 }
