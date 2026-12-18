@@ -176,6 +176,53 @@ class RetentionSafetyTests(unittest.TestCase):
             "(github.event_name == 'schedule' || inputs.apply) }}", workflow)
         self.assertEqual(workflow.count("INTELBREW_RETENTION_APPLY:"), 1)
 
+    def test_apply_deletes_with_captured_output_so_5xx_is_retried(self):
+        calls = []
+        def fake_gh(arguments, **kwargs):
+            calls.append((arguments, kwargs))
+            return ""
+        with patch.object(retention_script, "gh", side_effect=fake_gh):
+            retention_script.delete_release("intel-1-1-tool")
+        self.assertEqual(calls, [(["release", "delete", "intel-1-1-tool", "--repo", retention_script.REPOSITORY,
+                                   "--yes", "--cleanup-tag"], {})])
+
+    def test_delete_completed_behind_an_error_removes_the_tag(self):
+        import io, sys
+        calls = []
+        def fake_gh(arguments, **kwargs):
+            calls.append(arguments)
+            if arguments[0] == "release":
+                raise Error("gh failed (1): release not found")
+            if arguments[:2] == ["api", f"repos/{retention_script.REPOSITORY}/releases/tags/intel-1-1-qt%2Bx"]:
+                raise Error("gh failed (1): gh: Not Found (HTTP 404)")
+            return ""
+        with patch.object(retention_script, "gh", side_effect=fake_gh), \
+                patch("sys.stderr", new_callable=io.StringIO) as err:
+            retention_script.delete_release("intel-1-1-qt+x")
+        self.assertEqual(calls[-1], ["api", "-X", "DELETE",
+                                     f"repos/{retention_script.REPOSITORY}/git/refs/tags/intel-1-1-qt%2Bx"])
+        self.assertIn("::warning::Release intel-1-1-qt+x is gone", err.getvalue())
+
+    def test_tag_cleanup_accepts_a_tag_that_is_already_gone(self):
+        for message in ("gh failed (1): gh: Not Found (HTTP 404)",
+                        "gh failed (1): gh: Reference does not exist (HTTP 422)"):
+            with self.subTest(message=message), \
+                    patch.object(retention_script, "gh", side_effect=Error(message)):
+                retention_script.delete_tag("intel-1-1-tool")
+        with patch.object(retention_script, "gh",
+                          side_effect=Error("gh failed (1): gh: Repository rule violations found (HTTP 422)")):
+            with self.assertRaisesRegex(Error, "rule violations"):
+                retention_script.delete_tag("intel-1-1-tool")
+
+    def test_failed_delete_of_a_release_that_still_exists_fails(self):
+        def fake_gh(arguments, **kwargs):
+            if arguments[0] == "release":
+                raise Error("gh failed (1): HTTP 502: Server Error")
+            return "123"
+        with patch.object(retention_script, "gh", side_effect=fake_gh):
+            with self.assertRaisesRegex(Error, "HTTP 502"):
+                retention_script.delete_release("intel-1-1-tool")
+
     def test_main_summary_pluralization(self):
         import io, sys
         for count, expected in [(1, "DRY-RUN: 1 release selected for deletion"),
