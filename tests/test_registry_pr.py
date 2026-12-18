@@ -652,6 +652,28 @@ class RegistryPullRequestTests(unittest.TestCase):
             self.assertEqual(result, '{"success": true}')
             self.assertEqual(run_mock.call_count, 2)
 
+    def test_uncaptured_gh_retries_graphql_server_error(self):
+        # Run 50320976037: an uncaptured `gh pr merge` hit GitHub's generic
+        # GraphQL failure, and "see output" hid it from the classifier.
+        for module in ("intelbrew.registry_pr", "intelbrew.pin_pr"):
+            with self.subTest(module=module), tempfile.TemporaryDirectory() as tmp:
+                counter = Path(tmp) / "count"
+                fake = Path(tmp) / "gh"
+                fake.write_text(
+                    "#!/bin/sh\n"
+                    f"if [ ! -e '{counter}' ]; then : > '{counter}'; "
+                    "echo 'GraphQL: Something went wrong while executing your query on "
+                    "2026-12-18T14:58:21Z.' >&2; exit 1; fi\n"
+                    "echo merged\n")
+                fake.chmod(0o755)
+                runner = __import__(module, fromlist=["gh"]).gh
+                with patch.dict(os.environ, {"PATH": f"{tmp}:{os.environ['PATH']}",
+                                             "INTELBREW_RETRY_DELAY": "0"}), \
+                        patch("sys.stdout") as stdout:
+                    self.assertEqual(runner(["pr", "merge", "1"], capture=False), "")
+                    self.assertEqual(runner(["pr", "view", "1"]), "merged\n")
+                stdout.write.assert_any_call("merged\n")
+
     def test_gh_does_not_retry_non_transient_error(self):
         permanent = Error("gh failed (1): unknown flag: --invalid")
         with patch("intelbrew.registry_pr.run", side_effect=permanent) as run_mock:
