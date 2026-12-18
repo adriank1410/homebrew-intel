@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "3e0cba1dab41dab78e77a8ecc5e1a1da5cb3bbf7",
+  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "3cc5c1d5e10db2de9029cdc0c852e5a1bcad3487",
-  "filename": "gnupg--2.5.24_1.sequoia.bottle.tar.gz",
-  "formula_sha256": "030f6430fe051f3c5502a03f6ccd4e964050b7cc3f05dccc1921682be0cea6bd",
+  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
+  "filename": "gnupg--2.5.24_2.sequoia.bottle.tar.gz",
+  "formula_sha256": "878e74f460f94c5938e164042135952250720f53219918ff56e481633cb16fe2",
   "license": "GPL-3.0-or-later",
   "name": "gnupg",
-  "pkg_version": "2.5.24_1",
-  "recipe_sha256": "cb39cf745dea2547a67bb6e78175a6b29c0faa6f4c7ea5f0ad367a7e01f44d00",
-  "release": "intel-49031572586-1-gnupg",
-  "revision": 1,
-  "run_id": "49031572586",
+  "pkg_version": "2.5.24_2",
+  "recipe_sha256": "2a904b9a97c95381ccb867f3ea4a68e9c418b645fa0a7559e403c3c6ae53b3b7",
+  "release": "intel-50321174082-1-gnupg",
+  "revision": 2,
+  "run_id": "50321174082",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -105,15 +105,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "7a62d0396472cff587024d6b01ae8e4dfac82e24ef79a1328350b8d96474e2e0",
-  "size": 5773396,
+  "sha256": "d97475d88e5775a2632e72a664d63527ba0f87b4bc764d1b8e6d1d9ae195f231",
+  "size": 5773592,
   "source": {
-    "filename": "gnupg--2.5.24_1.sources.tar.gz",
-    "sha256": "3e83a3e42db6ef2d42effe3c38ac16748fc73274f04677e8013d38ba5f41e7c2",
-    "size": 8458541
+    "filename": "gnupg--2.5.24_2.sources.tar.gz",
+    "sha256": "4292d6c90025008b0cbccda36b5ed2d68c61617c6d7b3afe54cd4f33b911208b",
+    "size": 8459236
   },
   "tag": "sequoia",
   "version": "2.5.24",
   "version_scheme": 0,
-  "workflow_commit": "b4638489e80b06692676345a679cc3a9e55617a6"
+  "workflow_commit": "73c627835eb7a82aead02ba11af1ce7330de13a8"
 }
