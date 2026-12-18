@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "62e3a41da2da6bf903db34cbfd317d976fff3719",
+  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
   "cellar": "any",
-  "core_commit": "4f8a87bf121c83733d8bf6ac716c652ab700b3b2",
+  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
   "filename": "qt5compat--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "a3c5023fa4952f89dd6bb32d808dc057a4e89cda7a256575a9742eff21fff8bc",
   "license": {
@@ -21,9 +21,9 @@
   "name": "qt5compat",
   "pkg_version": "6.12.1",
   "recipe_sha256": "508274116325c26a368f76d49a2d99ca20955e1bc44487dcce2b97a7008946b0",
-  "release": "intel-49145328805-1-qt5compat",
+  "release": "intel-50321174082-1-qt5compat",
   "revision": 0,
-  "run_id": "49145328805",
+  "run_id": "50321174082",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -86,9 +86,9 @@
       "pkg_version": "79.1"
     },
     {
-      "formula_sha256": "a87b8ca690e784e5439e4195bf71bb2ab9fa13e6cdfc1cffc13f89502038e25a",
+      "formula_sha256": "520268b719bb3888d31c7a723ea6307e1c05379ec4fff32c9485016489b32828",
       "name": "jpeg-turbo",
-      "pkg_version": "3.2.1"
+      "pkg_version": "3.2.2"
     },
     {
       "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
@@ -207,15 +207,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "e674d7cd3f161701a122d8747b5b0831fffc0d739f4a0becfffda238844dcb79",
-  "size": 751297,
+  "sha256": "27455677161f4f8ee7b56e66365961faeace90234202ac5ebd364db4f5879940",
+  "size": 751313,
   "source": {
     "filename": "qt5compat--6.12.1.sources.tar.gz",
-    "sha256": "142655a8c1c452cae469946b4b235e6ed2d9728e0e169ebe1b25c73ce15aa2ab",
-    "size": 14678881
+    "sha256": "97454e7017782965323f4aacf4613f13a6d714a3e0d10e151a260f8d4517b30c",
+    "size": 14678889
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "579ae61d815bb8c70ee347cffba20a3bb877e4cc"
+  "workflow_commit": "73c627835eb7a82aead02ba11af1ce7330de13a8"
 }
