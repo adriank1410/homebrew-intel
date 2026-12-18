@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "62e3a41da2da6bf903db34cbfd317d976fff3719",
+  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
   "cellar": "any",
-  "core_commit": "4f8a87bf121c83733d8bf6ac716c652ab700b3b2",
+  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
   "filename": "qtcanvaspainter--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "e5f176f9ab194072ee63be3fd872a1cab75f1d752e59e1b164c1330bb853563e",
   "license": {
@@ -20,9 +20,9 @@
   "name": "qtcanvaspainter",
   "pkg_version": "6.12.1",
   "recipe_sha256": "b401a6c99da9c041f04dd39e8af9367d63e8735ef2bc97d590c7cca51676978d",
-  "release": "intel-49145328805-1-qtcanvaspainter",
+  "release": "intel-50321174082-1-qtcanvaspainter",
   "revision": 0,
-  "run_id": "49145328805",
+  "run_id": "50321174082",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -85,9 +85,9 @@
       "pkg_version": "79.1"
     },
     {
-      "formula_sha256": "a87b8ca690e784e5439e4195bf71bb2ab9fa13e6cdfc1cffc13f89502038e25a",
+      "formula_sha256": "520268b719bb3888d31c7a723ea6307e1c05379ec4fff32c9485016489b32828",
       "name": "jpeg-turbo",
-      "pkg_version": "3.2.1"
+      "pkg_version": "3.2.2"
     },
     {
       "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
@@ -201,15 +201,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "e20aeecc8b3c4dd32802ccf255897ff5ac0b11e2c67ae83b31c4ff40a936d770",
-  "size": 581586,
+  "sha256": "7e9f74ec6050a6713c2523cfb667b9edea237a527d680ae1a4fadd8ad759319f",
+  "size": 581555,
   "source": {
     "filename": "qtcanvaspainter--6.12.1.sources.tar.gz",
-    "sha256": "bc45aca2191d9d7414e385f4d7ffac1caa0a30fc0f858484902104f4c7d7346a",
-    "size": 1171546
+    "sha256": "ff94fc88901a02813d64e9438db2d9d1c30238b502a4b515cf840d8e7937a942",
+    "size": 1171535
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "579ae61d815bb8c70ee347cffba20a3bb877e4cc"
+  "workflow_commit": "73c627835eb7a82aead02ba11af1ce7330de13a8"
 }
