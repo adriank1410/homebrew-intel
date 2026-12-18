@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "62e3a41da2da6bf903db34cbfd317d976fff3719",
+  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
   "cellar": "any",
-  "core_commit": "4f8a87bf121c83733d8bf6ac716c652ab700b3b2",
+  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
   "filename": "qtgrpc--6.12.1_1.sequoia.bottle.tar.gz",
   "formula_sha256": "6908bb3c7bbf739e2108cdf781a7286b907df2cd8c7b3283b70dad932c01f708",
   "license": {
@@ -26,9 +26,9 @@
   "name": "qtgrpc",
   "pkg_version": "6.12.1_1",
   "recipe_sha256": "956cce2995a7396aec6605e156e87bc7a905984daf9127af16de8ab09f8b68e3",
-  "release": "intel-49145328805-1-qtgrpc",
+  "release": "intel-50321174082-1-qtgrpc",
   "revision": 1,
-  "run_id": "49145328805",
+  "run_id": "50321174082",
   "runtime_dependencies": [
     {
       "formula_sha256": "089c2109e8674aab071006a057f93617373fe00607d0b1a171005cbe668c9ccc",
@@ -96,9 +96,9 @@
       "pkg_version": "79.1"
     },
     {
-      "formula_sha256": "a87b8ca690e784e5439e4195bf71bb2ab9fa13e6cdfc1cffc13f89502038e25a",
+      "formula_sha256": "520268b719bb3888d31c7a723ea6307e1c05379ec4fff32c9485016489b32828",
       "name": "jpeg-turbo",
-      "pkg_version": "3.2.1"
+      "pkg_version": "3.2.2"
     },
     {
       "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
@@ -217,15 +217,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "56132d338fc12f60b9602e67330368b51facd00358dd0a831f282482382bb8e2",
-  "size": 1145479,
+  "sha256": "d822b84ccb3deb2ca2a1147c7b921d4dc7e44400959010c25b01272095925bf6",
+  "size": 1145522,
   "source": {
     "filename": "qtgrpc--6.12.1_1.sources.tar.gz",
-    "sha256": "fb9af5bd1ef891f63ca9f671db067274f5da9356b676c33d2158cbb2d956a2f5",
-    "size": 817127
+    "sha256": "398f2882f96fff2f600a4c58e94afde2121876fd6d5ce0839adadffd675a19b7",
+    "size": 817128
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "579ae61d815bb8c70ee347cffba20a3bb877e4cc"
+  "workflow_commit": "73c627835eb7a82aead02ba11af1ce7330de13a8"
 }
