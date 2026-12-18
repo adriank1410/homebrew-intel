@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "386b59f4a673057c7c34b4b6fa139b48d4720ef0",
+  "brew_commit": "bd35fb4f8fc91c4eecb9210aa74f875b81eca22a",
   "cellar": "any",
-  "core_commit": "193dbdbe498f9ed4ef1ac455a2b50873703da973",
+  "core_commit": "c27f1ff2af1ae66399c7488b962f1361bd8e5284",
   "filename": "libheif--1.23.7_1.sequoia.bottle.tar.gz",
   "formula_sha256": "61f3d3a45eb1012fce815cb35c9ee51551f17d1fbda10b5d0e9f85c19146dc2d",
   "license": "LGPL-3.0-or-later",
   "name": "libheif",
   "pkg_version": "1.23.7_1",
   "recipe_sha256": "09a966b60161e8c2c6ec9a4c324115390a9057a1de1f5908ce07561bc8c41948",
-  "release": "intel-49223454144-1-libheif",
+  "release": "intel-50298371155-1-libheif",
   "revision": 1,
-  "run_id": "49223454144",
+  "run_id": "50298371155",
   "runtime_dependencies": [
     {
       "formula_sha256": "7e8cab4ee52f9731282d51a697c91b548d37c9f58b61d2eed53a69b8391d6c60",
@@ -24,9 +24,9 @@
       "pkg_version": "6.1.3"
     },
     {
-      "formula_sha256": "a87b8ca690e784e5439e4195bf71bb2ab9fa13e6cdfc1cffc13f89502038e25a",
+      "formula_sha256": "520268b719bb3888d31c7a723ea6307e1c05379ec4fff32c9485016489b32828",
       "name": "jpeg-turbo",
-      "pkg_version": "3.2.1"
+      "pkg_version": "3.2.2"
     },
     {
       "formula_sha256": "0309d01246c41f87773ff9262dc9f4e86f0e6984ab7577f439d90b65dbef83f4",
@@ -75,15 +75,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "aed97ac307198aa435a077af30839ff739fd7ab33bad8cc47d50c03b1e35bc91",
-  "size": 3164576,
+  "sha256": "6e0f12984badbbd6c6dd2bba2be0dc7ae1978a56377fe6d2ad55610c1365e55f",
+  "size": 3164573,
   "source": {
     "filename": "libheif--1.23.7_1.sources.tar.gz",
-    "sha256": "9a6b0d2563153bf9bb8b5d332b9c6c3a7483dd78e6a05401a1ba7cd948a4bf31",
-    "size": 2457243
+    "sha256": "22578af0180fa2a262903cdcebe714d5b5704db6ef0a595e5ca6680e43084996",
+    "size": 2457237
   },
   "tag": "sequoia",
   "version": "1.23.7",
   "version_scheme": 0,
-  "workflow_commit": "e4f1b580c42720e8971db00f1fdf108082886cb6"
+  "workflow_commit": "b4af745ef172e22fadfa1d132fccc2f7aa50332f"
 }
