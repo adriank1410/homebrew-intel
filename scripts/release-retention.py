@@ -8,6 +8,7 @@ import json
 import os
 import subprocess
 import sys
+import urllib.parse
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -56,6 +57,46 @@ def all_releases() -> list[dict]:
     return releases
 
 
+def release_exists(tag: str) -> bool:
+    try:
+        gh(["api", f"repos/{REPOSITORY}/releases/tags/{urllib.parse.quote(tag, safe='')}", "--jq", ".id"])
+    except Error as exc:
+        if "http 404" in str(exc).lower():
+            return False
+        raise
+    return True
+
+
+def delete_tag(tag: str) -> None:
+    try:
+        gh(["api", "-X", "DELETE", f"repos/{REPOSITORY}/git/refs/tags/{urllib.parse.quote(tag, safe='')}"])
+    except Error as exc:
+        message = str(exc).lower()
+        # GitHub answers 422 "Reference does not exist" for a tag that is already gone.
+        if "http 404" in message or ("http 422" in message and "reference does not exist" in message):
+            return
+        raise
+
+
+def delete_release(tag: str, *, draft: bool = False) -> None:
+    """Delete a release and its tag, also when GitHub deleted it behind an error.
+
+    gh's output is captured so that a 5xx answer is retried. GitHub can
+    complete a DELETE and still answer 502 (run 50276993013), and the retry
+    then cannot find the release; gh stops before removing the tag.
+    """
+    try:
+        gh(["release", "delete", tag, "--repo", REPOSITORY, "--yes", "--cleanup-tag"])
+    except Error as exc:
+        # releases/tags/<tag> finds only published releases, so a draft that
+        # still exists would look gone; a failed draft delete stays an error.
+        if draft or release_exists(tag):
+            raise
+        print(f"::warning::Release {tag} is gone although its delete reported a failure; "
+              f"removing its tag: {str(exc).splitlines()[0]}", file=sys.stderr)
+        delete_tag(tag)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--apply", action="store_true")
@@ -78,8 +119,7 @@ def main() -> int:
         tag = release["tagName"]
         print(tag)
         if apply_mode:
-            gh(["release", "delete", tag, "--repo", REPOSITORY,
-                "--yes", "--cleanup-tag"], capture=False)
+            delete_release(tag, draft=bool(release.get("isDraft")))
     return 0
 
 
