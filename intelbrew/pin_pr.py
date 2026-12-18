@@ -25,8 +25,15 @@ FAILED_CONCLUSIONS = {
 
 
 def gh(arguments: list[str], *, capture: bool = True) -> str:
-    """Run gh with no credential helper or shell interpolation."""
-    return retry_transient(lambda: run(["gh", *arguments], capture=capture, cwd=ROOT))
+    """Run gh with no credential helper or shell interpolation.
+
+    Output is always captured so a failure's stderr reaches retry_transient's
+    classifier (an uncaptured failure only says "see output" and is never
+    retried). With capture=False it is echoed to the log after the command
+    ends and the caller gets an empty string.
+    """
+    out = retry_transient(lambda: run(["gh", *arguments], echo=not capture, cwd=ROOT))
+    return out if capture else ""
 
 
 def gh_json(arguments: list[str]) -> Any:
