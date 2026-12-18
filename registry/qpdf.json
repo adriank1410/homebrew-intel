@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "844d01722115dce24ae216a637b7820e33ba4be2",
+  "brew_commit": "bd35fb4f8fc91c4eecb9210aa74f875b81eca22a",
   "cellar": "any",
-  "core_commit": "75d975ace1223a19fb79c36262ab891932387716",
+  "core_commit": "c27f1ff2af1ae66399c7488b962f1361bd8e5284",
   "filename": "qpdf--12.4.3.sequoia.bottle.tar.gz",
   "formula_sha256": "701fa811099c13e810fa8a4e1a52baedb375cf388ef221ac3dada16bb31fe27a",
   "license": "Apache-2.0",
   "name": "qpdf",
   "pkg_version": "12.4.3",
   "recipe_sha256": "54a5ae95759d8587b0b23d7db37fdcc1deef3f257458b95e71192a9f6f78815b",
-  "release": "intel-48925180425-1-qpdf",
+  "release": "intel-50277518651-1-qpdf",
   "revision": 0,
-  "run_id": "48925180425",
+  "run_id": "50277518651",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -19,9 +19,9 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "a87b8ca690e784e5439e4195bf71bb2ab9fa13e6cdfc1cffc13f89502038e25a",
+      "formula_sha256": "520268b719bb3888d31c7a723ea6307e1c05379ec4fff32c9485016489b32828",
       "name": "jpeg-turbo",
-      "pkg_version": "3.2.1"
+      "pkg_version": "3.2.2"
     },
     {
       "formula_sha256": "e63f3e21781499456a7be555443f4bc80b6db82f76922ec625f731c767e04b7a",
@@ -30,15 +30,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "affea9a3a7e40fc6e7340ce0b9d8f81fe2b5d79b856dd08558810763d934e7da",
-  "size": 2845256,
+  "sha256": "78eaeca2db6bd2ab6701a92f14705e83ce50f90533630daa9947b58b5c0bf5ad",
+  "size": 2845304,
   "source": {
     "filename": "qpdf--12.4.3.sources.tar.gz",
-    "sha256": "a66af0a74fc7d8ff19eaa6d72d6a141d1c4a7f3a202dc23f87ad8fb915062de1",
-    "size": 19371009
+    "sha256": "c594932a12a051e813342dcb7d4f95ae7941a39e53e05a1b7e64e5a523fc4bb2",
+    "size": 19371026
   },
   "tag": "sequoia",
   "version": "12.4.3",
   "version_scheme": 0,
-  "workflow_commit": "962c7fe4695fc8520ae99ff76c50fdfe383d4c72"
+  "workflow_commit": "efefb76f92d05f276fe06bb11c37770de2bb7e43"
 }
