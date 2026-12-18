@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "62e3a41da2da6bf903db34cbfd317d976fff3719",
+  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
   "cellar": "any",
-  "core_commit": "4f8a87bf121c83733d8bf6ac716c652ab700b3b2",
+  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
   "filename": "qttools--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "10c1bdcd22dec228445857a23e32ddf75f7ba3eba7ab8cbd8f7e4537f1d25f42",
   "license": {
@@ -26,9 +26,9 @@
   "name": "qttools",
   "pkg_version": "6.12.1",
   "recipe_sha256": "ab72e2654babc759ff4a1251830e0732cceee92417fc9ce82ff3ffad68e8ff44",
-  "release": "intel-49145328805-1-qttools",
+  "release": "intel-50321174082-1-qttools",
   "revision": 0,
-  "run_id": "49145328805",
+  "run_id": "50321174082",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -96,9 +96,9 @@
       "pkg_version": "79.1"
     },
     {
-      "formula_sha256": "a87b8ca690e784e5439e4195bf71bb2ab9fa13e6cdfc1cffc13f89502038e25a",
+      "formula_sha256": "520268b719bb3888d31c7a723ea6307e1c05379ec4fff32c9485016489b32828",
       "name": "jpeg-turbo",
-      "pkg_version": "3.2.1"
+      "pkg_version": "3.2.2"
     },
     {
       "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
@@ -217,15 +217,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "a8b0f8d6c8b368b8bf5875c35d6a41e842c9e8789d9c30551e0e2a834a30b346",
-  "size": 8100298,
+  "sha256": "48284356dc1b0f6aceeadc37ed0772671b8a63356e728acc0e8d064b16ce16d5",
+  "size": 8100349,
   "source": {
     "filename": "qttools--6.12.1.sources.tar.gz",
-    "sha256": "c14bebfe49ecf6fa90e3172fcdbd07910a7124f918949e0ed438a92e55df38f0",
-    "size": 10999559
+    "sha256": "efe19fdaa0fca2b30e990219d9c0b11be15345d4dac6bbad138c55cbd6c472fa",
+    "size": 10999537
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "579ae61d815bb8c70ee347cffba20a3bb877e4cc"
+  "workflow_commit": "73c627835eb7a82aead02ba11af1ce7330de13a8"
 }
