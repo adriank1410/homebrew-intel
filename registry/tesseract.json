@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "62e3a41da2da6bf903db34cbfd317d976fff3719",
+  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
   "cellar": "any",
-  "core_commit": "4f8a87bf121c83733d8bf6ac716c652ab700b3b2",
+  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
   "filename": "tesseract--5.5.5.sequoia.bottle.tar.gz",
   "formula_sha256": "7c6223ecc368f8ed42e96cd3829e6c6a5bfaa8243af1529cbc937308f4618db9",
   "license": "Apache-2.0",
   "name": "tesseract",
   "pkg_version": "5.5.5",
   "recipe_sha256": "6628dc5d146dba3890f547ca1911937cb8773a0b330ed4e28c310e74e5c80a5b",
-  "release": "intel-49118597226-1-tesseract",
+  "release": "intel-50359716523-1-tesseract",
   "revision": 0,
-  "run_id": "49118597226",
+  "run_id": "50359716523",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -69,9 +69,9 @@
       "pkg_version": "79.1"
     },
     {
-      "formula_sha256": "a87b8ca690e784e5439e4195bf71bb2ab9fa13e6cdfc1cffc13f89502038e25a",
+      "formula_sha256": "520268b719bb3888d31c7a723ea6307e1c05379ec4fff32c9485016489b32828",
       "name": "jpeg-turbo",
-      "pkg_version": "3.2.1"
+      "pkg_version": "3.2.2"
     },
     {
       "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
@@ -205,15 +205,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "67a76bc2b413caa2fd41556f660df16c227a1e34ca0706ff32e76f767998987f",
-  "size": 10514509,
+  "sha256": "8d66aef9fb85380786194253c941fc86d78c80e55ebd3de1df39316df0f89473",
+  "size": 10514489,
   "source": {
     "filename": "tesseract--5.5.5.sources.tar.gz",
-    "sha256": "5ca8093e5f8337007555c683099a841cc3f41365a2fa4cb2f8f1601528a99921",
-    "size": 8360737
+    "sha256": "3380ebf176297cace5cdcc841ea9a2337c587e12cd82b068c22cb37c690a2400",
+    "size": 8360735
   },
   "tag": "sequoia",
   "version": "5.5.5",
   "version_scheme": 0,
-  "workflow_commit": "afadfaf9f07d2eb80008cc1b313e4abea3eaea56"
+  "workflow_commit": "8e4390ba894e8a6e358bf53bc70302a1fb8d655f"
 }
