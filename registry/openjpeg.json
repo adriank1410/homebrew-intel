@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
+  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
   "cellar": "any",
-  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
+  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
   "filename": "openjpeg--2.5.4_1.sequoia.bottle.tar.gz",
   "formula_sha256": "527fe79a2cfe5c912ca259ff61613f9954b44d69cb31cdc4e5e9743cc4a003fb",
   "license": "BSD-2-Clause",
   "name": "openjpeg",
   "pkg_version": "2.5.4_1",
   "recipe_sha256": "915431603bad9e45dae28681590d4773f3f4b8576880b336b070e45a48f26594",
-  "release": "intel-49009115832-1-openjpeg",
+  "release": "intel-50321174082-1-openjpeg",
   "revision": 1,
-  "run_id": "49009115832",
+  "run_id": "50321174082",
   "runtime_dependencies": [
     {
       "formula_sha256": "0e3e874abe5a4b0f40df94bb416e338fbe13b6f1bcad4f6b417723178df10358",
@@ -19,9 +19,9 @@
       "pkg_version": "6.1.3"
     },
     {
-      "formula_sha256": "a87b8ca690e784e5439e4195bf71bb2ab9fa13e6cdfc1cffc13f89502038e25a",
+      "formula_sha256": "520268b719bb3888d31c7a723ea6307e1c05379ec4fff32c9485016489b32828",
       "name": "jpeg-turbo",
-      "pkg_version": "3.2.1"
+      "pkg_version": "3.2.2"
     },
     {
       "formula_sha256": "d437cdaa42ced2e7bfcc899e0db5818d6c0392f472eb9c85b347bae2df116d20",
@@ -60,15 +60,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "e0dfcc3ee206bd0f8769161b4a79100e1fa22bf22644ee83cfef8ee55ecb8cfd",
-  "size": 2394669,
+  "sha256": "60fe6e17fcf67228a32bb0205f93478ce4ee8f757ddb5574a6e6364ff45a3174",
+  "size": 2393615,
   "source": {
     "filename": "openjpeg--2.5.4_1.sources.tar.gz",
-    "sha256": "02f85c7a779cb0026a3a7cecd95cf42f1d4c3be93790077e31d4e930639cb523",
-    "size": 2163265
+    "sha256": "be8ff433a497813394701ae546408f7351f254616969fccafbf98d78334bfaa2",
+    "size": 2163247
   },
   "tag": "sequoia",
   "version": "2.5.4",
   "version_scheme": 0,
-  "workflow_commit": "8a3e0bd59f5ea8e2d1d66aa3f795e09ceaeb2021"
+  "workflow_commit": "73c627835eb7a82aead02ba11af1ce7330de13a8"
 }
