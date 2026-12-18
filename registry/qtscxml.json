@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "62e3a41da2da6bf903db34cbfd317d976fff3719",
+  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
   "cellar": "any",
-  "core_commit": "4f8a87bf121c83733d8bf6ac716c652ab700b3b2",
+  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
   "filename": "qtscxml--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "ed9a0028ebc3067a0e992b61b179708a3be39c4ae198fea5d53c41c07fbaa21e",
   "license": {
@@ -25,9 +25,9 @@
   "name": "qtscxml",
   "pkg_version": "6.12.1",
   "recipe_sha256": "6c5bb6710823caa2dec568fd3abc5d082ddb596fd14e9e61db2c8160d0be14fb",
-  "release": "intel-49145328805-1-qtscxml",
+  "release": "intel-50321174082-1-qtscxml",
   "revision": 0,
-  "run_id": "49145328805",
+  "run_id": "50321174082",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -90,9 +90,9 @@
       "pkg_version": "79.1"
     },
     {
-      "formula_sha256": "a87b8ca690e784e5439e4195bf71bb2ab9fa13e6cdfc1cffc13f89502038e25a",
+      "formula_sha256": "520268b719bb3888d31c7a723ea6307e1c05379ec4fff32c9485016489b32828",
       "name": "jpeg-turbo",
-      "pkg_version": "3.2.1"
+      "pkg_version": "3.2.2"
     },
     {
       "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
@@ -206,15 +206,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "827ddb0e93e8b50cd46571dd6f96afb84673efd000bb5d5b2b534c3901cd1544",
-  "size": 660081,
+  "sha256": "2e88d00f2eb0cc0d93706ae17d05fdb0f4abfaa663981fc872e927a0816a0b25",
+  "size": 660137,
   "source": {
     "filename": "qtscxml--6.12.1.sources.tar.gz",
-    "sha256": "05f6cb5561e02dfc8159ebee1a304adffa809df9a12bc93a2fd6cadc10ab0ae1",
-    "size": 592213
+    "sha256": "cbb3f27fc7c11ae3a162a1ef6d59774fcc552959b8144f17601d0192c9d5ffc5",
+    "size": 592206
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "579ae61d815bb8c70ee347cffba20a3bb877e4cc"
+  "workflow_commit": "73c627835eb7a82aead02ba11af1ce7330de13a8"
 }
