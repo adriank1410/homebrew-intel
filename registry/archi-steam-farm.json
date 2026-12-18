@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9e3fd9862107e439bf3ea5d6e41f461fb2aa81c4",
+  "brew_commit": "bd35fb4f8fc91c4eecb9210aa74f875b81eca22a",
   "cellar": "any_skip_relocation",
-  "core_commit": "b7a648dbf389a5d86d537ef77989cc2fa63b7a9e",
+  "core_commit": "c27f1ff2af1ae66399c7488b962f1361bd8e5284",
   "filename": "archi-steam-farm--7.0.0.12.sequoia.bottle.tar.gz",
   "formula_sha256": "6078a0707fa98e93c81c05cf1fb94e2cb3b6cd7089d40a2b266574c66dc7bc44",
   "license": "Apache-2.0",
   "name": "archi-steam-farm",
   "pkg_version": "7.0.0.12",
   "recipe_sha256": "b052d1ef0e8f2e4b67eb396a61c8277ad5b82fe7ddd4b25c5192cc31f514969f",
-  "release": "intel-49069852851-1-archi-steam-farm",
+  "release": "intel-50277518651-1-archi-steam-farm",
   "revision": 0,
-  "run_id": "49069852851",
+  "run_id": "50277518651",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -24,7 +24,7 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "0108967a3c7d92fc053071e2d77f29dd876faaf62643dded75ae04f922e5ab1c",
+      "formula_sha256": "540c3436f9fbee02bf8ab4404236d31c31da6299b11074884109371bd04639b4",
       "name": "dotnet",
       "pkg_version": "11.0.101"
     },
@@ -55,15 +55,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "7fb2ecc81767531c5494a888b2315a453cfda2f9990881fff6d0b8f35aeedbad",
-  "size": 9590607,
+  "sha256": "d521ccdbb2732314ee287dec13ac5dd9e5097b96a26182068bd95a9a797fb812",
+  "size": 9590656,
   "source": {
     "filename": "archi-steam-farm--7.0.0.12.sources.tar.gz",
-    "sha256": "fc3017bc6c86fb7bc94544945902f0c7d9b41e0149403cc801db61ca95f3f475",
+    "sha256": "eb418d491e497f0e076aa3fc366fe009a4985eb07dd854e8cbdd27ed46b6b4c3",
     "size": 10943562
   },
   "tag": "sequoia",
   "version": "7.0.0.12",
   "version_scheme": 0,
-  "workflow_commit": "709ec427d1cd23e4e5ee0cee10c3759706574313"
+  "workflow_commit": "efefb76f92d05f276fe06bb11c37770de2bb7e43"
 }
