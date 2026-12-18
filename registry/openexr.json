@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
+  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
   "cellar": "any",
-  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
+  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
   "filename": "openexr--3.5.5.sequoia.bottle.tar.gz",
   "formula_sha256": "e4bda3b500b5205abd54ebd3cc39c67aed8023632a6f4718ddd9a998d2ed52a1",
   "license": "BSD-3-Clause",
   "name": "openexr",
   "pkg_version": "3.5.5",
   "recipe_sha256": "6fa7ba582ab0d939cc6fc32148547a7532a49fd0cb9215c96415183fb9d62598",
-  "release": "intel-49009115832-1-openexr",
+  "release": "intel-50321174082-1-openexr",
   "revision": 0,
-  "run_id": "49009115832",
+  "run_id": "50321174082",
   "runtime_dependencies": [
     {
       "formula_sha256": "0e3e874abe5a4b0f40df94bb416e338fbe13b6f1bcad4f6b417723178df10358",
@@ -24,9 +24,9 @@
       "pkg_version": "3.2.3"
     },
     {
-      "formula_sha256": "a87b8ca690e784e5439e4195bf71bb2ab9fa13e6cdfc1cffc13f89502038e25a",
+      "formula_sha256": "520268b719bb3888d31c7a723ea6307e1c05379ec4fff32c9485016489b32828",
       "name": "jpeg-turbo",
-      "pkg_version": "3.2.1"
+      "pkg_version": "3.2.2"
     },
     {
       "formula_sha256": "e4bd5d412e3741dd9fed778d518974ab6dbd38679e416f854959c13dea21c35b",
@@ -70,15 +70,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "87cb58f0b4f627d4037101a62ff1286dc36ccb81f59ae22da5e6afab0e37672e",
-  "size": 1181179,
+  "sha256": "0a4dc7f8bbbbabc3c9df3eeb683741d0eeb783ccbaca8f7547e978d346c66d17",
+  "size": 1181152,
   "source": {
     "filename": "openexr--3.5.5.sources.tar.gz",
-    "sha256": "81abffe9e5a21d65b417639a05e9f69830530678ef4ce461ea0ba67de6a0f2e3",
-    "size": 26469602
+    "sha256": "f983c6a0ac6197cac0cf49ff7e79cb07b4d619557e94395d70c9ac5fe4e4a008",
+    "size": 26469611
   },
   "tag": "sequoia",
   "version": "3.5.5",
   "version_scheme": 0,
-  "workflow_commit": "8a3e0bd59f5ea8e2d1d66aa3f795e09ceaeb2021"
+  "workflow_commit": "73c627835eb7a82aead02ba11af1ce7330de13a8"
 }
