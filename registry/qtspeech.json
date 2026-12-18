@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "62e3a41da2da6bf903db34cbfd317d976fff3719",
+  "brew_commit": "16317aa35d83d63c3a96381bccda31750b422a97",
   "cellar": "any",
-  "core_commit": "4f8a87bf121c83733d8bf6ac716c652ab700b3b2",
+  "core_commit": "6bb186fb2959410556217fe51f4a4ad941bf45d4",
   "filename": "qtspeech--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "efcc6bf1a8e88c4b06ec4bc9717d44e5862d8a22586ba91069d6fb731d883b1d",
   "license": {
@@ -20,9 +20,9 @@
   "name": "qtspeech",
   "pkg_version": "6.12.1",
   "recipe_sha256": "da8f31ac07add1e011781203f521faa1c957e3e320faca097286eeda338226e3",
-  "release": "intel-49173512367-1-qtspeech",
+  "release": "intel-50404533504-1-qtspeech",
   "revision": 0,
-  "run_id": "49173512367",
+  "run_id": "50404533504",
   "runtime_dependencies": [
     {
       "formula_sha256": "694cf9a6a8a36b0244afce282d6309b3308d1d2abc876ebb0c7eec52c292ed4c",
@@ -90,9 +90,9 @@
       "pkg_version": "79.1"
     },
     {
-      "formula_sha256": "a87b8ca690e784e5439e4195bf71bb2ab9fa13e6cdfc1cffc13f89502038e25a",
+      "formula_sha256": "520268b719bb3888d31c7a723ea6307e1c05379ec4fff32c9485016489b32828",
       "name": "jpeg-turbo",
-      "pkg_version": "3.2.1"
+      "pkg_version": "3.2.2"
     },
     {
       "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
@@ -226,15 +226,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "adb89d18a5a23d331467b0d5bebf0767c7da7c0b10b85bf0bfb825298b50bfd2",
-  "size": 142794,
+  "sha256": "8e9635118642ba04aa8cd9a1ac0f0e980786e2ae0a4c740f57837788a248ecc8",
+  "size": 142815,
   "source": {
     "filename": "qtspeech--6.12.1.sources.tar.gz",
-    "sha256": "eb785804048fc67649bdf3f98f45540f651f8a0c5a7f54ddab5020d53d70bdf1",
-    "size": 289156
+    "sha256": "35009dc17f8eb3003f6ac9148de8b45978b404287be7263e6238463b91988aeb",
+    "size": 289159
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "92657e354ba3804b86c963fa7a6e4975cbb07732"
+  "workflow_commit": "7fd14531e31bcaa563a84e461ee38cccf208c546"
 }
