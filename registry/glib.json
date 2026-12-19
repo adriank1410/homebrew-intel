@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
+  "brew_commit": "72d39354bad5dab5fa47756bbfaa8fecda762cab",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
-  "filename": "glib--2.90.2.sequoia.bottle.tar.gz",
-  "formula_sha256": "fca8aea6df4ac62e133eebc6d1d62d83e53a22d3074b153839dcebafc848e086",
+  "core_commit": "da493688742816ea38e5a754760422b8874a78a2",
+  "filename": "glib--2.90.3.sequoia.bottle.tar.gz",
+  "formula_sha256": "19673078757f0ea27b381bd0d5c548177dcacdb6e3e475909653de4b907036d0",
   "license": "LGPL-2.1-or-later",
   "name": "glib",
-  "pkg_version": "2.90.2",
-  "recipe_sha256": "a3f0dd2461f07b56abfd00d166974b9fc656c0b201045c30c9a6d2dba2045baf",
-  "release": "intel-48948242306-1-glib",
+  "pkg_version": "2.90.3",
+  "recipe_sha256": "c66b2748830e85dcb47f2f440b297ed658bcc3e3bf8b31ba205dcb85657dadbf",
+  "release": "intel-50497500197-1-glib",
   "revision": 0,
-  "run_id": "48948242306",
+  "run_id": "50497500197",
   "runtime_dependencies": [
     {
       "formula_sha256": "986b3428f770ba24979581b182aa391504faa86ac8830317fb725faef6b1a05a",
@@ -35,15 +35,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "fde79ff43d1a009b0340c3938cad5417a1f8fae12867539b58b2fd89db8147ea",
-  "size": 9285030,
+  "sha256": "39879bff50bd60bd1ba2e5542b48b49970f546186a948454eea6fa3f5137177b",
+  "size": 9291095,
   "source": {
-    "filename": "glib--2.90.2.sources.tar.gz",
-    "sha256": "8fd68b7c178755cbfeb8fac14617e5dd2fc8e6b970aae5248884715a46002e2e",
-    "size": 7041381
+    "filename": "glib--2.90.3.sources.tar.gz",
+    "sha256": "cea9d3061b42f45d9298ef330dd50feeed35e1bb4f358c0653f7accc06be77cd",
+    "size": 7034913
   },
   "tag": "sequoia",
-  "version": "2.90.2",
+  "version": "2.90.3",
   "version_scheme": 0,
-  "workflow_commit": "88b6f5ddfeaa79b8ed4840884dc77f4ab1840f69"
+  "workflow_commit": "129f84d9b3d889fbc54ce4b8597405d8f2d14151"
 }
