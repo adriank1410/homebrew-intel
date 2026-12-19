@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "bd35fb4f8fc91c4eecb9210aa74f875b81eca22a",
+  "brew_commit": "72d39354bad5dab5fa47756bbfaa8fecda762cab",
   "cellar": "any",
-  "core_commit": "c27f1ff2af1ae66399c7488b962f1361bd8e5284",
+  "core_commit": "da493688742816ea38e5a754760422b8874a78a2",
   "filename": "qtbase--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "e5c555855facbd5cd9572eec6dcc4a6a59ed5a7b634c76c95552ec286be22404",
   "license": {
@@ -26,9 +26,9 @@
   "name": "qtbase",
   "pkg_version": "6.12.1",
   "recipe_sha256": "cee8c7e97674c366e94d70c4f41f3ecf479afb04bc6cc273161d8194b252b6b2",
-  "release": "intel-50277518651-1-qtbase",
+  "release": "intel-50517621900-1-qtbase",
   "revision": 0,
-  "run_id": "50277518651",
+  "run_id": "50517621900",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -71,9 +71,9 @@
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "fca8aea6df4ac62e133eebc6d1d62d83e53a22d3074b153839dcebafc848e086",
+      "formula_sha256": "19673078757f0ea27b381bd0d5c548177dcacdb6e3e475909653de4b907036d0",
       "name": "glib",
-      "pkg_version": "2.90.2"
+      "pkg_version": "2.90.3"
     },
     {
       "formula_sha256": "b419fbbeeb3ea3fd5dc84b1a4710ffa2a25a0fb3f33bc414c2f86cd03fb38624",
@@ -192,15 +192,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "fdfcb19a46e993362d5e8f8eb21ad1b87afc6d0a05b708622b5898006500ee30",
-  "size": 17702404,
+  "sha256": "a0ec7dd617988464ce2e1483786283607ad4fb7793eba5018193fee79c3fd0c0",
+  "size": 17703016,
   "source": {
     "filename": "qtbase--6.12.1.sources.tar.gz",
-    "sha256": "57c5719b0ef6daab0ae557cb6dc20010703540f3b1adcb1db7d97325d13b0860",
-    "size": 51660205
+    "sha256": "07d2cddf4700796e6d8f6ba4a6b51c2465e38f58e5ff193ac0601cc877773130",
+    "size": 51660199
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "efefb76f92d05f276fe06bb11c37770de2bb7e43"
+  "workflow_commit": "7c380c2503c4b8c6dd5f5c3fd33956c4e622d89d"
 }
