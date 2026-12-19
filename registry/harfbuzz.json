@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9e3fd9862107e439bf3ea5d6e41f461fb2aa81c4",
+  "brew_commit": "72d39354bad5dab5fa47756bbfaa8fecda762cab",
   "cellar": "any",
-  "core_commit": "f805fc31c6078f817ead4041827efac6dad41e39",
+  "core_commit": "da493688742816ea38e5a754760422b8874a78a2",
   "filename": "harfbuzz--15.2.0.sequoia.bottle.tar.gz",
   "formula_sha256": "6041835b4231c3e0b952dae22a3508492651582d768e841dfc175c0f674edd39",
   "license": "MIT",
   "name": "harfbuzz",
   "pkg_version": "15.2.0",
   "recipe_sha256": "458898a2cea6434480a664aa8a399b13b23b61f8caef60baeb9da686a4f4f178",
-  "release": "intel-49105398922-1-harfbuzz",
+  "release": "intel-50514624041-1-harfbuzz",
   "revision": 0,
-  "run_id": "49105398922",
+  "run_id": "50514624041",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -39,9 +39,9 @@
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "fca8aea6df4ac62e133eebc6d1d62d83e53a22d3074b153839dcebafc848e086",
+      "formula_sha256": "19673078757f0ea27b381bd0d5c548177dcacdb6e3e475909653de4b907036d0",
       "name": "glib",
-      "pkg_version": "2.90.2"
+      "pkg_version": "2.90.3"
     },
     {
       "formula_sha256": "b419fbbeeb3ea3fd5dc84b1a4710ffa2a25a0fb3f33bc414c2f86cd03fb38624",
@@ -120,15 +120,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "6ab98f5c51bf4a5664c33b59eb521550a14de7bc07c9afc538a94a29fe576340",
-  "size": 4933264,
+  "sha256": "8bb4cf0b128d197e2f98ad417a73ec4c453c1932054db0cb1398e499cc68f579",
+  "size": 4933244,
   "source": {
     "filename": "harfbuzz--15.2.0.sources.tar.gz",
-    "sha256": "66d93d96cc59da6746a0e73b78369e319dd3559a4dd67ee0437d76522c968d75",
-    "size": 20780317
+    "sha256": "72b506efa6d50436d0a608a38c7f5f6293b00ac765f9cfef4d7d2d4616feea12",
+    "size": 20780319
   },
   "tag": "sequoia",
   "version": "15.2.0",
   "version_scheme": 0,
-  "workflow_commit": "482c0292be4ca30e2879ea9b2332302711b43e63"
+  "workflow_commit": "26e439cc00e4fa8b8c9ea514db4090a52e68b790"
 }
