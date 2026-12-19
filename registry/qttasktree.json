@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "bd35fb4f8fc91c4eecb9210aa74f875b81eca22a",
+  "brew_commit": "72d39354bad5dab5fa47756bbfaa8fecda762cab",
   "cellar": "any",
-  "core_commit": "c27f1ff2af1ae66399c7488b962f1361bd8e5284",
+  "core_commit": "da493688742816ea38e5a754760422b8874a78a2",
   "filename": "qttasktree--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "7836ae4411e66fc8433f605d381254580eed60fc2c5109af85132e2b76319026",
   "license": {
@@ -20,9 +20,9 @@
   "name": "qttasktree",
   "pkg_version": "6.12.1",
   "recipe_sha256": "5b7dca974ddcf1f6139fcbc925ce20907b5df9ee9fa5856a74a0b08c8115e256",
-  "release": "intel-50288623847-1-qttasktree",
+  "release": "intel-50526540193-1-qttasktree",
   "revision": 0,
-  "run_id": "50288623847",
+  "run_id": "50526540193",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -65,9 +65,9 @@
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "fca8aea6df4ac62e133eebc6d1d62d83e53a22d3074b153839dcebafc848e086",
+      "formula_sha256": "19673078757f0ea27b381bd0d5c548177dcacdb6e3e475909653de4b907036d0",
       "name": "glib",
-      "pkg_version": "2.90.2"
+      "pkg_version": "2.90.3"
     },
     {
       "formula_sha256": "b419fbbeeb3ea3fd5dc84b1a4710ffa2a25a0fb3f33bc414c2f86cd03fb38624",
@@ -191,15 +191,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "65d163dc749ba6fa6f9e2b5e34f69fef59e24d6e56fb5802f348b3b5a9d1b6de",
-  "size": 141033,
+  "sha256": "fa2d4a28003a0cd9a75ecb8598cf00a476b07f1de90665844212bc56c6e3adca",
+  "size": 141030,
   "source": {
     "filename": "qttasktree--6.12.1.sources.tar.gz",
-    "sha256": "d3128f86472a9443aeed459b245a54ec98de7887b7a5eafc2af7a1925e7fc206",
-    "size": 292208
+    "sha256": "1639f38d25a797a8fe3ea561e310adfed2cb509bde1cb90f970fd395fa7d08a9",
+    "size": 292203
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "763e4e589afa827c53b41d692aa98db544f54df2"
+  "workflow_commit": "7b063bacaae26eaeb0e8311edaa88e491b7b66c3"
 }
