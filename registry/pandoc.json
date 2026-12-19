@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "2c01a698fbf5bfb7b5bca2c510ebf179097263fb",
+  "brew_commit": "72d39354bad5dab5fa47756bbfaa8fecda762cab",
   "cellar": "any",
-  "core_commit": "15159e5b3be2e761ace303cfe55747c2706d0256",
-  "filename": "pandoc--3.14.sequoia.bottle.tar.gz",
-  "formula_sha256": "2188b21a9ac2dd771d419b68578ac57509240112727d4fb8c42fdbebd49cc3a4",
+  "core_commit": "da493688742816ea38e5a754760422b8874a78a2",
+  "filename": "pandoc--3.15.sequoia.bottle.tar.gz",
+  "formula_sha256": "c4efa73289995cd22187c45faada39b68d8f37d91e7a7f50da8b1fd30b13d300",
   "license": "GPL-2.0-or-later",
   "name": "pandoc",
-  "pkg_version": "3.14",
-  "recipe_sha256": "7de47f9d7ced539d573139f9ac91682a4c1c0498b3f272b778a5c10cce3e7966",
-  "release": "intel-49745195875-1-pandoc",
+  "pkg_version": "3.15",
+  "recipe_sha256": "16742ebe810f74d107e737391451d079b28a2f3978008204516f7dcdf23301d8",
+  "release": "intel-50497500197-1-pandoc",
   "revision": 0,
-  "run_id": "49745195875",
+  "run_id": "50497500197",
   "runtime_dependencies": [
     {
       "formula_sha256": "43e9e89b184b05a01a54d9782a448ec5555e5bf867a5ecfd4b71a6774e1abdbe",
@@ -20,15 +20,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "4bc4d2977f27565e9dab9ccafea91f323359afbcd400e0f616b348f376797bd2",
-  "size": 36676518,
+  "sha256": "94e970389520f4ec6aa0c72ca060ef45c8cdee40d6f6670905422a343237ef36",
+  "size": 40223051,
   "source": {
-    "filename": "pandoc--3.14.sources.tar.gz",
-    "sha256": "833646d56d563b0a9c79b220397620e707e762676abcf15aa487c056925f7165",
-    "size": 8118563
+    "filename": "pandoc--3.15.sources.tar.gz",
+    "sha256": "d171bdaf321a02a18528ddfad9a9456022c6ac06cd50164f856cbb2322888ab1",
+    "size": 8236464
   },
   "tag": "sequoia",
-  "version": "3.14",
+  "version": "3.15",
   "version_scheme": 0,
-  "workflow_commit": "5d0402123e68e4179e380b6de8d0aadff6015803"
+  "workflow_commit": "129f84d9b3d889fbc54ce4b8597405d8f2d14151"
 }
