@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
+  "brew_commit": "72d39354bad5dab5fa47756bbfaa8fecda762cab",
   "cellar": "any",
-  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
+  "core_commit": "da493688742816ea38e5a754760422b8874a78a2",
   "filename": "tesseract--5.5.5.sequoia.bottle.tar.gz",
   "formula_sha256": "7c6223ecc368f8ed42e96cd3829e6c6a5bfaa8243af1529cbc937308f4618db9",
   "license": "Apache-2.0",
   "name": "tesseract",
   "pkg_version": "5.5.5",
   "recipe_sha256": "6628dc5d146dba3890f547ca1911937cb8773a0b330ed4e28c310e74e5c80a5b",
-  "release": "intel-50359716523-1-tesseract",
+  "release": "intel-50526540193-1-tesseract",
   "revision": 0,
-  "run_id": "50359716523",
+  "run_id": "50526540193",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -49,9 +49,9 @@
       "pkg_version": "6.1.3"
     },
     {
-      "formula_sha256": "fca8aea6df4ac62e133eebc6d1d62d83e53a22d3074b153839dcebafc848e086",
+      "formula_sha256": "19673078757f0ea27b381bd0d5c548177dcacdb6e3e475909653de4b907036d0",
       "name": "glib",
-      "pkg_version": "2.90.2"
+      "pkg_version": "2.90.3"
     },
     {
       "formula_sha256": "b419fbbeeb3ea3fd5dc84b1a4710ffa2a25a0fb3f33bc414c2f86cd03fb38624",
@@ -205,15 +205,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "8d66aef9fb85380786194253c941fc86d78c80e55ebd3de1df39316df0f89473",
-  "size": 10514489,
+  "sha256": "394d6eb297ae41000c96bee84b8acd76673c07de214a0200f1874025c45ada51",
+  "size": 10514479,
   "source": {
     "filename": "tesseract--5.5.5.sources.tar.gz",
-    "sha256": "3380ebf176297cace5cdcc841ea9a2337c587e12cd82b068c22cb37c690a2400",
-    "size": 8360735
+    "sha256": "665a6e15610bb75c5d36545f9ca57562bdef427c1e549fe568610af013ff975a",
+    "size": 8360740
   },
   "tag": "sequoia",
   "version": "5.5.5",
   "version_scheme": 0,
-  "workflow_commit": "8e4390ba894e8a6e358bf53bc70302a1fb8d655f"
+  "workflow_commit": "7b063bacaae26eaeb0e8311edaa88e491b7b66c3"
 }
