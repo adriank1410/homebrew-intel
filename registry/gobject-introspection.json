@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9e3fd9862107e439bf3ea5d6e41f461fb2aa81c4",
+  "brew_commit": "72d39354bad5dab5fa47756bbfaa8fecda762cab",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "f805fc31c6078f817ead4041827efac6dad41e39",
+  "core_commit": "da493688742816ea38e5a754760422b8874a78a2",
   "filename": "gobject-introspection--1.86.0_6.sequoia.bottle.tar.gz",
   "formula_sha256": "c484d952ddd73bcef94e04af6439d15e06821e0477b3ebafeac45ebafef07784",
   "license": {
@@ -15,9 +15,9 @@
   "name": "gobject-introspection",
   "pkg_version": "1.86.0_6",
   "recipe_sha256": "25fce5bde4b9cc00466453fd3d7c292492667ce4c8e4325151c30e6642e3e5fc",
-  "release": "intel-49098761477-1-gobject-introspection",
+  "release": "intel-50509339073-1-gobject-introspection",
   "revision": 6,
-  "run_id": "49098761477",
+  "run_id": "50509339073",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -50,9 +50,9 @@
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "fca8aea6df4ac62e133eebc6d1d62d83e53a22d3074b153839dcebafc848e086",
+      "formula_sha256": "19673078757f0ea27b381bd0d5c548177dcacdb6e3e475909653de4b907036d0",
       "name": "glib",
-      "pkg_version": "2.90.2"
+      "pkg_version": "2.90.3"
     },
     {
       "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
@@ -166,15 +166,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "091b6d3ce07b238a20b9a357bc15e0eee03c56faf017b1353092e1cfaef70a7d",
-  "size": 1373003,
+  "sha256": "f456b20ddd4ea5dc89012ed2556bd6207a24aa30b5fd2140b013103254122955",
+  "size": 1372902,
   "source": {
     "filename": "gobject-introspection--1.86.0_6.sources.tar.gz",
-    "sha256": "b90374766231170b028a3f941250dd215cb1748befdab9f795169db7f5eb2934",
-    "size": 3405190
+    "sha256": "fd958f805f6f0e75a259e5ada7c11660ad55e088919372a6209856b4038c177e",
+    "size": 3405197
   },
   "tag": "sequoia",
   "version": "1.86.0",
   "version_scheme": 0,
-  "workflow_commit": "552f3e47bf01270b14d8504a1486eb29de433cff"
+  "workflow_commit": "3af0ae5993f93e05fbfc089f1036b349a2ec2580"
 }
