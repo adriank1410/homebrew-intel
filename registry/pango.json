@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9e3fd9862107e439bf3ea5d6e41f461fb2aa81c4",
+  "brew_commit": "72d39354bad5dab5fa47756bbfaa8fecda762cab",
   "cellar": "any",
-  "core_commit": "f805fc31c6078f817ead4041827efac6dad41e39",
+  "core_commit": "da493688742816ea38e5a754760422b8874a78a2",
   "filename": "pango--1.59.0.sequoia.bottle.tar.gz",
   "formula_sha256": "ad53f45636d63cc30780d1202c3d6a66806e738db0e2ed3fedee33631d51ab25",
   "license": "LGPL-2.0-or-later",
   "name": "pango",
   "pkg_version": "1.59.0",
   "recipe_sha256": "25d7f1275896fa8482e4c70feed86a618c487eb43d959fd55be7e58029196787",
-  "release": "intel-49109242039-1-pango",
+  "release": "intel-50517621900-1-pango",
   "revision": 0,
-  "run_id": "49109242039",
+  "run_id": "50517621900",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -44,9 +44,9 @@
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "fca8aea6df4ac62e133eebc6d1d62d83e53a22d3074b153839dcebafc848e086",
+      "formula_sha256": "19673078757f0ea27b381bd0d5c548177dcacdb6e3e475909653de4b907036d0",
       "name": "glib",
-      "pkg_version": "2.90.2"
+      "pkg_version": "2.90.3"
     },
     {
       "formula_sha256": "b419fbbeeb3ea3fd5dc84b1a4710ffa2a25a0fb3f33bc414c2f86cd03fb38624",
@@ -140,15 +140,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "13837e057af18e31ceb4b219075cfb707aebc6f41ae694e49ea2bf716f76dec3",
-  "size": 902297,
+  "sha256": "5d4f6029f5f76779b446ec278a353875f0f0e0d91f69b64efa857e7258fc9c46",
+  "size": 902338,
   "source": {
     "filename": "pango--1.59.0.sources.tar.gz",
-    "sha256": "2b59c79a550ae40a273e82664a3d2dffb242ce75603f89db6d0b423477317355",
-    "size": 1949109
+    "sha256": "73f00080a63457c99ee8baf9a2aceca59f6e02eb6f7723c1683a4b4c9de7b2d1",
+    "size": 1949106
   },
   "tag": "sequoia",
   "version": "1.59.0",
   "version_scheme": 0,
-  "workflow_commit": "1b2f0277660bdd6a3832b9397c4785d6b8b353bd"
+  "workflow_commit": "7c380c2503c4b8c6dd5f5c3fd33956c4e622d89d"
 }

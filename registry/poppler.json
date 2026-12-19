@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "16317aa35d83d63c3a96381bccda31750b422a97",
+  "brew_commit": "72d39354bad5dab5fa47756bbfaa8fecda762cab",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "6bb186fb2959410556217fe51f4a4ad941bf45d4",
+  "core_commit": "da493688742816ea38e5a754760422b8874a78a2",
   "filename": "poppler--26.12.0.sequoia.bottle.tar.gz",
   "formula_sha256": "b0f1605ef67f7af04d579f4df163f92360100272fbf936e01d6d7ff1ea9b44af",
   "license": {
@@ -14,9 +14,9 @@
   "name": "poppler",
   "pkg_version": "26.12.0",
   "recipe_sha256": "85e635566693837ed1c5959ec3bfe6d5c9148cf0923d8d6da89acc27721f84b8",
-  "release": "intel-50404533504-1-poppler",
+  "release": "intel-50517621900-1-poppler",
   "revision": 0,
-  "run_id": "50404533504",
+  "run_id": "50517621900",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -54,9 +54,9 @@
       "pkg_version": "6.1.3"
     },
     {
-      "formula_sha256": "fca8aea6df4ac62e133eebc6d1d62d83e53a22d3074b153839dcebafc848e086",
+      "formula_sha256": "19673078757f0ea27b381bd0d5c548177dcacdb6e3e475909653de4b907036d0",
       "name": "glib",
-      "pkg_version": "2.90.2"
+      "pkg_version": "2.90.3"
     },
     {
       "formula_sha256": "43e9e89b184b05a01a54d9782a448ec5555e5bf867a5ecfd4b71a6774e1abdbe",
@@ -275,15 +275,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "949fa80ceab3b91ebb52abd07ffa2244db64a5dc22adeb6fff8bf4bef62406bc",
-  "size": 10054904,
+  "sha256": "74c5221fe67331beea34211ea582c2977e8d8176213637ccc964ff7d049fac17",
+  "size": 10054911,
   "source": {
     "filename": "poppler--26.12.0.sources.tar.gz",
-    "sha256": "42a7c66b3610d74bf9fa7b137d606b891243a2256117f6acf3c733fd368306f9",
+    "sha256": "e646dac758076ace60a7f03418d3eedc80f0e22928abf4a0d9190f560c4daa62",
     "size": 6511430
   },
   "tag": "sequoia",
   "version": "26.12.0",
   "version_scheme": 0,
-  "workflow_commit": "7fd14531e31bcaa563a84e461ee38cccf208c546"
+  "workflow_commit": "7c380c2503c4b8c6dd5f5c3fd33956c4e622d89d"
 }
