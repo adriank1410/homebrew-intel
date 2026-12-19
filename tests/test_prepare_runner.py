@@ -113,6 +113,52 @@ class FrameworkPythonLinkTests(unittest.TestCase):
             self.assertEqual((bin_dir / "dotnet-file").read_text(), "keep")
 
 
+class RunnerLibLinkTests(unittest.TestCase):
+    def test_moves_runner_tcl_tk_links_through_opt_and_keeps_homebrew_links(self):
+        # actions/runner-images#11074 links these through `brew --prefix`.
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            lib_dir = root / "usr/local/lib"
+            opt = root / "usr/local/opt"
+            backup = root / "backup"
+            lib_dir.mkdir(parents=True)
+            backup.mkdir()
+            (lib_dir / "libtcl8.6.dylib").symlink_to(opt / "tcl-tk@8/lib/libtcl8.6.dylib")
+            (lib_dir / "libtk8.6.dylib").symlink_to(
+                os.path.relpath(opt / "tcl-tk@8/lib/libtk8.6.dylib", lib_dir))
+            (lib_dir / "libz.dylib").symlink_to("../Cellar/zlib/1.3.1/lib/libz.dylib")
+            (lib_dir / "opt-itself").symlink_to(opt)
+            (lib_dir / "plain.a").write_text("keep")
+            (lib_dir / "pkgconfig").mkdir()
+
+            moved = links.quarantine_opt_links(lib_dir, backup, opt_root=opt)
+
+            self.assertEqual(moved, ["libtcl8.6.dylib", "libtk8.6.dylib"])
+            self.assertEqual({path.name for path in lib_dir.iterdir()},
+                             {"libz.dylib", "opt-itself", "plain.a", "pkgconfig"})
+            for name in moved:
+                self.assertTrue((backup / "runner-lib-links" / name).is_symlink())
+
+    def test_missing_lib_dir_and_existing_backup_entries(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            opt = root / "opt"
+            backup = root / "backup"
+            backup.mkdir()
+            self.assertEqual(links.quarantine_opt_links(
+                root / "missing", backup, opt_root=opt), [])
+            lib_dir = root / "lib"
+            lib_dir.mkdir()
+            (lib_dir / "libtcl8.6.dylib").symlink_to(opt / "tcl-tk@8/lib/libtcl8.6.dylib")
+            destination = backup / "runner-lib-links"
+            destination.mkdir()
+            (destination / "libtcl8.6.dylib").symlink_to("original")
+            with self.assertRaisesRegex(links.Error, "backup destination exists"):
+                links.quarantine_opt_links(lib_dir, backup, opt_root=opt)
+            self.assertTrue((lib_dir / "libtcl8.6.dylib").is_symlink())
+            self.assertEqual(os.readlink(destination / "libtcl8.6.dylib"), "original")
+
+
 class FetchRetryTests(unittest.TestCase):
     def test_retries_then_succeeds_and_bounds_permanent_failure(self):
         helper = ROOT / "scripts/retry-fetch.sh"
