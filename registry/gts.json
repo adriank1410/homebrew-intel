@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
+  "brew_commit": "72d39354bad5dab5fa47756bbfaa8fecda762cab",
   "cellar": "any",
-  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
+  "core_commit": "da493688742816ea38e5a754760422b8874a78a2",
   "filename": "gts--0.7.6_4.sequoia.bottle.tar.gz",
   "formula_sha256": "cf19f9526997986cfe67b6e64765ee14e29c97f8ddcd903ac20b12d55595d342",
   "license": "LGPL-2.0-or-later",
   "name": "gts",
   "pkg_version": "0.7.6_4",
   "recipe_sha256": "018ef6238ed29972628b043e1b8db765b36921bc7b7b7358ed9a90de931a01b6",
-  "release": "intel-50321174082-1-gts",
+  "release": "intel-50503064462-1-gts",
   "revision": 4,
-  "run_id": "50321174082",
+  "run_id": "50503064462",
   "runtime_dependencies": [
     {
       "formula_sha256": "986b3428f770ba24979581b182aa391504faa86ac8830317fb725faef6b1a05a",
@@ -24,9 +24,9 @@
       "pkg_version": "6.1.3"
     },
     {
-      "formula_sha256": "fca8aea6df4ac62e133eebc6d1d62d83e53a22d3074b153839dcebafc848e086",
+      "formula_sha256": "19673078757f0ea27b381bd0d5c548177dcacdb6e3e475909653de4b907036d0",
       "name": "glib",
-      "pkg_version": "2.90.2"
+      "pkg_version": "2.90.3"
     },
     {
       "formula_sha256": "0c8404eaa409c9037a97c593ec80a52dddec1fffb5e24584e8105c739821a97a",
@@ -90,15 +90,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "5e64124378580393bc33a3ef9fb3639ce195bf02c47795dac4324f163172a2a0",
+  "sha256": "a40bddd96588d7b3898a588d3724e760f677cabee05aefd00a64e9e726ed3b8b",
   "size": 431594,
   "source": {
     "filename": "gts--0.7.6_4.sources.tar.gz",
-    "sha256": "46487f245edc9f3e013f745651df62aa2d5b8bd97fb8de0c2ef30773750e6010",
-    "size": 959684
+    "sha256": "6221767bd6a262e2e408bb3e8e435c66d02c507821def488152109a181ecfcbe",
+    "size": 959690
   },
   "tag": "sequoia",
   "version": "0.7.6",
   "version_scheme": 0,
-  "workflow_commit": "73c627835eb7a82aead02ba11af1ce7330de13a8"
+  "workflow_commit": "5a28895c2c6f0f1b3fd34bb46afae769f95ffe11"
 }
