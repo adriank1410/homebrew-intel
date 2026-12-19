@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9e3fd9862107e439bf3ea5d6e41f461fb2aa81c4",
+  "brew_commit": "72d39354bad5dab5fa47756bbfaa8fecda762cab",
   "cellar": "any",
-  "core_commit": "b7a648dbf389a5d86d537ef77989cc2fa63b7a9e",
+  "core_commit": "da493688742816ea38e5a754760422b8874a78a2",
   "filename": "py3cairo--1.29.2_1.sequoia.bottle.tar.gz",
   "formula_sha256": "659055e849f906f758cf2c73585125ad742c747a3c4a6a7dbb41914d42a00391",
   "license": {
@@ -14,9 +14,9 @@
   "name": "py3cairo",
   "pkg_version": "1.29.2_1",
   "recipe_sha256": "7a8e9226ebd1094557e27402acbabae8bdd6c945fee26f49a2a2d2ef2e7ebbb2",
-  "release": "intel-49069852851-1-py3cairo",
+  "release": "intel-50509339073-1-py3cairo",
   "revision": 1,
-  "run_id": "49069852851",
+  "run_id": "50509339073",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -44,9 +44,9 @@
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "fca8aea6df4ac62e133eebc6d1d62d83e53a22d3074b153839dcebafc848e086",
+      "formula_sha256": "19673078757f0ea27b381bd0d5c548177dcacdb6e3e475909653de4b907036d0",
       "name": "glib",
-      "pkg_version": "2.90.2"
+      "pkg_version": "2.90.3"
     },
     {
       "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
@@ -115,15 +115,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "5a141ed61ec26a03e5ea5cd7e546958ac8f7b2685f8096190c82c576424e984d",
-  "size": 257889,
+  "sha256": "d62e178c1a5f22697cccb861bba1a86e1b620a54403dfc5606efef38367a7dc3",
+  "size": 257857,
   "source": {
     "filename": "py3cairo--1.29.2_1.sources.tar.gz",
-    "sha256": "94ce02aea50cd1ebc0d86a51212aee1e098dca61fe954a9e5bde3431b8c2745a",
-    "size": 688427
+    "sha256": "e130acdbe9bd3ff8c567741cb658eb43999bb6e22144efc52d87fcc9b9291fe9",
+    "size": 688434
   },
   "tag": "sequoia",
   "version": "1.29.2",
   "version_scheme": 0,
-  "workflow_commit": "709ec427d1cd23e4e5ee0cee10c3759706574313"
+  "workflow_commit": "3af0ae5993f93e05fbfc089f1036b349a2ec2580"
 }
