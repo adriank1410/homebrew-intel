@@ -1,0 +1,46 @@
+{
+  "arch": "x86_64",
+  "brew_commit": "72d39354bad5dab5fa47756bbfaa8fecda762cab",
+  "cellar": "/usr/local/Cellar",
+  "core_commit": "322f69ced1f9db56ad8f573c87e24e0d740b1adb",
+  "filename": "zsh--5.9.3.sequoia.bottle.tar.gz",
+  "formula_sha256": "6e3ede3e88914ac659eb79eaa484cc5f4909e7328c0b33a3e8575488d4dc10ea",
+  "license": {
+    "all_of": [
+      "MIT-Modern-Variant",
+      "GPL-2.0-only",
+      "GPL-2.0-or-later",
+      "ISC"
+    ]
+  },
+  "name": "zsh",
+  "pkg_version": "5.9.3",
+  "recipe_sha256": "ec329eac9620bfc6c2a67b9a55466d446858301dcc43f0864228165c1fe0da83",
+  "release": "intel-50446785862-1-zsh",
+  "revision": 0,
+  "run_id": "50446785862",
+  "runtime_dependencies": [
+    {
+      "formula_sha256": "c3d7586f72b7af949e6d0b325a4f71e3fbda057cbfe10fb8ed9175eb4fc23b81",
+      "name": "ncurses",
+      "pkg_version": "6.6"
+    },
+    {
+      "formula_sha256": "26a9ff2c38c5a3d0c085daffd82378536d8a7fb04fa02b9fa567f39182a8e982",
+      "name": "pcre2",
+      "pkg_version": "10.49"
+    }
+  ],
+  "schema": 1,
+  "sha256": "4a646709bafee3017425f6a4ef2aeab0d349f5ca789a374615ed6cc5bf4140ce",
+  "size": 4159198,
+  "source": {
+    "filename": "zsh--5.9.3.sources.tar.gz",
+    "sha256": "ac0690cfd2bbfae77c39d26112af7f3260794bc96e920858f55fdcf5561d3a86",
+    "size": 6561906
+  },
+  "tag": "sequoia",
+  "version": "5.9.3",
+  "version_scheme": 0,
+  "workflow_commit": "56e68b58c2d8717a80787a24dd98af875794ef28"
+}
