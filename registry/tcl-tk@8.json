@@ -1,0 +1,39 @@
+{
+  "arch": "x86_64",
+  "brew_commit": "16317aa35d83d63c3a96381bccda31750b422a97",
+  "cellar": "/usr/local/Cellar",
+  "core_commit": "6bb186fb2959410556217fe51f4a4ad941bf45d4",
+  "filename": "tcl-tk@8--8.6.19.sequoia.bottle.tar.gz",
+  "formula_sha256": "72ade58d3180e96d46e2b23d9ae26a2b304136d3cfe8e50af51e147913a8b087",
+  "license": "TCL",
+  "name": "tcl-tk@8",
+  "pkg_version": "8.6.19",
+  "recipe_sha256": "14159f86f1226ad9b8f20205fd648234436886bc634f7d9999fb427279534c98",
+  "release": "intel-50423916147-1-tcl-tk-at-8",
+  "revision": 0,
+  "run_id": "50423916147",
+  "runtime_dependencies": [
+    {
+      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
+      "name": "ca-certificates",
+      "pkg_version": "2026-12-03"
+    },
+    {
+      "formula_sha256": "93fbd6f6ff672ac6f0bcbdf8877273f7964a854cd24512002ddb5c4d87745bc6",
+      "name": "openssl@3",
+      "pkg_version": "3.5.10"
+    }
+  ],
+  "schema": 1,
+  "sha256": "5f53dd1f96fbb416ecfd2159de7cf18f76c23f47969d27011d8a0032e4f7759c",
+  "size": 9318384,
+  "source": {
+    "filename": "tcl-tk@8--8.6.19.sources.tar.gz",
+    "sha256": "6e6fef69c407713fa71d1d866d99dc97789b4cfc4e3eae6b3db415128033eabb",
+    "size": 33833556
+  },
+  "tag": "sequoia",
+  "version": "8.6.19",
+  "version_scheme": 0,
+  "workflow_commit": "1964892f5585a40b066a4c508898a2362e850a13"
+}
