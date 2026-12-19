@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "386b59f4a673057c7c34b4b6fa139b48d4720ef0",
+  "brew_commit": "72d39354bad5dab5fa47756bbfaa8fecda762cab",
   "cellar": "any",
-  "core_commit": "193dbdbe498f9ed4ef1ac455a2b50873703da973",
+  "core_commit": "da493688742816ea38e5a754760422b8874a78a2",
   "filename": "pygobject3--3.58.2.sequoia.bottle.tar.gz",
   "formula_sha256": "ae29ef6c6583d695b43669748cd10f4086f7c04531d97378258959508932f4d8",
   "license": "LGPL-2.1-or-later",
   "name": "pygobject3",
   "pkg_version": "3.58.2",
   "recipe_sha256": "f2d45c463d3eb99124d39becbe40123650c9e2e929e7083329135f125bf6fdf0",
-  "release": "intel-49217397970-1-pygobject3",
+  "release": "intel-50512208996-1-pygobject3",
   "revision": 0,
-  "run_id": "49217397970",
+  "run_id": "50512208996",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -44,9 +44,9 @@
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "fca8aea6df4ac62e133eebc6d1d62d83e53a22d3074b153839dcebafc848e086",
+      "formula_sha256": "19673078757f0ea27b381bd0d5c548177dcacdb6e3e475909653de4b907036d0",
       "name": "glib",
-      "pkg_version": "2.90.2"
+      "pkg_version": "2.90.3"
     },
     {
       "formula_sha256": "c484d952ddd73bcef94e04af6439d15e06821e0477b3ebafeac45ebafef07784",
@@ -170,15 +170,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "2662845ac255cb634077f1230cb44a78090b0e81bb7522381eca63e6cfc8ba90",
-  "size": 470293,
+  "sha256": "b17b55aa53a0801f889e899f264d83c18d5c20fc0f1e0d801ea629d5d23ccd89",
+  "size": 470303,
   "source": {
     "filename": "pygobject3--3.58.2.sources.tar.gz",
-    "sha256": "17e7b1de321768ca28d87f0136ec9e982b07759051ab4a465b5560aa7af5b7fd",
-    "size": 1435196
+    "sha256": "94bc286788c0991ff35ad23071bfaae96d66253bf5c1b4985183645f78a04822",
+    "size": 1435185
   },
   "tag": "sequoia",
   "version": "3.58.2",
   "version_scheme": 0,
-  "workflow_commit": "5ade5b593e19df168202ba24a3606049ff280a65"
+  "workflow_commit": "f55802a6685b5a693515047e798d495fb2b341bf"
 }
