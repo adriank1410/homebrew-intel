@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
+  "brew_commit": "72d39354bad5dab5fa47756bbfaa8fecda762cab",
   "cellar": "any",
-  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
+  "core_commit": "da493688742816ea38e5a754760422b8874a78a2",
   "filename": "media-info--26.12.sequoia.bottle.tar.gz",
   "formula_sha256": "fd4fe44d3efc68a6beef14e863a612e55d153cb81ad22116ff7db622ca6a90f2",
   "license": "BSD-2-Clause",
   "name": "media-info",
   "pkg_version": "26.12",
   "recipe_sha256": "322f82bcc7405cbc0af597651922a4c0f04c42cc1a3e77a9803950c3db1e374a",
-  "release": "intel-50359716523-1-media-info",
+  "release": "intel-50509339073-1-media-info",
   "revision": 0,
-  "run_id": "50359716523",
+  "run_id": "50509339073",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -24,9 +24,9 @@
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "fca8aea6df4ac62e133eebc6d1d62d83e53a22d3074b153839dcebafc848e086",
+      "formula_sha256": "19673078757f0ea27b381bd0d5c548177dcacdb6e3e475909653de4b907036d0",
       "name": "glib",
-      "pkg_version": "2.90.2"
+      "pkg_version": "2.90.3"
     },
     {
       "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
@@ -60,15 +60,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "13ea630b2ea2a9bc16e399dbf528621a1a4635a0060bccb244c3778b6dbbf07a",
-  "size": 35167,
+  "sha256": "6d1dfe06b0a9b97959fe85c2badbc30950651c50d9225690933e92e9f00f57b6",
+  "size": 35163,
   "source": {
     "filename": "media-info--26.12.sources.tar.gz",
-    "sha256": "d65ae5202ce68f3c8b7ac3f486043ce87a7990737b17ea6f02cee2f567797284",
-    "size": 16237188
+    "sha256": "63915a52338b2e786713a694c766b4867df96d4833159f0839dd63daf4020cb6",
+    "size": 16237192
   },
   "tag": "sequoia",
   "version": "26.12",
   "version_scheme": 0,
-  "workflow_commit": "8e4390ba894e8a6e358bf53bc70302a1fb8d655f"
+  "workflow_commit": "3af0ae5993f93e05fbfc089f1036b349a2ec2580"
 }
