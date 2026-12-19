@@ -66,6 +66,53 @@ def quarantine_links(bin_dir, backup_dir, *, framework_root=Path(
     return [entry.name for entry in candidates]
 
 
+def quarantine_opt_links(lib_dir, backup_dir, *, opt_root=Path("/usr/local/opt")):
+    """Move links in the prefix's lib that point through Homebrew's opt directory.
+
+    Homebrew links keg files into lib through the Cellar, never through opt, so
+    such a link was made outside Homebrew. The macOS Intel runner images make
+    two for the preinstalled tcl-tk@8 (actions/runner-images#11074:
+    libtcl8.6.dylib and libtk8.6.dylib). They outlive the keg unlinking in
+    prepare-runner.sh, and once tcl-tk@8 is installed again `brew link` stops on
+    them as conflicts (Sequoia Intel bottles run 50404533504).
+    """
+    lib_dir = Path(lib_dir)
+    backup_dir = Path(backup_dir)
+    opt_root = Path(os.path.abspath(str(opt_root)))
+    if backup_dir.is_symlink() or not backup_dir.is_dir():
+        raise Error("Invalid runner backup directory")
+    destination = backup_dir / "runner-lib-links"
+    if destination.is_symlink():
+        raise Error("Invalid runner lib link backup directory")
+    if lib_dir.is_symlink() or not lib_dir.is_dir():
+        return []
+
+    candidates = []
+    for entry in sorted(lib_dir.iterdir(), key=lambda item: item.name):
+        if not entry.is_symlink():
+            continue
+        target = Path(os.readlink(entry))
+        if not target.is_absolute():
+            target = lib_dir / target
+        target = Path(os.path.abspath(str(target)))
+        try:
+            parts = target.relative_to(opt_root).parts
+        except ValueError:
+            continue
+        if len(parts) >= 2:
+            candidates.append(entry)
+
+    for entry in candidates:
+        target = destination / entry.name
+        if target.exists() or target.is_symlink():
+            raise Error(f"Runner lib link backup destination exists: {entry.name}")
+    if candidates:
+        destination.mkdir(exist_ok=True)
+        for entry in candidates:
+            os.rename(entry, destination / entry.name)
+    return [entry.name for entry in candidates]
+
+
 def main():
     try:
         require_ci_runner()
@@ -73,6 +120,8 @@ def main():
             raise Error("Expected runner backup directory")
         moved = quarantine_links(Path("/usr/local/bin"), Path(sys.argv[1]))
         print("Runner tool links retained: " + (", ".join(moved) if moved else "none"))
+        moved = quarantine_opt_links(Path("/usr/local/lib"), Path(sys.argv[1]))
+        print("Runner lib links retained: " + (", ".join(moved) if moved else "none"))
         return 0
     except (Error, OSError, KeyError, ValueError) as exc:
         print(exc, file=sys.stderr)
