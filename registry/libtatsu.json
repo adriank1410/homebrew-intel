@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "844d01722115dce24ae216a637b7820e33ba4be2",
+  "brew_commit": "f629e4d96a56b10d8e2f77ddf1095d03bec35b9f",
   "cellar": "any",
-  "core_commit": "75d975ace1223a19fb79c36262ab891932387716",
-  "filename": "libtatsu--1.1.1.sequoia.bottle.tar.gz",
-  "formula_sha256": "3cac76f5220ba6d16ba83b3c5e0dd10c4254040915a166d741efc5f3264dc2e7",
+  "core_commit": "5207da47a03b07959b6acd2e3667e69ba2b9429e",
+  "filename": "libtatsu--1.2.0.sequoia.bottle.tar.gz",
+  "formula_sha256": "1604de1ad0627efc994ef630af2da89f5477f3afb28e3656c10a5df2b348a469",
   "license": "LGPL-2.1-or-later",
   "name": "libtatsu",
-  "pkg_version": "1.1.1",
-  "recipe_sha256": "c5f01f81bdef5631dec3e33a417e851c81925816e0254bce8caf6248a4a0666d",
-  "release": "intel-48925180425-1-libtatsu",
+  "pkg_version": "1.2.0",
+  "recipe_sha256": "4b1c01c362a80538b038619fb02fb6adb3cd93081545a247fdb21cde81ff79e5",
+  "release": "intel-50626448735-1-libtatsu",
   "revision": 0,
-  "run_id": "48925180425",
+  "run_id": "50626448735",
   "runtime_dependencies": [
     {
       "formula_sha256": "81ac7636de56d697f2845876b5fd79e592d11b0ce764e0c347eac6442c6630ce",
@@ -20,15 +20,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "55e91cd6eed34106b3d69cc260c40a2db32091b1d7e8a8c8f586c5a1f84ef7c3",
-  "size": 47225,
+  "sha256": "4841f256e0d4fcc2b21720f8a3b2d084aeff5c0c203690ae42423714171a0352",
+  "size": 52204,
   "source": {
-    "filename": "libtatsu--1.1.1.sources.tar.gz",
-    "sha256": "9dae7e6122ba3ebc10a2e5cfe09961ce48b4d1ed7eca065112458ac1ae682ff8",
-    "size": 322922
+    "filename": "libtatsu--1.2.0.sources.tar.gz",
+    "sha256": "12323491e282de6361412715e1ba08f8158072efc497587a2aab757af8bc22a4",
+    "size": 327311
   },
   "tag": "sequoia",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "version_scheme": 0,
-  "workflow_commit": "962c7fe4695fc8520ae99ff76c50fdfe383d4c72"
+  "workflow_commit": "b74f1609b50a8e9164fe13b054dff06fe04b229a"
 }
