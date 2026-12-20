@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "844d01722115dce24ae216a637b7820e33ba4be2",
+  "brew_commit": "69cd2e80e7a9b187dfec70c404bb871d07d936de",
   "cellar": "any",
-  "core_commit": "75d975ace1223a19fb79c36262ab891932387716",
-  "filename": "libngtcp2--1.26.0.sequoia.bottle.tar.gz",
-  "formula_sha256": "c3507256956f88039adc72b249a0041ce666e584162ff755ce5e727c2634b40f",
+  "core_commit": "8dd98f88b93b979f35af1b5036e59e8e1146f5a3",
+  "filename": "libngtcp2--1.27.0.sequoia.bottle.tar.gz",
+  "formula_sha256": "4f01397088b71eeafa6504169b656d46ec48c553d010af8b2cd5941673c6f90c",
   "license": "MIT",
   "name": "libngtcp2",
-  "pkg_version": "1.26.0",
-  "recipe_sha256": "1d089745a6705763b43a87fe8638ade54ca497ec45abe27c90567b5e858d01b9",
-  "release": "intel-48918060991-1-libngtcp2",
+  "pkg_version": "1.27.0",
+  "recipe_sha256": "507d5f561f807f37e378a0df011cd680ab67fb49ea8ce14cabcb895ed0f93905",
+  "release": "intel-50674918707-1-libngtcp2",
   "revision": 0,
-  "run_id": "48918060991",
+  "run_id": "50674918707",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -25,15 +25,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "d58368b7728483442787287b92bd9c79aca76e1e01efa8790dcbde2057cf6c22",
-  "size": 439345,
+  "sha256": "21451c1fd9a1e07f247615ea985289abed1f55b6f3765caddad11d5107cb8462",
+  "size": 442234,
   "source": {
-    "filename": "libngtcp2--1.26.0.sources.tar.gz",
-    "sha256": "8d78a3e41812776ee8baa68e8201a0096e85f96ee4c02b7ef8fc7722eb52e631",
-    "size": 740630
+    "filename": "libngtcp2--1.27.0.sources.tar.gz",
+    "sha256": "aa32e345b30a05efc337667a1d5ae4939b3923570745ad7268149924ae5275ff",
+    "size": 751917
   },
   "tag": "sequoia",
-  "version": "1.26.0",
+  "version": "1.27.0",
   "version_scheme": 0,
-  "workflow_commit": "c599bef3aaebbb71c2ea3601fb3efdc1b03bf9c6"
+  "workflow_commit": "432f9a23098bb983aa28ed7415197544517624c0"
 }
