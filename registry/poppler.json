@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "72d39354bad5dab5fa47756bbfaa8fecda762cab",
+  "brew_commit": "f629e4d96a56b10d8e2f77ddf1095d03bec35b9f",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "da493688742816ea38e5a754760422b8874a78a2",
+  "core_commit": "5207da47a03b07959b6acd2e3667e69ba2b9429e",
   "filename": "poppler--26.12.0.sequoia.bottle.tar.gz",
   "formula_sha256": "b0f1605ef67f7af04d579f4df163f92360100272fbf936e01d6d7ff1ea9b44af",
   "license": {
@@ -14,9 +14,9 @@
   "name": "poppler",
   "pkg_version": "26.12.0",
   "recipe_sha256": "85e635566693837ed1c5959ec3bfe6d5c9148cf0923d8d6da89acc27721f84b8",
-  "release": "intel-50517621900-1-poppler",
+  "release": "intel-50648111562-1-poppler",
   "revision": 0,
-  "run_id": "50517621900",
+  "run_id": "50648111562",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -234,9 +234,9 @@
       "pkg_version": "0.26.6"
     },
     {
-      "formula_sha256": "26a9ff2c38c5a3d0c085daffd82378536d8a7fb04fa02b9fa567f39182a8e982",
+      "formula_sha256": "0a71c35a5d5edb6a619b37bcb8557d5f831ab76ded98fc871d3169d74bcedbbf",
       "name": "pcre2",
-      "pkg_version": "10.49"
+      "pkg_version": "10.50"
     },
     {
       "formula_sha256": "70d74fa5fe03d2c264f1d505b7543f73e8472ac1e2eda492c1e3e280a6bdcbc5",
@@ -275,15 +275,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "74c5221fe67331beea34211ea582c2977e8d8176213637ccc964ff7d049fac17",
-  "size": 10054911,
+  "sha256": "e7adf7ebfd3a8c2e765342a84b53562b6625e602ee71b42e3a487e0e17ee54ff",
+  "size": 10054866,
   "source": {
     "filename": "poppler--26.12.0.sources.tar.gz",
-    "sha256": "e646dac758076ace60a7f03418d3eedc80f0e22928abf4a0d9190f560c4daa62",
-    "size": 6511430
+    "sha256": "805a53be836e7f1c957ae56c9d873afd2ed166ce5ef4202369923ff91254404e",
+    "size": 6511433
   },
   "tag": "sequoia",
   "version": "26.12.0",
   "version_scheme": 0,
-  "workflow_commit": "7c380c2503c4b8c6dd5f5c3fd33956c4e622d89d"
+  "workflow_commit": "6af0fe91cf0b3886f71ef1b83bc6b838ac554fbe"
 }
