@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "72d39354bad5dab5fa47756bbfaa8fecda762cab",
+  "brew_commit": "f629e4d96a56b10d8e2f77ddf1095d03bec35b9f",
   "cellar": "any",
-  "core_commit": "da493688742816ea38e5a754760422b8874a78a2",
+  "core_commit": "5207da47a03b07959b6acd2e3667e69ba2b9429e",
   "filename": "qtsvg--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "0eb78b251070ee38c81cdec2235c4cbd1091aced752ab67875bccbcc48ee3e51",
   "license": {
@@ -20,9 +20,9 @@
   "name": "qtsvg",
   "pkg_version": "6.12.1",
   "recipe_sha256": "cfced73b1e12bf354ebb7f20894e6b8ae38ef4b0bf18dfc5a7b81e8fb2292b95",
-  "release": "intel-50526540193-1-qtsvg",
+  "release": "intel-50655589389-1-qtsvg",
   "revision": 0,
-  "run_id": "50526540193",
+  "run_id": "50655589389",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -160,9 +160,9 @@
       "pkg_version": "4.1.1"
     },
     {
-      "formula_sha256": "26a9ff2c38c5a3d0c085daffd82378536d8a7fb04fa02b9fa567f39182a8e982",
+      "formula_sha256": "0a71c35a5d5edb6a619b37bcb8557d5f831ab76ded98fc871d3169d74bcedbbf",
       "name": "pcre2",
-      "pkg_version": "10.49"
+      "pkg_version": "10.50"
     },
     {
       "formula_sha256": "df10c069353232de8b00c464e006cc69c176a834becf853c13cb9f44b932daa7",
@@ -191,15 +191,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "7ebb071f7ccf1fbdd2c3e8c70edf8906f380f5698dd3036e19ee0d6660b98f5e",
-  "size": 320168,
+  "sha256": "c9c4ea3422a2a8576914b7eeee838a47a662ed983fab81ed41d72a74652a8833",
+  "size": 320104,
   "source": {
     "filename": "qtsvg--6.12.1.sources.tar.gz",
-    "sha256": "a62206bb38644611fd740b48aa7674853c41e3cfdf12ca4048986a1255e5d9ed",
-    "size": 2377003
+    "sha256": "31d94b1909396938e5163ef1740d35e12accf967c4693b04d43878597fe53a36",
+    "size": 2377012
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "7b063bacaae26eaeb0e8311edaa88e491b7b66c3"
+  "workflow_commit": "80f39b419fa38570357b782ba7d29ffa72a3dbc0"
 }
