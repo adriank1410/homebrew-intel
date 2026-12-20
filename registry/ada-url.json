@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "844d01722115dce24ae216a637b7820e33ba4be2",
+  "brew_commit": "f629e4d96a56b10d8e2f77ddf1095d03bec35b9f",
   "cellar": "any",
-  "core_commit": "75d975ace1223a19fb79c36262ab891932387716",
-  "filename": "ada-url--4.1.1_1.sequoia.bottle.tar.gz",
-  "formula_sha256": "f199b98d863f09781cc28ae91bd8263ceca7d521af536a9a59e82b31099e54e3",
+  "core_commit": "321fdedd502a9d69f041e5d69687ffe253fb5e22",
+  "filename": "ada-url--4.1.1_2.sequoia.bottle.tar.gz",
+  "formula_sha256": "3f3dc81157d858bc440c8fbf104053c3309236587598fef77525fb0c73e9d8d8",
   "license": {
     "any_of": [
       "Apache-2.0",
@@ -12,11 +12,11 @@
     ]
   },
   "name": "ada-url",
-  "pkg_version": "4.1.1_1",
-  "recipe_sha256": "011df1f8103c2ecc319f608a6db07bb0a0065a897a15c39b69b4597f7b9aceed",
-  "release": "intel-48937522173-1-ada-url",
-  "revision": 1,
-  "run_id": "48937522173",
+  "pkg_version": "4.1.1_2",
+  "recipe_sha256": "55268bc0988264c4c822e0af1b00e535811fd3d2d029bd394880c5ac7de873d9",
+  "release": "intel-50593539459-1-ada-url",
+  "revision": 2,
+  "run_id": "50593539459",
   "runtime_dependencies": [
     {
       "formula_sha256": "0c8fc47244c21ded906f4bc3b35bd6190fce94b25b9b787be892d9cf6a4848e6",
@@ -29,21 +29,21 @@
       "pkg_version": "79.1"
     },
     {
-      "formula_sha256": "2c7152dbb0a77197ec0cf89eff1b11fa8f83fd9e8c0c1c48841c5007ecb87da4",
+      "formula_sha256": "e2ebe731989b941037f6edc449bdfd6fe3e99809ea8edfedb51c7a219d0e02e7",
       "name": "simdutf",
-      "pkg_version": "9.5.1"
+      "pkg_version": "9.6.0"
     }
   ],
   "schema": 1,
-  "sha256": "01765549867f5c571a2dd34eb7c8209c446143b8a8573abd1c2eaabbe45a0251",
-  "size": 435078,
+  "sha256": "f7020de6869c82a10dd1ab6074f4181c6e38f6c125a6fdb9e25f031b531fd404",
+  "size": 435082,
   "source": {
-    "filename": "ada-url--4.1.1_1.sources.tar.gz",
-    "sha256": "ce2755c6fa24d01ae632a34706dc7c6eb78a6080c8b3be1a4b411c0640ccdb0a",
-    "size": 633590
+    "filename": "ada-url--4.1.1_2.sources.tar.gz",
+    "sha256": "09b9df95abbf723c63c42e1a7db7b0453eedc42832a126755a303a386378ddb1",
+    "size": 633564
   },
   "tag": "sequoia",
   "version": "4.1.1",
   "version_scheme": 0,
-  "workflow_commit": "39a29252721852e7ca18a74eef0bed7feeb62341"
+  "workflow_commit": "be3db9acdc50cb919a72d1d770ec40d6006d9b54"
 }

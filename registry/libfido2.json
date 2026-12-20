@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "844d01722115dce24ae216a637b7820e33ba4be2",
+  "brew_commit": "f629e4d96a56b10d8e2f77ddf1095d03bec35b9f",
   "cellar": "any",
-  "core_commit": "75d975ace1223a19fb79c36262ab891932387716",
+  "core_commit": "321fdedd502a9d69f041e5d69687ffe253fb5e22",
   "filename": "libfido2--1.17.0_2.sequoia.bottle.tar.gz",
   "formula_sha256": "4c5e57059cf73c0988b97c4a2ca1cf0b4b79c99a01b7b36c1586d927189e6be5",
   "license": "BSD-2-Clause",
   "name": "libfido2",
   "pkg_version": "1.17.0_2",
   "recipe_sha256": "57ed7ad618204fc9169ad6c5cf8e96dd2849a43e6b84feb9d778958252f7e1d8",
-  "release": "intel-48918060991-1-libfido2",
+  "release": "intel-50593539459-1-libfido2",
   "revision": 2,
-  "run_id": "48918060991",
+  "run_id": "50593539459",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -19,9 +19,9 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "7af2fe33b6ac72f8e3d483ba1940ca31771396b69535d45c2214307eaba75607",
+      "formula_sha256": "67b41f8a98593e9f80369a956e8b0b775d94188ba718a25f53cf9f493660de5b",
       "name": "libcbor",
-      "pkg_version": "0.15.1"
+      "pkg_version": "0.15.2"
     },
     {
       "formula_sha256": "e63f3e21781499456a7be555443f4bc80b6db82f76922ec625f731c767e04b7a",
@@ -30,15 +30,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "cf7337d6e6cb1dd44efcc49332beb632b1c1f5b28530841df37c1507d8c3c2e1",
-  "size": 362770,
+  "sha256": "05d21241efb61b070e64e85991382b5ca8b0bf9fa6e76a25f443f42283fd5dc4",
+  "size": 362796,
   "source": {
     "filename": "libfido2--1.17.0_2.sources.tar.gz",
-    "sha256": "d6a78ae5895200e5462c1d5779bf4105aa6ee40c431f8cacd424424666920b7b",
-    "size": 715722
+    "sha256": "eb2d0b616accbaaa6d38250e6a0a97d085548f40e3aa3ccccd4f7a049eadc0b6",
+    "size": 715719
   },
   "tag": "sequoia",
   "version": "1.17.0",
   "version_scheme": 0,
-  "workflow_commit": "c599bef3aaebbb71c2ea3601fb3efdc1b03bf9c6"
+  "workflow_commit": "be3db9acdc50cb919a72d1d770ec40d6006d9b54"
 }
