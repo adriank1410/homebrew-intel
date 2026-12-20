@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "16317aa35d83d63c3a96381bccda31750b422a97",
+  "brew_commit": "1a1f9ff9f138cfd9426a5892efe92375903b65b5",
   "cellar": "any",
-  "core_commit": "6bb186fb2959410556217fe51f4a4ad941bf45d4",
-  "filename": "fastfetch--2.73.0.sequoia.bottle.tar.gz",
-  "formula_sha256": "02b8ec0854c9ef05903fa99973717fc156b7f39b8323a2876a358a5906654f93",
+  "core_commit": "8380f4442016c3e70f8b15090e57ab48d4d1c9d8",
+  "filename": "fastfetch--2.73.1.sequoia.bottle.tar.gz",
+  "formula_sha256": "4229c31b793c4e8bf8ebfb3c636250744e59fb2f1c6c1735bfd64be1d3ae2d2d",
   "license": "MIT",
   "name": "fastfetch",
-  "pkg_version": "2.73.0",
-  "recipe_sha256": "dacee6eaaf4438815b62c592813a40665fe6c05198ad179926d37acbabb27f1d",
-  "release": "intel-50404533504-1-fastfetch",
+  "pkg_version": "2.73.1",
+  "recipe_sha256": "33098848b1c7944ddbe0e22fcf483603d7052d39ba5e89ada6a4e42055e2b448",
+  "release": "intel-50545548339-1-fastfetch",
   "revision": 0,
-  "run_id": "50404533504",
+  "run_id": "50545548339",
   "runtime_dependencies": [
     {
       "formula_sha256": "9edf7c2ae6ba0f9c2067761ae1a197b0068cb6371194421f4b0f086584bf37ab",
@@ -20,15 +20,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "569fd304e2285eb6e10d756d5c45786044feec9d313f116760417bbf855564e7",
-  "size": 686221,
+  "sha256": "e8b456682d281368c2a00fe0469dd99cfa9dac1eb9d3c16920bd7472064c47b9",
+  "size": 686420,
   "source": {
-    "filename": "fastfetch--2.73.0.sources.tar.gz",
-    "sha256": "4caa50889f82405538d5a3364a6c95a189a21371f55763f86ff4ae666c6fb9ed",
-    "size": 2097806
+    "filename": "fastfetch--2.73.1.sources.tar.gz",
+    "sha256": "e34dcca8c6c1f4ce0d751ac5bf44f7dba2c95966d0a2ad8419c64119e00e5ced",
+    "size": 2100343
   },
   "tag": "sequoia",
-  "version": "2.73.0",
+  "version": "2.73.1",
   "version_scheme": 0,
-  "workflow_commit": "7fd14531e31bcaa563a84e461ee38cccf208c546"
+  "workflow_commit": "ebf9448f223bc34d04d9688223a7159d38af748f"
 }
