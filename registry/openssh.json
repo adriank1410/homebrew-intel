@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
+  "brew_commit": "f629e4d96a56b10d8e2f77ddf1095d03bec35b9f",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
+  "core_commit": "321fdedd502a9d69f041e5d69687ffe253fb5e22",
   "filename": "openssh--10.6p2.sequoia.bottle.tar.gz",
   "formula_sha256": "907bde022b968601a3e362715a537388a7877fbfac7e68a0f0179770289da66f",
   "license": "SSH-OpenSSH",
   "name": "openssh",
   "pkg_version": "10.6p2",
   "recipe_sha256": "63b2b3c76355b783dbc83998cd232411d8707431d0cd751cf816dc60c92acd64",
-  "release": "intel-49009115832-1-openssh",
+  "release": "intel-50596337273-1-openssh",
   "revision": 0,
-  "run_id": "49009115832",
+  "run_id": "50596337273",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -24,9 +24,9 @@
       "pkg_version": "1.9.2_1"
     },
     {
-      "formula_sha256": "7af2fe33b6ac72f8e3d483ba1940ca31771396b69535d45c2214307eaba75607",
+      "formula_sha256": "67b41f8a98593e9f80369a956e8b0b775d94188ba718a25f53cf9f493660de5b",
       "name": "libcbor",
-      "pkg_version": "0.15.1"
+      "pkg_version": "0.15.2"
     },
     {
       "formula_sha256": "4c5e57059cf73c0988b97c4a2ca1cf0b4b79c99a01b7b36c1586d927189e6be5",
@@ -75,15 +75,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "dc4f541d33084fc4021965a15c717472c60a8106cde6477e99b0515540627024",
-  "size": 3284289,
+  "sha256": "49df866cb77d2d6218522a6e861e7e3201b77f7c28a6d0bb69ad58696b63ade5",
+  "size": 3284298,
   "source": {
     "filename": "openssh--10.6p2.sources.tar.gz",
-    "sha256": "f451d452f80648681c8623ed037c3524c681e89610e06f2fe8860b2ee8feed27",
-    "size": 2361761
+    "sha256": "63d94f227df447f0f3c56fbabdfbac7f75d92d79bac5a47a3713f50ff591fecb",
+    "size": 2361750
   },
   "tag": "sequoia",
   "version": "10.6p2",
   "version_scheme": 0,
-  "workflow_commit": "8a3e0bd59f5ea8e2d1d66aa3f795e09ceaeb2021"
+  "workflow_commit": "753b88b71a3ab09055543888b0af90b324c31889"
 }
