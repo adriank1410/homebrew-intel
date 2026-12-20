@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1a1f9ff9f138cfd9426a5892efe92375903b65b5",
+  "brew_commit": "69cd2e80e7a9b187dfec70c404bb871d07d936de",
   "cellar": "any",
-  "core_commit": "8380f4442016c3e70f8b15090e57ab48d4d1c9d8",
+  "core_commit": "8dd98f88b93b979f35af1b5036e59e8e1146f5a3",
   "filename": "qttools--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "10c1bdcd22dec228445857a23e32ddf75f7ba3eba7ab8cbd8f7e4537f1d25f42",
   "license": {
@@ -26,9 +26,9 @@
   "name": "qttools",
   "pkg_version": "6.12.1",
   "recipe_sha256": "ab72e2654babc759ff4a1251830e0732cceee92417fc9ce82ff3ffad68e8ff44",
-  "release": "intel-50545548339-1-qttools",
+  "release": "intel-50674918707-1-qttools",
   "revision": 0,
-  "run_id": "50545548339",
+  "run_id": "50674918707",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -176,9 +176,9 @@
       "pkg_version": "4.1.1"
     },
     {
-      "formula_sha256": "26a9ff2c38c5a3d0c085daffd82378536d8a7fb04fa02b9fa567f39182a8e982",
+      "formula_sha256": "0a71c35a5d5edb6a619b37bcb8557d5f831ab76ded98fc871d3169d74bcedbbf",
       "name": "pcre2",
-      "pkg_version": "10.49"
+      "pkg_version": "10.50"
     },
     {
       "formula_sha256": "df10c069353232de8b00c464e006cc69c176a834becf853c13cb9f44b932daa7",
@@ -217,15 +217,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "d890050985a5f973234c007dee116a4254a7065bc6a9274e969fe77ea7a16d1b",
-  "size": 8100230,
+  "sha256": "c7c330b56feb22edc35b4cdada139bd77289c2ec50dc8c9da5945cbb38a82161",
+  "size": 8100267,
   "source": {
     "filename": "qttools--6.12.1.sources.tar.gz",
-    "sha256": "0236cb31947ef07b01f80cbd58353e2d8bb50a2d8b3a772b131f53b5926779b6",
-    "size": 10999542
+    "sha256": "4df972a70fbba31ad5bb95fe1742eaf53b91d154ca729651bfbc5e127a411cd6",
+    "size": 10999552
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "ebf9448f223bc34d04d9688223a7159d38af748f"
+  "workflow_commit": "432f9a23098bb983aa28ed7415197544517624c0"
 }
