@@ -1,34 +1,94 @@
 {
   "arch": "x86_64",
-  "brew_commit": "844d01722115dce24ae216a637b7820e33ba4be2",
+  "brew_commit": "1a1f9ff9f138cfd9426a5892efe92375903b65b5",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "75d975ace1223a19fb79c36262ab891932387716",
+  "core_commit": "8380f4442016c3e70f8b15090e57ab48d4d1c9d8",
   "filename": "radare2--6.2.6.sequoia.bottle.tar.gz",
-  "formula_sha256": "e9cf81251fa52a9e2b19099a8aa1b076893c9771386a968e01e14fdec5a72ae2",
+  "formula_sha256": "233134db44a9ca48caacffff054439495f9558e303f2a23890840e1a62fc442d",
   "license": "LGPL-3.0-only",
   "name": "radare2",
   "pkg_version": "6.2.6",
-  "recipe_sha256": "c9607dab316dc4bb73c27955294c234b01b0d7b2134324586a01a1ff09af0370",
-  "release": "intel-48925180425-1-radare2",
+  "recipe_sha256": "381faf54211257329aa8359c7c146222e5a0bdcdfc4cbe6ffeba3001f7c605fa",
+  "release": "intel-50544892955-1-radare2",
   "revision": 0,
-  "run_id": "48925180425",
+  "run_id": "50544892955",
   "runtime_dependencies": [
+    {
+      "formula_sha256": "34c253caa512cdf77937204f3e5930b40dc1b941c3f450446cfd6926599c06cc",
+      "name": "capstone",
+      "pkg_version": "5.0.9"
+    },
+    {
+      "formula_sha256": "986b3428f770ba24979581b182aa391504faa86ac8830317fb725faef6b1a05a",
+      "name": "gettext",
+      "pkg_version": "1.0"
+    },
+    {
+      "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
+      "name": "json-c",
+      "pkg_version": "0.19"
+    },
+    {
+      "formula_sha256": "04431e18dbf821a8d3c376bdaa12e14d6b95f60713134997a586e8563f3dac69",
+      "name": "libmagic",
+      "pkg_version": "5.48"
+    },
+    {
+      "formula_sha256": "25282125c2d26985c8021a48b44710911842fc5084e521a303c84126750324a6",
+      "name": "libunistring",
+      "pkg_version": "1.5"
+    },
+    {
+      "formula_sha256": "583ba5f2bb3ca22c361683dacee7c5cdd3ecf1b542428a58a8ed46349316ee9b",
+      "name": "libzip",
+      "pkg_version": "1.12.1"
+    },
+    {
+      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "name": "lz4",
+      "pkg_version": "1.11.1"
+    },
     {
       "formula_sha256": "388d976e852f07940603bd0a51684d93935d3bff8b5c87a1f6dd50ac37efb1d0",
       "name": "pkgconf",
       "pkg_version": "3.0.11"
+    },
+    {
+      "formula_sha256": "59acf826adcd57edec86be434ba00f9c07cd187279634d4497db48acc2665a4a",
+      "name": "xxhash",
+      "pkg_version": "0.8.4"
+    },
+    {
+      "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
+      "name": "xz",
+      "pkg_version": "5.8.5"
+    },
+    {
+      "formula_sha256": "251b593100be783a35c73a2dadc2d95cc70353e0eaa3c06bb58cc2069a59291a",
+      "name": "zstd",
+      "pkg_version": "1.6.0"
+    },
+    {
+      "formula_sha256": "251f0c17fd9939893ffd78071b72eaa284e0c3a28355a3e1465fa3f0d50c731d",
+      "name": "zycore-c",
+      "pkg_version": "1.5.2"
+    },
+    {
+      "formula_sha256": "efb8c9395a6e2f00a160d6a63b68c7a5600d53dd7cceb3262cee96a0fe5f6289",
+      "name": "zydis",
+      "pkg_version": "4.1.1"
     }
   ],
   "schema": 1,
-  "sha256": "c128d7d2cce51ad7b010539d6a6bfbeea7eec84e480a1a7bc046f73240128bb9",
-  "size": 11280188,
+  "sha256": "92b15535364b4215e4ed8c4c91e7d24cfbe59e0fafa6a48a88969ec2df905716",
+  "size": 11851636,
   "source": {
     "filename": "radare2--6.2.6.sources.tar.gz",
-    "sha256": "476285c4227e0a56649631f702d0123ead4c7c7008fb7949540e3feac2c76b78",
-    "size": 12020289
+    "sha256": "0278132feb73fded7c55ae94d68c64469e5ed8fe4ca20b73ad48bfee542cf76d",
+    "size": 13219969
   },
   "tag": "sequoia",
   "version": "6.2.6",
   "version_scheme": 0,
-  "workflow_commit": "962c7fe4695fc8520ae99ff76c50fdfe383d4c72"
+  "workflow_commit": "ebf9448f223bc34d04d9688223a7159d38af748f"
 }
