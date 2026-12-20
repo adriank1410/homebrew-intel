@@ -253,8 +253,10 @@ def _checks_decision(repository: str, head_sha: str) -> tuple[str, int | None]:
         # failed jobs once; a failure on the second attempt needs review.
         run_id = latest.get("id")
         attempt = latest.get("run_attempt", 1)
-        if (isinstance(run_id, int) and not isinstance(run_id, bool) and
-                isinstance(attempt, int) and not isinstance(attempt, bool) and attempt < 2):
+        if (not isinstance(run_id, int) or isinstance(run_id, bool) or
+                not isinstance(attempt, int) or isinstance(attempt, bool)):
+            raise Error("Checks workflow completed with failure and has no valid run identity; manual review required")
+        if attempt < 2:
             return "rerun", run_id
         raise Error("Checks workflow completed with failure after an automatic re-run; manual review required")
     if conclusion in {"timed_out", "action_required"}:
