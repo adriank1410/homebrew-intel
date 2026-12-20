@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
+  "brew_commit": "1a1f9ff9f138cfd9426a5892efe92375903b65b5",
   "cellar": "any",
-  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
+  "core_commit": "8380f4442016c3e70f8b15090e57ab48d4d1c9d8",
   "filename": "qtscxml--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "ed9a0028ebc3067a0e992b61b179708a3be39c4ae198fea5d53c41c07fbaa21e",
   "license": {
@@ -25,9 +25,9 @@
   "name": "qtscxml",
   "pkg_version": "6.12.1",
   "recipe_sha256": "6c5bb6710823caa2dec568fd3abc5d082ddb596fd14e9e61db2c8160d0be14fb",
-  "release": "intel-50321174082-1-qtscxml",
+  "release": "intel-50545548339-1-qtscxml",
   "revision": 0,
-  "run_id": "50321174082",
+  "run_id": "50545548339",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -70,9 +70,9 @@
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "fca8aea6df4ac62e133eebc6d1d62d83e53a22d3074b153839dcebafc848e086",
+      "formula_sha256": "19673078757f0ea27b381bd0d5c548177dcacdb6e3e475909653de4b907036d0",
       "name": "glib",
-      "pkg_version": "2.90.2"
+      "pkg_version": "2.90.3"
     },
     {
       "formula_sha256": "b419fbbeeb3ea3fd5dc84b1a4710ffa2a25a0fb3f33bc414c2f86cd03fb38624",
@@ -206,15 +206,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "2e88d00f2eb0cc0d93706ae17d05fdb0f4abfaa663981fc872e927a0816a0b25",
-  "size": 660137,
+  "sha256": "e53447fa8585d0566529cc2c5f92d6535bb60a9c967612db821c5063d0277a1b",
+  "size": 660115,
   "source": {
     "filename": "qtscxml--6.12.1.sources.tar.gz",
-    "sha256": "cbb3f27fc7c11ae3a162a1ef6d59774fcc552959b8144f17601d0192c9d5ffc5",
-    "size": 592206
+    "sha256": "413253049fbb4cf9b4536eb0a4c932c6ea9fc150f0d8237a37ba23d2f6151d22",
+    "size": 592211
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "73c627835eb7a82aead02ba11af1ce7330de13a8"
+  "workflow_commit": "ebf9448f223bc34d04d9688223a7159d38af748f"
 }
