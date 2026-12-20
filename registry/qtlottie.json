@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
+  "brew_commit": "1a1f9ff9f138cfd9426a5892efe92375903b65b5",
   "cellar": "any",
-  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
+  "core_commit": "8380f4442016c3e70f8b15090e57ab48d4d1c9d8",
   "filename": "qtlottie--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "732fec2788bef793ee6558a0313d0e60571cb11def5428f21a686b0fd479e8f0",
   "license": {
@@ -14,9 +14,9 @@
   "name": "qtlottie",
   "pkg_version": "6.12.1",
   "recipe_sha256": "3d1432d301d7095385e61c60da1c49912a36142e2d2b01fe51012ad736fb13e9",
-  "release": "intel-50359716523-1-qtlottie",
+  "release": "intel-50561922110-1-qtlottie",
   "revision": 0,
-  "run_id": "50359716523",
+  "run_id": "50561922110",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -59,9 +59,9 @@
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "fca8aea6df4ac62e133eebc6d1d62d83e53a22d3074b153839dcebafc848e086",
+      "formula_sha256": "19673078757f0ea27b381bd0d5c548177dcacdb6e3e475909653de4b907036d0",
       "name": "glib",
-      "pkg_version": "2.90.2"
+      "pkg_version": "2.90.3"
     },
     {
       "formula_sha256": "b419fbbeeb3ea3fd5dc84b1a4710ffa2a25a0fb3f33bc414c2f86cd03fb38624",
@@ -200,15 +200,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "e0bd8085e6cb12ea5209d61b6887eb43109e30e25fea63f0e29a1f7a8643af62",
-  "size": 352052,
+  "sha256": "7d6586fe825c766a7f07fde5c8b241a2bb22b75e3cb0eaece790588861b67e53",
+  "size": 352048,
   "source": {
     "filename": "qtlottie--6.12.1.sources.tar.gz",
-    "sha256": "e1a7b89603b69a518db225f7c0f326662c1ef7dea875c0ec06f52a1d22f8b698",
-    "size": 864474
+    "sha256": "994a95141925360222e454cf9b97e2361218e6e35fb7482e800e74d42bd75d7f",
+    "size": 864477
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "8e4390ba894e8a6e358bf53bc70302a1fb8d655f"
+  "workflow_commit": "b7b02ce614e00fcb1f1a37fe39b8fa37552270e7"
 }
