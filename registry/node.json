@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "bd35fb4f8fc91c4eecb9210aa74f875b81eca22a",
+  "brew_commit": "f629e4d96a56b10d8e2f77ddf1095d03bec35b9f",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "c27f1ff2af1ae66399c7488b962f1361bd8e5284",
-  "filename": "node--26.15.1.sequoia.bottle.tar.gz",
-  "formula_sha256": "abf86ebd7f90f26e203ffd7662fbd9bbdcd4e661f5ef0ec0ed60ba37125d9289",
+  "core_commit": "321fdedd502a9d69f041e5d69687ffe253fb5e22",
+  "filename": "node--26.15.1_1.sequoia.bottle.tar.gz",
+  "formula_sha256": "d40e7d2086fba060bce5754ae56e214c54ec5e4ae844c7c94d095c5041ffc125",
   "license": "MIT",
   "name": "node",
-  "pkg_version": "26.15.1",
-  "recipe_sha256": "76e202e3acb01a3a5bdf145f4641f01fd1f61f0251e854b0a03a75aea7ec2c44",
-  "release": "intel-50231891910-1-node",
-  "revision": 0,
-  "run_id": "50231891910",
+  "pkg_version": "26.15.1_1",
+  "recipe_sha256": "062b8da4285348843e9925037cf8708f419c436275d2baf1c257f524e15ac292",
+  "release": "intel-50596337273-1-node",
+  "revision": 1,
+  "run_id": "50596337273",
   "runtime_dependencies": [
     {
       "formula_sha256": "089c2109e8674aab071006a057f93617373fe00607d0b1a171005cbe668c9ccc",
@@ -19,9 +19,9 @@
       "pkg_version": "20260817.0"
     },
     {
-      "formula_sha256": "f199b98d863f09781cc28ae91bd8263ceca7d521af536a9a59e82b31099e54e3",
+      "formula_sha256": "3f3dc81157d858bc440c8fbf104053c3309236587598fef77525fb0c73e9d8d8",
       "name": "ada-url",
-      "pkg_version": "4.1.1_1"
+      "pkg_version": "4.1.1_2"
     },
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -79,9 +79,9 @@
       "pkg_version": "1.11.1"
     },
     {
-      "formula_sha256": "11e402b074ed2e63a6e9944c226c6d79691123ef316c5f2c1005c86f42443922",
+      "formula_sha256": "efec5f6f05cb182e559c188037f4a6fb93a8ce98088608ef88d51e6dc4dfb4f2",
       "name": "merve",
-      "pkg_version": "1.2.3"
+      "pkg_version": "1.2.3_1"
     },
     {
       "formula_sha256": "9141d1c8c9ec60326d510b2733d8bc20706a8f771505c5adbfe0af77ae0542db",
@@ -104,9 +104,9 @@
       "pkg_version": "5.4.1"
     },
     {
-      "formula_sha256": "2c7152dbb0a77197ec0cf89eff1b11fa8f83fd9e8c0c1c48841c5007ecb87da4",
+      "formula_sha256": "e2ebe731989b941037f6edc449bdfd6fe3e99809ea8edfedb51c7a219d0e02e7",
       "name": "simdutf",
-      "pkg_version": "9.5.1"
+      "pkg_version": "9.6.0"
     },
     {
       "formula_sha256": "b63ab8a1baec3db7da45b1854b017f2aec37ba9735200815ad423cae7a3846b7",
@@ -130,15 +130,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "d81220b6521bded13686c373a5795b391c54c5e38ae9b6ba2087dae47991c4af",
-  "size": 21794587,
+  "sha256": "3690f05cb42cb4b2413ce8adaccacf88d81987f18f0d42e7ec3d2e7e2cf386f2",
+  "size": 21794721,
   "source": {
-    "filename": "node--26.15.1.sources.tar.gz",
-    "sha256": "b52b841010802548428d125affd7975fed9059225b5c40c93071cca12d4d9ad8",
-    "size": 66997190
+    "filename": "node--26.15.1_1.sources.tar.gz",
+    "sha256": "323632883219a0169f260eb98916b787ca812a3871d62bf4d532e425cb29d96d",
+    "size": 66997198
   },
   "tag": "sequoia",
   "version": "26.15.1",
   "version_scheme": 0,
-  "workflow_commit": "f143bae281403c28db9f3e535977f525e935edb4"
+  "workflow_commit": "753b88b71a3ab09055543888b0af90b324c31889"
 }
