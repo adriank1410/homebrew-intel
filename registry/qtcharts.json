@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
+  "brew_commit": "1a1f9ff9f138cfd9426a5892efe92375903b65b5",
   "cellar": "any",
-  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
+  "core_commit": "8380f4442016c3e70f8b15090e57ab48d4d1c9d8",
   "filename": "qtcharts--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "e7758d2c75253d082237f16bac339a946d74726fe6f10b0b9999b006f52c8876",
   "license": {
@@ -14,9 +14,9 @@
   "name": "qtcharts",
   "pkg_version": "6.12.1",
   "recipe_sha256": "c8cf3afc937765d14e3de581680193e2f21df194c11a0e4eadc792da3b5911cd",
-  "release": "intel-50321174082-1-qtcharts",
+  "release": "intel-50545548339-1-qtcharts",
   "revision": 0,
-  "run_id": "50321174082",
+  "run_id": "50545548339",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -59,9 +59,9 @@
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "fca8aea6df4ac62e133eebc6d1d62d83e53a22d3074b153839dcebafc848e086",
+      "formula_sha256": "19673078757f0ea27b381bd0d5c548177dcacdb6e3e475909653de4b907036d0",
       "name": "glib",
-      "pkg_version": "2.90.2"
+      "pkg_version": "2.90.3"
     },
     {
       "formula_sha256": "b419fbbeeb3ea3fd5dc84b1a4710ffa2a25a0fb3f33bc414c2f86cd03fb38624",
@@ -195,15 +195,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "ff4158272735f427bc033f3be42e8ed7e3a4e6ba72041ecfe2c1e7f6669ef88d",
-  "size": 976430,
+  "sha256": "4a9fc1a472d1eb740b449504bafd41bdcb6e2af9bdcbd2e22dd38e195478eb98",
+  "size": 976412,
   "source": {
     "filename": "qtcharts--6.12.1.sources.tar.gz",
-    "sha256": "a8792f00b2f16709a1a5b8a5379bffd89e6e26e2d8381ce26249a09ce5585081",
-    "size": 4679936
+    "sha256": "a3789ed12f7b77ea7beafa72b0ceaeb4ed6202d0a320be2ebf859f82c07923f6",
+    "size": 4679927
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "73c627835eb7a82aead02ba11af1ce7330de13a8"
+  "workflow_commit": "ebf9448f223bc34d04d9688223a7159d38af748f"
 }
