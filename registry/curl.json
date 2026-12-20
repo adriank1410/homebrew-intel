@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9e3fd9862107e439bf3ea5d6e41f461fb2aa81c4",
+  "brew_commit": "f629e4d96a56b10d8e2f77ddf1095d03bec35b9f",
   "cellar": "any",
-  "core_commit": "47931290a8a63ac12024b1f46b48e2d239a825ff",
+  "core_commit": "5207da47a03b07959b6acd2e3667e69ba2b9429e",
   "filename": "curl--8.24.0.sequoia.bottle.tar.gz",
   "formula_sha256": "ffa6c14f192862fa4755a8e134c17a557d1a184f99a9316f4c48a93c424b5982",
   "license": "curl",
   "name": "curl",
   "pkg_version": "8.24.0",
   "recipe_sha256": "1fa30c9df4b4396c158cb68d5a736c0ae2d63b6628a8967ebb15d80bfa59a072",
-  "release": "intel-49085754169-1-curl",
+  "release": "intel-50629349251-1-curl",
   "revision": 0,
-  "run_id": "49085754169",
+  "run_id": "50629349251",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -29,9 +29,9 @@
       "pkg_version": "1.71.0"
     },
     {
-      "formula_sha256": "a8f2c0aafd0b94d9db278838a67afda114a7b9ef0baf7e30f561ff93af35a29d",
+      "formula_sha256": "92f1eb881f2daf73df3aadef1a8a5b9ecd46046929c6228dbb24ad32d9aa802d",
       "name": "libnghttp3",
-      "pkg_version": "1.19.0"
+      "pkg_version": "1.20.0"
     },
     {
       "formula_sha256": "c3507256956f88039adc72b249a0041ce666e584162ff755ce5e727c2634b40f",
@@ -70,15 +70,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "5f46bc3a292310cbecac32738b100e7e33d11be9858e74ccc6d63aab26ff24ef",
-  "size": 1747943,
+  "sha256": "1068813356bf29843193dc8694c78b0d862fc21130a90c5d498f45a0e32efe9e",
+  "size": 1747953,
   "source": {
     "filename": "curl--8.24.0.sources.tar.gz",
-    "sha256": "aeccbe1dea09eada85d1539a8be86fa664cd0e0d2cb0336c7f70b4ac93231f12",
-    "size": 3501066
+    "sha256": "90fbfa62129552b1929ae876d5044fb3014e78b16eeb0f4f74c5e882d60f2e85",
+    "size": 3501058
   },
   "tag": "sequoia",
   "version": "8.24.0",
   "version_scheme": 0,
-  "workflow_commit": "faf656a4805206e999bede2d00a2c7df0c259f8f"
+  "workflow_commit": "28ac3be60abbe2facf8757da20e5c1c9343ac17d"
 }
