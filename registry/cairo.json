@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "72d39354bad5dab5fa47756bbfaa8fecda762cab",
+  "brew_commit": "f629e4d96a56b10d8e2f77ddf1095d03bec35b9f",
   "cellar": "any",
-  "core_commit": "da493688742816ea38e5a754760422b8874a78a2",
+  "core_commit": "5207da47a03b07959b6acd2e3667e69ba2b9429e",
   "filename": "cairo--1.18.6.sequoia.bottle.tar.gz",
   "formula_sha256": "d57150d557e94b3c991b00b1c04505cb3f8fde220d19f9b49700da09d47a73ff",
   "license": {
@@ -14,9 +14,9 @@
   "name": "cairo",
   "pkg_version": "1.18.6",
   "recipe_sha256": "31a78b5281a972ebb2384541828caf9b121e5582c4620ebdef77e1419f0c61f1",
-  "release": "intel-50503064462-1-cairo",
+  "release": "intel-50634239590-1-cairo",
   "revision": 0,
-  "run_id": "50503064462",
+  "run_id": "50634239590",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -94,9 +94,9 @@
       "pkg_version": "2.10"
     },
     {
-      "formula_sha256": "26a9ff2c38c5a3d0c085daffd82378536d8a7fb04fa02b9fa567f39182a8e982",
+      "formula_sha256": "0a71c35a5d5edb6a619b37bcb8557d5f831ab76ded98fc871d3169d74bcedbbf",
       "name": "pcre2",
-      "pkg_version": "10.49"
+      "pkg_version": "10.50"
     },
     {
       "formula_sha256": "df10c069353232de8b00c464e006cc69c176a834becf853c13cb9f44b932daa7",
@@ -110,15 +110,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "7492e59c8f94cf1cc4829c9998573a651dbde2056947e06b2db218bc9eef6d6f",
-  "size": 1648636,
+  "sha256": "d8819148b1424983109fb4e4fc2a778e3d016748ecdff492a323bc250095d721",
+  "size": 1648651,
   "source": {
     "filename": "cairo--1.18.6.sources.tar.gz",
-    "sha256": "343f263dc6e2ad8c554057a9537a7121ea4fde22d2d35850b715185f400014fb",
-    "size": 32764208
+    "sha256": "cbf07ee1af0f5ab0958d80499c492c399768c3f76d7b861628ff4fb3b537ec87",
+    "size": 32764201
   },
   "tag": "sequoia",
   "version": "1.18.6",
   "version_scheme": 0,
-  "workflow_commit": "5a28895c2c6f0f1b3fd34bb46afae769f95ffe11"
+  "workflow_commit": "3534bf987cdbbb09403ac674e717571ef9802692"
 }
