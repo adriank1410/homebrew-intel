@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "844d01722115dce24ae216a637b7820e33ba4be2",
+  "brew_commit": "69cd2e80e7a9b187dfec70c404bb871d07d936de",
   "cellar": "any",
-  "core_commit": "75d975ace1223a19fb79c36262ab891932387716",
-  "filename": "libopenmpt--0.8.10.sequoia.bottle.tar.gz",
-  "formula_sha256": "66c403d341687e2ad3724efded8414150d776598fe2bbbbec5cdf12838459f7a",
+  "core_commit": "8dd98f88b93b979f35af1b5036e59e8e1146f5a3",
+  "filename": "libopenmpt--0.8.11.sequoia.bottle.tar.gz",
+  "formula_sha256": "35296150bf19b30fb80bbabcdbab15df083b0f3099a6abe4247248f40d378030",
   "license": "BSD-3-Clause",
   "name": "libopenmpt",
-  "pkg_version": "0.8.10",
-  "recipe_sha256": "e0c86cbd00652300068e2daad6442f0b5190bb371348c426d9aa19b3243f4636",
-  "release": "intel-48925180425-1-libopenmpt",
+  "pkg_version": "0.8.11",
+  "recipe_sha256": "2bfd98ecff735936352a0badb2632bb624dc239cca9d0b569e38a02963f4d757",
+  "release": "intel-50674918707-1-libopenmpt",
   "revision": 0,
-  "run_id": "48925180425",
+  "run_id": "50674918707",
   "runtime_dependencies": [
     {
       "formula_sha256": "7cd92b0a50b9c2e2d803c676d9745f86ee644f31ad9fb748e4205bf9c32ca163",
@@ -55,15 +55,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "b5772c0f202483c2ec252207170a33f7eae43a7ad7ffed4d02fbedbc46b6cbef",
-  "size": 2946163,
+  "sha256": "c609c49009b572d7f080c279f8c39ad451b6001fc95e8c881378d3ede188a5b4",
+  "size": 2947788,
   "source": {
-    "filename": "libopenmpt--0.8.10.sources.tar.gz",
-    "sha256": "7b0004f3e89dd0ab7a429e754c938bb7118db34515a5c2cd5d9d151c10316080",
-    "size": 2040171
+    "filename": "libopenmpt--0.8.11.sources.tar.gz",
+    "sha256": "74f5b4d3e769f889099a072438e4357dff621560aef1b389dd70c3a062cf9839",
+    "size": 2045028
   },
   "tag": "sequoia",
-  "version": "0.8.10",
+  "version": "0.8.11",
   "version_scheme": 0,
-  "workflow_commit": "962c7fe4695fc8520ae99ff76c50fdfe383d4c72"
+  "workflow_commit": "432f9a23098bb983aa28ed7415197544517624c0"
 }
