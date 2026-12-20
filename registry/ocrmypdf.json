@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1a1f9ff9f138cfd9426a5892efe92375903b65b5",
+  "brew_commit": "f629e4d96a56b10d8e2f77ddf1095d03bec35b9f",
   "cellar": "any",
-  "core_commit": "8380f4442016c3e70f8b15090e57ab48d4d1c9d8",
+  "core_commit": "321fdedd502a9d69f041e5d69687ffe253fb5e22",
   "filename": "ocrmypdf--17.15.1.sequoia.bottle.tar.gz",
   "formula_sha256": "842ffadd209bf734a741f75878d8e35e5516c7ff1445f0b45efcc8538b0936b3",
   "license": "MPL-2.0",
   "name": "ocrmypdf",
   "pkg_version": "17.15.1",
   "recipe_sha256": "987761770f049774db3767e8f3d2b64151f7654443bb7348d399a48b13fa4f5a",
-  "release": "intel-50545548339-1-ocrmypdf",
+  "release": "intel-50596337273-1-ocrmypdf",
   "revision": 0,
-  "run_id": "50545548339",
+  "run_id": "50596337273",
   "runtime_dependencies": [
     {
       "formula_sha256": "7e8cab4ee52f9731282d51a697c91b548d37c9f58b61d2eed53a69b8391d6c60",
@@ -364,9 +364,9 @@
       "pkg_version": "4.3.0"
     },
     {
-      "formula_sha256": "7c6223ecc368f8ed42e96cd3829e6c6a5bfaa8243af1529cbc937308f4618db9",
+      "formula_sha256": "b5f5058caf0afa10c0d4fb0757d98b1723f54dc160b6c0a09bc35a1fe102b2e2",
       "name": "tesseract",
-      "pkg_version": "5.5.5"
+      "pkg_version": "5.5.6"
     },
     {
       "formula_sha256": "2a086fd67336c26f7a03c4fb61b40c61ee9a053fae0820ce70759a8c507fcbbe",
@@ -405,15 +405,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "5173e590f5ef3cdb9528c8a3998c56576279e3e1298f46303f380e345aca548e",
-  "size": 18336158,
+  "sha256": "8fabca38dfdcc71bac495068825a0d0d1354330306d93e7dd878df6765bf5231",
+  "size": 18336444,
   "source": {
     "filename": "ocrmypdf--17.15.1.sources.tar.gz",
-    "sha256": "eda56e2b00197a4c5fa1e6ade1317994019c7b1ea9d7af5c4e6947da21f77545",
-    "size": 82545305
+    "sha256": "e09f3b7798dd11c7b355dd63d3329bc4ec761e12c6b5a6d5e1a46e3da624158c",
+    "size": 82545295
   },
   "tag": "sequoia",
   "version": "17.15.1",
   "version_scheme": 0,
-  "workflow_commit": "ebf9448f223bc34d04d9688223a7159d38af748f"
+  "workflow_commit": "753b88b71a3ab09055543888b0af90b324c31889"
 }
