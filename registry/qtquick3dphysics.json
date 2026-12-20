@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
+  "brew_commit": "1a1f9ff9f138cfd9426a5892efe92375903b65b5",
   "cellar": "any",
-  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
+  "core_commit": "8380f4442016c3e70f8b15090e57ab48d4d1c9d8",
   "filename": "qtquick3dphysics--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "5173d0457f586390d7647efca0fd36b6e51ba76c9bd37157bc6509d821ae0d38",
   "license": {
@@ -19,9 +19,9 @@
   "name": "qtquick3dphysics",
   "pkg_version": "6.12.1",
   "recipe_sha256": "715653c1ea3bc184213e400b454aee9f138d1025d39a110797f1f09764c6cb12",
-  "release": "intel-50375385808-1-qtquick3dphysics",
+  "release": "intel-50569214556-1-qtquick3dphysics",
   "revision": 0,
-  "run_id": "50375385808",
+  "run_id": "50569214556",
   "runtime_dependencies": [
     {
       "formula_sha256": "694cf9a6a8a36b0244afce282d6309b3308d1d2abc876ebb0c7eec52c292ed4c",
@@ -69,9 +69,9 @@
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "fca8aea6df4ac62e133eebc6d1d62d83e53a22d3074b153839dcebafc848e086",
+      "formula_sha256": "19673078757f0ea27b381bd0d5c548177dcacdb6e3e475909653de4b907036d0",
       "name": "glib",
-      "pkg_version": "2.90.2"
+      "pkg_version": "2.90.3"
     },
     {
       "formula_sha256": "b419fbbeeb3ea3fd5dc84b1a4710ffa2a25a0fb3f33bc414c2f86cd03fb38624",
@@ -220,15 +220,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "0a258192e964854a062bada43f5b2134bb02941280094f80e973c2164dae5e03",
-  "size": 5071471,
+  "sha256": "77b5df2e2d2f646aac833b7c71be8d19d2d0ba2f09a26ff663bfc0374443bc1b",
+  "size": 5071479,
   "source": {
     "filename": "qtquick3dphysics--6.12.1.sources.tar.gz",
-    "sha256": "27b7c27da9ef3861c0b9341acc125cc2b0c016bbe4a6270e4e14f0afb2359400",
-    "size": 4750021
+    "sha256": "d0eb968904ed5e49436766e3e4115b2d7256dfc437b69f86b91cb183b1f3a3a2",
+    "size": 4750023
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "4025c88747f6d374680c567123eb185a96e78f17"
+  "workflow_commit": "15ff7f8d2720d6913f4dcee5e37964ef162e8e5b"
 }
