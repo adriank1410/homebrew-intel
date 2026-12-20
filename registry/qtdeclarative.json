@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1a1f9ff9f138cfd9426a5892efe92375903b65b5",
+  "brew_commit": "f629e4d96a56b10d8e2f77ddf1095d03bec35b9f",
   "cellar": "any",
-  "core_commit": "8380f4442016c3e70f8b15090e57ab48d4d1c9d8",
+  "core_commit": "5207da47a03b07959b6acd2e3667e69ba2b9429e",
   "filename": "qtdeclarative--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "1f798bbc30585882c2e95feaa25190a74e8158d8bdaae9d73f64c0d5ea2a2847",
   "license": {
@@ -26,9 +26,9 @@
   "name": "qtdeclarative",
   "pkg_version": "6.12.1",
   "recipe_sha256": "2ca6846be1863de6b90c237ecd56070462ccd779751b1f621512d198cc70417d",
-  "release": "intel-50544892955-1-qtdeclarative",
+  "release": "intel-50662277915-1-qtdeclarative",
   "revision": 0,
-  "run_id": "50544892955",
+  "run_id": "50662277915",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -166,9 +166,9 @@
       "pkg_version": "4.1.1"
     },
     {
-      "formula_sha256": "26a9ff2c38c5a3d0c085daffd82378536d8a7fb04fa02b9fa567f39182a8e982",
+      "formula_sha256": "0a71c35a5d5edb6a619b37bcb8557d5f831ab76ded98fc871d3169d74bcedbbf",
       "name": "pcre2",
-      "pkg_version": "10.49"
+      "pkg_version": "10.50"
     },
     {
       "formula_sha256": "df10c069353232de8b00c464e006cc69c176a834becf853c13cb9f44b932daa7",
@@ -202,15 +202,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "8ca40b2731e8e77c83e79995d70e5e3c82dc1596013a81da56e8cba222438b29",
-  "size": 33192128,
+  "sha256": "39981ba7ead3f9b919a0cffd83868eee4376a705dce1fe2e04ba10d58221eb99",
+  "size": 33193932,
   "source": {
     "filename": "qtdeclarative--6.12.1.sources.tar.gz",
-    "sha256": "05559252651a39c7de9c27340eb11d1a609fbe4b77e42b28fe72dd4f91326306",
-    "size": 39235450
+    "sha256": "d45eae11d1214fc19f39dad7966d050835d823a06c27fec7898234a41c18f015",
+    "size": 39235456
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "ebf9448f223bc34d04d9688223a7159d38af748f"
+  "workflow_commit": "95067f5cac82cfe1a56857cfd34592fcfd55f33d"
 }
