@@ -212,7 +212,12 @@ TRANSIENT_CONCLUSIONS = {"cancelled", "timed_out", "action_required", "stale"}
 
 
 def _workflow_state(repository: str, head_sha: str) -> str:
-    """Return dispatch/wait or raise for a terminal failure for this head."""
+    """Return dispatch/rerun/wait/ready or raise for a terminal failure for this head."""
+    return _checks_decision(repository, head_sha)[0]
+
+
+def _checks_decision(repository: str, head_sha: str) -> tuple[str, int | None]:
+    """Return the next Checks action for this head and the run it applies to."""
     data = gh_json(["api", f"repos/{repository}/actions/runs?head_sha={head_sha}&event=workflow_dispatch&per_page=100"])
     runs = data.get("workflow_runs") if isinstance(data, dict) else None
     if not isinstance(runs, list):
@@ -225,13 +230,13 @@ def _workflow_state(repository: str, head_sha: str) -> str:
         if str(path).endswith(".github/workflows/checks.yml"):
             matching.append(item)
     if not matching:
-        return "dispatch"
+        return "dispatch", None
     matching.sort(key=lambda item: (item.get("run_number", 0), item.get("created_at", "")))
     latest = matching[-1]
     status = str(latest.get("status", "")).lower()
     conclusion = str(latest.get("conclusion", "")).lower()
     if status in {"queued", "in_progress", "waiting", "requested", "pending"}:
-        return "wait"
+        return "wait", None
     if status != "completed":
         raise Error(f"Checks workflow has malformed status {status!r}")
     if conclusion in TRANSIENT_CONCLUSIONS:
@@ -239,10 +244,20 @@ def _workflow_state(repository: str, head_sha: str) -> str:
                        if str(item.get("conclusion", "")).lower() in TRANSIENT_CONCLUSIONS)
         if attempts >= 3:
             raise Error("Checks workflow reached three transient cancellations for this head; manual review required")
-        return "dispatch"
+        return "dispatch", None
     if conclusion == "success":
-        return "ready"
-    if conclusion in {"failure", "timed_out", "action_required"}:
+        return "ready", None
+    if conclusion == "failure":
+        # A runner that cannot reach github.com fails checkout with a plain
+        # failure, indistinguishable here from a real test failure.  Re-run the
+        # failed jobs once; a failure on the second attempt needs review.
+        run_id = latest.get("id")
+        attempt = latest.get("run_attempt", 1)
+        if (isinstance(run_id, int) and not isinstance(run_id, bool) and
+                isinstance(attempt, int) and not isinstance(attempt, bool) and attempt < 2):
+            return "rerun", run_id
+        raise Error("Checks workflow completed with failure after an automatic re-run; manual review required")
+    if conclusion in {"timed_out", "action_required"}:
         raise Error(f"Checks workflow completed with {conclusion}; manual review required")
     raise Error(f"Checks workflow completed with unsupported conclusion {conclusion!r}; manual review required")
 
@@ -251,9 +266,13 @@ def _dispatch_checks(repository: str, branch: str, pr: dict[str, Any]) -> str:
     head_sha = pr.get("headRefOid")
     if not isinstance(head_sha, str) or not re.fullmatch(r"[0-9a-f]{40}", head_sha):
         raise Error("PR has no valid head commit")
-    state = _workflow_state(repository, head_sha)
+    state, run_id = _checks_decision(repository, head_sha)
     if state == "dispatch":
         gh(["workflow", "run", "checks.yml", "--repo", repository, "--ref", branch], capture=False)
+    elif state == "rerun":
+        gh(["api", "--method", "POST", f"repos/{repository}/actions/runs/{run_id}/rerun-failed-jobs"],
+           capture=False)
+        return "wait"
     return state
 
 

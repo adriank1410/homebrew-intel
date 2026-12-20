@@ -393,12 +393,34 @@ class RegistryPullRequestTests(unittest.TestCase):
         with patch("intelbrew.registry_pr.gh", return_value=json.dumps(data)), self.assertRaisesRegex(Error, "malformed"):
             _workflow_state(REPOSITORY, HEAD)
 
-    def test_completed_failure_requires_review_and_is_not_retried(self):
-        run = {"head_sha": HEAD, "path": ".github/workflows/checks.yml",
+    def test_first_completed_failure_is_rerun_once_then_requires_review(self):
+        run = {"id": 555, "run_attempt": 1, "head_sha": HEAD, "path": ".github/workflows/checks.yml",
                "status": "completed", "conclusion": "failure"}
-        with patch("intelbrew.registry_pr.gh_json", return_value={"workflow_runs": [run]}), \
-             self.assertRaisesRegex(Error, "completed with failure"):
-            _workflow_state(REPOSITORY, HEAD)
+        with patch("intelbrew.registry_pr.gh_json", return_value={"workflow_runs": [run]}):
+            self.assertEqual(_workflow_state(REPOSITORY, HEAD), "rerun")
+        for second in ({**run, "run_attempt": 2}, {**run, "run_attempt": True}, {**run, "id": None},
+                       {**run, "id": "555"}):
+            with self.subTest(run=second), \
+                 patch("intelbrew.registry_pr.gh_json", return_value={"workflow_runs": [second]}), \
+                 self.assertRaisesRegex(Error, "completed with failure"):
+                _workflow_state(REPOSITORY, HEAD)
+        with patch("intelbrew.registry_pr.gh_json",
+                   return_value={"workflow_runs": [{**run, "run_attempt": 2, "status": "queued", "conclusion": None}]}):
+            self.assertEqual(_workflow_state(REPOSITORY, HEAD), "wait")
+
+    def test_reconcile_reruns_first_failed_check_and_does_not_merge(self):
+        pr = pull_request(statusCheckRollup=[{"name": "tests", "status": "COMPLETED", "conclusion": "SUCCESS"}])
+        fake, manifest_bytes = self._gh_fixture(pr, workflow_runs=[{
+            "id": 555, "run_attempt": 1, "head_sha": HEAD, "path": ".github/workflows/checks.yml",
+            "status": "completed", "conclusion": "failure"}])
+        with patch("intelbrew.registry_pr.gh", side_effect=fake) as boundary, \
+             patch("intelbrew.registry_pr.download", side_effect=lambda url, target, digest, size: target.write_bytes(manifest_bytes)), \
+             patch("intelbrew.registry_pr.attest"):
+            reconcile(REPOSITORY)
+        calls = [call.args[0] for call in boundary.call_args_list]
+        self.assertIn(["api", "--method", "POST", f"repos/{REPOSITORY}/actions/runs/555/rerun-failed-jobs"], calls)
+        self.assertNotIn(["workflow", "run", "checks.yml", "--repo", REPOSITORY, "--ref", BRANCH], calls)
+        self.assertFalse(any(call[:3] == ["pr", "merge", "7"] for call in calls))
 
     def test_reconcile_retries_cancelled_check_through_real_validation(self):
         pr = pull_request()
