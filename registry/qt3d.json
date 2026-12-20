@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
+  "brew_commit": "1a1f9ff9f138cfd9426a5892efe92375903b65b5",
   "cellar": "any",
-  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
+  "core_commit": "8380f4442016c3e70f8b15090e57ab48d4d1c9d8",
   "filename": "qt3d--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "5ca22542cbd1388f5759eaf0d2eb61bd5e71bc5e87b64797cdbf30ad8e0b7181",
   "license": {
@@ -21,9 +21,9 @@
   "name": "qt3d",
   "pkg_version": "6.12.1",
   "recipe_sha256": "19c1dcb7e8e0f440507cfdade10a0454c321a022e37ec9cfffb37f336c76a4bc",
-  "release": "intel-50321174082-1-qt3d",
+  "release": "intel-50545548339-1-qt3d",
   "revision": 0,
-  "run_id": "50321174082",
+  "run_id": "50545548339",
   "runtime_dependencies": [
     {
       "formula_sha256": "694cf9a6a8a36b0244afce282d6309b3308d1d2abc876ebb0c7eec52c292ed4c",
@@ -71,9 +71,9 @@
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "fca8aea6df4ac62e133eebc6d1d62d83e53a22d3074b153839dcebafc848e086",
+      "formula_sha256": "19673078757f0ea27b381bd0d5c548177dcacdb6e3e475909653de4b907036d0",
       "name": "glib",
-      "pkg_version": "2.90.2"
+      "pkg_version": "2.90.3"
     },
     {
       "formula_sha256": "b419fbbeeb3ea3fd5dc84b1a4710ffa2a25a0fb3f33bc414c2f86cd03fb38624",
@@ -212,15 +212,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "5cfa25cca53e6401a9611d5c3b8fe6e06a909bfd58bb8642764d416a878d2665",
-  "size": 3770425,
+  "sha256": "4393ea4718471cdf4d00712ff5afea78da624a619991cb6adedf90fb81e8ce93",
+  "size": 3770101,
   "source": {
     "filename": "qt3d--6.12.1.sources.tar.gz",
-    "sha256": "e985614f677835e99f9626d12e75f9e452778cd6691c9607c36708e83540aa6d",
-    "size": 141984002
+    "sha256": "50b1e3bfa3130e8ccabf933fe3aa99ecacb224831a8dc62b53c545ec58b4c4a0",
+    "size": 141983992
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "73c627835eb7a82aead02ba11af1ce7330de13a8"
+  "workflow_commit": "ebf9448f223bc34d04d9688223a7159d38af748f"
 }
