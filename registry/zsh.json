@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "72d39354bad5dab5fa47756bbfaa8fecda762cab",
+  "brew_commit": "f629e4d96a56b10d8e2f77ddf1095d03bec35b9f",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "322f69ced1f9db56ad8f573c87e24e0d740b1adb",
+  "core_commit": "5207da47a03b07959b6acd2e3667e69ba2b9429e",
   "filename": "zsh--5.9.3.sequoia.bottle.tar.gz",
   "formula_sha256": "6e3ede3e88914ac659eb79eaa484cc5f4909e7328c0b33a3e8575488d4dc10ea",
   "license": {
@@ -16,9 +16,9 @@
   "name": "zsh",
   "pkg_version": "5.9.3",
   "recipe_sha256": "ec329eac9620bfc6c2a67b9a55466d446858301dcc43f0864228165c1fe0da83",
-  "release": "intel-50446785862-1-zsh",
+  "release": "intel-50629349251-1-zsh",
   "revision": 0,
-  "run_id": "50446785862",
+  "run_id": "50629349251",
   "runtime_dependencies": [
     {
       "formula_sha256": "c3d7586f72b7af949e6d0b325a4f71e3fbda057cbfe10fb8ed9175eb4fc23b81",
@@ -26,21 +26,21 @@
       "pkg_version": "6.6"
     },
     {
-      "formula_sha256": "26a9ff2c38c5a3d0c085daffd82378536d8a7fb04fa02b9fa567f39182a8e982",
+      "formula_sha256": "0a71c35a5d5edb6a619b37bcb8557d5f831ab76ded98fc871d3169d74bcedbbf",
       "name": "pcre2",
-      "pkg_version": "10.49"
+      "pkg_version": "10.50"
     }
   ],
   "schema": 1,
-  "sha256": "4a646709bafee3017425f6a4ef2aeab0d349f5ca789a374615ed6cc5bf4140ce",
-  "size": 4159198,
+  "sha256": "a3677d54c7c19521761a1a9a513936d993fa94b16b5a3ffd2d0db78ad884b2fb",
+  "size": 4158748,
   "source": {
     "filename": "zsh--5.9.3.sources.tar.gz",
-    "sha256": "ac0690cfd2bbfae77c39d26112af7f3260794bc96e920858f55fdcf5561d3a86",
-    "size": 6561906
+    "sha256": "65df21b1fe76c793a70e4dfe124c0937f85433a0e6d8a9e96d46a3bb2d77632f",
+    "size": 6561899
   },
   "tag": "sequoia",
   "version": "5.9.3",
   "version_scheme": 0,
-  "workflow_commit": "56e68b58c2d8717a80787a24dd98af875794ef28"
+  "workflow_commit": "28ac3be60abbe2facf8757da20e5c1c9343ac17d"
 }
