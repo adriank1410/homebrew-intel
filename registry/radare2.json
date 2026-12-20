@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1a1f9ff9f138cfd9426a5892efe92375903b65b5",
+  "brew_commit": "f629e4d96a56b10d8e2f77ddf1095d03bec35b9f",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "8380f4442016c3e70f8b15090e57ab48d4d1c9d8",
-  "filename": "radare2--6.2.6.sequoia.bottle.tar.gz",
-  "formula_sha256": "233134db44a9ca48caacffff054439495f9558e303f2a23890840e1a62fc442d",
+  "core_commit": "321fdedd502a9d69f041e5d69687ffe253fb5e22",
+  "filename": "radare2--6.2.6_1.sequoia.bottle.tar.gz",
+  "formula_sha256": "82a7de98d17ce4ded3c9124133add477c99f6748610e3430a0d089832de3fdc6",
   "license": "LGPL-3.0-only",
   "name": "radare2",
-  "pkg_version": "6.2.6",
-  "recipe_sha256": "381faf54211257329aa8359c7c146222e5a0bdcdfc4cbe6ffeba3001f7c605fa",
-  "release": "intel-50544892955-1-radare2",
-  "revision": 0,
-  "run_id": "50544892955",
+  "pkg_version": "6.2.6_1",
+  "recipe_sha256": "da3d400e80837c1c4effd19b23c9ed5987a1a3725460c191b9e77e462007354f",
+  "release": "intel-50585800987-1-radare2",
+  "revision": 1,
+  "run_id": "50585800987",
   "runtime_dependencies": [
     {
       "formula_sha256": "34c253caa512cdf77937204f3e5930b40dc1b941c3f450446cfd6926599c06cc",
@@ -80,15 +80,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "92b15535364b4215e4ed8c4c91e7d24cfbe59e0fafa6a48a88969ec2df905716",
-  "size": 11851636,
+  "sha256": "c8a0ef20491a42bc076dac0f63aef2dad0d85b121452d0c34bfeba12758414b6",
+  "size": 10053170,
   "source": {
-    "filename": "radare2--6.2.6.sources.tar.gz",
-    "sha256": "0278132feb73fded7c55ae94d68c64469e5ed8fe4ca20b73ad48bfee542cf76d",
-    "size": 13219969
+    "filename": "radare2--6.2.6_1.sources.tar.gz",
+    "sha256": "105fbc72dcb484fd4f8a346e5ef3c9c1bb736678098107f2e10a39a04be90e05",
+    "size": 13220871
   },
   "tag": "sequoia",
   "version": "6.2.6",
   "version_scheme": 0,
-  "workflow_commit": "ebf9448f223bc34d04d9688223a7159d38af748f"
+  "workflow_commit": "715d8379259a74cc200b6bfce7252be6f9e82864"
 }
