@@ -2,16 +2,16 @@
   "arch": "x86_64",
   "brew_commit": "f629e4d96a56b10d8e2f77ddf1095d03bec35b9f",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "321fdedd502a9d69f041e5d69687ffe253fb5e22",
+  "core_commit": "5207da47a03b07959b6acd2e3667e69ba2b9429e",
   "filename": "ghostscript--10.08.1.sequoia.bottle.tar.gz",
   "formula_sha256": "e16969fcb0974925a255fe748e3f6f97d338748aedbecad187aeb51760b7f095",
   "license": "AGPL-3.0-or-later",
   "name": "ghostscript",
   "pkg_version": "10.08.1",
   "recipe_sha256": "27580ee6a48755ebdeb2846b82b87884364ee221fbec5a7d8664e9d011c4e024",
-  "release": "intel-50593539459-1-ghostscript",
+  "release": "intel-50662277915-1-ghostscript",
   "revision": 0,
-  "run_id": "50593539459",
+  "run_id": "50662277915",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -184,9 +184,9 @@
       "pkg_version": "1.59.0"
     },
     {
-      "formula_sha256": "26a9ff2c38c5a3d0c085daffd82378536d8a7fb04fa02b9fa567f39182a8e982",
+      "formula_sha256": "0a71c35a5d5edb6a619b37bcb8557d5f831ab76ded98fc871d3169d74bcedbbf",
       "name": "pcre2",
-      "pkg_version": "10.49"
+      "pkg_version": "10.50"
     },
     {
       "formula_sha256": "df10c069353232de8b00c464e006cc69c176a834becf853c13cb9f44b932daa7",
@@ -220,15 +220,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "1db36b898ae742e7ab35f2053e3e22000c3a4358febef169a23629c0f30fb3cd",
-  "size": 43824454,
+  "sha256": "8490e28d682ebea67c6d7a1946951d6823e751681d41376509784e7b224680eb",
+  "size": 43824620,
   "source": {
     "filename": "ghostscript--10.08.1.sources.tar.gz",
-    "sha256": "1fb508612cad059a4d93cc0bb088a5a733d30ae3a6f4e797c1e534238bc0063e",
-    "size": 79042363
+    "sha256": "0ca7b093af2e6696ec7197b0b659b56c5505ac6467fdf49cd5813ab87edaa452",
+    "size": 79042377
   },
   "tag": "sequoia",
   "version": "10.08.1",
   "version_scheme": 0,
-  "workflow_commit": "be3db9acdc50cb919a72d1d770ec40d6006d9b54"
+  "workflow_commit": "95067f5cac82cfe1a56857cfd34592fcfd55f33d"
 }
