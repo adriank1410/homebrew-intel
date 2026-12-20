@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
+  "brew_commit": "1a1f9ff9f138cfd9426a5892efe92375903b65b5",
   "cellar": "any",
-  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
+  "core_commit": "8380f4442016c3e70f8b15090e57ab48d4d1c9d8",
   "filename": "qtgraphs--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "a84f8ee2bb99c97a563bee3b756352b66ae1acb95279499af1c3b499e1a984db",
   "license": {
@@ -14,9 +14,9 @@
   "name": "qtgraphs",
   "pkg_version": "6.12.1",
   "recipe_sha256": "24e666032f1df902438d023e35cd9f4c6e8ef7389b7d1a1930a07cf04161f5d9",
-  "release": "intel-50375385808-1-qtgraphs",
+  "release": "intel-50569214556-1-qtgraphs",
   "revision": 0,
-  "run_id": "50375385808",
+  "run_id": "50569214556",
   "runtime_dependencies": [
     {
       "formula_sha256": "694cf9a6a8a36b0244afce282d6309b3308d1d2abc876ebb0c7eec52c292ed4c",
@@ -64,9 +64,9 @@
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "fca8aea6df4ac62e133eebc6d1d62d83e53a22d3074b153839dcebafc848e086",
+      "formula_sha256": "19673078757f0ea27b381bd0d5c548177dcacdb6e3e475909653de4b907036d0",
       "name": "glib",
-      "pkg_version": "2.90.2"
+      "pkg_version": "2.90.3"
     },
     {
       "formula_sha256": "b419fbbeeb3ea3fd5dc84b1a4710ffa2a25a0fb3f33bc414c2f86cd03fb38624",
@@ -215,15 +215,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "9bf1217886723a627e8dd7249e2340ebd88d3ea0035f6ea36b8d888406869c83",
+  "sha256": "5ec0078e1dc34ff0e8757816de875f59ee5a2626dfbcea378129cbf94d316698",
   "size": 1324099,
   "source": {
     "filename": "qtgraphs--6.12.1.sources.tar.gz",
-    "sha256": "34e7f8981c8e8a544603fe3814fd4510c5b88d6fdc026cf9156a7a219e8953cb",
-    "size": 9352717
+    "sha256": "76722c262b62a10898c57ef351db25d655127736b140bcab9b1f7769b6a28606",
+    "size": 9352719
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "4025c88747f6d374680c567123eb185a96e78f17"
+  "workflow_commit": "15ff7f8d2720d6913f4dcee5e37964ef162e8e5b"
 }
