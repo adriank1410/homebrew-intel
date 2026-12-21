@@ -74,6 +74,9 @@ def is_transient_error(exc: Exception | str) -> bool:
         "the remote end hung up unexpectedly", "rpc failed",
         "rate limit exceeded", "secondary rate limit",
         "public good verifier is not available", "network is unreachable",
+        # gh could not initialize any Sigstore verifier (trust root fetch
+        # failed); nothing was verified, so trying again is fail-closed.
+        "error creating sigstore verifier", "no valid sigstore verifiers could be initialized",
         "network failure", "server offline", "error creating asset temp dir",
         "incomplete read", "incompleteread", "retrieval incomplete",
         "http 408", "http 429", "http 500", "http 502", "http 503", "http 504",
