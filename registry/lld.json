@@ -1,26 +1,26 @@
 {
   "arch": "x86_64",
-  "brew_commit": "bd35fb4f8fc91c4eecb9210aa74f875b81eca22a",
+  "brew_commit": "69cd2e80e7a9b187dfec70c404bb871d07d936de",
   "cellar": "any",
-  "core_commit": "98dcef893840b7cd1bbf793d23cfc35bdb666ac1",
-  "filename": "lld--23.1.7.sequoia.bottle.tar.gz",
-  "formula_sha256": "7a6be60cf75977d3b8b18456d9495bcf8b5adaa81fdeef6c91496578db0795a3",
+  "core_commit": "8dd98f88b93b979f35af1b5036e59e8e1146f5a3",
+  "filename": "lld--23.1.8.sequoia.bottle.tar.gz",
+  "formula_sha256": "dda2c5b45087aaf3769a3c0cba2fa1294f98e62e05cd8f9398d7d76c6788dd84",
   "license": {
     "Apache-2.0": {
       "with": "LLVM-exception"
     }
   },
   "name": "lld",
-  "pkg_version": "23.1.7",
-  "recipe_sha256": "30ba6eb43352698f6c7f9d23c660ebeb24ce4f11b7f29779ac721919a90ae835",
-  "release": "intel-50214114410-1-lld",
+  "pkg_version": "23.1.8",
+  "recipe_sha256": "48abe2bcb3a689d787d8aa3588b40c89c09f13f58819676730cbce38515909dc",
+  "release": "intel-50698480332-1-lld",
   "revision": 0,
-  "run_id": "50214114410",
+  "run_id": "50698480332",
   "runtime_dependencies": [
     {
-      "formula_sha256": "db6e49e43baa7cbd71559688deb12a383de7feab2650895debd513822b1cfab9",
+      "formula_sha256": "3925bcf58b618a35b54037104f873658648fcb415d7291d25994852160a16b44",
       "name": "llvm",
-      "pkg_version": "23.1.7_1"
+      "pkg_version": "23.1.8"
     },
     {
       "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
@@ -44,15 +44,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "d3d2ccbbb9d13341eca6bb14e012c8e80c458a82601a9aae8dce96973fd25a59",
-  "size": 2017803,
+  "sha256": "c5fffd340b0b7b63e0b45367fb4693ca6c1f49f43ab13cbe16582f20e1027574",
+  "size": 2017815,
   "source": {
-    "filename": "lld--23.1.7.sources.tar.gz",
-    "sha256": "44fb564cc6ff4ae513d1da807df03323f01acd4609754028940fcfccc8fa1ae5",
-    "size": 179233308
+    "filename": "lld--23.1.8.sources.tar.gz",
+    "sha256": "0bd1c7d5260813cb424987ca6fd1a56f6d39c0cd9534087cf1d21575a0d55453",
+    "size": 179223012
   },
   "tag": "sequoia",
-  "version": "23.1.7",
+  "version": "23.1.8",
   "version_scheme": 0,
-  "workflow_commit": "0534e7160fd64ef757040ec842dd48ef64095f55"
+  "workflow_commit": "3406e0bc7bc411b40dd080ff693e834eb862289d"
 }
