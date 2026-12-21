@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
+  "brew_commit": "69cd2e80e7a9b187dfec70c404bb871d07d936de",
   "cellar": "any",
-  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
+  "core_commit": "c882db74478c2ddaa36fca40bb363689d4014c91",
   "filename": "llvm@22--22.1.8.sequoia.bottle.tar.gz",
-  "formula_sha256": "3f120e4b6d39dbc164b87507d04c5f07452bf47b91e2e0b97e8005a8becdd278",
+  "formula_sha256": "7db89c1fa9b18f5c5843d778b8638e0d708a58d20292639b97561acc8517afda",
   "license": {
     "Apache-2.0": {
       "with": "LLVM-exception"
@@ -12,10 +12,10 @@
   },
   "name": "llvm@22",
   "pkg_version": "22.1.8",
-  "recipe_sha256": "ade60c3a92eba8e49dc83bc3c6104a67a9ba2f9376bdb8c5641b84b90adc6e0f",
-  "release": "intel-48948242306-1-llvm-at-22",
+  "recipe_sha256": "8684ae18330ed03015acddb98291eacc742dd7e7787d4cad2a6dd3388345d397",
+  "release": "intel-50718701323-1-llvm-at-22",
   "revision": 0,
-  "run_id": "48948242306",
+  "run_id": "50718701323",
   "runtime_dependencies": [
     {
       "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
@@ -34,15 +34,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "a00b09fe2ea9c6fec9f951f7a10f9cacc7b55011aaf1796d9030f5d4e9ff21ea",
-  "size": 338657752,
+  "sha256": "5a0b86f7749d68022690c68d2a3dee91a89fdbf16f2119519aedd5f568647fb4",
+  "size": 338657447,
   "source": {
     "filename": "llvm@22--22.1.8.sources.tar.gz",
-    "sha256": "2c3b71f7017f0b3c55b17ec69f840e48a025b1265d024e904d9fe2d07c06ad0a",
-    "size": 167151924
+    "sha256": "7b1bcf05bc8d424facc640f5451143b4fd67b8d37df1bac2283177c137924a0e",
+    "size": 167151921
   },
   "tag": "sequoia",
   "version": "22.1.8",
   "version_scheme": 0,
-  "workflow_commit": "88b6f5ddfeaa79b8ed4840884dc77f4ab1840f69"
+  "workflow_commit": "9a57690371e8c1ed02de91e3c2a76b284b014730"
 }
