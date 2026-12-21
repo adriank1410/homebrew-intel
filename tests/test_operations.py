@@ -181,6 +181,18 @@ class OperationTests(unittest.TestCase):
             self.assertEqual(run.call_count, 2)
             self.assertEqual(sleep.call_args_list[0].args, (1,))
 
+    def test_attestation_retries_failed_sigstore_verifier_initialization(self):
+        # Sequoia Intel bottles run 50698480332: the first signer failed to
+        # initialize Sigstore and the second reported the ambiguous message.
+        init = Error('gh failed (1): error creating Sigstore verifier: no valid Sigstore verifiers could be initialized')
+        with patch('intelbrew.cli.shutil.which', return_value='/bin/gh'), \
+             patch('intelbrew.cli.run', side_effect=[init, None]) as run, \
+             patch.dict(os.environ, {"INTELBREW_RETRY_DELAY": "1"}), \
+             patch('intelbrew.core.time.sleep'):
+            attest(Path('/file'), 'adriank1410/homebrew-intel', G)
+            self.assertEqual(run.call_count, 2)
+            self.assertIn('bottle-root.yml', ' '.join(run.call_args_list[1].args[0]))
+
     def test_attestation_retries_transient_network_failure(self):
         transient = Error('gh failed (1): HTTP 503: Service Unavailable')
         with patch('intelbrew.cli.shutil.which', return_value='/bin/gh'), \
