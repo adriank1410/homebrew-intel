@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "bd35fb4f8fc91c4eecb9210aa74f875b81eca22a",
+  "brew_commit": "3556b4d95cf84fa711342491ca818295588798e3",
   "cellar": "any",
-  "core_commit": "c27f1ff2af1ae66399c7488b962f1361bd8e5284",
-  "filename": "qpdf--12.4.3.sequoia.bottle.tar.gz",
-  "formula_sha256": "701fa811099c13e810fa8a4e1a52baedb375cf388ef221ac3dada16bb31fe27a",
+  "core_commit": "b582b6453f3b86297d7b6dedb0718266113dd1b9",
+  "filename": "qpdf--12.4.4.sequoia.bottle.tar.gz",
+  "formula_sha256": "102fb2ff9e14ac5f284d49da30c2617bc810e1cc2df4b972f8262f9b2e96c534",
   "license": "Apache-2.0",
   "name": "qpdf",
-  "pkg_version": "12.4.3",
-  "recipe_sha256": "54a5ae95759d8587b0b23d7db37fdcc1deef3f257458b95e71192a9f6f78815b",
-  "release": "intel-50277518651-1-qpdf",
+  "pkg_version": "12.4.4",
+  "recipe_sha256": "9aced82849c0a431c905996b58e7d06be661eafbc25826988ede6c0184984afb",
+  "release": "intel-50798944905-1-qpdf",
   "revision": 0,
-  "run_id": "50277518651",
+  "run_id": "50798944905",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -30,15 +30,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "78eaeca2db6bd2ab6701a92f14705e83ce50f90533630daa9947b58b5c0bf5ad",
-  "size": 2845304,
+  "sha256": "3423fe42b2be16f3ee5f7d348de5f33191fc22b6b9e4ee7387fb5041afe2f852",
+  "size": 2859288,
   "source": {
-    "filename": "qpdf--12.4.3.sources.tar.gz",
-    "sha256": "c594932a12a051e813342dcb7d4f95ae7941a39e53e05a1b7e64e5a523fc4bb2",
-    "size": 19371026
+    "filename": "qpdf--12.4.4.sources.tar.gz",
+    "sha256": "6d21359d7f8ddaa13659e7749e59962c3c4fca50c719eaa01580b1c678a711f5",
+    "size": 19410671
   },
   "tag": "sequoia",
-  "version": "12.4.3",
+  "version": "12.4.4",
   "version_scheme": 0,
-  "workflow_commit": "efefb76f92d05f276fe06bb11c37770de2bb7e43"
+  "workflow_commit": "87950ea5eeadffbf6b4781944665ce7fabe2986b"
 }
