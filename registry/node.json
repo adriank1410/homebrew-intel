@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f629e4d96a56b10d8e2f77ddf1095d03bec35b9f",
+  "brew_commit": "69cd2e80e7a9b187dfec70c404bb871d07d936de",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "321fdedd502a9d69f041e5d69687ffe253fb5e22",
+  "core_commit": "c882db74478c2ddaa36fca40bb363689d4014c91",
   "filename": "node--26.15.1_1.sequoia.bottle.tar.gz",
   "formula_sha256": "d40e7d2086fba060bce5754ae56e214c54ec5e4ae844c7c94d095c5041ffc125",
   "license": "MIT",
   "name": "node",
   "pkg_version": "26.15.1_1",
   "recipe_sha256": "062b8da4285348843e9925037cf8708f419c436275d2baf1c257f524e15ac292",
-  "release": "intel-50596337273-1-node",
+  "release": "intel-50758964678-1-node",
   "revision": 1,
-  "run_id": "50596337273",
+  "run_id": "50758964678",
   "runtime_dependencies": [
     {
       "formula_sha256": "089c2109e8674aab071006a057f93617373fe00607d0b1a171005cbe668c9ccc",
@@ -79,9 +79,9 @@
       "pkg_version": "1.11.1"
     },
     {
-      "formula_sha256": "efec5f6f05cb182e559c188037f4a6fb93a8ce98088608ef88d51e6dc4dfb4f2",
+      "formula_sha256": "26c5d901b14c515ac70f5ca47c3deed206c649a1ef66851c7b94635b0281085c",
       "name": "merve",
-      "pkg_version": "1.2.3_1"
+      "pkg_version": "1.2.4"
     },
     {
       "formula_sha256": "9141d1c8c9ec60326d510b2733d8bc20706a8f771505c5adbfe0af77ae0542db",
@@ -130,15 +130,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "3690f05cb42cb4b2413ce8adaccacf88d81987f18f0d42e7ec3d2e7e2cf386f2",
-  "size": 21794721,
+  "sha256": "fa24d52722341f2b9988fb9842b656f1f84d278b568f3e0e76550ec016478349",
+  "size": 21794637,
   "source": {
     "filename": "node--26.15.1_1.sources.tar.gz",
-    "sha256": "323632883219a0169f260eb98916b787ca812a3871d62bf4d532e425cb29d96d",
-    "size": 66997198
+    "sha256": "5f6e62e21a8a189a97407178ff6a5a3218bb106ffb3db1e393cb11518fc06c20",
+    "size": 66997197
   },
   "tag": "sequoia",
   "version": "26.15.1",
   "version_scheme": 0,
-  "workflow_commit": "753b88b71a3ab09055543888b0af90b324c31889"
+  "workflow_commit": "71b39e971e820d08b8c15c8d475de6b79ab8081e"
 }
