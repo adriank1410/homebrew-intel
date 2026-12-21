@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1a1f9ff9f138cfd9426a5892efe92375903b65b5",
+  "brew_commit": "69cd2e80e7a9b187dfec70c404bb871d07d936de",
   "cellar": "any",
-  "core_commit": "8380f4442016c3e70f8b15090e57ab48d4d1c9d8",
+  "core_commit": "c882db74478c2ddaa36fca40bb363689d4014c91",
   "filename": "qtspeech--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "efcc6bf1a8e88c4b06ec4bc9717d44e5862d8a22586ba91069d6fb731d883b1d",
   "license": {
@@ -20,9 +20,9 @@
   "name": "qtspeech",
   "pkg_version": "6.12.1",
   "recipe_sha256": "da8f31ac07add1e011781203f521faa1c957e3e320faca097286eeda338226e3",
-  "release": "intel-50572092489-1-qtspeech",
+  "release": "intel-50718701323-1-qtspeech",
   "revision": 0,
-  "run_id": "50572092489",
+  "run_id": "50718701323",
   "runtime_dependencies": [
     {
       "formula_sha256": "694cf9a6a8a36b0244afce282d6309b3308d1d2abc876ebb0c7eec52c292ed4c",
@@ -165,9 +165,9 @@
       "pkg_version": "4.1.1"
     },
     {
-      "formula_sha256": "26a9ff2c38c5a3d0c085daffd82378536d8a7fb04fa02b9fa567f39182a8e982",
+      "formula_sha256": "0a71c35a5d5edb6a619b37bcb8557d5f831ab76ded98fc871d3169d74bcedbbf",
       "name": "pcre2",
-      "pkg_version": "10.49"
+      "pkg_version": "10.50"
     },
     {
       "formula_sha256": "df10c069353232de8b00c464e006cc69c176a834becf853c13cb9f44b932daa7",
@@ -226,15 +226,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "5034c9b01bc62e48c8f773acb433a4a42f58fd6f2b5a5fb93d3855c19df3ecf7",
-  "size": 142807,
+  "sha256": "8a780880b0a7f3a440dfa671dee8f5f2e2ba3fb2a8acbcc66f6540366990b908",
+  "size": 142803,
   "source": {
     "filename": "qtspeech--6.12.1.sources.tar.gz",
-    "sha256": "3c685f0bd8519db8cf42af68115b252191741c8fd542a56157c66f1331c79217",
-    "size": 289151
+    "sha256": "f0a4e5ab249205bf1d2b60cf123e381d87c7e2525c782d0460bf47e7d65676af",
+    "size": 289152
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "995ade3dfe2726d153ffafefb84db44e363c8d2c"
+  "workflow_commit": "9a57690371e8c1ed02de91e3c2a76b284b014730"
 }
