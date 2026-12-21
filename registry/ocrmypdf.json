@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "69cd2e80e7a9b187dfec70c404bb871d07d936de",
+  "brew_commit": "3556b4d95cf84fa711342491ca818295588798e3",
   "cellar": "any",
-  "core_commit": "8dd98f88b93b979f35af1b5036e59e8e1146f5a3",
+  "core_commit": "b582b6453f3b86297d7b6dedb0718266113dd1b9",
   "filename": "ocrmypdf--17.15.1.sequoia.bottle.tar.gz",
   "formula_sha256": "842ffadd209bf734a741f75878d8e35e5516c7ff1445f0b45efcc8538b0936b3",
   "license": "MPL-2.0",
   "name": "ocrmypdf",
   "pkg_version": "17.15.1",
   "recipe_sha256": "987761770f049774db3767e8f3d2b64151f7654443bb7348d399a48b13fa4f5a",
-  "release": "intel-50674918707-1-ocrmypdf",
+  "release": "intel-50841767627-1-ocrmypdf",
   "revision": 0,
-  "run_id": "50674918707",
+  "run_id": "50841767627",
   "runtime_dependencies": [
     {
       "formula_sha256": "7e8cab4ee52f9731282d51a697c91b548d37c9f58b61d2eed53a69b8391d6c60",
@@ -329,9 +329,9 @@
       "pkg_version": "3.15.3"
     },
     {
-      "formula_sha256": "701fa811099c13e810fa8a4e1a52baedb375cf388ef221ac3dada16bb31fe27a",
+      "formula_sha256": "102fb2ff9e14ac5f284d49da30c2617bc810e1cc2df4b972f8262f9b2e96c534",
       "name": "qpdf",
-      "pkg_version": "12.4.3"
+      "pkg_version": "12.4.4"
     },
     {
       "formula_sha256": "acc766d0e99685a772b79a4400bf7d0021fb019720080635c111d57b4cbef47b",
@@ -405,15 +405,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "c3ec3fbbd17a25d33dbfea8c614fd3736939535e117ebf940809023da0073ec4",
-  "size": 18336303,
+  "sha256": "684ce708212ec2c7aafa5117eee3fada98dae915e0cdb736ef2f56f0da0594b7",
+  "size": 18336387,
   "source": {
     "filename": "ocrmypdf--17.15.1.sources.tar.gz",
-    "sha256": "fa62f576eb8acf316d054575a2dfaec760df453eb9709f2b754f15b0b3f12549",
-    "size": 82545332
+    "sha256": "7aab36f9c540adecab0a095e52faebf5b3669b47dd4c8257d9c24d9364c16923",
+    "size": 82545320
   },
   "tag": "sequoia",
   "version": "17.15.1",
   "version_scheme": 0,
-  "workflow_commit": "432f9a23098bb983aa28ed7415197544517624c0"
+  "workflow_commit": "3c31688be7c3ca8c0a744ac6edfcb68c5d3f96a7"
 }
