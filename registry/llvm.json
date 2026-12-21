@@ -1,22 +1,22 @@
 {
   "arch": "x86_64",
-  "brew_commit": "bd35fb4f8fc91c4eecb9210aa74f875b81eca22a",
+  "brew_commit": "69cd2e80e7a9b187dfec70c404bb871d07d936de",
   "build_profile": "llvm-no-pgo",
   "cellar": "any",
-  "core_commit": "98dcef893840b7cd1bbf793d23cfc35bdb666ac1",
-  "filename": "llvm--23.1.7_1.sequoia.bottle.tar.gz",
-  "formula_sha256": "db6e49e43baa7cbd71559688deb12a383de7feab2650895debd513822b1cfab9",
+  "core_commit": "8dd98f88b93b979f35af1b5036e59e8e1146f5a3",
+  "filename": "llvm--23.1.8.sequoia.bottle.tar.gz",
+  "formula_sha256": "3925bcf58b618a35b54037104f873658648fcb415d7291d25994852160a16b44",
   "license": {
     "Apache-2.0": {
       "with": "LLVM-exception"
     }
   },
   "name": "llvm",
-  "pkg_version": "23.1.7_1",
-  "recipe_sha256": "62b2497db0a634abe0f1ceebc18470460d6c5a9628e4da9b95441dfe88038f5e",
-  "release": "intel-50171563138-1-llvm",
-  "revision": 1,
-  "run_id": "50171563138",
+  "pkg_version": "23.1.8",
+  "recipe_sha256": "89771507496f94abe2f90e72d1d10dd575fc58462f72d2aca4191a4327404f5d",
+  "release": "intel-50674918707-1-llvm",
+  "revision": 0,
+  "run_id": "50674918707",
   "runtime_dependencies": [
     {
       "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
@@ -40,15 +40,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "51291d8d5a9e7e7ff0d8e72691bd6b0c10547e8520bc9ba9687c5d489cef716e",
-  "size": 356241421,
+  "sha256": "a4cdf2f6a9fc21b9855a704338d40dab6f0e64d38b4b208074366b5150314e4f",
+  "size": 356237256,
   "source": {
-    "filename": "llvm--23.1.7_1.sources.tar.gz",
-    "sha256": "4dda3852d30342cce61b1923c90c895de71d5d7247315d5e812966b8db493960",
-    "size": 179252469
+    "filename": "llvm--23.1.8.sources.tar.gz",
+    "sha256": "7487c222a826b43d0e175689dc1231a36f46de752907634cb4d0a878475a98ad",
+    "size": 179242878
   },
   "tag": "sequoia",
-  "version": "23.1.7",
+  "version": "23.1.8",
   "version_scheme": 0,
-  "workflow_commit": "5681dbd8ac7396b908a97704465d448e7da06164"
+  "workflow_commit": "432f9a23098bb983aa28ed7415197544517624c0"
 }
