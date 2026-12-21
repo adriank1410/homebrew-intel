@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f629e4d96a56b10d8e2f77ddf1095d03bec35b9f",
+  "brew_commit": "69cd2e80e7a9b187dfec70c404bb871d07d936de",
   "cellar": "any",
-  "core_commit": "5207da47a03b07959b6acd2e3667e69ba2b9429e",
+  "core_commit": "8dd98f88b93b979f35af1b5036e59e8e1146f5a3",
   "filename": "curl--8.24.0.sequoia.bottle.tar.gz",
   "formula_sha256": "ffa6c14f192862fa4755a8e134c17a557d1a184f99a9316f4c48a93c424b5982",
   "license": "curl",
   "name": "curl",
   "pkg_version": "8.24.0",
   "recipe_sha256": "1fa30c9df4b4396c158cb68d5a736c0ae2d63b6628a8967ebb15d80bfa59a072",
-  "release": "intel-50629349251-1-curl",
+  "release": "intel-50698480332-1-curl",
   "revision": 0,
-  "run_id": "50629349251",
+  "run_id": "50698480332",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -34,9 +34,9 @@
       "pkg_version": "1.20.0"
     },
     {
-      "formula_sha256": "c3507256956f88039adc72b249a0041ce666e584162ff755ce5e727c2634b40f",
+      "formula_sha256": "4f01397088b71eeafa6504169b656d46ec48c553d010af8b2cd5941673c6f90c",
       "name": "libngtcp2",
-      "pkg_version": "1.26.0"
+      "pkg_version": "1.27.0"
     },
     {
       "formula_sha256": "623bcfb30f766c02205e61020660dd4b3bc0c9fb0af2454959c5dea11665741a",
@@ -70,15 +70,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "1068813356bf29843193dc8694c78b0d862fc21130a90c5d498f45a0e32efe9e",
-  "size": 1747953,
+  "sha256": "5fc38b0035b16eba252173fea4d9db9fdb2829ab68c814462359a4626cc4bf36",
+  "size": 1747949,
   "source": {
     "filename": "curl--8.24.0.sources.tar.gz",
-    "sha256": "90fbfa62129552b1929ae876d5044fb3014e78b16eeb0f4f74c5e882d60f2e85",
+    "sha256": "e8b1bed8b7c1413fd939d3215e147d442e118b19eb2308eb7c6ccf0c67cd2ce9",
     "size": 3501058
   },
   "tag": "sequoia",
   "version": "8.24.0",
   "version_scheme": 0,
-  "workflow_commit": "28ac3be60abbe2facf8757da20e5c1c9343ac17d"
+  "workflow_commit": "3406e0bc7bc411b40dd080ff693e834eb862289d"
 }
