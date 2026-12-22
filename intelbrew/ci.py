@@ -16,7 +16,7 @@ from .core import (MAX_JSON, ROOT, Error, Planner, artifact_url, basename, block
                    APPROVED_BUILD_PROFILES, OPENJDK_INTEL_BOOT_JDK_26)
 from .license_exceptions import (
     LICENSE_FILE_RE, fetch_verified_https, match_license_members,
-    resolve_source_requirement, stable_source_from_native)
+    resolve_source_requirement, stable_source_from_recipe)
 from .repeatable_holds import (
     RepeatableHold, classify_build_failure, consecutive_matches, describe_hold,
     hold_descriptor, load_failure_history, make_failure_record, write_failure_record)
@@ -203,11 +203,11 @@ def _license_requirements(expression,config:dict,*,depth:int=0):
     return None
 
 
-def _license_renewal_helpers():
+def _license_renewal_helpers(meta,config):
     if not os.environ.get("GITHUB_ACTIONS"):
         return {}
     return {
-        "stable_source": lambda name: stable_source_from_native(name, native),
+        "stable_source": lambda name: stable_source_from_recipe(meta, meta.get("core_commit") or meta.get("tap_git_head") or config["core_commit"]),
         "fetch_archive": fetch_verified_https,
     }
 
@@ -216,7 +216,7 @@ def allowed_redistribution(meta:dict,config:dict,log=None)->tuple[str,...]:
     expression=meta.get("license")
     requirements=_license_requirements(expression,config)
     if requirements is not None:return requirements
-    helpers=_license_renewal_helpers()
+    helpers=_license_renewal_helpers(meta,config)
     before=len(log) if log is not None else 0
     requirements=resolve_source_requirement(meta,config,log=log,**helpers)
     if requirements is not None:

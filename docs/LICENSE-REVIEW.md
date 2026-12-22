@@ -213,7 +213,8 @@ a different disclaimer; it is not OSI-approved. In the 2.15.4 archive its text
 occurs only in the headers of `dict.c` and `list.c`, with different copyright
 lines. Both files are compiled into the library. The top-level `Copyright` file
 holds the MIT text and refers to those two files for the other notices without
-reproducing them.
+reproducing them. `timsort.h`, also compiled in, is MIT with its own copyright
+holders; its notice too is carried only by the source archive.
 
 For that reason the token is source-required rather than permissive. The
 published source bundle must then pass validation and contain the unchanged
