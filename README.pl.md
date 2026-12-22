@@ -23,7 +23,16 @@ brew intel doctor
 ```
 
 Dwie pierwsze komendy dodają tap i nadają zaufanie jego komendzie `intel`.
-Do weryfikacji poświadczeń pochodzenia GitHub potrzebny jest wcześniej zainstalowany `gh`.
+Do weryfikacji poświadczeń pochodzenia GitHub potrzebny jest wcześniej zainstalowany
+`gh`, zalogowany do GitHuba. Bez zapisanego logowania (na przykład w GitHub Actions)
+ustaw `HOMEBREW_GITHUB_API_TOKEN`; `brew` nie przekazuje swoim komendom `GH_TOKEN`:
+
+```yaml
+env:
+  HOMEBREW_GITHUB_API_TOKEN: ${{ github.token }}
+```
+
+Zapisane logowanie `gh` ma pierwszeństwo przed tą zmienną.
 
 Żeby sprawdzić albo zainstalować jeden pakiet, podaj jego nazwę. `simdutf`
 poniżej to tylko przykład; każda nazwa z [rejestru](registry/) działa tak samo:

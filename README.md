@@ -32,6 +32,8 @@ env:
   HOMEBREW_GITHUB_API_TOKEN: ${{ github.token }}
 ```
 
+A stored `gh` login takes precedence over this variable.
+
 To inspect or install one formula, pass its name. `simdutf` is only an example;
 any name from the [registry](registry/) works the same way:
 
