@@ -26,6 +26,18 @@ at build time. Recipe hash, package revision, version scheme or runtime dependen
 drift invalidates reuse. CI re-plans stale records as builds; the client refuses
 them. This is intentionally conservative, not an ABI solver.
 
+One recipe change does not count: an edit of only the official `bottle do` block.
+Homebrew makes such edits whenever it rebuilds, adds or drops a bottle, and they
+change the file hash but not what is built. When the version matches but the file
+hash does not, the planner fetches both recipes from `Homebrew/homebrew-core` (the
+one at the record's `core_commit` and the current one), requires each to match the
+hash it already knows, and compares them without that block. Anything it cannot
+prove this way counts as a change. If GitHub cannot be reached, CI stops instead
+of scheduling needless rebuilds, and the client warns and keeps the exact-hash
+rule. A dependency whose official bottle was rebuilt from the same recipe is
+accepted, as in Homebrew itself, which does not rebuild dependents either.
+Source-build holds and license exceptions still match the exact file hash.
+
 ## Pipeline
 
 `plan -> build on Intel Sequoia -> fresh Intel Sequoia pour/tests -> Linux publish`

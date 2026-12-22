@@ -201,8 +201,72 @@ def registry():
         out[item['name']]=item
     return out
 
-def matching_record(meta,records):
-    r=records.get(meta['name']);return r if r and all(r[k]==meta[k] for k in ('pkg_version','formula_sha256','version_scheme')) else None
+# Homebrew edits only a recipe's `bottle do` block when it rebuilds, adds or drops
+# a bottle, or changes the block's metadata. Those edits change the file hash but
+# not what is built, so they must not make a personal bottle look stale.
+_BOTTLE_STANZA=re.compile(rb'^  bottle do\n(?:    [^\n]*\n)+  end\n\n?',re.MULTILINE)
+CORE_RAW='https://raw.githubusercontent.com/Homebrew/homebrew-core'
+_recipe_digests={}
+_recipe_lookup_failure=None
+
+class RecipeUnavailable(Error):"""GitHub could not be asked for an official recipe."""
+
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self,req,fp,code,msg,headers,newurl):raise Error('Unexpected recipe redirect')
+
+def recipe_digest(text):
+    """Hash a recipe without its bottle block; None when the block is ambiguous."""
+    rest,count=_BOTTLE_STANZA.subn(b'',text)
+    return None if count>1 or re.search(rb'^\s*bottle do\b',rest,re.MULTILINE) else hashlib.sha256(rest).hexdigest()
+
+def _fetch_core_recipe(commit,path):
+    """Read one official recipe, or None when that commit does not have it."""
+    url=f'{CORE_RAW}/{commit}/{urllib.parse.quote(path)}'
+    def pull():
+        with urllib.request.build_opener(_NoRedirect()).open(url,timeout=30) as response:return response.read(MAX_JSON+1)
+    try:return retry_transient(pull)
+    except urllib.error.HTTPError as exc:
+        if exc.code==404:return None
+        raise RecipeUnavailable(f'Cannot read official recipe {path}: {exc}') from exc
+    except (OSError,http.client.HTTPException) as exc:raise RecipeUnavailable(f'Cannot read official recipe {path}: {exc}') from exc
+
+def _core_recipe_digest(sha,commit,path):
+    """Digest of the official recipe with exactly this file hash, or None."""
+    global _recipe_lookup_failure
+    for key in (sha,(sha,commit,path)):
+        if key in _recipe_digests:return _recipe_digests[key]
+    # One failed lookup, already retried, ends lookups for this process.
+    if _recipe_lookup_failure is not None:raise _recipe_lookup_failure
+    try:text=_fetch_core_recipe(commit,path)
+    except RecipeUnavailable as exc:_recipe_lookup_failure=exc;raise
+    # The host is not trusted: only the file whose hash is already known counts.
+    if text is None or hashlib.sha256(text).hexdigest()!=sha:_recipe_digests[(sha,commit,path)]=None;return None
+    _recipe_digests[sha]=recipe_digest(text);return _recipe_digests[sha]
+
+def same_recipe(meta,sha,commit,*,required=False):
+    """Whether official recipe `sha`, as of core `commit`, differs from `meta` at most in its bottle block.
+
+    Both files are fetched from homebrew-core and must match their known hashes.
+    When GitHub cannot be reached, CI (`required`) stops instead of scheduling
+    needless rebuilds; the client warns once and keeps the exact-hash rule.
+    """
+    if sha==meta['formula_sha256']:return True
+    head,path=meta.get('tap_git_head'),meta.get('ruby_source_path')
+    if not isinstance(head,str) or not SHA1.fullmatch(head) or not isinstance(path,str):return False
+    if not re.fullmatch(r'Formula/(?:[a-z0-9]+/)?'+re.escape(meta['name'])+r'\.rb',path):return False
+    known=_recipe_lookup_failure
+    try:
+        old=_core_recipe_digest(sha,commit,path)
+        return old is not None and old==_core_recipe_digest(meta['formula_sha256'],head,path)
+    except RecipeUnavailable as exc:
+        if required:raise
+        if known is None:print(f'Warning: {exc}; recipes that changed only in their bottle block count as changed.',file=sys.stderr)
+        return False
+
+def matching_record(meta,records,*,required=False):
+    r=records.get(meta['name'])
+    if not r or any(r[k]!=meta[k] for k in ('pkg_version','version_scheme')):return None
+    return r if same_recipe(meta,r['formula_sha256'],r['core_commit'],required=required) else None
 
 def brew_env(*,ci=False):
     env=os.environ.copy()
@@ -327,8 +391,7 @@ class Planner:
                 # blocks is unavailable, so its roots are skipped like any
                 # other missing provider instead of stopping every root.
                 if blocked_state:m.update(provider='missing',dependencies=[],blocked=blocked_state);self.nodes[name]=m;continue
-                rec=matching_record(m,self.records)
-                provider='installed' if m.get('installed_current') and not self.build else 'official' if m.get('official_bottle') else 'personal' if rec else 'build' if self.build else 'missing'
+                provider='installed' if m.get('installed_current') and not self.build else 'official' if m.get('official_bottle') else 'personal' if matching_record(m,self.records,required=self.build) else 'build' if self.build else 'missing'
                 if provider=='build' and name in self.blocked and name in requested:raise Error(f'Source build excluded by policy: {name}')
                 if provider=='build' and m['vcs_source'] and m.get('pinned_git_source') is not True and m.get('pinned_svn_source') is not True:raise Error(f'VCS source needs review: {name}')
                 # Homebrew refuses `depends_on arch:` it cannot meet before compiling, so such
@@ -342,9 +405,11 @@ class Planner:
         stale=set()
         for name,m in self.nodes.items():
             if m['provider']!='personal':continue
-            for dep in self.records[name]['runtime_dependencies']:
+            rec=self.records[name]
+            for dep in rec['runtime_dependencies']:
                 actual=self.nodes.get(dep['name'])
-                if actual is None or actual['pkg_version']!=dep['pkg_version'] or actual['formula_sha256']!=dep['formula_sha256']:
+                # The dependency hash was taken from the same core commit as the record's own recipe.
+                if actual is None or actual['pkg_version']!=dep['pkg_version'] or not same_recipe(actual,dep['formula_sha256'],rec['core_commit'],required=self.build):
                     if not self.build and not self.allow_drift_as_missing:raise Error(f'Personal bottle dependency drift: {name} -> {dep["name"]}; rebuild needed')
                     stale.add(name)
         if stale:return Planner(self.inspect,{n:r for n,r in self.records.items() if n not in stale},build=self.build,max_nodes=self.max_nodes,blocked=self.blocked,holds=self.holds,allow_drift_as_missing=self.allow_drift_as_missing).make(requested)
