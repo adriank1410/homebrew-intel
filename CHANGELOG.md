@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.11 – attestation tokens, dependency drift and CI recovery
 
 - Accept a GitHub token from `HOMEBREW_GITHUB_API_TOKEN` when `brew intel` verifies a bottle attestation and `gh` has no login. `brew` removes `GH_TOKEN` and `GITHUB_TOKEN` from the environment of its commands, so a CI job that set `GH_TOKEN` still stopped on `gh failed (4)` (#6014). A stored `gh` login keeps precedence, and a missing login now reports what to set instead of gh's advice to set `GH_TOKEN`.
 - Make the automatic renewal of a license exception work. It asked Homebrew for the source checksum through `Checksum#hash_type`, which the pinned Homebrew does not have, so every renewal failed and the error was discarded; `nmap` and `rustscan` stayed blocked after a recipe change although the source checksum and the `LICENSE` file matched the reviewed ones. The publish job, which repeats the check on Linux without Homebrew, would have failed as well. The source URL and checksum now come from the official recipe, fetched from homebrew-core and accepted only with the known formula hash. A failed renewal prints its cause.
