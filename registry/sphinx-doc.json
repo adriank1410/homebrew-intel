@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
+  "brew_commit": "9fa33dfcda5ce66d3fabc0a8676dc781b6b83bf2",
   "cellar": "any_skip_relocation",
-  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
-  "filename": "sphinx-doc--9.2.0.sequoia.bottle.tar.gz",
-  "formula_sha256": "8301734a03070538a8b8368e46c490a1f402877a2413c58641595c2c9f224798",
+  "core_commit": "2de1781ae813b0c7e821555c4a8c3d3064ab4f6e",
+  "filename": "sphinx-doc--9.2.0_1.sequoia.bottle.tar.gz",
+  "formula_sha256": "6a794b619115547847a5f57dea5fa3349182f077e42926fd4a3a207c170fe7fa",
   "license": "BSD-2-Clause",
   "name": "sphinx-doc",
-  "pkg_version": "9.2.0",
-  "recipe_sha256": "c31affb84d88aacdffe8c79d666820b22e6b176284db22d09862338575018853",
-  "release": "intel-48948242306-1-sphinx-doc",
-  "revision": 0,
-  "run_id": "48948242306",
+  "pkg_version": "9.2.0_1",
+  "recipe_sha256": "5b49b87ccd9d005639c4a7307e66635e70097005bffc094ce7b559d734c0e8d0",
+  "release": "intel-51114568963-1-sphinx-doc",
+  "revision": 1,
+  "run_id": "51114568963",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -65,15 +65,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "0bcf19bae8d39ff9f4139953e1511cecd67692b8b48b7e43bf86f3fb77a8eac7",
-  "size": 15836712,
+  "sha256": "904b407c32aad8190f2f2ca3f243eedf710243a8b7891c1dca0535110bfc9fe8",
+  "size": 16621912,
   "source": {
-    "filename": "sphinx-doc--9.2.0.sources.tar.gz",
-    "sha256": "12e1fb3da2bc483fcb5174b0df040d23f06e7f15bbab4544a7dba9064531dd28",
-    "size": 30000642
+    "filename": "sphinx-doc--9.2.0_1.sources.tar.gz",
+    "sha256": "751f3da70d0ed1fc06db9346980f89ad14f70fa12e1963181e2fd8e12e599f69",
+    "size": 30902128
   },
   "tag": "sequoia",
   "version": "9.2.0",
   "version_scheme": 0,
-  "workflow_commit": "88b6f5ddfeaa79b8ed4840884dc77f4ab1840f69"
+  "workflow_commit": "63e34a92f4c28503cfb6ff0784827dee17a197a8"
 }
