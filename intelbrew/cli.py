@@ -232,14 +232,12 @@ def missing_provider_details(plan: dict, records: dict) -> list[dict]:
         elif (item["pkg_version"] != published["pkg_version"]
               or item["version_scheme"] != published["version_scheme"]):
             reason = "version_or_scheme_differs"
-        elif item["formula_sha256"] != published["formula_sha256"]:
-            # Homebrew's formula hash identifies the source recipe used for the bottle.
-            reason = "recipe_differs"
         elif matching_record(item, records) is not None:
-            # Planner removed this exact match while replanning a stale runtime closure.
+            # Planner removed this match while replanning a stale runtime closure.
             reason = "runtime_dependency_drift"
         else:
-            raise Error(f"Cannot classify missing provider: {name}")
+            # The recipe differs in more than its bottle block, or that could not be shown.
+            reason = "recipe_differs"
         details.append({
             "name": name,
             "target_pkg_version": item["pkg_version"],

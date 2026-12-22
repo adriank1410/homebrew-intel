@@ -167,6 +167,10 @@ puts JSON.generate(IntelbrewNative.installed_versions(formula))
         self.assertTrue(all(type(result[name]["pinned_git_source"]) is bool for name in result))
         self.assertTrue(all(type(result[name]["pinned_svn_source"]) is bool for name in result))
         self.assertTrue(all(type(result[name]["arch_unsupported"]) is bool for name in result))
+        # The planner reads these to compare recipes without their bottle blocks.
+        for name, item in result.items():
+            self.assertRegex(item["tap_git_head"], r"\A[0-9a-f]{40}\Z")
+            self.assertRegex(item["ruby_source_path"], rf"\AFormula/[a-z0-9]+/{name}\.rb\Z")
 
     def test_real_vcs_roots_are_rejected_before_dependency_inspection(self):
         inspected = native({"mode": "inspect", "names": ["aom", "archi-steam-farm"]})

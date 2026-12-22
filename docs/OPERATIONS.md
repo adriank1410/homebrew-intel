@@ -157,7 +157,8 @@ user's Cellar.
 
 A missing bottle on the client is an error, not a source fallback. Trigger a
 build for the desired root. A compatible official bottle is preferred. Recipe,
-revision or runtime drift triggers rebuilding. Unreviewed licensing obligations,
+revision or runtime drift triggers rebuilding, except a change of only the
+official `bottle do` block (see [architecture](ARCHITECTURE.md)). Unreviewed licensing obligations,
 unsupported VCS resources, cycles, excluded heavy builds, >60 source nodes or >2 GB
 of candidate artifacts stop the run. Never remove a safety check merely to make
 CI green.
