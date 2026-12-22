@@ -93,7 +93,10 @@ instalację. Ustawienia globalne pozostają bez zmian.
 
 ## Dostępne pakiety i budowanie
 
+### Dostępne butelki
+
 [Rejestr](registry/) zawiera pakiety dostępne dla klienta.
+
 [Lista celów](policy/targets.json) zawiera monitorowanych kandydatów, a nie
 obietnicę dostępności butelek. Monitoring obejmuje stabilne, poprawnie rozpoznane
 zainstalowane formuły z `homebrew/core` niezależnie od licencji i możliwości
@@ -101,14 +104,13 @@ budowania ze źródeł. Polityka licencji i redystrybucji, źródła VCS, blokad
 i ograniczenia Qt są sprawdzane później podczas planowania budowania ze źródeł;
 nie blokują użycia dostępnej oficjalnej lub własnej butelki.
 
-Publikacja pakietów GPL, LGPL, AGPL i MPL wymaga dołączenia źródeł. Wydanie zawiera
-recepturę, zadeklarowane źródła i patche, informacje licencyjne oraz pobrane źródła
-zależności Go/Cargo wraz ze sprawdzanym indeksem. Klient udostępnia link do właściwej
-paczki źródeł (wyświetlany przy użyciu flagi `-v` / `--verbose`).
-Źródła Git przypięte do pełnego commita, w tym submoduły przypięte tym commitem,
-oraz źródła Subversion przypięte do dokładnej rewizji można archiwizować.
-Nieprzypięte źródła i pozostałe systemy VCS nadal wymagają dodatkowej obsługi.
-Szczegóły opisuje [dokumentacja publikacji źródeł](docs/LICENSE-REVIEW.md).
+Wszystkie 36 modułowych pakietów Qt6 (takich jak `qtbase`, `qtdeclarative`,
+`qttools` i `qtsvg`) mają w rejestrze zweryfikowane butelki.
+Wpisy mogą jednak dotyczyć starszych wersji. Po aktualizacji Qt w core moduły są
+przebudowywane falami zależności. Wpis nadaje się do użycia dopiero wtedy, gdy
+zaakceptują go kontrole bieżącej formuły i zależności po stronie klienta.
+
+### Sprawdzanie i rozszerzanie pokrycia
 
 `brew intel coverage` porównuje lokalnie zainstalowane formuły z listą celów.
 `brew intel sync` dodatkowo sprawdza bieżące metadane i stan instalacji. Pomija
@@ -121,9 +123,11 @@ oraz brak albo błąd metadanych. Bez `--apply` niczego nie wysyła ani nie zmie
 Wymaga zalogowanego przez `gh` właściciela repozytorium. Właściciel może dodać
 `brew intel sync --apply &&` po `brew update &&` w powyższym ciągu. Pozostali
 użytkownicy mogą sprawdzać pokrycie przez `brew intel sync` bez publikowania PR-a.
-Automat uruchamiany co pięć minut ponownie
-sprawdza dopuszczalność dodatków i scala dokładnie zweryfikowany commit po testach
-wymaganych przez ochronę gałęzi. Kolejne `brew update` pobiera rozszerzoną listę.
+
+Automat uruchamiany co pięć minut ponownie sprawdza dopuszczalność dodatków i scala
+dokładnie zweryfikowany commit po testach wymaganych przez ochronę gałęzi. Kolejne
+`brew update` pobiera rozszerzoną listę.
+
 Powtórzenie sync wykorzystuje oczekujący PR. Odinstalowanie pakietu nie usuwa go
 z monitorowania. Nazwy obcych tapów, caski, lokalne ścieżki i pełny eksport
 inwentarza nie są wysyłane. Instalacja pakietów pozostaje osobną komendą.
@@ -132,47 +136,70 @@ Podsumowanie `Coverage` opisuje monitorowane zainstalowane formuły i możliwe
 dodatki do listy celów. Zero nowych dodatków nie oznacza, że wszystkie
 monitorowane formuły mają butelkę dla bieżącej wersji.
 
-Automat sprawdza przypięte commity silnika Homebrew i core razem według
-harmonogramu oraz po zakończeniu przebiegów budowania, bo GitHub opóźnia
-zaplanowane uruchomienia, i zmienia je najwyżej raz na sześć godzin. Zgłasza PR aktualizujący oba piny; merge następuje dopiero po natywnych
-testach zgodności dokładnie tego commita. Po scaleniu aktualizacji pinów od razu
-zlecany jest pełny przebieg budowania. Publikacja i kolejne fale zależności nadal
-wymagają czasu.
+### Zablokowane i wstrzymane budowanie
 
-Zmienna Actions `INTELBREW_ENABLE_SCHEDULE=true` włącza cogodzinne sprawdzanie
-kandydatów i obsługę PR-ów co pięć minut. Niepewni kandydaci są sprawdzani wspólnie
-na jednym runnerze Intel. Najpierw budowane są wspólne brakujące zależności.
-Gdy przebieg scali przynajmniej jedną butelkę, sam uruchamia następną falę,
-najwyżej osiem fal. Przebieg, który nic nie opublikował, zostawia pozostałe
-cele cogodzinnemu harmonogramowi. Jeden przebieg wybiera do `scheduled_batch_size`
-celów (obecnie 24), a kolejni kandydaci wracają w następnej fali. Pakiety z dostępnymi butelkami nie zajmują
-osobnych runnerów budowania i weryfikacji. Blokady są raportowane niezależnie od
-pozostałych pakietów. Jeden przebieg dopuszcza do pięciu równoległych zadań na
-runnerach Intel. Wybrana partia musi mieścić się w limicie GitHub wynoszącym
-256 zadań macierzy.
+Ciężkie kompilacje ze źródeł przekraczające fizyczne ograniczenia tymczasowych
+runnerów hostowanych przez GitHub (`macos-15-intel`: limit czasu wykonania 6 godzin,
+~14 GB wolnego miejsca na dysku SSD, 4 vCPU) są jawnie wykluczone przez regułę
+`blocked_source_builds` w `policy/config.json`. W szczególności `qtwebengine`
+(silnik Chromium liczący ~40 000 jednostek kompilacji, wymagający ponad 35 GB
+miejsca na dysku i 8–10 godzin czasu procesora) oraz formuły od niego zależne (`qt`,
+`qtwebview`) nie mogą być budowane na standardowych runnerach.
 
-Workflow buduje i weryfikuje pakiety na `macos-15-intel`, a następnie je publikuje.
-Korzysta z oficjalnych formuł, przypiętej wersji Homebrew, instalacji gotowego
-pakietu na świeżym runnerze, testów formuł, kontroli powiązań bibliotek oraz
-poświadczeń GitHub. Błąd jednego pakietu nie blokuje pozostałych. Publikacja
-tworzy PR rejestru; automat porównuje wpisy z poświadczonym manifestem wydania,
-uruchamia testy i scala dokładnie sprawdzony commit, gdy przejdzie on wymagane
-kontrole ochrony gałęzi. Nie pozostawia włączonego oczekującego auto-merge. Klient widzi nowe
-wpisy po scaleniu.
+Pakiety, które musiałyby kompilować formułę z wymogiem `depends_on arch:`
+niemożliwym do spełnienia na Intelu, jak `openjdk` 27 (upstream wymaga teraz Arm
+na macOS) i zależny od niej `epubcheck`, są blokowane już na etapie planowania,
+zanim ruszy budowanie.
+
+`source_build_holds` nadal zawiera wcześniejszy plik
+formuły `openjdk` 27.0.1.1 i wstrzymuje plik formuły `hashcat` 8.0.0 (jego test Metal przerywa
+się na runnerze Intel). Wstrzymuje też plik formuły `archi-steam-farm` 6.3.11.7
+razem z plikiem formuły `dotnet` 11.0.100 (analizatory .NET 11 przerywają
+budowanie błędami CA1307). Każde wstrzymanie wygasa, gdy zmieni się któryś z
+jego plików.
+
+Wpis dla pary Qt 6.11.2 z md4c 0.6.0 oraz wpis dla przepisu ocrmypdf 17.13.0
+usunięto po publikacji butelek Sequoia dla `qtbase` 6.12.0_1 i `ocrmypdf` 17.13.0.
+`blocked_source_builds` wyklucza `llvm`, `qt`, `qtwebengine` i `qtwebview`.
+Szczegóły: [wstrzymania budowania](docs/BUILD-HOLDS.md).
+
+CI stosuje też dwa stałe odnowienia, żeby nie odświeżać tych przypadków ręcznie
+przy każdej zmianie przepisu. Każdy `brew test` w CI ustawia
+`HOMEBREW_GITHUB_ACTIONS=1` i usuwa `GITHUB_ACTIONS_HOMEBREW_SELF_HOSTED`, tak
+jak oficjalny Homebrew, więc formuły takie jak `streamlink` idą ścieżką testu
+dla GitHub Actions.
+
+Wpis w `source_required_formula_exceptions` jest
+odnawiany automatycznie tylko wtedy, gdy suma kontrolna archiwum źródłowego
+zgadza się z nowym przepisem, a recenzowany plik licencji jest bitowo
+identyczny z hashem zapisanym w wyjątku; w przeciwnym razie planista nadal
+pomija pakiet do recenzji.
+
+Powtarzalny, dozwolony na liście błąd kompilacji tej samej pary hashy formuły i
+zależności, widziany dwa razy z rzędu, wstrzymuje tę parę w czasie działania, dopóki
+któryś hash się nie zmieni. Pierwsze niepowodzenie zostaje czerwone jako dowód;
+kolejne przebiegi pomijają kompilację, zgłaszają informację i pozostawiają sąsiednie
+pakiety zielone. Takie wstrzymania w czasie działania nie są zapisywane w
+`source_build_holds` na `main`. Zobacz [dokumentację publikacji
+źródeł](docs/LICENSE-REVIEW.md) i [wstrzymania budowania](docs/BUILD-HOLDS.md).
+
+### Budowanie LLVM i openjdk
 
 LLVM używane tylko jako kompilator, gdy żadna formuła budowana ze źródeł nie
 potrzebuje go przy uruchomieniu ani w teście formuły, powstaje ze źródeł i nie
-wchodzi do zestawu kandydatów.
-Przepis Homebrew pomija wtedy bootstrap profilowany oraz zestaw `check-clang` /
-`check-llvm`. Butelka samego `llvm` korzysta z jawnie zatwierdzonego wariantu
-receptury `llvm-no-pgo`, zachowującego recepturę upstream, wykonaną recepturę
-oraz standardową niezależną weryfikację; zobacz
-[wstrzymania budowania](docs/BUILD-HOLDS.md). Niezmieniony build z PGO przekracza
-sześciogodzinny limit runnera. Harmonogram pomija pakiet, który
-buduje to LLVM ze źródeł i jednocześnie buduje ze źródeł formułę, która
-potrzebuje go w czasie działania, na przykład `rust` albo `lld`. Taki zestaw
-nie mieści się w limicie sześciu godzin. Pasująca butelka LLVM przywraca pakiet
-do wyboru. Zgodne butelki oficjalne i opublikowane `llvm@22` nadal można instalować.
+wchodzi do zestawu kandydatów. Przepis Homebrew pomija wtedy bootstrap profilowany
+oraz zestaw `check-clang` / `check-llvm`.
+
+Butelka samego `llvm` korzysta z jawnie zatwierdzonego wariantu receptury
+`llvm-no-pgo`, zachowującego recepturę upstream, wykonaną recepturę oraz standardową
+niezależną weryfikację; zobacz [wstrzymania budowania](docs/BUILD-HOLDS.md).
+
+Niezmieniony build z PGO przekracza sześciogodzinny limit runnera. CI nie uruchamia
+budowania pakietu, który buduje to LLVM ze źródeł i jednocześnie buduje ze źródeł
+formułę, która potrzebuje go w czasie działania, na przykład `rust` albo `lld`. Taki
+zestaw nie mieści się w limicie sześciu godzin. Pasująca butelka LLVM przywraca
+pakiet do wyboru. Zgodne butelki oficjalne i opublikowane `llvm@22` nadal można
+instalować.
 
 `openjdk` 27.x korzysta z jawnie zatwierdzonego wariantu receptury
 `openjdk-intel-boot-jdk-26`. Upstream dla 27.x udostępnia na macOS wyłącznie
@@ -181,50 +208,49 @@ build x64 JDK 26.0.2.1, przypięty adresem URL i sumą SHA-256. Każdy inny ukł
 receptury upstream zatrzymuje build przed kompilacją; zobacz
 [wstrzymania budowania](docs/BUILD-HOLDS.md).
 
-Ciężkie kompilacje ze źródeł przekraczające fizyczne ograniczenia bezpłatnych runnerów
-GitHub Actions (`macos-15-intel`: limit czasu wykonania 6 godzin, ~14 GB wolnego miejsca
-na dysku SSD, 4 vCPU) są jawnie wykluczone przez regułę `blocked_source_builds` w `policy/config.json`.
-W szczególności `qtwebengine` (silnik Chromium liczący ~40 000 jednostek kompilacji,
-wymagający ponad 35 GB miejsca na dysku i 8–10 godzin czasu procesora) oraz formuły od niego zależne
-(`qt`, `qtwebview`) nie mogą być budowane na standardowych runnerach.
+### Harmonogram i aktualizacja pinów
 
-Pakiety, które musiałyby kompilować formułę z wymogiem `depends_on arch:`
-niemożliwym do spełnienia na Intelu, jak `openjdk` 27 (upstream wymaga teraz Arm
-na macOS) i zależny od niej `epubcheck`, są blokowane już na etapie planowania,
-zanim ruszy budowanie. `source_build_holds` nadal zawiera wcześniejszy plik
-formuły `openjdk` 27.0.1.1 i wstrzymuje plik formuły `hashcat` 8.0.0 (jego test Metal przerywa
-się na runnerze Intel). Wstrzymuje też plik formuły `archi-steam-farm` 6.3.11.7
-razem z plikiem formuły `dotnet` 11.0.100 (analizatory .NET 11 przerywają
-budowanie błędami CA1307). Każde wstrzymanie wygasa, gdy zmieni się któryś z
-jego plików. Wpis dla pary Qt 6.11.2 z md4c 0.6.0 oraz
-wpis dla przepisu ocrmypdf 17.13.0 usunięto po publikacji butelek Sequoia dla
-`qtbase` 6.12.0_1 i `ocrmypdf` 17.13.0. `blocked_source_builds` wyklucza
-`llvm`, `qt`, `qtwebengine` i `qtwebview`. Szczegóły:
-[wstrzymania budowania](docs/BUILD-HOLDS.md).
+Automat sprawdza przypięte commity silnika Homebrew i core razem według harmonogramu
+oraz po zakończeniu przebiegów budowania, bo GitHub opóźnia zaplanowane
+uruchomienia, i zmienia je najwyżej raz na sześć godzin. Zgłasza PR aktualizujący
+oba piny; merge następuje dopiero po natywnych testach zgodności dokładnie tego
+commita. Po scaleniu aktualizacji pinów od razu zlecany jest pełny przebieg
+budowania. Publikacja i kolejne fale zależności nadal wymagają czasu.
 
-CI stosuje też dwa stałe odnowienia, żeby nie odświeżać tych przypadków ręcznie
-przy każdej zmianie przepisu. Każdy `brew test` w CI ustawia
-`HOMEBREW_GITHUB_ACTIONS=1` i usuwa `GITHUB_ACTIONS_HOMEBREW_SELF_HOSTED`, tak
-jak oficjalny Homebrew, więc formuły takie jak `streamlink` idą ścieżką testu
-dla GitHub Actions. Wpis w `source_required_formula_exceptions` jest
-odnawiany automatycznie tylko wtedy, gdy suma kontrolna archiwum źródłowego
-zgadza się z nowym przepisem, a recenzowany plik licencji jest bitowo
-identyczny z hashem zapisanym w wyjątku; w przeciwnym razie planista nadal
-pomija pakiet do recenzji. Powtarzalny, dozwolony na liście błąd kompilacji
-tej samej pary hashy formuły i zależności, widziany dwa razy z rzędu,
-wstrzymuje tę parę w czasie działania, dopóki któryś hash się nie zmieni.
-Pierwsze niepowodzenie zostaje czerwone jako dowód; kolejne przebiegi pomijają
-kompilację, zgłaszają informację i pozostawiają sąsiednie pakiety zielone.
-Takich wstrzymań środowisko uruchomieniowe nie zapisuje w
-`source_build_holds` na `main`. Zobacz
-[dokumentację publikacji źródeł](docs/LICENSE-REVIEW.md) i
-[wstrzymania budowania](docs/BUILD-HOLDS.md).
+Zmienna Actions `INTELBREW_ENABLE_SCHEDULE=true` włącza cogodzinne sprawdzanie
+kandydatów i obsługę PR-ów co pięć minut. Niepewni kandydaci są sprawdzani wspólnie
+na jednym runnerze Intel. Najpierw budowane są wspólne brakujące zależności. Gdy
+przebieg scali przynajmniej jedną butelkę, sam uruchamia następną falę, najwyżej
+osiem fal. Przebieg, który nic nie opublikował, zostawia pozostałe cele cogodzinnemu
+harmonogramowi. Jeden przebieg wybiera do `scheduled_batch_size` celów (obecnie 24),
+a kolejni kandydaci wracają w następnej fali. Pakiety z dostępnymi butelkami nie
+zajmują osobnych runnerów budowania i weryfikacji. Blokady są raportowane
+niezależnie od pozostałych pakietów. Jeden przebieg dopuszcza do pięciu równoległych
+zadań na runnerach Intel. Wybrana partia musi mieścić się w limicie GitHub
+wynoszącym 256 zadań macierzy.
 
-Wszystkie 36 modułowych pakietów Qt6 (takich jak `qtbase`, `qtdeclarative`,
-`qttools` i `qtsvg`) mają w rejestrze zweryfikowane butelki.
-Wpisy mogą jednak dotyczyć starszych wersji. Po aktualizacji Qt w core moduły są
-przebudowywane falami zależności. Wpis nadaje się do użycia dopiero wtedy, gdy
-zaakceptują go kontrole bieżącej formuły i zależności po stronie klienta.
+### Budowanie, weryfikacja i publikacja
+
+Workflow buduje i weryfikuje pakiety na `macos-15-intel`, a następnie je publikuje.
+Korzysta z oficjalnych formuł, przypiętej wersji Homebrew, instalacji gotowego
+pakietu na świeżym runnerze, testów formuł, kontroli powiązań bibliotek oraz
+poświadczeń GitHub. Błąd jednego pakietu nie blokuje pozostałych.
+
+Publikacja tworzy PR rejestru; automat porównuje wpisy z poświadczonym manifestem
+wydania, uruchamia testy i scala dokładnie sprawdzony commit, gdy przejdzie on
+wymagane kontrole ochrony gałęzi. Nie pozostawia włączonego oczekującego auto-merge.
+Klient widzi nowe wpisy po scaleniu.
+
+Publikacja pakietów GPL, LGPL, AGPL i MPL wymaga dołączenia źródeł. Wydanie zawiera
+recepturę, zadeklarowane źródła i patche, informacje licencyjne oraz pobrane źródła
+zależności Go/Cargo wraz ze sprawdzanym indeksem. Klient udostępnia link do właściwej
+paczki źródeł (wyświetlany przy użyciu flagi `-v` / `--verbose`).
+Źródła Git przypięte do pełnego commita, w tym submoduły przypięte tym commitem,
+oraz źródła Subversion przypięte do dokładnej rewizji można archiwizować.
+Nieprzypięte źródła i pozostałe systemy VCS nadal wymagają dodatkowej obsługi.
+Szczegóły opisuje [dokumentacja publikacji źródeł](docs/LICENSE-REVIEW.md).
+
+### Zlecanie budowania i lokalne kontrole
 
 Aby zlecić build jednego pakietu z listy celów, zmień `policy/build-request.json` na
 `main` i zwiększ `sequence`. Procedurę przeglądu i odzyskiwania po błędach
