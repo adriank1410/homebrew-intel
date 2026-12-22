@@ -25,7 +25,34 @@ from .formatting import (BOLD, BOLD_BLUE, BOLD_CYAN, BOLD_GREEN, BOLD_RED,
                          BOLD_YELLOW, DIM, is_color_enabled, ohai, onoe, opoo, style)
 
 HOMEBREW_PREFIX = Path("/usr/local")
+# gh exits with status 4 when a command needs authentication.
+_GH_AUTH_REQUIRED = "gh failed (4):"
 _AMBIGUOUS_SIGSTORE_FAILURE = 'verifying with issuer "sigstore.dev"'
+
+
+def _gh_env(token: str | None) -> dict[str, str] | None:
+    """Return the environment for gh, or None to inherit the current one.
+
+    brew starts external commands with a filtered environment that drops
+    GH_TOKEN and GITHUB_TOKEN but keeps HOMEBREW_* variables, so a caller
+    without a stored gh login (a CI job, for example) can only pass a token as
+    HOMEBREW_GITHUB_API_TOKEN. A stored login keeps precedence: that variable
+    may hold an old token which only brew uses.
+    """
+    if token is None:
+        if os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN"):
+            return None
+        token = os.environ.get("HOMEBREW_GITHUB_API_TOKEN")
+        if not token:
+            return None
+        try:
+            run(["gh", "auth", "token", "--hostname", "github.com"])
+            return None
+        except Error:
+            pass
+    env = os.environ.copy()
+    env["GH_TOKEN"] = token
+    return env
 
 
 def attest(path: Path, repository: str, workflow_commit: str, *, token: str | None = None,
@@ -33,10 +60,7 @@ def attest(path: Path, repository: str, workflow_commit: str, *, token: str | No
     require_sha(workflow_commit, git=True)
     if not shutil.which("gh"):
         raise Error("GitHub CLI (gh) is required to verify personal bottles; no verification bypass exists")
-    env = None
-    if token is not None:
-        env = os.environ.copy()
-        env["GH_TOKEN"] = token
+    env = _gh_env(token)
     # Reusable workflows are the signer, while old releases retain the
     # original top-level signer. Both must match the exact source commit.
     attempts, delay = retry_settings()
@@ -56,6 +80,10 @@ def attest(path: Path, repository: str, workflow_commit: str, *, token: str | No
                 retry_transient(lambda: run(args, env=env, echo=verbose))
                 return
             except Error as exc:
+                if str(exc).startswith(_GH_AUTH_REQUIRED):
+                    raise Error("GitHub CLI (gh) is not logged in, so the bottle attestation cannot be verified. "
+                                "Run `gh auth login`, or set HOMEBREW_GITHUB_API_TOKEN (for example in CI); "
+                                "brew does not pass GH_TOKEN or GITHUB_TOKEN on to its commands.") from exc
                 failures.append((workflow, exc))
         # gh reports every bundle that did not verify as the bare
         # 'verifying with issuer "sigstore.dev"' and drops the cause, so a
