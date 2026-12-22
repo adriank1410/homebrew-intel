@@ -323,7 +323,7 @@ class OperationTests(unittest.TestCase):
         cfg=load_config()
         tokens=['AML-glslang','APSL-1.0','BSD-2-Clause-Darwin','BSD-2-Clause-Patent','BSD-2-Clause-Views',
                 'BSD-3-Clause-Open-MPI','BSD-4-Clause-UC','EPL-1.0','EUPL-1.2','FSFULLR','GFDL-1.3-only',
-                'HPND','HPND-sell-variant','ImageMagick','Info-ZIP','JasPer-2.0','LZMA-SDK-9.22','MIT-CMU',
+                'HPND','HPND-sell-variant','ISC-Veillard','ImageMagick','Info-ZIP','JasPer-2.0','LZMA-SDK-9.22','MIT-CMU',
                 'MIT-Khronos-old','MIT-Modern-Variant','NCL','OLDAP-2.8','Ruby','SGI-B-2.0','SSH-OpenSSH',
                 'SunPro','TCL','Unicode-DFS-2015','Unicode-TOU','X11-distribute-modifications-variant','public_domain']
         for token in tokens:
@@ -331,6 +331,9 @@ class OperationTests(unittest.TestCase):
         self.assertEqual(allowed_redistribution(meta(license={'Apache-2.0':{'with':'LLVM-exception'}}),cfg),('Apache-2.0 WITH LLVM-exception',))
         for token in ['CC-PDDC','blessing']:
             with self.subTest(token=token):self.assertEqual(allowed_redistribution(meta(license=token),cfg),())
+    def test_libxml2_expression_requires_the_source_bundle(self):
+        # The installed Copyright file only points at dict.c and list.c for this notice.
+        self.assertEqual(allowed_redistribution(meta(name='libxml2',license={'all_of':['MIT','ISC-Veillard']}),load_config()),('ISC-Veillard',))
     def test_current_special_recipe_expressions_except_nmap_are_supported(self):
         cfg=load_config()
         expressions=[{'all_of':['BSD-4-Clause-UC','APSL-1.0']},
