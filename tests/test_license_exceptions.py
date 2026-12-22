@@ -1,4 +1,5 @@
 # SPDX-License-Identifier: BSD-2-Clause
+import contextlib
 import hashlib
 import io
 import tarfile
@@ -6,16 +7,19 @@ import tempfile
 import unittest
 import zipfile
 from pathlib import Path
+from unittest.mock import patch
 from intelbrew.core import Error, load_config
 from intelbrew.license_exceptions import (
     extract_license_bytes,
     match_license_members,
     nmap_fallback_url,
     resolve_source_requirement,
+    stable_source_from_recipe,
     try_renew_source_exception,
     validate_source_required_formula_exceptions,
 )
-from helpers import meta
+from intelbrew.ci import allowed_redistribution
+from helpers import meta, record
 
 
 LICENSE = b"Nmap Public Source License Version 0.95\n"
@@ -171,10 +175,61 @@ class LicenseExceptionTests(unittest.TestCase):
             def boom(*args, **kwargs):
                 raise Error("download failed")
 
-            self.assertIsNone(try_renew_source_exception(
-                "nmap", item, entry, stable_source=stable_source, fetch_archive=boom))
+            with contextlib.redirect_stderr(io.StringIO()) as output:
+                self.assertIsNone(try_renew_source_exception(
+                    "nmap", item, entry, stable_source=stable_source, fetch_archive=boom))
+            self.assertIn("cannot renew source-required exception for nmap: download failed", output.getvalue())
             self.assertIsNone(resolve_source_requirement(
                 item, {"source_required_formula_exceptions": {"nmap": entry}}))
+
+    def test_stable_source_comes_from_the_hash_verified_recipe(self):
+        recipe = (
+            'class Nmap < Formula\n  url "https://nmap.org/dist/nmap-7.994.tar.bz2"\n'
+            f'  sha256 "{SOURCE_SHA}"\n\n  bottle do\n    sha256 arm64_tahoe: "{"d" * 64}"\n  end\n\n'
+            '  head do\n    url "https://svn.nmap.org/nmap/"\n  end\nend\n').encode()
+        item = meta(name="nmap", formula_sha256=hashlib.sha256(recipe).hexdigest())
+        with patch("intelbrew.license_exceptions._fetch_core_recipe", return_value=recipe) as fetch:
+            self.assertEqual(stable_source_from_recipe(item, "e" * 40), {
+                "url": "https://nmap.org/dist/nmap-7.994.tar.bz2", "sha256": SOURCE_SHA})
+            fetch.assert_called_once_with("e" * 40, "Formula/n/nmap.rb")
+            stable_source_from_recipe({**item, "name": "libtool"}, "e" * 40)
+            fetch.assert_called_with("e" * 40, "Formula/lib/libtool.rb")
+            with self.assertRaisesRegex(Error, "does not match"):
+                stable_source_from_recipe({**item, "formula_sha256": "c" * 64}, "e" * 40)
+        for text in (None, recipe.replace(b"  url", b"    url", 1),
+                     recipe.replace(b'.bz2"', b'.bz2", tag: "v1"', 1),
+                     recipe + b'  url "https://example.test/second"\n'):
+            changed = {**item, "formula_sha256": hashlib.sha256(text or b"").hexdigest()}
+            with self.subTest(text=text), self.assertRaises(Error), \
+                    patch("intelbrew.license_exceptions._fetch_core_recipe", return_value=text):
+                stable_source_from_recipe(changed, "e" * 40)
+
+    def test_ci_renews_without_homebrew(self):
+        # The publish job revalidates the candidate record on Linux.
+        with tempfile.TemporaryDirectory() as folder:
+            source = write_tar(Path(folder) / "src.tar.gz", [("nmap-7.994/LICENSE", LICENSE)])
+            source_sha = hashlib.sha256(source.read_bytes()).hexdigest()
+            recipe = f'  url "https://nmap.org/dist/nmap-7.994.tar.bz2"\n  sha256 "{source_sha}"\n'.encode()
+            item = record(name="nmap", license="cannot_represent", core_commit="e" * 40,
+                          formula_sha256=hashlib.sha256(recipe).hexdigest())
+            config = {**load_config(), "source_required_formula_exceptions": {"nmap": exception_entry()}}
+
+            def fetch_archive(url, expected, destination, fallbacks=None):
+                destination.write_bytes(source.read_bytes())
+                return destination
+
+            with patch.dict("os.environ", {"GITHUB_ACTIONS": "true"}), \
+                    patch("intelbrew.license_exceptions._fetch_core_recipe", return_value=recipe) as fetch, \
+                    patch("intelbrew.ci.fetch_verified_https", fetch_archive), \
+                    patch("intelbrew.ci.native", side_effect=AssertionError("brew is not available")):
+                self.assertEqual(allowed_redistribution(item, config), ("Nmap-Public-Source-License",))
+                fetch.assert_called_once_with("e" * 40, "Formula/n/nmap.rb")
+                # Plan nodes have no core_commit; Homebrew names the commit of their recipe.
+                node = {key: value for key, value in item.items() if key != "core_commit"}
+                allowed_redistribution({**node, "tap_git_head": "f" * 40}, config)
+                fetch.assert_called_with("f" * 40, "Formula/n/nmap.rb")
+                allowed_redistribution(node, config)
+                fetch.assert_called_with(config["core_commit"], "Formula/n/nmap.rb")
 
     def test_current_nmap_exception_stores_the_reviewed_license_hash(self):
         entry = load_config()["source_required_formula_exceptions"]["nmap"]

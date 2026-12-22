@@ -1,94 +1,94 @@
 {
   "arch": "x86_64",
-  "brew_commit": "17e7532228bfd52094f9f5c463753eb1e111f99b",
+  "brew_commit": "2717f3d6c1f95d32d54201cf541f3ed7edbb0a5c",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "f3756358aef6cf4b82302d0efa5c68614b60661e",
+  "core_commit": "e69b908eab851dcc9e7c93dd0c20ef4a979c4b19",
   "filename": "nmap--7.993.sequoia.bottle.tar.gz",
-  "formula_sha256": "75ebf9e178c521a5ce5723abdd6a7f89519b301eee784e729f8ec1101102d03a",
+  "formula_sha256": "223c4943f9746737bbfe07874184d917699c42ab62b01b7f2c8168086022c53b",
   "license": "cannot_represent",
   "name": "nmap",
   "pkg_version": "7.993",
-  "recipe_sha256": "d87fdf7d6763b554aa431d0ea5e270e49f95a7aeda8b895e270f6554c644eabb",
-  "release": "intel-43473346651-1-nmap",
+  "recipe_sha256": "2ed426c158134e90ce0de6a82bbe52bdadd223d1abfb505a26392243bc8ab38b",
+  "release": "intel-50958501905-1-nmap",
   "revision": 0,
-  "run_id": "43473346651",
+  "run_id": "50958501905",
   "runtime_dependencies": [
     {
-      "formula_sha256": "f91688b4ef39b7655316d645b9a3054e3a9a9e3a027226fb375911a1685c7cf3",
+      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
       "name": "ca-certificates",
-      "pkg_version": "2026-11-05"
+      "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "c61881db3b4f812d90c3dd5f7f042dca218d47b52e0ca4b61fb250cd8c5d891e",
+      "formula_sha256": "56db37624a84e623e008b755c02e8d4525852cfd692f6b3ba9c9384aa6edaecb",
       "name": "liblinear",
       "pkg_version": "2.50"
     },
     {
-      "formula_sha256": "1bb5700525084a6a5ad6e165cc132a145b0b290a2ea5361d596e6fc9b6b09859",
+      "formula_sha256": "9667372f6015a5138de4e8365c32d282961822d34fb0726b8e1afaaa0f4853c0",
       "name": "libssh2",
       "pkg_version": "1.11.1_7"
     },
     {
-      "formula_sha256": "cb927b3732ec5b912ff4d5c8b5203624abbfdbb947107a06eb1a857bd01bf608",
+      "formula_sha256": "bd03a3583d02fd95ae2f127e020f549b647cd7b86d9deec10239f992452ce5dc",
       "name": "lua",
       "pkg_version": "5.5.1"
     },
     {
-      "formula_sha256": "ddb14ca1abd07e8b55e30b047dfd3564916c89057b66816009f814daeeb1e5c0",
+      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
       "name": "lz4",
       "pkg_version": "1.11.1"
     },
     {
-      "formula_sha256": "b7e3a231899466088e6dfc6ad4c82bffe8dc38c623b2a4a0ef4de388bd68c1fb",
+      "formula_sha256": "1cd4d8e1c2961504b43468530b4ec7afc258fc7cf5d6eb84fd424304e1d23536",
       "name": "mpdecimal",
       "pkg_version": "4.0.1"
     },
     {
-      "formula_sha256": "50f58cda0dfd54aabc627e53205a88afc2e1780d83f43a99c525b58950c32049",
+      "formula_sha256": "e63f3e21781499456a7be555443f4bc80b6db82f76922ec625f731c767e04b7a",
       "name": "openssl@4",
-      "pkg_version": "4.1.0"
+      "pkg_version": "4.1.1"
     },
     {
-      "formula_sha256": "2dcb74b4bc19dc81ace51feac7bb626b679c7b730eca1d3492d73fe822134fb8",
+      "formula_sha256": "0a71c35a5d5edb6a619b37bcb8557d5f831ab76ded98fc871d3169d74bcedbbf",
       "name": "pcre2",
-      "pkg_version": "10.49"
+      "pkg_version": "10.50"
     },
     {
-      "formula_sha256": "2c3ed4f0cce258986a9dadfe26c660c1c6f728696a31537c540477a38054c304",
+      "formula_sha256": "dc3f71e7ac0057b32a66d7da776deb73179508e9e343f9e06bf87a4ba17b9e3d",
       "name": "python@3.15",
-      "pkg_version": "3.15.2"
+      "pkg_version": "3.15.3"
     },
     {
-      "formula_sha256": "ead60941ba0f81334499b208e26382eefda15eb1b9614c417d70f1d827dc2e64",
+      "formula_sha256": "acc766d0e99685a772b79a4400bf7d0021fb019720080635c111d57b4cbef47b",
       "name": "readline",
       "pkg_version": "8.3.6"
     },
     {
-      "formula_sha256": "cb22e585906d9ef444d357c8ae68e64697365447011333bd336d5fb15838a116",
+      "formula_sha256": "b63ab8a1baec3db7da45b1854b017f2aec37ba9735200815ad423cae7a3846b7",
       "name": "sqlite",
-      "pkg_version": "3.54.1"
+      "pkg_version": "3.55.0"
     },
     {
-      "formula_sha256": "e5b8bbf09dccb4a1f2ee333ed65b13ee773350a26735ef594ca859d2cf85248e",
+      "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
       "name": "xz",
-      "pkg_version": "5.8.4"
+      "pkg_version": "5.8.5"
     },
     {
-      "formula_sha256": "e40f1de5b4e53faf64cad3d24dd74e28948d674caf96b3229310ce78e66b030e",
+      "formula_sha256": "251b593100be783a35c73a2dadc2d95cc70353e0eaa3c06bb58cc2069a59291a",
       "name": "zstd",
-      "pkg_version": "1.5.7_1"
+      "pkg_version": "1.6.0"
     }
   ],
   "schema": 1,
-  "sha256": "f4406a0a0324985f843dd179e5e6375d6bc0704fb868d9bb49b01089330a25d7",
-  "size": 8363321,
+  "sha256": "bfd5cea9784976e5228abbb919ae525e4689292beb69e98867ae921f155734b4",
+  "size": 8362646,
   "source": {
     "filename": "nmap--7.993.sources.tar.gz",
-    "sha256": "563ed11551d6778bd73bd8957375743ba7cc4adbf376c15a8807e7c6199fae5d",
-    "size": 12951152
+    "sha256": "f5d8f55d7d1cd54005ba7bcb51c758b387d2961b31263c5d90b9453528ca2cfd",
+    "size": 12951220
   },
   "tag": "sequoia",
   "version": "7.993",
   "version_scheme": 0,
-  "workflow_commit": "2140a1df894ef51b5a012806f6e5bac8ff8d07f5"
+  "workflow_commit": "3b345a10ff8f8d9f8e35ada1869e9bf7af501489"
 }
