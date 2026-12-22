@@ -195,3 +195,30 @@ without a pin renewal. A missing member, a non-unique match, missing section
 markers, or a change in the license text still blocks the build until the new
 text is reviewed. Exact-path pins that hash a whole member remain valid for
 other formulae.
+
+## ISC-Veillard and libxml2 (2026-12-22)
+
+Homebrew now declares `libxml2` as `all_of: ["MIT", "ISC-Veillard"]` instead of
+`MIT`. The review covers core commit `e69b908eab851dcc9e7c93dd0c20ef4a979c4b19`,
+formula SHA-256
+`5d0c0433cb53d8c7cc5acd8224a86c8ff856d93a25be4fe09bf78b11f81ee993`, and the
+archive `https://download.gnome.org/sources/libxml2/2.15/libxml2-2.15.4.tar.xz`,
+whose SHA-256 matched the recipe:
+`98087fd181d9070724f3fbc65c7377db03038eb92bd882374daff44940138821`.
+
+`ISC-Veillard` permits use, copying, modification and distribution for any
+purpose with or without fee, provided that the copyright notice and the
+permission notice appear in all copies. SPDX describes it as the ISC grant with
+a different disclaimer; it is not OSI-approved. In the 2.15.4 archive its text
+occurs only in the headers of `dict.c` and `list.c`, with different copyright
+lines. Both files are compiled into the library. The top-level `Copyright` file
+holds the MIT text and refers to those two files for the other notices without
+reproducing them.
+
+For that reason the token is source-required rather than permissive. The
+published source bundle must then pass validation and contain the unchanged
+upstream archive, including both headers. The bottle's own `Copyright` file does
+not carry the ISC-Veillard text. This admits only the exact SPDX identifier; at
+the time of review `libxml2` is the only homebrew-core formula that uses it.
+
+Reference: https://spdx.org/licenses/ISC-Veillard.html
