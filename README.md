@@ -23,7 +23,14 @@ brew intel doctor
 ```
 
 The first two commands add the tap and trust its `intel` command.
-An existing `gh` installation is required to verify GitHub attestations.
+An existing `gh` installation, logged in to GitHub, is required to verify GitHub
+attestations. Without a stored login (in GitHub Actions, for example), set
+`HOMEBREW_GITHUB_API_TOKEN`; `brew` does not pass `GH_TOKEN` on to its commands:
+
+```yaml
+env:
+  HOMEBREW_GITHUB_API_TOKEN: ${{ github.token }}
+```
 
 To inspect or install one formula, pass its name. `simdutf` is only an example;
 any name from the [registry](registry/) works the same way:

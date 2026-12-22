@@ -133,6 +133,45 @@ class OperationTests(unittest.TestCase):
             self.assertEqual(kwargs['env']['GH_TOKEN'], 'secret')
             self.assertNotIn('GH_TOKEN', os.environ)
 
+    def _attest_with(self, environ, *, logged_in):
+        calls = []
+        def fake_run(args, **kwargs):
+            calls.append((args, kwargs))
+            if args[:3] == ['gh', 'auth', 'token'] and not logged_in:
+                raise Error('gh failed (1): no oauth token found for github.com')
+            return ''
+        with patch('intelbrew.cli.shutil.which', return_value='/bin/gh'), patch('intelbrew.cli.run', side_effect=fake_run), \
+             patch.dict(os.environ, environ, clear=True):
+            attest(Path('/file'), 'adriank1410/homebrew-intel', G)
+        return calls
+
+    def test_attestation_uses_homebrew_token_without_gh_login(self):
+        # brew drops GH_TOKEN before it starts `brew intel` (#6014).
+        calls = self._attest_with({'HOMEBREW_GITHUB_API_TOKEN': 'secret'}, logged_in=False)
+        self.assertEqual([args[1] for args, _ in calls], ['auth', 'attestation'])
+        self.assertEqual(calls[-1][1]['env']['GH_TOKEN'], 'secret')
+        self.assertFalse(any('secret' in arg for args, _ in calls for arg in args))
+        self.assertNotIn('echo', calls[0][1])
+
+    def test_attestation_prefers_existing_gh_login(self):
+        calls = self._attest_with({'HOMEBREW_GITHUB_API_TOKEN': 'old'}, logged_in=True)
+        self.assertEqual([args[1] for args, _ in calls], ['auth', 'attestation'])
+        self.assertIsNone(calls[-1][1]['env'])
+
+    def test_attestation_prefers_gh_environment_token(self):
+        for name in ('GH_TOKEN', 'GITHUB_TOKEN'):
+            calls = self._attest_with({name: 'x', 'HOMEBREW_GITHUB_API_TOKEN': 'old'}, logged_in=False)
+            self.assertEqual([args[1] for args, _ in calls], ['attestation'])
+            self.assertIsNone(calls[0][1]['env'])
+
+    def test_attestation_without_gh_login_explains_the_fix(self):
+        failure = Error('gh failed (4): gh: To use GitHub CLI in a GitHub Actions workflow, set the GH_TOKEN environment variable.')
+        with patch('intelbrew.cli.shutil.which', return_value='/bin/gh'), patch.dict(os.environ, {}, clear=True), \
+             patch('intelbrew.cli.run', side_effect=failure) as run:
+            with self.assertRaisesRegex(Error, 'HOMEBREW_GITHUB_API_TOKEN'):
+                attest(Path('/file'), 'adriank1410/homebrew-intel', G)
+            self.assertEqual(run.call_count, 1)
+
     def test_attestation_output_captured_by_default(self):
         with patch('intelbrew.cli.shutil.which', return_value='/bin/gh'), patch('intelbrew.cli.run') as run:
             attest(Path('/file'), 'adriank1410/homebrew-intel', G)
