@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "69cd2e80e7a9b187dfec70c404bb871d07d936de",
+  "brew_commit": "2717f3d6c1f95d32d54201cf541f3ed7edbb0a5c",
   "cellar": "any",
-  "core_commit": "8dd98f88b93b979f35af1b5036e59e8e1146f5a3",
+  "core_commit": "e69b908eab851dcc9e7c93dd0c20ef4a979c4b19",
   "filename": "curl--8.24.0.sequoia.bottle.tar.gz",
   "formula_sha256": "ffa6c14f192862fa4755a8e134c17a557d1a184f99a9316f4c48a93c424b5982",
   "license": "curl",
   "name": "curl",
   "pkg_version": "8.24.0",
   "recipe_sha256": "1fa30c9df4b4396c158cb68d5a736c0ae2d63b6628a8967ebb15d80bfa59a072",
-  "release": "intel-50698480332-1-curl",
+  "release": "intel-50953070791-1-curl",
   "revision": 0,
-  "run_id": "50698480332",
+  "run_id": "50953070791",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -24,9 +24,9 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "07fa3d1da160d1022c75b125ad19ce021f8c1d799d4fb22dd62e5ec492cf6fd1",
+      "formula_sha256": "9951b1b6b530a2da2919e9f6fd9dc92e7b610f33482884a6a4abb30debd8a295",
       "name": "libnghttp2",
-      "pkg_version": "1.71.0"
+      "pkg_version": "1.72.0"
     },
     {
       "formula_sha256": "92f1eb881f2daf73df3aadef1a8a5b9ecd46046929c6228dbb24ad32d9aa802d",
@@ -70,15 +70,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "5fc38b0035b16eba252173fea4d9db9fdb2829ab68c814462359a4626cc4bf36",
-  "size": 1747949,
+  "sha256": "cd2ae82bda9c20d187a4c3016ecf6e153be9b8999329b87422a5c63992e350ca",
+  "size": 1748218,
   "source": {
     "filename": "curl--8.24.0.sources.tar.gz",
-    "sha256": "e8b1bed8b7c1413fd939d3215e147d442e118b19eb2308eb7c6ccf0c67cd2ce9",
-    "size": 3501058
+    "sha256": "464a211d1097abb0c67cc477d55bb5b93cfeec7b63eb3b4c134efdbc5a830b46",
+    "size": 3501056
   },
   "tag": "sequoia",
   "version": "8.24.0",
   "version_scheme": 0,
-  "workflow_commit": "3406e0bc7bc411b40dd080ff693e834eb862289d"
+  "workflow_commit": "8887f5e8e48a7e21a5e5ca6388bfa99840307a25"
 }
