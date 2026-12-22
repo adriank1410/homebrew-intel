@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import re
+import sys
 import tempfile
 import tarfile
 import urllib.error
@@ -12,7 +13,7 @@ import zipfile
 from pathlib import Path, PurePosixPath
 from urllib.parse import urlparse
 
-from .core import Error, canonical_name, digest, require_sha
+from .core import Error, _fetch_core_recipe, canonical_name, digest, require_sha
 
 # A path component is a literal, or contains at most one '*' (which never crosses '/').
 LICENSE_FILE_RE = re.compile(
@@ -20,6 +21,8 @@ LICENSE_FILE_RE = re.compile(
     r"(?:/(?:[A-Za-z0-9._-]+|[A-Za-z0-9._-]*\*[A-Za-z0-9._-]*))*\Z")
 NMAP_DISTFILE = re.compile(
     r"\Ahttps://nmap\.org/dist/(nmap-[0-9]+(?:\.[0-9]+){1,4}(?:_[0-9]+)?\.tar\.bz2)\Z")
+RECIPE_URL = re.compile(rb'^  url "(https://[!#-~]+)"$', re.MULTILINE)
+RECIPE_SHA256 = re.compile(rb'^  sha256 "([0-9a-f]{64})"$', re.MULTILINE)
 MAX_EXCEPTION_REVIEW = 4000
 MAX_LICENSE_FILE = 2 * 1024 * 1024
 MAX_SOURCE_ARCHIVE = 64 * 1024 * 1024
@@ -175,16 +178,23 @@ class _HttpsOnlyRedirect(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
-def stable_source_from_native(name, native):
-    data = native({"mode": "stable-source", "name": name}, ci=True)
-    if not isinstance(data, dict) or data.get("name") != name:
-        raise Error("Stable source metadata is incomplete")
-    url = data.get("url")
-    sha = data.get("sha256")
-    if not isinstance(url, str) or not url:
-        raise Error("Stable source metadata is incomplete")
-    require_sha(sha)
-    return {"url": url, "sha256": sha}
+def stable_source_from_recipe(meta, core_commit):
+    """Read the stable archive URL and checksum from the exact official recipe.
+
+    The publish job validates candidates on Linux without Homebrew, so this must
+    not ask `brew`. The recipe counts only when it has the known formula hash.
+    """
+    name = canonical_name(meta["name"])
+    folder = "lib" if name.startswith("lib") else name[0]
+    text = _fetch_core_recipe(require_sha(core_commit, git=True), f"Formula/{folder}/{name}.rb")
+    if text is None or hashlib.sha256(text).hexdigest() != meta["formula_sha256"]:
+        raise Error("Official recipe does not match the formula checksum")
+    # Two-space indentation is the formula level; head, resource and patch blocks are deeper.
+    urls = RECIPE_URL.findall(text)
+    checksums = RECIPE_SHA256.findall(text)
+    if len(urls) != 1 or len(checksums) != 1:
+        raise Error("Recipe does not declare exactly one plain stable source")
+    return {"url": urls[0].decode(), "sha256": checksums[0].decode()}
 
 
 def try_renew_source_exception(name, meta, exception, stable_source=None, fetch_archive=None):
@@ -211,7 +221,10 @@ def try_renew_source_exception(name, meta, exception, stable_source=None, fetch_
             actual = hashlib.sha256(extract_license_bytes(archive, license_file)).hexdigest()
         if actual != license_sha:
             return None
-    except (Error, OSError, KeyError, TypeError, ValueError, urllib.error.URLError):
+    except (Error, OSError, KeyError, TypeError, ValueError, urllib.error.URLError) as exc:
+        # The caller only reports that a review is needed; keep the cause visible.
+        print(f"intelbrew CI: cannot renew source-required exception for {name}: {exc}",
+              file=sys.stderr, flush=True)
         return None
     return {
         "name": name,
