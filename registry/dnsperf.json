@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
+  "brew_commit": "2717f3d6c1f95d32d54201cf541f3ed7edbb0a5c",
   "cellar": "any",
-  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
+  "core_commit": "e69b908eab851dcc9e7c93dd0c20ef4a979c4b19",
   "filename": "dnsperf--2.16.0_1.sequoia.bottle.tar.gz",
   "formula_sha256": "acb0a22e9b8e7f622fbab52434fd11cf0f66e85856cb54f4561467d8f7d9d403",
   "license": "Apache-2.0",
   "name": "dnsperf",
   "pkg_version": "2.16.0_1",
   "recipe_sha256": "ec244f51ecfb986e7ee9a74afc89cc03b78594d60f40bc64c2af6c143e2241ff",
-  "release": "intel-49009115832-1-dnsperf",
+  "release": "intel-50953070791-1-dnsperf",
   "revision": 1,
-  "run_id": "49009115832",
+  "run_id": "50953070791",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -29,9 +29,9 @@
       "pkg_version": "1.9.2_1"
     },
     {
-      "formula_sha256": "07fa3d1da160d1022c75b125ad19ce021f8c1d799d4fb22dd62e5ec492cf6fd1",
+      "formula_sha256": "9951b1b6b530a2da2919e9f6fd9dc92e7b610f33482884a6a4abb30debd8a295",
       "name": "libnghttp2",
-      "pkg_version": "1.71.0"
+      "pkg_version": "1.72.0"
     },
     {
       "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
@@ -75,15 +75,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "5078cbc9101846d4a9c41d8ff1dec730e8493bc6fa15cebd454034b5f356a84c",
-  "size": 132796,
+  "sha256": "b6074d317dcf4d91314a5a329b33189a59d9fc5c7abefb25caceaf5e901a7e0a",
+  "size": 132801,
   "source": {
     "filename": "dnsperf--2.16.0_1.sources.tar.gz",
-    "sha256": "73ec47118827eb6c2f384165c26923ae1fda1993a848b6f3a7f67d1cd223db33",
-    "size": 486632
+    "sha256": "d33c5e506e1b9f3daf218c87b0520e3e1cab7bdba6724ba9c67649541f819da7",
+    "size": 486630
   },
   "tag": "sequoia",
   "version": "2.16.0",
   "version_scheme": 0,
-  "workflow_commit": "8a3e0bd59f5ea8e2d1d66aa3f795e09ceaeb2021"
+  "workflow_commit": "8887f5e8e48a7e21a5e5ca6388bfa99840307a25"
 }
