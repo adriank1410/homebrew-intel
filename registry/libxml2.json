@@ -1,34 +1,39 @@
 {
   "arch": "x86_64",
-  "brew_commit": "a6fea6bd59bbddf1cbc758d81b5ad9aadf943a30",
+  "brew_commit": "2717f3d6c1f95d32d54201cf541f3ed7edbb0a5c",
   "cellar": "any",
-  "core_commit": "af6548f063a71fc8be20f15bc5c6500870002f5f",
+  "core_commit": "e69b908eab851dcc9e7c93dd0c20ef4a979c4b19",
   "filename": "libxml2--2.15.4.sequoia.bottle.tar.gz",
-  "formula_sha256": "89be4274f173eefb8a55099842025b60fd989794442abaee611bc73e811e0332",
-  "license": "MIT",
+  "formula_sha256": "5d0c0433cb53d8c7cc5acd8224a86c8ff856d93a25be4fe09bf78b11f81ee993",
+  "license": {
+    "all_of": [
+      "MIT",
+      "ISC-Veillard"
+    ]
+  },
   "name": "libxml2",
   "pkg_version": "2.15.4",
-  "recipe_sha256": "a5d4d08140462a1d31fc69681de04dac0c1a9ad7e8cf82dd7b4197c157935bdf",
-  "release": "intel-43284413443-1-libxml2",
+  "recipe_sha256": "aef431dfd12d7df26f41e553e6f686c98fb9d278b6d39c1d632a2bfcccc6dead",
+  "release": "intel-50958504641-1-libxml2",
   "revision": 0,
-  "run_id": "43284413443",
+  "run_id": "50958504641",
   "runtime_dependencies": [
     {
-      "formula_sha256": "ead60941ba0f81334499b208e26382eefda15eb1b9614c417d70f1d827dc2e64",
+      "formula_sha256": "acc766d0e99685a772b79a4400bf7d0021fb019720080635c111d57b4cbef47b",
       "name": "readline",
       "pkg_version": "8.3.6"
     }
   ],
   "schema": 1,
-  "sha256": "2cb301f3b01092ae151fccc868eb864ac14915cf9d1dbc765182836c8e23bc3c",
-  "size": 668241,
+  "sha256": "4a8516fe5ee4cb78afce71f657b40e368d8b195f63fc1260be92623e1a895c2d",
+  "size": 668317,
   "source": {
     "filename": "libxml2--2.15.4.sources.tar.gz",
-    "sha256": "199da24f6986e814a29c8e517be4bece80b2ec18a84e2a5703b7fedcac7f7ca6",
-    "size": 3183986
+    "sha256": "9c1dfd8112366d42f24a71c0914e7618f2215d29138947ffdb510a308cbd5ef2",
+    "size": 3184139
   },
   "tag": "sequoia",
   "version": "2.15.4",
   "version_scheme": 0,
-  "workflow_commit": "de95038de04ef7d34ee8fdcd507e44631ec7a97f"
+  "workflow_commit": "3b345a10ff8f8d9f8e35ada1869e9bf7af501489"
 }
