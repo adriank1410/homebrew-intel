@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "8818766f88cf44c7d2b064fdeaf98c2194d13807",
+  "brew_commit": "fd5afbb4784df3738c9ce8dbadadd1651a72d59f",
   "cellar": "any",
-  "core_commit": "bf2086d09764f41fdd46f6c3bdd47fadc8308082",
-  "filename": "deno--2.9.9.sequoia.bottle.tar.gz",
-  "formula_sha256": "6ef8d57a6caf09efc04374bbdde8444fadd998417c2a170bac9a28eb02560062",
+  "core_commit": "22d9e66ba4de5e060ec91cf1d4075f40909779e9",
+  "filename": "deno--2.9.10.sequoia.bottle.tar.gz",
+  "formula_sha256": "a25643a8b3bf98e4ecea58cebefdb35cf7e517689cc4b021d4ded8f661e0c34c",
   "license": "MIT",
   "name": "deno",
-  "pkg_version": "2.9.9",
-  "recipe_sha256": "af9314722e7d916d0cdc31af24e4177c27b55d52ef7c26304e8855fd487094c1",
-  "release": "intel-50321174082-1-deno",
+  "pkg_version": "2.9.10",
+  "recipe_sha256": "e2c5f307ec733688d0ecd7a4fa736b77d5f66c848e033a988ebcb5381aa17d8f",
+  "release": "intel-51294390579-1-deno",
   "revision": 0,
-  "run_id": "50321174082",
+  "run_id": "51294390579",
   "runtime_dependencies": [
     {
       "formula_sha256": "0e3e874abe5a4b0f40df94bb416e338fbe13b6f1bcad4f6b417723178df10358",
@@ -70,15 +70,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "272c0c9c3c9dd4c7518efe9c1910ed6e6bbb1f5198c8a9dad19119278ebd06d8",
-  "size": 49506532,
+  "sha256": "1c042f18ded6efdf8d3e0b145bc906ffc5513b285e53aaa768d10542e7006341",
+  "size": 49340389,
   "source": {
-    "filename": "deno--2.9.9.sources.tar.gz",
-    "sha256": "e542d5884d6fdf7313632ace0aad28a378c8836e8bf7c846c1c411a2fed49423",
-    "size": 188295624
+    "filename": "deno--2.9.10.sources.tar.gz",
+    "sha256": "f620ce7eb42850422aedce9ce1588e9273a78fbbd81b18b091c4b5c98aae0afb",
+    "size": 187962281
   },
   "tag": "sequoia",
-  "version": "2.9.9",
+  "version": "2.9.10",
   "version_scheme": 0,
-  "workflow_commit": "73c627835eb7a82aead02ba11af1ce7330de13a8"
+  "workflow_commit": "0beb0a8219e5a56c701a361c027cd716c44c6926"
 }
