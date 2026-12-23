@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "3556b4d95cf84fa711342491ca818295588798e3",
+  "brew_commit": "a6973356e00e31d01d2937af9efd4de8ce4c1695",
   "cellar": "any",
-  "core_commit": "b582b6453f3b86297d7b6dedb0718266113dd1b9",
+  "core_commit": "1ed67ee222188bfdb8cb85f760d6440f61ed8268",
   "filename": "ocrmypdf--17.15.1.sequoia.bottle.tar.gz",
   "formula_sha256": "842ffadd209bf734a741f75878d8e35e5516c7ff1445f0b45efcc8538b0936b3",
   "license": "MPL-2.0",
   "name": "ocrmypdf",
   "pkg_version": "17.15.1",
   "recipe_sha256": "987761770f049774db3767e8f3d2b64151f7654443bb7348d399a48b13fa4f5a",
-  "release": "intel-50841767627-1-ocrmypdf",
+  "release": "intel-51333595376-1-ocrmypdf",
   "revision": 0,
-  "run_id": "50841767627",
+  "run_id": "51333595376",
   "runtime_dependencies": [
     {
       "formula_sha256": "7e8cab4ee52f9731282d51a697c91b548d37c9f58b61d2eed53a69b8391d6c60",
@@ -139,9 +139,9 @@
       "pkg_version": "1.87.0"
     },
     {
-      "formula_sha256": "918ca37973aa9eea6586f3b70f1ba4750068df582a4f7e165d7b7f908868f6d8",
+      "formula_sha256": "22cb5ad36ccbb193a40a52d59e5eb57808396e2fadda27f511fc233188a065c1",
       "name": "libarchive",
-      "pkg_version": "3.8.11"
+      "pkg_version": "3.8.12"
     },
     {
       "formula_sha256": "ac6c8f46b82a27e627fc54e04e7445cdccade92fb299c51750ed1441eb1b1d00",
@@ -405,15 +405,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "684ce708212ec2c7aafa5117eee3fada98dae915e0cdb736ef2f56f0da0594b7",
-  "size": 18336387,
+  "sha256": "509c11fe7a387453a5da9564a6a5ef3d8ec6b29fe643f4abe552367379785ac9",
+  "size": 18336285,
   "source": {
     "filename": "ocrmypdf--17.15.1.sources.tar.gz",
-    "sha256": "7aab36f9c540adecab0a095e52faebf5b3669b47dd4c8257d9c24d9364c16923",
-    "size": 82545320
+    "sha256": "3526bd67ba9fc627e1a22311b7cd72f64b6ac7be546ea58315aa094305920e5e",
+    "size": 82545304
   },
   "tag": "sequoia",
   "version": "17.15.1",
   "version_scheme": 0,
-  "workflow_commit": "3c31688be7c3ca8c0a744ac6edfcb68c5d3f96a7"
+  "workflow_commit": "c3d8eb6f93bf7d1ac980d794a01ccb261a10ccef"
 }
