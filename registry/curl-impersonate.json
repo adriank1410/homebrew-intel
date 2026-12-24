@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "80d61bb6f2b3fcd63005e14c4bd5752ca7a81cf1",
+  "brew_commit": "445fba243acebf478ee607a75b47df45e8a0b1f1",
   "cellar": "any",
-  "core_commit": "c18d957c26bdecd411bdfedfd4b6ce15f0c5bcb6",
-  "filename": "curl-impersonate--2.4.2.sequoia.bottle.tar.gz",
-  "formula_sha256": "42e60ce430cdaf281e46db9db9422e311f5f61701ddcd7ab38cca14db0f979a7",
+  "core_commit": "75c8a4ee760bfe093916c39eed1950c728552741",
+  "filename": "curl-impersonate--2.5.0.sequoia.bottle.tar.gz",
+  "formula_sha256": "bdf2fd0dbe96e50e86efe8bb1a81be7dff26536adb337f6c0884cfab57b97ea1",
   "license": {
     "all_of": [
       "MIT",
@@ -27,11 +27,11 @@
     ]
   },
   "name": "curl-impersonate",
-  "pkg_version": "2.4.2",
-  "recipe_sha256": "c389a3f30976e1dcbdf4c85fb9b50b8816b1cc7b245e31c3fa9488f3c5017afb",
-  "release": "intel-47940763619-1-curl-impersonate",
+  "pkg_version": "2.5.0",
+  "recipe_sha256": "aa6b078d9c5a166e66fba4fabb5f801de177f15977e1ddfdf8ebf116e6a607cd",
+  "release": "intel-51484354628-1-curl-impersonate",
   "revision": 0,
-  "run_id": "47940763619",
+  "run_id": "51484354628",
   "runtime_dependencies": [
     {
       "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
@@ -40,15 +40,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "0780ef333760af0678c5c1b3121b085eb011b803246791422930481278b3acd7",
-  "size": 7049762,
+  "sha256": "cc5878b554cd18da4176f0cdd54600071049bb90ff38eb56f79e800706de6395",
+  "size": 7053244,
   "source": {
-    "filename": "curl-impersonate--2.4.2.sources.tar.gz",
-    "sha256": "b4e6d9b4951682045f000d278115c9000a26305e1ec6d43f6d950e7b41fe5bb3",
-    "size": 89928904
+    "filename": "curl-impersonate--2.5.0.sources.tar.gz",
+    "sha256": "89b7783e7c16a6749162bb917c1d186132dc8d8f3b6457c7f47e1359f1087757",
+    "size": 89944501
   },
   "tag": "sequoia",
-  "version": "2.4.2",
+  "version": "2.5.0",
   "version_scheme": 0,
-  "workflow_commit": "324120b1cdef6b60001141bc6fe972252a4cb680"
+  "workflow_commit": "d2f1c81ce520fd0ffb0bcdbf79d5a4bc8524612b"
 }
