@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "69cd2e80e7a9b187dfec70c404bb871d07d936de",
+  "brew_commit": "33bbbc4def695e66f0e51efc9a902449e9fdbbbd",
   "cellar": "any",
-  "core_commit": "8dd98f88b93b979f35af1b5036e59e8e1146f5a3",
-  "filename": "qtgrpc--6.12.1_1.sequoia.bottle.tar.gz",
-  "formula_sha256": "6908bb3c7bbf739e2108cdf781a7286b907df2cd8c7b3283b70dad932c01f708",
+  "core_commit": "86573f75e6564a2829df50bf49185330447a81dc",
+  "filename": "qtgrpc--6.12.1_2.sequoia.bottle.tar.gz",
+  "formula_sha256": "416ec47a30886f71e7a262533aac4a368bc77d532ef7910c5e9a1313fc9e0933",
   "license": {
     "all_of": [
       "GPL-3.0-only",
@@ -24,11 +24,11 @@
     ]
   },
   "name": "qtgrpc",
-  "pkg_version": "6.12.1_1",
-  "recipe_sha256": "956cce2995a7396aec6605e156e87bc7a905984daf9127af16de8ab09f8b68e3",
-  "release": "intel-50674918707-1-qtgrpc",
-  "revision": 1,
-  "run_id": "50674918707",
+  "pkg_version": "6.12.1_2",
+  "recipe_sha256": "f6c013d280f8ad5fad34bc337b6e20d09ff974814b2f9530f1ae8762afe2473e",
+  "release": "intel-51705704045-1-qtgrpc",
+  "revision": 2,
+  "run_id": "51705704045",
   "runtime_dependencies": [
     {
       "formula_sha256": "089c2109e8674aab071006a057f93617373fe00607d0b1a171005cbe668c9ccc",
@@ -181,9 +181,9 @@
       "pkg_version": "0.46.4"
     },
     {
-      "formula_sha256": "07f9ce9e06bae8065c82a6f5b3f00cc0d74f7d0837efd4f5263307c5a260aa69",
+      "formula_sha256": "a01d329f57d6d3fda07a57c27c13849c04cb121f1d67f7e38a0efebf3340d720",
       "name": "protobuf",
-      "pkg_version": "37.0"
+      "pkg_version": "37.1"
     },
     {
       "formula_sha256": "e5c555855facbd5cd9572eec6dcc4a6a59ed5a7b634c76c95552ec286be22404",
@@ -217,15 +217,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "4bbf03ba40dd1f6ae13d49ead59f5a33e89b7d347078a6e011d28caf3acb68c2",
-  "size": 1145472,
+  "sha256": "09b0d78c080ec41cdfd057a9b66bfdd353b9c7ff95d341d584143a3b88222f45",
+  "size": 1145538,
   "source": {
-    "filename": "qtgrpc--6.12.1_1.sources.tar.gz",
-    "sha256": "c61c5fdf56bc8fb97480984d1a6d6764b8b1fb0a2028522655ea898f07f81598",
-    "size": 817126
+    "filename": "qtgrpc--6.12.1_2.sources.tar.gz",
+    "sha256": "3b5aa4233b103b75189c78c54a53e7ea334c9cf7c8815a91440e16a625d57281",
+    "size": 817127
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "432f9a23098bb983aa28ed7415197544517624c0"
+  "workflow_commit": "0f7347348ee6f73000c325e2876f1166478d9305"
 }
