@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9e3fd9862107e439bf3ea5d6e41f461fb2aa81c4",
+  "brew_commit": "33bbbc4def695e66f0e51efc9a902449e9fdbbbd",
   "cellar": "any",
-  "core_commit": "b7a648dbf389a5d86d537ef77989cc2fa63b7a9e",
-  "filename": "protobuf--37.0.sequoia.bottle.tar.gz",
-  "formula_sha256": "07f9ce9e06bae8065c82a6f5b3f00cc0d74f7d0837efd4f5263307c5a260aa69",
+  "core_commit": "86573f75e6564a2829df50bf49185330447a81dc",
+  "filename": "protobuf--37.1.sequoia.bottle.tar.gz",
+  "formula_sha256": "a01d329f57d6d3fda07a57c27c13849c04cb121f1d67f7e38a0efebf3340d720",
   "license": "BSD-3-Clause",
   "name": "protobuf",
-  "pkg_version": "37.0",
-  "recipe_sha256": "5541f772649143af3093cb2545047d3e1546744210d817d7b95e470ed439cb1d",
-  "release": "intel-49069852851-1-protobuf",
+  "pkg_version": "37.1",
+  "recipe_sha256": "af1d160dca47c90f179f39da7eaa2687ac9ebc3dbe6e223625e64e96770ea000",
+  "release": "intel-51702357660-1-protobuf",
   "revision": 0,
-  "run_id": "49069852851",
+  "run_id": "51702357660",
   "runtime_dependencies": [
     {
       "formula_sha256": "089c2109e8674aab071006a057f93617373fe00607d0b1a171005cbe668c9ccc",
@@ -20,15 +20,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "b168ea3a6f85f2c229685c4561c1ba81150ead4180e5b99923ea0e363b7e9e48",
-  "size": 4039825,
+  "sha256": "e7dadd445ca5767d6276bcc971c804615e452f31bede503b6548dc30535ebf5d",
+  "size": 4041219,
   "source": {
-    "filename": "protobuf--37.0.sources.tar.gz",
-    "sha256": "3fe4af35b628f4baffef5fb22f44c016e0b1c75153bb8c18ae7fef6e98912896",
-    "size": 7657326
+    "filename": "protobuf--37.1.sources.tar.gz",
+    "sha256": "8d4ea92469df4f06557c135472ca53eeee46580da7668195854ff923de1c1ece",
+    "size": 7661351
   },
   "tag": "sequoia",
-  "version": "37.0",
+  "version": "37.1",
   "version_scheme": 0,
-  "workflow_commit": "709ec427d1cd23e4e5ee0cee10c3759706574313"
+  "workflow_commit": "54bbcb4cd4702a09fbd308ee91826ee8857e59d9"
 }
