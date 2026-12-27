@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "bd35fb4f8fc91c4eecb9210aa74f875b81eca22a",
+  "brew_commit": "c73a9bb7bd5a078c59ec0797ee3017658dee28fa",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "c27f1ff2af1ae66399c7488b962f1361bd8e5284",
+  "core_commit": "f6d90612a7e9cd050ab0ca844aebab8df11f753b",
   "filename": "netpbm--10.86.51.sequoia.bottle.tar.gz",
   "formula_sha256": "8cce22ab87070d4088474ab20a16bb57aa14a08d1f9e21d94433f206abc7ffaa",
   "license": "GPL-3.0-or-later",
   "name": "netpbm",
   "pkg_version": "10.86.51",
   "recipe_sha256": "a04dc2b87ac10c01166ada1aa8c43287c864ad852fb509cb85239c642e037618",
-  "release": "intel-50298371155-1-netpbm",
+  "release": "intel-52163027475-1-netpbm",
   "revision": 0,
-  "run_id": "50298371155",
+  "run_id": "52163027475",
   "runtime_dependencies": [
     {
       "formula_sha256": "0e3e874abe5a4b0f40df94bb416e338fbe13b6f1bcad4f6b417723178df10358",
@@ -39,9 +39,9 @@
       "pkg_version": "4.7.2"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "19092e75788a76655e42a277fb6547975a000221c13768b5eab4e250eeb1b671",
@@ -60,15 +60,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "3719aadd876031bed6a1a33f76a1a4fc5e3374f315e8c725b93430fe982b5aa3",
-  "size": 1450249,
+  "sha256": "5b0e532850ced9bfcc35de439f493d0b7eb145e8cd00ad7e76ab5afdda7d5e40",
+  "size": 1449696,
   "source": {
     "filename": "netpbm--10.86.51.sources.tar.gz",
-    "sha256": "7b9679abf5fb1ee1f9c0c0550acd1df0d65740a8a092e313f5d0379018ebc53e",
+    "sha256": "329a6c993c5f2a6b5fdc1c6a931399120f3ff0ebc7ef478d243b9ccfefa67a9b",
     "size": 2926134
   },
   "tag": "sequoia",
   "version": "10.86.51",
   "version_scheme": 2,
-  "workflow_commit": "b4af745ef172e22fadfa1d132fccc2f7aa50332f"
+  "workflow_commit": "54f53e41482fd6b2ac34487642b742b8da5e85d1"
 }
