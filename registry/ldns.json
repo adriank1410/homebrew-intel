@@ -1,20 +1,20 @@
 {
   "arch": "x86_64",
-  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
+  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
   "cellar": "any",
-  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
+  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
   "filename": "ldns--1.9.2_1.sequoia.bottle.tar.gz",
   "formula_sha256": "9993b4f4871b98ec4a1c854d0f546ecb7b9c49df586823bf1f48963452e57031",
   "license": "BSD-3-Clause",
   "name": "ldns",
   "pkg_version": "1.9.2_1",
   "recipe_sha256": "1cf101b9bffc40f3fdcd3bb5fd74b4e0790662fc32adbd66ee6f1f1f0a3bd357",
-  "release": "intel-48948242306-1-ldns",
+  "release": "intel-52061496964-1-ldns",
   "revision": 1,
-  "run_id": "48948242306",
+  "run_id": "52061496964",
   "runtime_dependencies": [
     {
-      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
+      "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -60,15 +60,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "2d78cefe180336354083820bde9eae97a837b3a6d6b1e1e0a5a3611c9104a46a",
-  "size": 1308882,
+  "sha256": "d7dca73808c1dd2253be9c481b2c55168b09593a69caa30aa20f237e7b1ec554",
+  "size": 1308872,
   "source": {
     "filename": "ldns--1.9.2_1.sources.tar.gz",
-    "sha256": "3bd4c0d935c9ef51f576e59d06a137b557852507f9d56f4e82758fd1f3618144",
-    "size": 1314623
+    "sha256": "1605666b8084612aa1067acaa55773a2909a675b8cedcbfd0014871b4eeaf8c6",
+    "size": 1314619
   },
   "tag": "sequoia",
   "version": "1.9.2",
   "version_scheme": 0,
-  "workflow_commit": "88b6f5ddfeaa79b8ed4840884dc77f4ab1840f69"
+  "workflow_commit": "01eb6e196703c3e833bd93bcb53b36d6fc34fa7a"
 }
