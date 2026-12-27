@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "bd35fb4f8fc91c4eecb9210aa74f875b81eca22a",
+  "brew_commit": "b74f232ffbc1de8dba913e44e5b8c33e5dff5b9a",
   "cellar": "any",
-  "core_commit": "c27f1ff2af1ae66399c7488b962f1361bd8e5284",
+  "core_commit": "67d901f11c790db1f581f4af66dbed795869e8d3",
   "filename": "libtiff--4.7.2.sequoia.bottle.tar.gz",
   "formula_sha256": "1d61267e646624d54eab3c9159265fb7941e0aea55b5efa2902d98c07f90a864",
   "license": "libtiff",
   "name": "libtiff",
   "pkg_version": "4.7.2",
   "recipe_sha256": "fc00430585b1c694cc6c2749f0479a910cbc0a4dcc0e5dcb0d77efd5db6fa8ae",
-  "release": "intel-50288623847-1-libtiff",
+  "release": "intel-52141398309-1-libtiff",
   "revision": 0,
-  "run_id": "50288623847",
+  "run_id": "52141398309",
   "runtime_dependencies": [
     {
       "formula_sha256": "0e3e874abe5a4b0f40df94bb416e338fbe13b6f1bcad4f6b417723178df10358",
@@ -29,9 +29,9 @@
       "pkg_version": "1.6.59"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "19092e75788a76655e42a277fb6547975a000221c13768b5eab4e250eeb1b671",
@@ -50,15 +50,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "49e654a999260ce60c855910a9b5b4182e45f61421e66c0932634bf3d8af795c",
-  "size": 1995609,
+  "sha256": "6111eb235e1921c4f8bd47d2e3f9ad882a19252626c7269652ed3afd580be027",
+  "size": 1995595,
   "source": {
     "filename": "libtiff--4.7.2.sources.tar.gz",
-    "sha256": "afbb0f403f3b1feb517ca05cdc70e3adbf73507c33bef2702624db7c0430936a",
-    "size": 4085559
+    "sha256": "cc079c7c08a536a950fb8e8d67c8156d312aca9b392d7f4379868098ad687135",
+    "size": 4085561
   },
   "tag": "sequoia",
   "version": "4.7.2",
   "version_scheme": 0,
-  "workflow_commit": "763e4e589afa827c53b41d692aa98db544f54df2"
+  "workflow_commit": "948bf7435cf07d23026f824a5f3dc354adfac736"
 }
