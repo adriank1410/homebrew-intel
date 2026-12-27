@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f629e4d96a56b10d8e2f77ddf1095d03bec35b9f",
+  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "5207da47a03b07959b6acd2e3667e69ba2b9429e",
+  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
   "filename": "gobject-introspection--1.86.0_6.sequoia.bottle.tar.gz",
   "formula_sha256": "c484d952ddd73bcef94e04af6439d15e06821e0477b3ebafeac45ebafef07784",
   "license": {
@@ -15,9 +15,9 @@
   "name": "gobject-introspection",
   "pkg_version": "1.86.0_6",
   "recipe_sha256": "25fce5bde4b9cc00466453fd3d7c292492667ce4c8e4325151c30e6642e3e5fc",
-  "release": "intel-50640222017-1-gobject-introspection",
+  "release": "intel-52061496964-1-gobject-introspection",
   "revision": 6,
-  "run_id": "50640222017",
+  "run_id": "52061496964",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -25,7 +25,7 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
+      "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -166,15 +166,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "91b416e3b12a4a667d1d2183b16836469222a7afa38b40715b31391d47606918",
-  "size": 1372922,
+  "sha256": "3bfd8961ec6d4931c18ea4e1c492effcc2b1612e4d2dbe322c08fcdbf759051a",
+  "size": 1372930,
   "source": {
     "filename": "gobject-introspection--1.86.0_6.sources.tar.gz",
-    "sha256": "e16083f34d8b9211a516f5806459eff1050a2fa8cea2326bc347ff7ac46b7ab6",
-    "size": 3405191
+    "sha256": "4db849af2523da1895b8df815f77ad5a977fdf3f4fec61400037fa6c15fe7e27",
+    "size": 3405208
   },
   "tag": "sequoia",
   "version": "1.86.0",
   "version_scheme": 0,
-  "workflow_commit": "21ae218075b4040ee644dfcd826c38d9369cda03"
+  "workflow_commit": "01eb6e196703c3e833bd93bcb53b36d6fc34fa7a"
 }
