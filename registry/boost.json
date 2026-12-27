@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
+  "brew_commit": "b74f232ffbc1de8dba913e44e5b8c33e5dff5b9a",
   "cellar": "any",
-  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
+  "core_commit": "67d901f11c790db1f581f4af66dbed795869e8d3",
   "filename": "boost--1.92.0_1.sequoia.bottle.tar.gz",
   "formula_sha256": "12170b50f59aec0720dead6d027cf31ce2c871f85a20b73d292f717bb55441f9",
   "license": "BSL-1.0",
   "name": "boost",
   "pkg_version": "1.92.0_1",
   "recipe_sha256": "2aa6533404be26245347f79918c925c716397623f167f16a0f7665be14f7f6ef",
-  "release": "intel-48941458044-1-boost",
+  "release": "intel-52141398309-1-boost",
   "revision": 1,
-  "run_id": "48941458044",
+  "run_id": "52141398309",
   "runtime_dependencies": [
     {
       "formula_sha256": "00add91cbd5ebf8dd93081ed2be5c0d02e32b77af3da6a4c58c518bc4bb1b32b",
@@ -19,9 +19,9 @@
       "pkg_version": "79.1"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
@@ -35,15 +35,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "ac37ff33ee7e17eeba94547bdb039570aa6be4f259ba45ca74fd6af9ae796ef7",
-  "size": 61982223,
+  "sha256": "885f352eb275bad27a96d0722397becb9b3fb0d9392af1e024be6a93633be6c2",
+  "size": 61980704,
   "source": {
     "filename": "boost--1.92.0_1.sources.tar.gz",
-    "sha256": "e1f53496ab7fb79bab8ae3fefc1c6dbaf20ddd249eca8cf3030657a71cd082e7",
-    "size": 52664601
+    "sha256": "9c90a446050a183429f195b1f2688f5ccb221cf4ce3ce0123d869a4caf4978fb",
+    "size": 52664588
   },
   "tag": "sequoia",
   "version": "1.92.0",
   "version_scheme": 0,
-  "workflow_commit": "eb6a46092a0dd43b021d6b6dc50f82f77d845b08"
+  "workflow_commit": "948bf7435cf07d23026f824a5f3dc354adfac736"
 }
