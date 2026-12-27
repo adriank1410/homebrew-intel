@@ -1,20 +1,20 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9fa33dfcda5ce66d3fabc0a8676dc781b6b83bf2",
+  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "2de1781ae813b0c7e821555c4a8c3d3064ab4f6e",
+  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
   "filename": "openssh--10.6p2.sequoia.bottle.tar.gz",
   "formula_sha256": "59339695b7648bf1a2bb0c33269e9614e1656b572604528aa76780bccbeefbf0",
   "license": "SSH-OpenSSH",
   "name": "openssh",
   "pkg_version": "10.6p2",
   "recipe_sha256": "6c840106b7b2aa48ce64b7de7310909fc7acf617d6135177b101f95de3d9ec6d",
-  "release": "intel-51114568963-1-openssh",
+  "release": "intel-52074715872-1-openssh",
   "revision": 0,
-  "run_id": "51114568963",
+  "run_id": "52074715872",
   "runtime_dependencies": [
     {
-      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
+      "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -75,15 +75,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "20fba1be659ed2e7d8de54f68261935d06125f65826e792bec2a6898d91b9056",
-  "size": 3284380,
+  "sha256": "d5372dd495cd70ee4be3fbe97139bcc3f3c576724569faf941003a89a218cdb8",
+  "size": 3284389,
   "source": {
     "filename": "openssh--10.6p2.sources.tar.gz",
-    "sha256": "076d0aa879e938c29e551323160a92ed8eabf6774f857ad44180fe3b98546b14",
-    "size": 2361828
+    "sha256": "b2f6323a588d328f0eec1792bc45b21c1e3e92cda0588f10ed0196a9463b723c",
+    "size": 2361830
   },
   "tag": "sequoia",
   "version": "10.6p2",
   "version_scheme": 0,
-  "workflow_commit": "63e34a92f4c28503cfb6ff0784827dee17a197a8"
+  "workflow_commit": "16e64ba9675641db1185509dbf84a5c93c7e1f4e"
 }
