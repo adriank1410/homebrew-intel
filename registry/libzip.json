@@ -1,22 +1,22 @@
 {
   "arch": "x86_64",
-  "brew_commit": "1a1f9ff9f138cfd9426a5892efe92375903b65b5",
+  "brew_commit": "b74f232ffbc1de8dba913e44e5b8c33e5dff5b9a",
   "cellar": "any",
-  "core_commit": "8380f4442016c3e70f8b15090e57ab48d4d1c9d8",
+  "core_commit": "67d901f11c790db1f581f4af66dbed795869e8d3",
   "filename": "libzip--1.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "583ba5f2bb3ca22c361683dacee7c5cdd3ecf1b542428a58a8ed46349316ee9b",
   "license": "BSD-3-Clause",
   "name": "libzip",
   "pkg_version": "1.12.1",
   "recipe_sha256": "7c23af812e787f3874009e8be902be701ce2b99b002b7ab1db96927eddce8b29",
-  "release": "intel-50544892955-1-radare2",
+  "release": "intel-52141398309-1-libzip",
   "revision": 0,
-  "run_id": "50544892955",
+  "run_id": "52141398309",
   "runtime_dependencies": [
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
@@ -30,15 +30,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "1e4bb6f2ae218a58d57294d606f098dd6c0716ad28484d702f75cadfe0a4b0f6",
-  "size": 160944,
+  "sha256": "dd8d9969042e042e7c409e8a64655e6e207048658c2589e0a3f2a5898059be7f",
+  "size": 160902,
   "source": {
     "filename": "libzip--1.12.1.sources.tar.gz",
-    "sha256": "a1a37dbae24109d1848bd3f7e97339fbc1d4355d327518345a7c4bc1503b86f5",
-    "size": 818619
+    "sha256": "106c58cd82a469799e11967df12ae0a50c4be1776bfb84124d653a1e57a6b96e",
+    "size": 818624
   },
   "tag": "sequoia",
   "version": "1.12.1",
   "version_scheme": 0,
-  "workflow_commit": "ebf9448f223bc34d04d9688223a7159d38af748f"
+  "workflow_commit": "948bf7435cf07d23026f824a5f3dc354adfac736"
 }
