@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
+  "brew_commit": "b74f232ffbc1de8dba913e44e5b8c33e5dff5b9a",
   "cellar": "any",
-  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
+  "core_commit": "67d901f11c790db1f581f4af66dbed795869e8d3",
   "filename": "dotnet--11.0.101.sequoia.bottle.tar.gz",
   "formula_sha256": "540c3436f9fbee02bf8ab4404236d31c31da6299b11074884109371bd04639b4",
   "license": "MIT",
   "name": "dotnet",
   "pkg_version": "11.0.101",
   "recipe_sha256": "d4b3694c2f5cfd7a16c2839c51e60610a74baf35a2e7468174c722878c7a6346",
-  "release": "intel-52036891082-1-dotnet",
+  "release": "intel-52141398309-1-dotnet",
   "revision": 0,
-  "run_id": "52036891082",
+  "run_id": "52141398309",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -29,9 +29,9 @@
       "pkg_version": "79.1"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "e63f3e21781499456a7be555443f4bc80b6db82f76922ec625f731c767e04b7a",
@@ -50,15 +50,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "d736451d6f507d0d44e0211cc9c9da896fb8df6b0facda1fd73b56231cc7caec",
-  "size": 270270870,
+  "sha256": "3520f60569da0ba6cf8d7c4eff176209ba4cd2b379d1cc8cf8bc4730bc71cc2c",
+  "size": 270272387,
   "source": {
     "filename": "dotnet--11.0.101.sources.tar.gz",
-    "sha256": "9b2624fc73cac927804087dd87a71921cfee0bea1e841e70a4d26ca9501436cf",
-    "size": 981950639
+    "sha256": "344a171fec0e6989566dfd052a4d2961b419739488db8a69c7c9a7dce4b52bb0",
+    "size": 981950485
   },
   "tag": "sequoia",
   "version": "11.0.101",
   "version_scheme": 1,
-  "workflow_commit": "cf8afd6a25708c0760ea5518f023256bfbbdecc8"
+  "workflow_commit": "948bf7435cf07d23026f824a5f3dc354adfac736"
 }
