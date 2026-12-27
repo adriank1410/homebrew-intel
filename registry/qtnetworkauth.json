@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f629e4d96a56b10d8e2f77ddf1095d03bec35b9f",
+  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
   "cellar": "any",
-  "core_commit": "5207da47a03b07959b6acd2e3667e69ba2b9429e",
+  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
   "filename": "qtnetworkauth--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "a68399fa1210320d9e88ee5978729e0965af6837a9b6eaaefaeeece66310f90c",
   "license": {
@@ -14,9 +14,9 @@
   "name": "qtnetworkauth",
   "pkg_version": "6.12.1",
   "recipe_sha256": "a0062de273f263faa140c997ec292173133823bf4f9cb8156519076f4afb1f61",
-  "release": "intel-50655589389-1-qtnetworkauth",
+  "release": "intel-52061496964-1-qtnetworkauth",
   "revision": 0,
-  "run_id": "50655589389",
+  "run_id": "52061496964",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -24,7 +24,7 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
+      "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -185,15 +185,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "3aeb9faecfeaf2fc0575eb1392d6a55eb055b7958cf4b2117e6a123ffb2fc52c",
-  "size": 138601,
+  "sha256": "4cef40d6f7dd8ac0c87b67589ae7d54f244d4906022e0783dd5d20e64c5de5dd",
+  "size": 138625,
   "source": {
     "filename": "qtnetworkauth--6.12.1.sources.tar.gz",
-    "sha256": "a4739c6fe3940fad674c072b672ee67caa91390130d9a408533633346cd55efd",
-    "size": 462571
+    "sha256": "571b006edfe288c3f8ade4eeafb3eb8f56ec52f56f9b5520623108af7dd00101",
+    "size": 462574
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "80f39b419fa38570357b782ba7d29ffa72a3dbc0"
+  "workflow_commit": "01eb6e196703c3e833bd93bcb53b36d6fc34fa7a"
 }
