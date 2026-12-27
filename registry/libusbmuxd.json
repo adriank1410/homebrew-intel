@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "a0c65db78a9a8fdb84afa16e505c76196969d644",
+  "brew_commit": "b74f232ffbc1de8dba913e44e5b8c33e5dff5b9a",
   "cellar": "any",
-  "core_commit": "852e6df27c124a311c07d461779577a023b89f33",
+  "core_commit": "67d901f11c790db1f581f4af66dbed795869e8d3",
   "filename": "libusbmuxd--2.1.1_1.sequoia.bottle.tar.gz",
   "formula_sha256": "a0b888957de22006126f16f9436417d86df33cf20bc5db85cac709e4f8c1594c",
   "license": {
@@ -14,9 +14,9 @@
   "name": "libusbmuxd",
   "pkg_version": "2.1.1_1",
   "recipe_sha256": "2037e3e1f7a1628effdf85b29e294553e9b8d191de71df57f75871773c2f8dc7",
-  "release": "intel-51020814824-1-libusbmuxd",
+  "release": "intel-52141398309-1-libusbmuxd",
   "revision": 1,
-  "run_id": "51020814824",
+  "run_id": "52141398309",
   "runtime_dependencies": [
     {
       "formula_sha256": "dbe0d95f9ec5b726fbb866f264a6f0cbc746bfc4dfc7b187415be5cd54784f46",
@@ -24,21 +24,21 @@
       "pkg_version": "1.3.3"
     },
     {
-      "formula_sha256": "23d2935673a361d8732e8a31d7cb39f00dda071bada93957d13b3d2a20f7ea22",
+      "formula_sha256": "52ec86fa3b52c3b4574ec429ac30a3880503ee3c75079517d27c1ccdbdc69257",
       "name": "libplist",
-      "pkg_version": "2.9.0"
+      "pkg_version": "2.9.1"
     }
   ],
   "schema": 1,
-  "sha256": "1a3e6427a4e207569af4f939592c2034b4a6bddb78c7916274429e40a0d0891f",
-  "size": 52651,
+  "sha256": "a6a5625498bfc77af399b6204571723dce9e21e45b68654a28334d9ba24530a4",
+  "size": 52655,
   "source": {
     "filename": "libusbmuxd--2.1.1_1.sources.tar.gz",
-    "sha256": "caeae4908b9e19709ba52d63317a6e493817a7bfab5a87da99241fda42a352ea",
-    "size": 338694
+    "sha256": "c3d9d1e0602b072a2147c6ba6a5670b7d8f3f6782f84d13de90d28e4c7b5a1b2",
+    "size": 338689
   },
   "tag": "sequoia",
   "version": "2.1.1",
   "version_scheme": 0,
-  "workflow_commit": "a1b71ad9ece08202a61f6111318f04bcb85e1bd9"
+  "workflow_commit": "948bf7435cf07d23026f824a5f3dc354adfac736"
 }
