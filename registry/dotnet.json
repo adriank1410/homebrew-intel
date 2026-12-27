@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "bd35fb4f8fc91c4eecb9210aa74f875b81eca22a",
+  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
   "cellar": "any",
-  "core_commit": "c27f1ff2af1ae66399c7488b962f1361bd8e5284",
+  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
   "filename": "dotnet--11.0.101.sequoia.bottle.tar.gz",
   "formula_sha256": "540c3436f9fbee02bf8ab4404236d31c31da6299b11074884109371bd04639b4",
   "license": "MIT",
   "name": "dotnet",
   "pkg_version": "11.0.101",
   "recipe_sha256": "d4b3694c2f5cfd7a16c2839c51e60610a74baf35a2e7468174c722878c7a6346",
-  "release": "intel-50231891910-1-dotnet",
+  "release": "intel-52036891082-1-dotnet",
   "revision": 0,
-  "run_id": "50231891910",
+  "run_id": "52036891082",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -19,7 +19,7 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
+      "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -50,15 +50,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "c3b3852bce3f56345ebaa63ac954d1bae3cad820281ae28c825b52d44a74e8ae",
-  "size": 270275463,
+  "sha256": "d736451d6f507d0d44e0211cc9c9da896fb8df6b0facda1fd73b56231cc7caec",
+  "size": 270270870,
   "source": {
     "filename": "dotnet--11.0.101.sources.tar.gz",
-    "sha256": "5390881531174b08cf91056576b617c268913681e9ccc7796c841233a600d079",
-    "size": 981950578
+    "sha256": "9b2624fc73cac927804087dd87a71921cfee0bea1e841e70a4d26ca9501436cf",
+    "size": 981950639
   },
   "tag": "sequoia",
   "version": "11.0.101",
   "version_scheme": 1,
-  "workflow_commit": "f143bae281403c28db9f3e535977f525e935edb4"
+  "workflow_commit": "cf8afd6a25708c0760ea5518f023256bfbbdecc8"
 }
