@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f629e4d96a56b10d8e2f77ddf1095d03bec35b9f",
+  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "5207da47a03b07959b6acd2e3667e69ba2b9429e",
+  "core_commit": "91ffc444d2637c87c95f07d2e4aa8f4f9b975f8e",
   "filename": "zbar--0.23.95.sequoia.bottle.tar.gz",
   "formula_sha256": "9c1e5baa0b29316a9accdfc48acc9c753073c8fb39242ee1a77842c6c1f6d763",
   "license": "LGPL-2.1-only",
   "name": "zbar",
   "pkg_version": "0.23.95",
   "recipe_sha256": "2f6e7840c3b1485ecc7431fd30a32b998407a13e45d87f8a2fd3613b67513b07",
-  "release": "intel-50634239590-1-zbar",
+  "release": "intel-52096264838-1-zbar",
   "revision": 0,
-  "run_id": "50634239590",
+  "run_id": "52096264838",
   "runtime_dependencies": [
     {
       "formula_sha256": "7e8cab4ee52f9731282d51a697c91b548d37c9f58b61d2eed53a69b8391d6c60",
@@ -49,9 +49,9 @@
       "pkg_version": "2.90.3"
     },
     {
-      "formula_sha256": "e37775bbbb35b235d57e2e5ffc1f929d0a8bf8403a91174a7acc955332c223f9",
+      "formula_sha256": "81843cf954aadd9545cee377216b864b80e9a3668c484d4803fd2754ad10633a",
       "name": "imagemagick",
-      "pkg_version": "7.1.2-38"
+      "pkg_version": "7.1.2-39"
     },
     {
       "formula_sha256": "520268b719bb3888d31c7a723ea6307e1c05379ec4fff32c9485016489b32828",
@@ -150,15 +150,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "ae7c5b1ef5cba7110571e3ba689a981f7529e6494435ca213cdea9a58e458669",
-  "size": 324359,
+  "sha256": "09c91520e5a97bb878d8f6c1509a37b9c3a8edb8693fee7de651146ce327e81a",
+  "size": 324368,
   "source": {
     "filename": "zbar--0.23.95.sources.tar.gz",
-    "sha256": "6951f8d5544a492beff34a18382c135d5df98ae0b054355b13a22e608c657b74",
-    "size": 1031914
+    "sha256": "35973dbea2c21fb059d13ddd9a6ca777f54f8325cf68c1b5f41a64b116242b93",
+    "size": 1031913
   },
   "tag": "sequoia",
   "version": "0.23.95",
   "version_scheme": 0,
-  "workflow_commit": "3534bf987cdbbb09403ac674e717571ef9802692"
+  "workflow_commit": "e82ae3d452200264c3352b86fa704aa5fbeddf25"
 }
