@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
+  "brew_commit": "b74f232ffbc1de8dba913e44e5b8c33e5dff5b9a",
   "cellar": "any",
-  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
+  "core_commit": "67d901f11c790db1f581f4af66dbed795869e8d3",
   "filename": "curl--8.24.0.sequoia.bottle.tar.gz",
   "formula_sha256": "ffa6c14f192862fa4755a8e134c17a557d1a184f99a9316f4c48a93c424b5982",
   "license": "curl",
   "name": "curl",
   "pkg_version": "8.24.0",
   "recipe_sha256": "1fa30c9df4b4396c158cb68d5a736c0ae2d63b6628a8967ebb15d80bfa59a072",
-  "release": "intel-52061496964-1-curl",
+  "release": "intel-52141398309-1-curl",
   "revision": 0,
-  "run_id": "52061496964",
+  "run_id": "52141398309",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -49,9 +49,9 @@
       "pkg_version": "1.11.1_7"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "e63f3e21781499456a7be555443f4bc80b6db82f76922ec625f731c767e04b7a",
@@ -70,15 +70,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "55f641275d8bf8088b58207772338a458e4271ecf66a3944f1ed02cd121d977a",
-  "size": 1748247,
+  "sha256": "863b1259539b411694963b042fb47883263a94925739b313e4e0b3042f4e1354",
+  "size": 1748216,
   "source": {
     "filename": "curl--8.24.0.sources.tar.gz",
-    "sha256": "3a7b7e736b164367a3968d8b19e0520cfa02eafcfec7dab0e62a265313fe5342",
-    "size": 3501073
+    "sha256": "6a2cdf711c254b3cd0d5c633a2e26957db1dcabd8f1bba36a56bdf056c4b1ecd",
+    "size": 3501056
   },
   "tag": "sequoia",
   "version": "8.24.0",
   "version_scheme": 0,
-  "workflow_commit": "01eb6e196703c3e833bd93bcb53b36d6fc34fa7a"
+  "workflow_commit": "948bf7435cf07d23026f824a5f3dc354adfac736"
 }
