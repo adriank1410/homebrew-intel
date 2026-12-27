@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
+  "brew_commit": "b74f232ffbc1de8dba913e44e5b8c33e5dff5b9a",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
+  "core_commit": "67d901f11c790db1f581f4af66dbed795869e8d3",
   "filename": "gcc--16.2.0.sequoia.bottle.tar.gz",
   "formula_sha256": "474a0d7f998346a17dd52bfea45c9c0fdde872c1112ddc2364ee7e8a0f4bde6b",
   "license": {
@@ -13,9 +13,9 @@
   "name": "gcc",
   "pkg_version": "16.2.0",
   "recipe_sha256": "66942e0d8c9a7caac444d30c3dc1e5fbb0328b81f5073972c3158dffeab510f5",
-  "release": "intel-52036891082-1-gcc",
+  "release": "intel-52141398309-1-gcc",
   "revision": 0,
-  "run_id": "52036891082",
+  "run_id": "52141398309",
   "runtime_dependencies": [
     {
       "formula_sha256": "43e9e89b184b05a01a54d9782a448ec5555e5bf867a5ecfd4b71a6774e1abdbe",
@@ -33,9 +33,9 @@
       "pkg_version": "1.4.1"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "3d9d67d57662499354cb8094a1ad1a060573a254eb4e53b9d4ed333353bfb4d8",
@@ -54,15 +54,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "d9d375dd4b5c9e5dfd47afca9acec4cc44ec37b48e7e1a1289b9fa14d855ad8d",
-  "size": 175593493,
+  "sha256": "61b07a1c4a4aba66e07651f11cb26d4e48f3a6cd59221b42fc82eadd3cdd097e",
+  "size": 175595041,
   "source": {
     "filename": "gcc--16.2.0.sources.tar.gz",
-    "sha256": "c5716d3ff13a1c568e0d3e9145cbf886cd86531c1e784f316451d501fce6ec2b",
-    "size": 107304577
+    "sha256": "0fbadfb061c3a17b9d993a26e94f6a955007897b71cf73ec9d651243a2085fe3",
+    "size": 107304571
   },
   "tag": "sequoia",
   "version": "16.2.0",
   "version_scheme": 0,
-  "workflow_commit": "cf8afd6a25708c0760ea5518f023256bfbbdecc8"
+  "workflow_commit": "948bf7435cf07d23026f824a5f3dc354adfac736"
 }
