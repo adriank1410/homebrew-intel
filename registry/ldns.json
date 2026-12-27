@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
+  "brew_commit": "c73a9bb7bd5a078c59ec0797ee3017658dee28fa",
   "cellar": "any",
-  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
+  "core_commit": "f6d90612a7e9cd050ab0ca844aebab8df11f753b",
   "filename": "ldns--1.9.2_1.sequoia.bottle.tar.gz",
   "formula_sha256": "9993b4f4871b98ec4a1c854d0f546ecb7b9c49df586823bf1f48963452e57031",
   "license": "BSD-3-Clause",
   "name": "ldns",
   "pkg_version": "1.9.2_1",
   "recipe_sha256": "1cf101b9bffc40f3fdcd3bb5fd74b4e0790662fc32adbd66ee6f1f1f0a3bd357",
-  "release": "intel-52061496964-1-ldns",
+  "release": "intel-52163027475-1-ldns",
   "revision": 1,
-  "run_id": "52061496964",
+  "run_id": "52163027475",
   "runtime_dependencies": [
     {
       "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
@@ -19,9 +19,9 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "1cd4d8e1c2961504b43468530b4ec7afc258fc7cf5d6eb84fd424304e1d23536",
@@ -60,15 +60,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "d7dca73808c1dd2253be9c481b2c55168b09593a69caa30aa20f237e7b1ec554",
-  "size": 1308872,
+  "sha256": "5e281a2dca2e67587559cec441f577b60500e5f1f3ede874709750202fb10d15",
+  "size": 1308867,
   "source": {
     "filename": "ldns--1.9.2_1.sources.tar.gz",
-    "sha256": "1605666b8084612aa1067acaa55773a2909a675b8cedcbfd0014871b4eeaf8c6",
-    "size": 1314619
+    "sha256": "25ed49a36f74f80c37b7fd41465c35e706180d6ee10004d572de644d199bfdc8",
+    "size": 1314617
   },
   "tag": "sequoia",
   "version": "1.9.2",
   "version_scheme": 0,
-  "workflow_commit": "01eb6e196703c3e833bd93bcb53b36d6fc34fa7a"
+  "workflow_commit": "54f53e41482fd6b2ac34487642b742b8da5e85d1"
 }
