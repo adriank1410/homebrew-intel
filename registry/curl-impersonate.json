@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "445fba243acebf478ee607a75b47df45e8a0b1f1",
+  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
   "cellar": "any",
-  "core_commit": "75c8a4ee760bfe093916c39eed1950c728552741",
+  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
   "filename": "curl-impersonate--2.5.0.sequoia.bottle.tar.gz",
   "formula_sha256": "bdf2fd0dbe96e50e86efe8bb1a81be7dff26536adb337f6c0884cfab57b97ea1",
   "license": {
@@ -29,26 +29,26 @@
   "name": "curl-impersonate",
   "pkg_version": "2.5.0",
   "recipe_sha256": "aa6b078d9c5a166e66fba4fabb5f801de177f15977e1ddfdf8ebf116e6a607cd",
-  "release": "intel-51484354628-1-curl-impersonate",
+  "release": "intel-52061496964-1-curl-impersonate",
   "revision": 0,
-  "run_id": "51484354628",
+  "run_id": "52061496964",
   "runtime_dependencies": [
     {
-      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
+      "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     }
   ],
   "schema": 1,
-  "sha256": "cc5878b554cd18da4176f0cdd54600071049bb90ff38eb56f79e800706de6395",
-  "size": 7053244,
+  "sha256": "238b96e29b3f3f996d02131847ca158ad735fcd9b27e500df46746eae6fed122",
+  "size": 7053236,
   "source": {
     "filename": "curl-impersonate--2.5.0.sources.tar.gz",
-    "sha256": "89b7783e7c16a6749162bb917c1d186132dc8d8f3b6457c7f47e1359f1087757",
-    "size": 89944501
+    "sha256": "f0f2c1e26ba03d0f31598b18ddff15d6abfb69f9433043d166f0b9241ad24551",
+    "size": 89944508
   },
   "tag": "sequoia",
   "version": "2.5.0",
   "version_scheme": 0,
-  "workflow_commit": "d2f1c81ce520fd0ffb0bcdbf79d5a4bc8524612b"
+  "workflow_commit": "01eb6e196703c3e833bd93bcb53b36d6fc34fa7a"
 }
