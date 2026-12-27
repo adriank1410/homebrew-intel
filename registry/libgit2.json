@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "58900d567224df37668523db54af9ba703e98c0d",
+  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
   "cellar": "any",
-  "core_commit": "25f13923dba50d77f180c234cb6dba2e268f7015",
+  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
   "filename": "libgit2--1.9.8.sequoia.bottle.tar.gz",
   "formula_sha256": "d4768659809b0cd1f29ee1031e5705ba42fd2895f2244d4d0ac996df98dfb4ff",
   "license": {
@@ -13,12 +13,12 @@
   "name": "libgit2",
   "pkg_version": "1.9.8",
   "recipe_sha256": "b2ad109170074b2961a904c2868c8123d75b4e4eb9b1c29825f786e9a7111904",
-  "release": "intel-49647180037-1-libgit2",
+  "release": "intel-52061496964-1-libgit2",
   "revision": 0,
-  "run_id": "49647180037",
+  "run_id": "52061496964",
   "runtime_dependencies": [
     {
-      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
+      "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -39,15 +39,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "a683e54d711aa34fb46f89dba13e9109b996eaed6c348c955a3b40f217468bae",
-  "size": 2034557,
+  "sha256": "d65aee5f0acc66dd3c805a9dc1afdf5a26cbe88cb03c0d4398ec66c71aa2d83a",
+  "size": 2034554,
   "source": {
     "filename": "libgit2--1.9.8.sources.tar.gz",
-    "sha256": "f2d49dca5866dcb372bfd1f0f85ef9438dda40217e09aacd5ed9e3437b2655b6",
-    "size": 7806111
+    "sha256": "d23f14f7e4092f1af05f31ffe0e2933d7845b43335d67e0fd75aa4f55a9f7fe5",
+    "size": 7806121
   },
   "tag": "sequoia",
   "version": "1.9.8",
   "version_scheme": 0,
-  "workflow_commit": "f270248049700a14ad4be0cd6b5b0a859194fab0"
+  "workflow_commit": "01eb6e196703c3e833bd93bcb53b36d6fc34fa7a"
 }
