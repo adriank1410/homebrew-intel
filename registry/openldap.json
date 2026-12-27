@@ -1,20 +1,20 @@
 {
   "arch": "x86_64",
-  "brew_commit": "844d01722115dce24ae216a637b7820e33ba4be2",
+  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "75d975ace1223a19fb79c36262ab891932387716",
+  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
   "filename": "openldap--2.7.2.sequoia.bottle.tar.gz",
   "formula_sha256": "46cdc4299d9acc4e287243df442553b2cb6909d91763d37ecb51603372ce99a5",
   "license": "OLDAP-2.8",
   "name": "openldap",
   "pkg_version": "2.7.2",
   "recipe_sha256": "072946e4110812658fa2c5ce962be19cc8bb9cf5c39d7c4c90b094f6a7b25c6c",
-  "release": "intel-48918060991-1-openldap",
+  "release": "intel-52036891082-1-openldap",
   "revision": 0,
-  "run_id": "48918060991",
+  "run_id": "52036891082",
   "runtime_dependencies": [
     {
-      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
+      "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -25,15 +25,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "c8e4cdf767b34a5f67ac4aff513add7ebacf921983084145fa03264e539e473e",
-  "size": 3350975,
+  "sha256": "4d116a06f30ad8b7c16228e215f0c93e7027408d37808cbd0f5114de8a4ca087",
+  "size": 3350924,
   "source": {
     "filename": "openldap--2.7.2.sources.tar.gz",
-    "sha256": "1668f5803b1c31962aa2f6a485441a76e073a42b81217b7be6ce74dc70d1c433",
-    "size": 6486228
+    "sha256": "98b5c262524ef4cbd4c75650e7ca0237637b7b1c525c72caf20a7792961bf6e6",
+    "size": 6486224
   },
   "tag": "sequoia",
   "version": "2.7.2",
   "version_scheme": 0,
-  "workflow_commit": "c599bef3aaebbb71c2ea3601fb3efdc1b03bf9c6"
+  "workflow_commit": "cf8afd6a25708c0760ea5518f023256bfbbdecc8"
 }
