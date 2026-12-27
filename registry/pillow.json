@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f629e4d96a56b10d8e2f77ddf1095d03bec35b9f",
+  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
   "cellar": "any",
-  "core_commit": "5207da47a03b07959b6acd2e3667e69ba2b9429e",
+  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
   "filename": "pillow--13.0.0.sequoia.bottle.tar.gz",
   "formula_sha256": "86ebd8e5f838d7bdb3d2866e8d6418180e3632e8afdf4e101de6e6a760811237",
   "license": "MIT-CMU",
   "name": "pillow",
   "pkg_version": "13.0.0",
   "recipe_sha256": "27a90cac9604a1e0010c9b87b1e2a00473af92914432a6ae1af86bc49abc3458",
-  "release": "intel-50648111562-1-pillow",
+  "release": "intel-52074715872-1-pillow",
   "revision": 0,
-  "run_id": "50648111562",
+  "run_id": "52074715872",
   "runtime_dependencies": [
     {
       "formula_sha256": "7e8cab4ee52f9731282d51a697c91b548d37c9f58b61d2eed53a69b8391d6c60",
@@ -29,9 +29,9 @@
       "pkg_version": "1.18.6"
     },
     {
-      "formula_sha256": "0093b10c4b08d8d5571876808c7e6d40c8a30b071ab8e01ac19073c5f083faae",
+      "formula_sha256": "5e981ac3ce06b5e4c8445020dfd0e5bf7b64b3fe04bb8a385b0e549491585828",
       "name": "dav1d",
-      "pkg_version": "1.5.5"
+      "pkg_version": "1.6.0"
     },
     {
       "formula_sha256": "dd461c799fdc2b9c5986f0d369414c4047fbd21c0de483ebb5d1752adb1021e2",
@@ -205,15 +205,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "3fd0fdc7f0078a52199b6917889a3388c8db8524909b4b4265e63639f7ff6291",
-  "size": 1410625,
+  "sha256": "d7b84ceae3af737ebfd4e26fad9f82c3d1f38159268c3df7ced4f72d1600737a",
+  "size": 1410683,
   "source": {
     "filename": "pillow--13.0.0.sources.tar.gz",
-    "sha256": "7207aba3851976b3b142d87c86746824df9683ef2d76a0963bd74a1f0e169695",
-    "size": 46981400
+    "sha256": "9e9799c0080c78b2c99f5af3f4ed7da1d61da25b0ba92bf57cb9154697b3b8fc",
+    "size": 46981396
   },
   "tag": "sequoia",
   "version": "13.0.0",
   "version_scheme": 0,
-  "workflow_commit": "6af0fe91cf0b3886f71ef1b83bc6b838ac554fbe"
+  "workflow_commit": "16e64ba9675641db1185509dbf84a5c93c7e1f4e"
 }
