@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
+  "brew_commit": "c73a9bb7bd5a078c59ec0797ee3017658dee28fa",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
+  "core_commit": "f6d90612a7e9cd050ab0ca844aebab8df11f753b",
   "filename": "nmap--7.993.sequoia.bottle.tar.gz",
   "formula_sha256": "223c4943f9746737bbfe07874184d917699c42ab62b01b7f2c8168086022c53b",
   "license": "cannot_represent",
   "name": "nmap",
   "pkg_version": "7.993",
   "recipe_sha256": "2ed426c158134e90ce0de6a82bbe52bdadd223d1abfb505a26392243bc8ab38b",
-  "release": "intel-52061496964-1-nmap",
+  "release": "intel-52163027475-1-nmap",
   "revision": 0,
-  "run_id": "52061496964",
+  "run_id": "52163027475",
   "runtime_dependencies": [
     {
       "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
@@ -34,9 +34,9 @@
       "pkg_version": "5.5.1"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "1cd4d8e1c2961504b43468530b4ec7afc258fc7cf5d6eb84fd424304e1d23536",
@@ -80,15 +80,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "fc8c20a14a8d0c8cd7c28a546cae67c9057cbaca9d8d0553b34d2e46b0b47949",
-  "size": 8363075,
+  "sha256": "0b2d0d5cb110186a31763fc5131af903a95d7434e81be5e4bbb6477bd223daa1",
+  "size": 8362402,
   "source": {
     "filename": "nmap--7.993.sources.tar.gz",
-    "sha256": "e426018652333b4c8e14b1fcfb8a92aca59c005980a56f45ca75b1b337f119d1",
-    "size": 12951217
+    "sha256": "664474417226583568ce6d5524db86bdb54aa8bc4b73abcb6760c6dc686a5a8a",
+    "size": 12951214
   },
   "tag": "sequoia",
   "version": "7.993",
   "version_scheme": 0,
-  "workflow_commit": "01eb6e196703c3e833bd93bcb53b36d6fc34fa7a"
+  "workflow_commit": "54f53e41482fd6b2ac34487642b742b8da5e85d1"
 }
