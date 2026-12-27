@@ -1,0 +1,34 @@
+{
+  "arch": "x86_64",
+  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
+  "cellar": "any",
+  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
+  "filename": "isl--0.28.1.sequoia.bottle.tar.gz",
+  "formula_sha256": "07ce20ce0323876b6a777511e6de180e8689812eb7f071ef4d9bbfc0ed392821",
+  "license": "MIT",
+  "name": "isl",
+  "pkg_version": "0.28.1",
+  "recipe_sha256": "81352b01257905eef6baafe0d9e363e35a3b58e26a4fe7cf6bec106b3fde2afc",
+  "release": "intel-52033740580-1-isl",
+  "revision": 0,
+  "run_id": "52033740580",
+  "runtime_dependencies": [
+    {
+      "formula_sha256": "43e9e89b184b05a01a54d9782a448ec5555e5bf867a5ecfd4b71a6774e1abdbe",
+      "name": "gmp",
+      "pkg_version": "6.3.0"
+    }
+  ],
+  "schema": 1,
+  "sha256": "710910f0c32345b4d35c0a2af4d7a2129c583b5ffd736d745ba226b7deb1a7b4",
+  "size": 1810776,
+  "source": {
+    "filename": "isl--0.28.1.sources.tar.gz",
+    "sha256": "0bae3a0ac444ff630c03d59ba9d8dcad1b69e211a49eb8ea86154c204250feef",
+    "size": 1950120
+  },
+  "tag": "sequoia",
+  "version": "0.28.1",
+  "version_scheme": 0,
+  "workflow_commit": "6e2f59a37f27b95e21c8060a856f7fabb656a968"
+}
