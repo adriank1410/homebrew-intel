@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "bd35fb4f8fc91c4eecb9210aa74f875b81eca22a",
+  "brew_commit": "c73a9bb7bd5a078c59ec0797ee3017658dee28fa",
   "cellar": "any",
-  "core_commit": "c27f1ff2af1ae66399c7488b962f1361bd8e5284",
+  "core_commit": "f6d90612a7e9cd050ab0ca844aebab8df11f753b",
   "filename": "libheif--1.23.7_1.sequoia.bottle.tar.gz",
   "formula_sha256": "61f3d3a45eb1012fce815cb35c9ee51551f17d1fbda10b5d0e9f85c19146dc2d",
   "license": "LGPL-3.0-or-later",
   "name": "libheif",
   "pkg_version": "1.23.7_1",
   "recipe_sha256": "09a966b60161e8c2c6ec9a4c324115390a9057a1de1f5908ce07561bc8c41948",
-  "release": "intel-50298371155-1-libheif",
+  "release": "intel-52163027475-1-libheif",
   "revision": 1,
-  "run_id": "50298371155",
+  "run_id": "52163027475",
   "runtime_dependencies": [
     {
       "formula_sha256": "7e8cab4ee52f9731282d51a697c91b548d37c9f58b61d2eed53a69b8391d6c60",
@@ -49,9 +49,9 @@
       "pkg_version": "3.2.1"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "19092e75788a76655e42a277fb6547975a000221c13768b5eab4e250eeb1b671",
@@ -75,15 +75,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "6e0f12984badbbd6c6dd2bba2be0dc7ae1978a56377fe6d2ad55610c1365e55f",
-  "size": 3164573,
+  "sha256": "45ec442bd9dbe3e194da518af490021a7ea8080ae9817f02279e05666824ef56",
+  "size": 3164566,
   "source": {
     "filename": "libheif--1.23.7_1.sources.tar.gz",
-    "sha256": "22578af0180fa2a262903cdcebe714d5b5704db6ef0a595e5ca6680e43084996",
+    "sha256": "32259c94ca3d2862e8d75d9ea88ba8d7c07b8c4b8026d7420812a6bc15c3e016",
     "size": 2457237
   },
   "tag": "sequoia",
   "version": "1.23.7",
   "version_scheme": 0,
-  "workflow_commit": "b4af745ef172e22fadfa1d132fccc2f7aa50332f"
+  "workflow_commit": "54f53e41482fd6b2ac34487642b742b8da5e85d1"
 }
