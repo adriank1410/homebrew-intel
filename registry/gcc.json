@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
+  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
+  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
   "filename": "gcc--16.2.0.sequoia.bottle.tar.gz",
   "formula_sha256": "474a0d7f998346a17dd52bfea45c9c0fdde872c1112ddc2364ee7e8a0f4bde6b",
   "license": {
@@ -13,9 +13,9 @@
   "name": "gcc",
   "pkg_version": "16.2.0",
   "recipe_sha256": "66942e0d8c9a7caac444d30c3dc1e5fbb0328b81f5073972c3158dffeab510f5",
-  "release": "intel-48941458044-1-gcc",
+  "release": "intel-52036891082-1-gcc",
   "revision": 0,
-  "run_id": "48941458044",
+  "run_id": "52036891082",
   "runtime_dependencies": [
     {
       "formula_sha256": "43e9e89b184b05a01a54d9782a448ec5555e5bf867a5ecfd4b71a6774e1abdbe",
@@ -23,9 +23,9 @@
       "pkg_version": "6.3.0"
     },
     {
-      "formula_sha256": "4095f8f329185823d4f39ec678c29fbae51dbabf90b39806b8f116f96ecf7b86",
+      "formula_sha256": "07ce20ce0323876b6a777511e6de180e8689812eb7f071ef4d9bbfc0ed392821",
       "name": "isl",
-      "pkg_version": "0.28"
+      "pkg_version": "0.28.1"
     },
     {
       "formula_sha256": "4c4061d56f347a8bb4149325a9b5ac74bf565ee2589514b7d1e2c4329129ecad",
@@ -54,15 +54,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "b1ff527bd3c8f8b76c1d4236a9475341229f9d8d21174c2811470e1490b6e8ff",
-  "size": 175593500,
+  "sha256": "d9d375dd4b5c9e5dfd47afca9acec4cc44ec37b48e7e1a1289b9fa14d855ad8d",
+  "size": 175593493,
   "source": {
     "filename": "gcc--16.2.0.sources.tar.gz",
-    "sha256": "c985d68ca3ff8533cec26ff057c1ebfec4efce26154d3c7874ad9d21a2abe99f",
-    "size": 107304563
+    "sha256": "c5716d3ff13a1c568e0d3e9145cbf886cd86531c1e784f316451d501fce6ec2b",
+    "size": 107304577
   },
   "tag": "sequoia",
   "version": "16.2.0",
   "version_scheme": 0,
-  "workflow_commit": "eb6a46092a0dd43b021d6b6dc50f82f77d845b08"
+  "workflow_commit": "cf8afd6a25708c0760ea5518f023256bfbbdecc8"
 }
