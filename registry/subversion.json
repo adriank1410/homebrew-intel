@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9e3fd9862107e439bf3ea5d6e41f461fb2aa81c4",
+  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "b7a648dbf389a5d86d537ef77989cc2fa63b7a9e",
+  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
   "filename": "subversion--1.15.0.sequoia.bottle.tar.gz",
   "formula_sha256": "f393c8993ba68cf3d97c07a6504284a182cdfd7f3de043e4c2b6edf1a7bea9c8",
   "license": "Apache-2.0",
   "name": "subversion",
   "pkg_version": "1.15.0",
   "recipe_sha256": "64151d4ccaaaac4c08ae3318eb8efb5e74a9df2c3263f29f70ab55cecb852414",
-  "release": "intel-49069852851-1-subversion",
+  "release": "intel-52074715872-1-subversion",
   "revision": 0,
-  "run_id": "49069852851",
+  "run_id": "52074715872",
   "runtime_dependencies": [
     {
       "formula_sha256": "b8fbf934096a177dd8a38ba075ea6f9779e4bff65401f7b85bcf1f415ec3191c",
@@ -29,7 +29,7 @@
       "pkg_version": "1.6.6"
     },
     {
-      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
+      "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -65,15 +65,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "eb7b04614a56f09bd7e6eab7bf5957a2ee5c2088ceec832eb01b38918d15f387",
-  "size": 7824239,
+  "sha256": "786d78337600c9cbf6e7512e1fd077861d2488f52d48142cc0a88baaaa510a9a",
+  "size": 7824163,
   "source": {
     "filename": "subversion--1.15.0.sources.tar.gz",
-    "sha256": "3d4e8e72046ec351b9666a168cbba83de305111e1a85534925d2dd9426106282",
-    "size": 8670345
+    "sha256": "049335421430d5ce62fcfb1b834740cd9d3ac7b9cfac4e66053fae71ec34fc50",
+    "size": 8670350
   },
   "tag": "sequoia",
   "version": "1.15.0",
   "version_scheme": 0,
-  "workflow_commit": "709ec427d1cd23e4e5ee0cee10c3759706574313"
+  "workflow_commit": "16e64ba9675641db1185509dbf84a5c93c7e1f4e"
 }
