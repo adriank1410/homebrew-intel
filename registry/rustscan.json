@@ -1,0 +1,99 @@
+{
+  "arch": "x86_64",
+  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
+  "cellar": "any_skip_relocation",
+  "core_commit": "91ffc444d2637c87c95f07d2e4aa8f4f9b975f8e",
+  "filename": "rustscan--3.0.0.sequoia.bottle.tar.gz",
+  "formula_sha256": "9dd71a8b9436db34aff29d193bd9a33183bdedf294fb2c1d9391239040893db8",
+  "license": "GPL-3.0-or-later",
+  "name": "rustscan",
+  "pkg_version": "3.0.0",
+  "recipe_sha256": "b87df269e60fedb82b5310bca4008ad4729e7df86e44ac7d350f761ae7594b0c",
+  "release": "intel-52096264838-1-rustscan",
+  "revision": 0,
+  "run_id": "52096264838",
+  "runtime_dependencies": [
+    {
+      "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
+      "name": "ca-certificates",
+      "pkg_version": "2026-12-03"
+    },
+    {
+      "formula_sha256": "56db37624a84e623e008b755c02e8d4525852cfd692f6b3ba9c9384aa6edaecb",
+      "name": "liblinear",
+      "pkg_version": "2.50"
+    },
+    {
+      "formula_sha256": "9667372f6015a5138de4e8365c32d282961822d34fb0726b8e1afaaa0f4853c0",
+      "name": "libssh2",
+      "pkg_version": "1.11.1_7"
+    },
+    {
+      "formula_sha256": "bd03a3583d02fd95ae2f127e020f549b647cd7b86d9deec10239f992452ce5dc",
+      "name": "lua",
+      "pkg_version": "5.5.1"
+    },
+    {
+      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "name": "lz4",
+      "pkg_version": "1.11.1"
+    },
+    {
+      "formula_sha256": "1cd4d8e1c2961504b43468530b4ec7afc258fc7cf5d6eb84fd424304e1d23536",
+      "name": "mpdecimal",
+      "pkg_version": "4.0.1"
+    },
+    {
+      "formula_sha256": "223c4943f9746737bbfe07874184d917699c42ab62b01b7f2c8168086022c53b",
+      "name": "nmap",
+      "pkg_version": "7.993"
+    },
+    {
+      "formula_sha256": "e63f3e21781499456a7be555443f4bc80b6db82f76922ec625f731c767e04b7a",
+      "name": "openssl@4",
+      "pkg_version": "4.1.1"
+    },
+    {
+      "formula_sha256": "0a71c35a5d5edb6a619b37bcb8557d5f831ab76ded98fc871d3169d74bcedbbf",
+      "name": "pcre2",
+      "pkg_version": "10.50"
+    },
+    {
+      "formula_sha256": "dc3f71e7ac0057b32a66d7da776deb73179508e9e343f9e06bf87a4ba17b9e3d",
+      "name": "python@3.15",
+      "pkg_version": "3.15.3"
+    },
+    {
+      "formula_sha256": "acc766d0e99685a772b79a4400bf7d0021fb019720080635c111d57b4cbef47b",
+      "name": "readline",
+      "pkg_version": "8.3.6"
+    },
+    {
+      "formula_sha256": "b63ab8a1baec3db7da45b1854b017f2aec37ba9735200815ad423cae7a3846b7",
+      "name": "sqlite",
+      "pkg_version": "3.55.0"
+    },
+    {
+      "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
+      "name": "xz",
+      "pkg_version": "5.8.5"
+    },
+    {
+      "formula_sha256": "251b593100be783a35c73a2dadc2d95cc70353e0eaa3c06bb58cc2069a59291a",
+      "name": "zstd",
+      "pkg_version": "1.6.0"
+    }
+  ],
+  "schema": 1,
+  "sha256": "f7746072e2c3f11bea12c270bd5c9be90a2ec12ec124b347be38cc0b3d7cdae0",
+  "size": 2206334,
+  "source": {
+    "filename": "rustscan--3.0.0.sources.tar.gz",
+    "sha256": "01e0e6f6536f9300c18fcf21b742e42370f548a4033e5fae33f01cb50f2da2f4",
+    "size": 25179201
+  },
+  "tag": "sequoia",
+  "version": "3.0.0",
+  "version_scheme": 0,
+  "workflow_commit": "e82ae3d452200264c3352b86fa704aa5fbeddf25"
+}
