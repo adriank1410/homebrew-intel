@@ -1,20 +1,20 @@
 {
   "arch": "x86_64",
-  "brew_commit": "2717f3d6c1f95d32d54201cf541f3ed7edbb0a5c",
+  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "e69b908eab851dcc9e7c93dd0c20ef4a979c4b19",
+  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
   "filename": "nmap--7.993.sequoia.bottle.tar.gz",
   "formula_sha256": "223c4943f9746737bbfe07874184d917699c42ab62b01b7f2c8168086022c53b",
   "license": "cannot_represent",
   "name": "nmap",
   "pkg_version": "7.993",
   "recipe_sha256": "2ed426c158134e90ce0de6a82bbe52bdadd223d1abfb505a26392243bc8ab38b",
-  "release": "intel-50958501905-1-nmap",
+  "release": "intel-52061496964-1-nmap",
   "revision": 0,
-  "run_id": "50958501905",
+  "run_id": "52061496964",
   "runtime_dependencies": [
     {
-      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
+      "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -80,15 +80,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "bfd5cea9784976e5228abbb919ae525e4689292beb69e98867ae921f155734b4",
-  "size": 8362646,
+  "sha256": "fc8c20a14a8d0c8cd7c28a546cae67c9057cbaca9d8d0553b34d2e46b0b47949",
+  "size": 8363075,
   "source": {
     "filename": "nmap--7.993.sources.tar.gz",
-    "sha256": "f5d8f55d7d1cd54005ba7bcb51c758b387d2961b31263c5d90b9453528ca2cfd",
-    "size": 12951220
+    "sha256": "e426018652333b4c8e14b1fcfb8a92aca59c005980a56f45ca75b1b337f119d1",
+    "size": 12951217
   },
   "tag": "sequoia",
   "version": "7.993",
   "version_scheme": 0,
-  "workflow_commit": "3b345a10ff8f8d9f8e35ada1869e9bf7af501489"
+  "workflow_commit": "01eb6e196703c3e833bd93bcb53b36d6fc34fa7a"
 }
