@@ -1,0 +1,34 @@
+{
+  "arch": "x86_64",
+  "brew_commit": "e6713d7a42fd22bcc85260a69b1cb77f6b415bdb",
+  "cellar": "any",
+  "core_commit": "e713681bb09a4bd39d0aa6bbe2e7e049a2f125aa",
+  "filename": "jasper--4.3.0.sequoia.bottle.tar.gz",
+  "formula_sha256": "b4160970e870d4c53b77cd75a965ed021d727cf81d25d6b21526d9e22c768637",
+  "license": "JasPer-2.0",
+  "name": "jasper",
+  "pkg_version": "4.3.0",
+  "recipe_sha256": "10307819902f56e7570a2f658bf75a97aad0187100d80837c98812e2079957c7",
+  "release": "intel-52318958012-1-jasper",
+  "revision": 0,
+  "run_id": "52318958012",
+  "runtime_dependencies": [
+    {
+      "formula_sha256": "520268b719bb3888d31c7a723ea6307e1c05379ec4fff32c9485016489b32828",
+      "name": "jpeg-turbo",
+      "pkg_version": "3.2.2"
+    }
+  ],
+  "schema": 1,
+  "sha256": "c4032a7d73ebc40b21428f078022d77f7387ed5282f61464e229acd70f44fdf0",
+  "size": 503660,
+  "source": {
+    "filename": "jasper--4.3.0.sources.tar.gz",
+    "sha256": "87078d8701868906ecc229d26b1856ce226aa929c5d1fa049575fcc1bc94b0fa",
+    "size": 2163283
+  },
+  "tag": "sequoia",
+  "version": "4.3.0",
+  "version_scheme": 0,
+  "workflow_commit": "3fcfc6b7d1cc02579df33e6d99582c2c56936f48"
+}
