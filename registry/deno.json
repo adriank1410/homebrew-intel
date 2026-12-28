@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "fd5afbb4784df3738c9ce8dbadadd1651a72d59f",
+  "brew_commit": "7b471715a836291509a14df87a24020d0685f352",
   "cellar": "any",
-  "core_commit": "22d9e66ba4de5e060ec91cf1d4075f40909779e9",
+  "core_commit": "fe5c0348899a65ee71b36b35a20e21a9d1b0833a",
   "filename": "deno--2.9.10.sequoia.bottle.tar.gz",
   "formula_sha256": "a25643a8b3bf98e4ecea58cebefdb35cf7e517689cc4b021d4ded8f661e0c34c",
   "license": "MIT",
   "name": "deno",
   "pkg_version": "2.9.10",
   "recipe_sha256": "e2c5f307ec733688d0ecd7a4fa736b77d5f66c848e033a988ebcb5381aa17d8f",
-  "release": "intel-51294390579-1-deno",
+  "release": "intel-52265043306-1-deno",
   "revision": 0,
-  "run_id": "51294390579",
+  "run_id": "52265043306",
   "runtime_dependencies": [
     {
       "formula_sha256": "0e3e874abe5a4b0f40df94bb416e338fbe13b6f1bcad4f6b417723178df10358",
@@ -39,9 +39,9 @@
       "pkg_version": "2.20"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "acc766d0e99685a772b79a4400bf7d0021fb019720080635c111d57b4cbef47b",
@@ -70,15 +70,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "1c042f18ded6efdf8d3e0b145bc906ffc5513b285e53aaa768d10542e7006341",
-  "size": 49340389,
+  "sha256": "79f6dac20d1a6d57f9914a09768a9be2ca54d29db0ede55eaf79097cceab3345",
+  "size": 49345295,
   "source": {
     "filename": "deno--2.9.10.sources.tar.gz",
-    "sha256": "f620ce7eb42850422aedce9ce1588e9273a78fbbd81b18b091c4b5c98aae0afb",
-    "size": 187962281
+    "sha256": "477a422246ce2cdabef4126fed7d5cda42460bea8ea04ec0a0cc66fb40370389",
+    "size": 187977009
   },
   "tag": "sequoia",
   "version": "2.9.10",
   "version_scheme": 0,
-  "workflow_commit": "0beb0a8219e5a56c701a361c027cd716c44c6926"
+  "workflow_commit": "f3c4994fa63a0a02943d1ac99088df122d8ec380"
 }
