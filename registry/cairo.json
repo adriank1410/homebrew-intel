@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f629e4d96a56b10d8e2f77ddf1095d03bec35b9f",
+  "brew_commit": "7b471715a836291509a14df87a24020d0685f352",
   "cellar": "any",
-  "core_commit": "5207da47a03b07959b6acd2e3667e69ba2b9429e",
+  "core_commit": "fe5c0348899a65ee71b36b35a20e21a9d1b0833a",
   "filename": "cairo--1.18.6.sequoia.bottle.tar.gz",
   "formula_sha256": "d57150d557e94b3c991b00b1c04505cb3f8fde220d19f9b49700da09d47a73ff",
   "license": {
@@ -14,9 +14,9 @@
   "name": "cairo",
   "pkg_version": "1.18.6",
   "recipe_sha256": "31a78b5281a972ebb2384541828caf9b121e5582c4620ebdef77e1419f0c61f1",
-  "release": "intel-50634239590-1-cairo",
+  "release": "intel-52265043306-1-cairo",
   "revision": 0,
-  "run_id": "50634239590",
+  "run_id": "52265043306",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -24,9 +24,9 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "dd461c799fdc2b9c5986f0d369414c4047fbd21c0de483ebb5d1752adb1021e2",
+      "formula_sha256": "1ab33f9b0969ded32be028225f961fa6f7204162b06d10158004d087f3a02bee",
       "name": "fontconfig",
-      "pkg_version": "2.18.4"
+      "pkg_version": "2.19.0"
     },
     {
       "formula_sha256": "09345309904eb278754518b28c14fd9b20ca7e43e77f8cfeef0dbb30a56c05b0",
@@ -110,15 +110,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "d8819148b1424983109fb4e4fc2a778e3d016748ecdff492a323bc250095d721",
-  "size": 1648651,
+  "sha256": "ce9f2fe6702b04a8c83f012176c67bebf5cef819851da1dc738f0ba0aac75380",
+  "size": 1648636,
   "source": {
     "filename": "cairo--1.18.6.sources.tar.gz",
-    "sha256": "cbf07ee1af0f5ab0958d80499c492c399768c3f76d7b861628ff4fb3b537ec87",
-    "size": 32764201
+    "sha256": "1ca76c992f71d2fbcd6fcbd4d90624ed36006ee1f1d05c155287e788b5c6efdf",
+    "size": 32764224
   },
   "tag": "sequoia",
   "version": "1.18.6",
   "version_scheme": 0,
-  "workflow_commit": "3534bf987cdbbb09403ac674e717571ef9802692"
+  "workflow_commit": "f3c4994fa63a0a02943d1ac99088df122d8ec380"
 }
