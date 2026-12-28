@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
+  "brew_commit": "7b471715a836291509a14df87a24020d0685f352",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "91ffc444d2637c87c95f07d2e4aa8f4f9b975f8e",
+  "core_commit": "fe5c0348899a65ee71b36b35a20e21a9d1b0833a",
   "filename": "zbar--0.23.95.sequoia.bottle.tar.gz",
   "formula_sha256": "9c1e5baa0b29316a9accdfc48acc9c753073c8fb39242ee1a77842c6c1f6d763",
   "license": "LGPL-2.1-only",
   "name": "zbar",
   "pkg_version": "0.23.95",
   "recipe_sha256": "2f6e7840c3b1485ecc7431fd30a32b998407a13e45d87f8a2fd3613b67513b07",
-  "release": "intel-52096264838-1-zbar",
+  "release": "intel-52265043306-1-zbar",
   "revision": 0,
-  "run_id": "52096264838",
+  "run_id": "52265043306",
   "runtime_dependencies": [
     {
       "formula_sha256": "7e8cab4ee52f9731282d51a697c91b548d37c9f58b61d2eed53a69b8391d6c60",
@@ -24,9 +24,9 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "dd461c799fdc2b9c5986f0d369414c4047fbd21c0de483ebb5d1752adb1021e2",
+      "formula_sha256": "1ab33f9b0969ded32be028225f961fa6f7204162b06d10158004d087f3a02bee",
       "name": "fontconfig",
-      "pkg_version": "2.18.4"
+      "pkg_version": "2.19.0"
     },
     {
       "formula_sha256": "09345309904eb278754518b28c14fd9b20ca7e43e77f8cfeef0dbb30a56c05b0",
@@ -114,9 +114,9 @@
       "pkg_version": "2.20"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "f46698c7e3e72ae1341f0eb82adb62285aff35f53925e1dbc2a0ea931ea1092b",
@@ -150,15 +150,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "09c91520e5a97bb878d8f6c1509a37b9c3a8edb8693fee7de651146ce327e81a",
-  "size": 324368,
+  "sha256": "0ab5b6ae012594e882e284581fb568ae2de24ec987f33c73c2bdf655a230781c",
+  "size": 324360,
   "source": {
     "filename": "zbar--0.23.95.sources.tar.gz",
-    "sha256": "35973dbea2c21fb059d13ddd9a6ca777f54f8325cf68c1b5f41a64b116242b93",
-    "size": 1031913
+    "sha256": "2e0fdef4284c8c9d614b1994dfb98d49f3209dd68a5611a83fb1f1383a130b01",
+    "size": 1031916
   },
   "tag": "sequoia",
   "version": "0.23.95",
   "version_scheme": 0,
-  "workflow_commit": "e82ae3d452200264c3352b86fa704aa5fbeddf25"
+  "workflow_commit": "f3c4994fa63a0a02943d1ac99088df122d8ec380"
 }

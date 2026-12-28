@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
+  "brew_commit": "7b471715a836291509a14df87a24020d0685f352",
   "cellar": "any_skip_relocation",
-  "core_commit": "91ffc444d2637c87c95f07d2e4aa8f4f9b975f8e",
-  "filename": "rustscan--3.0.0.sequoia.bottle.tar.gz",
-  "formula_sha256": "9dd71a8b9436db34aff29d193bd9a33183bdedf294fb2c1d9391239040893db8",
+  "core_commit": "fe5c0348899a65ee71b36b35a20e21a9d1b0833a",
+  "filename": "rustscan--4.0.1.sequoia.bottle.tar.gz",
+  "formula_sha256": "a5a0cb1ee923f176aa960776998e8affceaaeef751cc8a1e87cc69a54dc7ca07",
   "license": "GPL-3.0-or-later",
   "name": "rustscan",
-  "pkg_version": "3.0.0",
-  "recipe_sha256": "b87df269e60fedb82b5310bca4008ad4729e7df86e44ac7d350f761ae7594b0c",
-  "release": "intel-52096264838-1-rustscan",
+  "pkg_version": "4.0.1",
+  "recipe_sha256": "e1fc2dbd4372abd60e6d7b08cb9a07b2d71042e31fb07c93d5fb7f07e92d0e30",
+  "release": "intel-52265043306-1-rustscan",
   "revision": 0,
-  "run_id": "52096264838",
+  "run_id": "52265043306",
   "runtime_dependencies": [
     {
       "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
@@ -34,9 +34,9 @@
       "pkg_version": "5.5.1"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "1cd4d8e1c2961504b43468530b4ec7afc258fc7cf5d6eb84fd424304e1d23536",
@@ -85,15 +85,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "f7746072e2c3f11bea12c270bd5c9be90a2ec12ec124b347be38cc0b3d7cdae0",
-  "size": 2206334,
+  "sha256": "8aeed04ffc9012cb82b16b98532bc0b133f33585ffa34a601f4bfd5eb3f2ff21",
+  "size": 2785317,
   "source": {
-    "filename": "rustscan--3.0.0.sources.tar.gz",
-    "sha256": "01e0e6f6536f9300c18fcf21b742e42370f548a4033e5fae33f01cb50f2da2f4",
-    "size": 25179201
+    "filename": "rustscan--4.0.1.sources.tar.gz",
+    "sha256": "32f350a1414d4898946bc9a1419e4d06fe4c2ae3667979445faa0ef4265900d4",
+    "size": 25994327
   },
   "tag": "sequoia",
-  "version": "3.0.0",
+  "version": "4.0.1",
   "version_scheme": 0,
-  "workflow_commit": "e82ae3d452200264c3352b86fa704aa5fbeddf25"
+  "workflow_commit": "f3c4994fa63a0a02943d1ac99088df122d8ec380"
 }
