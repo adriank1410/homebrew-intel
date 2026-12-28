@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "bd35fb4f8fc91c4eecb9210aa74f875b81eca22a",
+  "brew_commit": "c73a9bb7bd5a078c59ec0797ee3017658dee28fa",
   "cellar": "any",
-  "core_commit": "c27f1ff2af1ae66399c7488b962f1361bd8e5284",
+  "core_commit": "f6d90612a7e9cd050ab0ca844aebab8df11f753b",
   "filename": "little-cms2--2.20.sequoia.bottle.tar.gz",
   "formula_sha256": "ed678ca6d193638f8a95213b6d98b7b33b0a13c8bc278bcfa4f8e7bcd704c202",
   "license": "MIT",
   "name": "little-cms2",
   "pkg_version": "2.20",
   "recipe_sha256": "cae38ed90fbf0bb4eef129bc0ae28582f208fd5f094414ff07754a3c4dcaeb47",
-  "release": "intel-50298371155-1-little-cms2",
+  "release": "intel-52163027475-1-little-cms2",
   "revision": 0,
-  "run_id": "50298371155",
+  "run_id": "52163027475",
   "runtime_dependencies": [
     {
       "formula_sha256": "0e3e874abe5a4b0f40df94bb416e338fbe13b6f1bcad4f6b417723178df10358",
@@ -34,9 +34,9 @@
       "pkg_version": "4.7.2"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "19092e75788a76655e42a277fb6547975a000221c13768b5eab4e250eeb1b671",
@@ -55,15 +55,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "0496c36e5f1578de4087e1fe2da1b383c8b3067d8d80173bfd7b2c7ac83421f7",
-  "size": 432533,
+  "sha256": "8645553ed96a6f00a7c5e93d1070f0861228a1b9c9fe7be369f64166a27f3879",
+  "size": 432536,
   "source": {
     "filename": "little-cms2--2.20.sources.tar.gz",
-    "sha256": "2f45913b96ff81bca64f9b215fa1d12035cb351653c3f7aa22e28fb714db04d8",
-    "size": 5483097
+    "sha256": "b77cb81b8b3ba568604cc3b61ac100da3a823ae44db317dc8c84ca6bfb5b2cde",
+    "size": 5483100
   },
   "tag": "sequoia",
   "version": "2.20",
   "version_scheme": 1,
-  "workflow_commit": "b4af745ef172e22fadfa1d132fccc2f7aa50332f"
+  "workflow_commit": "54f53e41482fd6b2ac34487642b742b8da5e85d1"
 }
