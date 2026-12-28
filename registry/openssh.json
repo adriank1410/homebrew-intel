@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
+  "brew_commit": "c73a9bb7bd5a078c59ec0797ee3017658dee28fa",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
+  "core_commit": "f6d90612a7e9cd050ab0ca844aebab8df11f753b",
   "filename": "openssh--10.6p2.sequoia.bottle.tar.gz",
   "formula_sha256": "59339695b7648bf1a2bb0c33269e9614e1656b572604528aa76780bccbeefbf0",
   "license": "SSH-OpenSSH",
   "name": "openssh",
   "pkg_version": "10.6p2",
   "recipe_sha256": "6c840106b7b2aa48ce64b7de7310909fc7acf617d6135177b101f95de3d9ec6d",
-  "release": "intel-52074715872-1-openssh",
+  "release": "intel-52212472248-1-openssh",
   "revision": 0,
-  "run_id": "52074715872",
+  "run_id": "52212472248",
   "runtime_dependencies": [
     {
       "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
@@ -29,14 +29,14 @@
       "pkg_version": "0.15.2"
     },
     {
-      "formula_sha256": "4c5e57059cf73c0988b97c4a2ca1cf0b4b79c99a01b7b36c1586d927189e6be5",
+      "formula_sha256": "6d7b1468bd926f5db4964c8f0ec35a9d4d00b291074aeb46b37421c9e12f5e1b",
       "name": "libfido2",
       "pkg_version": "1.17.0_2"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "1cd4d8e1c2961504b43468530b4ec7afc258fc7cf5d6eb84fd424304e1d23536",
@@ -75,15 +75,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "d5372dd495cd70ee4be3fbe97139bcc3f3c576724569faf941003a89a218cdb8",
-  "size": 3284389,
+  "sha256": "877eb5a31fda70fa592be58c8d78b2e50153eebf1f06a677a8e2529bb58a661c",
+  "size": 3284378,
   "source": {
     "filename": "openssh--10.6p2.sources.tar.gz",
-    "sha256": "b2f6323a588d328f0eec1792bc45b21c1e3e92cda0588f10ed0196a9463b723c",
-    "size": 2361830
+    "sha256": "6dcb22017580c6a48b66b9fbae54d4ecfcc028472e3a86525cbc19fda9dddf2d",
+    "size": 2361833
   },
   "tag": "sequoia",
   "version": "10.6p2",
   "version_scheme": 0,
-  "workflow_commit": "16e64ba9675641db1185509dbf84a5c93c7e1f4e"
+  "workflow_commit": "ae43d7f9fe6c860cf624e08f1bdeec10360a65c4"
 }
