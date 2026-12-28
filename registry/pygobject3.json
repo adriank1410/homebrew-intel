@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "c73a9bb7bd5a078c59ec0797ee3017658dee28fa",
+  "brew_commit": "e6713d7a42fd22bcc85260a69b1cb77f6b415bdb",
   "cellar": "any",
-  "core_commit": "f6d90612a7e9cd050ab0ca844aebab8df11f753b",
+  "core_commit": "e713681bb09a4bd39d0aa6bbe2e7e049a2f125aa",
   "filename": "pygobject3--3.58.2.sequoia.bottle.tar.gz",
   "formula_sha256": "ae29ef6c6583d695b43669748cd10f4086f7c04531d97378258959508932f4d8",
   "license": "LGPL-2.1-or-later",
   "name": "pygobject3",
   "pkg_version": "3.58.2",
   "recipe_sha256": "f2d45c463d3eb99124d39becbe40123650c9e2e929e7083329135f125bf6fdf0",
-  "release": "intel-52212472248-1-pygobject3",
+  "release": "intel-52340211832-1-pygobject3",
   "revision": 0,
-  "run_id": "52212472248",
+  "run_id": "52340211832",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -29,9 +29,9 @@
       "pkg_version": "1.18.6"
     },
     {
-      "formula_sha256": "dd461c799fdc2b9c5986f0d369414c4047fbd21c0de483ebb5d1752adb1021e2",
+      "formula_sha256": "1ab33f9b0969ded32be028225f961fa6f7204162b06d10158004d087f3a02bee",
       "name": "fontconfig",
-      "pkg_version": "2.18.4"
+      "pkg_version": "2.19.0"
     },
     {
       "formula_sha256": "09345309904eb278754518b28c14fd9b20ca7e43e77f8cfeef0dbb30a56c05b0",
@@ -170,15 +170,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "ddb6064735940e3da83a9353f01cbccf6f3b8e0385ba6f61b03f70e146530795",
-  "size": 470312,
+  "sha256": "c21971940768bb4556f7ef6c7b8c8f7c3ed56e72740d8dc82168673218f98a36",
+  "size": 470306,
   "source": {
     "filename": "pygobject3--3.58.2.sources.tar.gz",
-    "sha256": "d21d9c5f7498902e9c2b324b9fadde684fab8491a30451ac744c522cf39cf796",
-    "size": 1435189
+    "sha256": "5bcf163edc5f6a1930054f3eff10d33ea42a5eb0f670baff8ec9bf751090a304",
+    "size": 1435199
   },
   "tag": "sequoia",
   "version": "3.58.2",
   "version_scheme": 0,
-  "workflow_commit": "ae43d7f9fe6c860cf624e08f1bdeec10360a65c4"
+  "workflow_commit": "1da5848203af17120615e6fe668cccb04b191a31"
 }
