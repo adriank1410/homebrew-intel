@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "fd5afbb4784df3738c9ce8dbadadd1651a72d59f",
+  "brew_commit": "c73a9bb7bd5a078c59ec0797ee3017658dee28fa",
   "cellar": "any",
-  "core_commit": "22d9e66ba4de5e060ec91cf1d4075f40909779e9",
+  "core_commit": "f6d90612a7e9cd050ab0ca844aebab8df11f753b",
   "filename": "lld--23.1.8.sequoia.bottle.tar.gz",
   "formula_sha256": "dda2c5b45087aaf3769a3c0cba2fa1294f98e62e05cd8f9398d7d76c6788dd84",
   "license": {
@@ -13,9 +13,9 @@
   "name": "lld",
   "pkg_version": "23.1.8",
   "recipe_sha256": "48abe2bcb3a689d787d8aa3588b40c89c09f13f58819676730cbce38515909dc",
-  "release": "intel-51270414813-1-lld",
+  "release": "intel-52212472248-1-lld",
   "revision": 0,
-  "run_id": "51270414813",
+  "run_id": "52212472248",
   "runtime_dependencies": [
     {
       "formula_sha256": "ca0efba090f71f9b64f3e79dbfacda720e19eec80fe42eadf70bd5b624a5318f",
@@ -23,9 +23,9 @@
       "pkg_version": "23.1.8"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
@@ -44,15 +44,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "d3e2ce8e6eab4e23d5a91adca10b74556452857db05a599abf48e758e0da4473",
-  "size": 2017809,
+  "sha256": "1314ea8e2067b286726c3d196ef81708920923f35179462ccd554f064a77f190",
+  "size": 2017796,
   "source": {
     "filename": "lld--23.1.8.sources.tar.gz",
-    "sha256": "5d911c5efd750cb45ad2f16d0b5e170865699a4f211a0772cf7929a5fbeff8e9",
-    "size": 179222988
+    "sha256": "7efd25edd3ae86c0538b70fa40cf1645a07a78826df574d094eef71f2f1a5a27",
+    "size": 179223003
   },
   "tag": "sequoia",
   "version": "23.1.8",
   "version_scheme": 0,
-  "workflow_commit": "9e0d985065b65dac5a02eda41ecadb23eb5643e6"
+  "workflow_commit": "ae43d7f9fe6c860cf624e08f1bdeec10360a65c4"
 }
