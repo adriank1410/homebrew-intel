@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "c73a9bb7bd5a078c59ec0797ee3017658dee28fa",
+  "brew_commit": "7b471715a836291509a14df87a24020d0685f352",
   "cellar": "any",
-  "core_commit": "f6d90612a7e9cd050ab0ca844aebab8df11f753b",
-  "filename": "rust--1.100.1.sequoia.bottle.tar.gz",
-  "formula_sha256": "dbdf8dcf9d26eceae8a2f149be40d2a166069e2af3a5b1806300331cda4807d7",
+  "core_commit": "fe5c0348899a65ee71b36b35a20e21a9d1b0833a",
+  "filename": "rust--1.101.0.sequoia.bottle.tar.gz",
+  "formula_sha256": "c2c13e2cacc735dc866a68743b67b5581cfbee5fb91d7be55e40de04195045cb",
   "license": {
     "any_of": [
       "Apache-2.0",
@@ -12,11 +12,11 @@
     ]
   },
   "name": "rust",
-  "pkg_version": "1.100.1",
-  "recipe_sha256": "07efa80a3bc255ddae8c20d199e8670e34870335475981ea3c821e0edb1f050b",
-  "release": "intel-52212472248-1-rust",
+  "pkg_version": "1.101.0",
+  "recipe_sha256": "566c0a8eaef2993e81c4ab0ca19203524e1c031be1a07fd74ff59438f433e5d5",
+  "release": "intel-52239216315-1-rust",
   "revision": 0,
-  "run_id": "52212472248",
+  "run_id": "52239216315",
   "runtime_dependencies": [
     {
       "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
@@ -85,15 +85,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "11b19f29d44eca0e85bc9d94bceea22ed4513816e30da4a001b9053e56d809a7",
-  "size": 104033306,
+  "sha256": "03fc041c49393218fe39e0a28b1b1fa995f5e0dab0e4b9f99874aa9bcccfb84e",
+  "size": 103852681,
   "source": {
-    "filename": "rust--1.100.1.sources.tar.gz",
-    "sha256": "8b9d5378b03ad840aeaebc421ba1f8990b274d9ce39595a9eff1e7a6c36de5e1",
-    "size": 655022081
+    "filename": "rust--1.101.0.sources.tar.gz",
+    "sha256": "6389d5eb2f4574c5dc1daf57ee9e290cecb116929d203c399a4f2e53e243d382",
+    "size": 674332531
   },
   "tag": "sequoia",
-  "version": "1.100.1",
+  "version": "1.101.0",
   "version_scheme": 0,
-  "workflow_commit": "ae43d7f9fe6c860cf624e08f1bdeec10360a65c4"
+  "workflow_commit": "ac52c9f7ebd6b17dfeac4019641ea43dc651db9d"
 }
