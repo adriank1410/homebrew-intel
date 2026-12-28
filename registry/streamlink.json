@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
+  "brew_commit": "c73a9bb7bd5a078c59ec0797ee3017658dee28fa",
   "cellar": "any",
-  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
+  "core_commit": "f6d90612a7e9cd050ab0ca844aebab8df11f753b",
   "filename": "streamlink--8.6.3.sequoia.bottle.tar.gz",
   "formula_sha256": "f4b4c196443d296291315dfc9e33b71ad1020daccbb86afd469fbbc5d1937265",
   "license": "BSD-2-Clause",
   "name": "streamlink",
   "pkg_version": "8.6.3",
   "recipe_sha256": "391e4ba051778d088aaabb7f60445898b53aaeedaa5c23914f1e8a3778ace2af",
-  "release": "intel-52074715872-1-streamlink",
+  "release": "intel-52212472248-1-streamlink",
   "revision": 0,
-  "run_id": "52074715872",
+  "run_id": "52212472248",
   "runtime_dependencies": [
     {
       "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
@@ -29,9 +29,9 @@
       "pkg_version": "2.15.4"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "1cd4d8e1c2961504b43468530b4ec7afc258fc7cf5d6eb84fd424304e1d23536",
@@ -70,15 +70,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "f81929292a12c2abf90574ede97a98051406b8680f5aa3ff86a6c083602dd2e4",
-  "size": 12024145,
+  "sha256": "c847d33af44341daa362451ee5a8071adf075b226df31849217933a9422816a5",
+  "size": 12024267,
   "source": {
     "filename": "streamlink--8.6.3.sources.tar.gz",
-    "sha256": "01e134184b0b234189522ed886cd77220b6504c4d74563acb59035149a8b48ed",
-    "size": 17794563
+    "sha256": "ff1587723d508cc95d3989b76bcd544cf1dab538830fc36640ae2ad1047a9123",
+    "size": 17794552
   },
   "tag": "sequoia",
   "version": "8.6.3",
   "version_scheme": 0,
-  "workflow_commit": "16e64ba9675641db1185509dbf84a5c93c7e1f4e"
+  "workflow_commit": "ae43d7f9fe6c860cf624e08f1bdeec10360a65c4"
 }
