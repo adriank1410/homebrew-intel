@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
+  "brew_commit": "c73a9bb7bd5a078c59ec0797ee3017658dee28fa",
   "cellar": "any_skip_relocation",
-  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
+  "core_commit": "f6d90612a7e9cd050ab0ca844aebab8df11f753b",
   "filename": "thefuck--3.32.sequoia.bottle.tar.gz",
   "formula_sha256": "e99085c17fe1ab25f9a09d8dbcb496f9e7a145e6018f7755a8e787075a31a14c",
   "license": "MIT",
   "name": "thefuck",
   "pkg_version": "3.32",
   "recipe_sha256": "9b63134dda746c85b5ee3bf804068af5e0117c2585d8a23034c04866bfae2bac",
-  "release": "intel-52074715872-1-thefuck",
+  "release": "intel-52212472248-1-thefuck",
   "revision": 0,
-  "run_id": "52074715872",
+  "run_id": "52212472248",
   "runtime_dependencies": [
     {
       "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
@@ -19,9 +19,9 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "1cd4d8e1c2961504b43468530b4ec7afc258fc7cf5d6eb84fd424304e1d23536",
@@ -60,15 +60,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "6ea33ebd266e8f9c13c1207223e6d3692b29d74c82f2865c26a47c9657620aa0",
-  "size": 835657,
+  "sha256": "c2bd5a395216532bf7d7aaa7aac9882bb63410b2f5f16bdd4d3d79f0dfd168a3",
+  "size": 835593,
   "source": {
     "filename": "thefuck--3.32.sources.tar.gz",
-    "sha256": "38a33785f7697f844f2275c882723d1670cc0c6b476a66e23cce56e22ee0f42c",
+    "sha256": "d4d22dcd2a8833bc8253bc3d4653ff03f595db528086903eff7e63777a304f8f",
     "size": 1721251
   },
   "tag": "sequoia",
   "version": "3.32",
   "version_scheme": 0,
-  "workflow_commit": "16e64ba9675641db1185509dbf84a5c93c7e1f4e"
+  "workflow_commit": "ae43d7f9fe6c860cf624e08f1bdeec10360a65c4"
 }
