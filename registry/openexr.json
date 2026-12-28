@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "7b69e9a0f4a13f3dbf03e3174e532f2415bc285a",
+  "brew_commit": "c73a9bb7bd5a078c59ec0797ee3017658dee28fa",
   "cellar": "any",
-  "core_commit": "cd48aced257a14dcfba6edeace0dad33bd9c8773",
+  "core_commit": "f6d90612a7e9cd050ab0ca844aebab8df11f753b",
   "filename": "openexr--3.5.5.sequoia.bottle.tar.gz",
   "formula_sha256": "e4bda3b500b5205abd54ebd3cc39c67aed8023632a6f4718ddd9a998d2ed52a1",
   "license": "BSD-3-Clause",
   "name": "openexr",
   "pkg_version": "3.5.5",
   "recipe_sha256": "6fa7ba582ab0d939cc6fc32148547a7532a49fd0cb9215c96415183fb9d62598",
-  "release": "intel-51933389911-1-openexr",
+  "release": "intel-52212472248-1-openexr",
   "revision": 0,
-  "run_id": "51933389911",
+  "run_id": "52212472248",
   "runtime_dependencies": [
     {
       "formula_sha256": "0e3e874abe5a4b0f40df94bb416e338fbe13b6f1bcad4f6b417723178df10358",
@@ -44,9 +44,9 @@
       "pkg_version": "4.7.2"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "556bdd73a940c9456145778a50eaff2c62ee64f2af981186fdb1f36cb4950255",
@@ -70,15 +70,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "3826b1d720eddfdbb67120c951396440aad6c2a45ec7f3e71a0f3725dce7160b",
-  "size": 1181171,
+  "sha256": "b0dcc0c57372b6aad4692f717980b501e5918a9927e9c710de521ed7b7da59cf",
+  "size": 1181177,
   "source": {
     "filename": "openexr--3.5.5.sources.tar.gz",
-    "sha256": "f28e7c0ca41bce60f68c456270365747f9a2f1d92133491ef5c84a30e30c2faa",
-    "size": 26469600
+    "sha256": "eb8105186acf5034f4d03f758778dfd6e0cb2d6d53151669b58b7b3c12c51133",
+    "size": 26469596
   },
   "tag": "sequoia",
   "version": "3.5.5",
   "version_scheme": 0,
-  "workflow_commit": "9adc30f04192359604d388e6ff55f00809e703f3"
+  "workflow_commit": "ae43d7f9fe6c860cf624e08f1bdeec10360a65c4"
 }
