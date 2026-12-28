@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9e3fd9862107e439bf3ea5d6e41f461fb2aa81c4",
+  "brew_commit": "7b471715a836291509a14df87a24020d0685f352",
   "cellar": "any",
-  "core_commit": "b7a648dbf389a5d86d537ef77989cc2fa63b7a9e",
+  "core_commit": "fe5c0348899a65ee71b36b35a20e21a9d1b0833a",
   "filename": "cryptography--51.0.1.sequoia.bottle.tar.gz",
   "formula_sha256": "2dad4184eb435554dd408c50ffd31eae5ebd5285cbcec9d9b73b977029847cbc",
   "license": {
@@ -14,12 +14,12 @@
   "name": "cryptography",
   "pkg_version": "51.0.1",
   "recipe_sha256": "83dcf48d6c95216546186819846f45bda159eb51efc7e91693994499f14e8a80",
-  "release": "intel-49069852851-1-cryptography",
+  "release": "intel-52265043306-1-cryptography",
   "revision": 0,
-  "run_id": "49069852851",
+  "run_id": "52265043306",
   "runtime_dependencies": [
     {
-      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
+      "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -40,15 +40,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "cdc7161894f0e395971d2e72ae673669895d9d7325458ac2d200bed87af1ec3d",
-  "size": 4145471,
+  "sha256": "5a985c7348024ff7f0584f89f9d7423edd4583c921436932bf0c3ebf5565a7f9",
+  "size": 4134425,
   "source": {
     "filename": "cryptography--51.0.1.sources.tar.gz",
-    "sha256": "4d312c6d572a8957957730e008765b2ae11580616e1150af6fb1ab307b196acf",
-    "size": 5726311
+    "sha256": "c0b012f3605c1c19cb12034982c8816c6577dffc48e9e9766fa92f47fcbaf086",
+    "size": 5727275
   },
   "tag": "sequoia",
   "version": "51.0.1",
   "version_scheme": 0,
-  "workflow_commit": "709ec427d1cd23e4e5ee0cee10c3759706574313"
+  "workflow_commit": "f3c4994fa63a0a02943d1ac99088df122d8ec380"
 }
