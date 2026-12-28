@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
+  "brew_commit": "7b471715a836291509a14df87a24020d0685f352",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "91ffc444d2637c87c95f07d2e4aa8f4f9b975f8e",
+  "core_commit": "fe5c0348899a65ee71b36b35a20e21a9d1b0833a",
   "filename": "node--26.15.1_2.sequoia.bottle.tar.gz",
   "formula_sha256": "384af0a2bc500e2ec61f00015558948ffb31f74915aeea14b3faed19d4ceb51f",
   "license": "MIT",
   "name": "node",
   "pkg_version": "26.15.1_2",
   "recipe_sha256": "901c8be3e4abee6a3a5f247bad47a22047b3216f374e27c94edbdd064b787774",
-  "release": "intel-52096264838-1-node",
+  "release": "intel-52265043306-1-node",
   "revision": 2,
-  "run_id": "52096264838",
+  "run_id": "52265043306",
   "runtime_dependencies": [
     {
       "formula_sha256": "089c2109e8674aab071006a057f93617373fe00607d0b1a171005cbe668c9ccc",
@@ -74,9 +74,9 @@
       "pkg_version": "9.5.0"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "26c5d901b14c515ac70f5ca47c3deed206c649a1ef66851c7b94635b0281085c",
@@ -130,15 +130,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "65268c8db1be0443fae42d1cda4e3aeebdc615bc166668eb91841b2f8ddc4007",
-  "size": 21795142,
+  "sha256": "16280afd4d9e58c106e51fcb3a09fa1142768e35d77b2195203506dd552a2d30",
+  "size": 21821975,
   "source": {
     "filename": "node--26.15.1_2.sources.tar.gz",
-    "sha256": "41cc6aa6576c26b1b3acaddd90511a4763a7352a1064a36e7d3e9e1e62935797",
+    "sha256": "9082013d1bf3b093f5dc043eeab7d421ca2ce7d5a4542d8c22c79ae19c3bf4fd",
     "size": 66997209
   },
   "tag": "sequoia",
   "version": "26.15.1",
   "version_scheme": 0,
-  "workflow_commit": "e82ae3d452200264c3352b86fa704aa5fbeddf25"
+  "workflow_commit": "f3c4994fa63a0a02943d1ac99088df122d8ec380"
 }
