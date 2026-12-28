@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
+  "brew_commit": "7b471715a836291509a14df87a24020d0685f352",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
-  "filename": "fontconfig--2.18.4.sequoia.bottle.tar.gz",
-  "formula_sha256": "dd461c799fdc2b9c5986f0d369414c4047fbd21c0de483ebb5d1752adb1021e2",
+  "core_commit": "fe5c0348899a65ee71b36b35a20e21a9d1b0833a",
+  "filename": "fontconfig--2.19.0.sequoia.bottle.tar.gz",
+  "formula_sha256": "1ab33f9b0969ded32be028225f961fa6f7204162b06d10158004d087f3a02bee",
   "license": {
     "all_of": [
       "HPND-sell-variant",
@@ -15,11 +15,11 @@
     ]
   },
   "name": "fontconfig",
-  "pkg_version": "2.18.4",
-  "recipe_sha256": "eeaa2c4247365c60b9a7d8f9e4334f5f718021f250f447117bb0e539f5f48d30",
-  "release": "intel-48948242306-1-fontconfig",
+  "pkg_version": "2.19.0",
+  "recipe_sha256": "e8e02faf8e43988d40cfd5698375aaa038a5c953bdb77963502de7293c230562",
+  "release": "intel-52239216315-1-fontconfig",
   "revision": 0,
-  "run_id": "48948242306",
+  "run_id": "52239216315",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -53,15 +53,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "9a366705e25b02caea431f9db8ca9985f372d454af3f13964688f33039206008",
-  "size": 443268,
+  "sha256": "8cc81211bb18ac654e1bc527d5664942b42cce75f338cec7d04a5fcf81636d43",
+  "size": 456830,
   "source": {
-    "filename": "fontconfig--2.18.4.sources.tar.gz",
-    "sha256": "bbd294b6ecfe58dc2abb3d3dcf1a0df3580c62f3cb0525fa3856ad1e77809153",
-    "size": 674900
+    "filename": "fontconfig--2.19.0.sources.tar.gz",
+    "sha256": "55adc90410b2f278acf6891ee4653b25ab5366481a5ef533e8cd061706d7a7c7",
+    "size": 919624
   },
   "tag": "sequoia",
-  "version": "2.18.4",
+  "version": "2.19.0",
   "version_scheme": 0,
-  "workflow_commit": "88b6f5ddfeaa79b8ed4840884dc77f4ab1840f69"
+  "workflow_commit": "ac52c9f7ebd6b17dfeac4019641ea43dc651db9d"
 }
