@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "bd35fb4f8fc91c4eecb9210aa74f875b81eca22a",
+  "brew_commit": "e6713d7a42fd22bcc85260a69b1cb77f6b415bdb",
   "cellar": "any_skip_relocation",
-  "core_commit": "c27f1ff2af1ae66399c7488b962f1361bd8e5284",
+  "core_commit": "e713681bb09a4bd39d0aa6bbe2e7e049a2f125aa",
   "filename": "archi-steam-farm--7.0.0.12.sequoia.bottle.tar.gz",
   "formula_sha256": "6078a0707fa98e93c81c05cf1fb94e2cb3b6cd7089d40a2b266574c66dc7bc44",
   "license": "Apache-2.0",
   "name": "archi-steam-farm",
   "pkg_version": "7.0.0.12",
   "recipe_sha256": "b052d1ef0e8f2e4b67eb396a61c8277ad5b82fe7ddd4b25c5192cc31f514969f",
-  "release": "intel-50277518651-1-archi-steam-farm",
+  "release": "intel-52384069244-1-archi-steam-farm",
   "revision": 0,
-  "run_id": "50277518651",
+  "run_id": "52384069244",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -19,7 +19,7 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
+      "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -34,9 +34,9 @@
       "pkg_version": "79.1"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "e63f3e21781499456a7be555443f4bc80b6db82f76922ec625f731c767e04b7a",
@@ -55,15 +55,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "d521ccdbb2732314ee287dec13ac5dd9e5097b96a26182068bd95a9a797fb812",
-  "size": 9590656,
+  "sha256": "d6af18a41ad3179ffaedbf6b8fc2eb7f192e749f8253da348a3ec58214bbf15e",
+  "size": 9590685,
   "source": {
     "filename": "archi-steam-farm--7.0.0.12.sources.tar.gz",
-    "sha256": "eb418d491e497f0e076aa3fc366fe009a4985eb07dd854e8cbdd27ed46b6b4c3",
-    "size": 10943562
+    "sha256": "8f79ee4a125c300f60ba1779cd2279c8fbbde6e35619e930bbf011dbee5decb5",
+    "size": 10943567
   },
   "tag": "sequoia",
   "version": "7.0.0.12",
   "version_scheme": 0,
-  "workflow_commit": "efefb76f92d05f276fe06bb11c37770de2bb7e43"
+  "workflow_commit": "d70b684e37a6905b3fbca3236161d41d93f24293"
 }

@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f629e4d96a56b10d8e2f77ddf1095d03bec35b9f",
+  "brew_commit": "e6713d7a42fd22bcc85260a69b1cb77f6b415bdb",
   "cellar": "any",
-  "core_commit": "5207da47a03b07959b6acd2e3667e69ba2b9429e",
+  "core_commit": "e713681bb09a4bd39d0aa6bbe2e7e049a2f125aa",
   "filename": "harfbuzz--15.2.0.sequoia.bottle.tar.gz",
   "formula_sha256": "6041835b4231c3e0b952dae22a3508492651582d768e841dfc175c0f674edd39",
   "license": "MIT",
   "name": "harfbuzz",
   "pkg_version": "15.2.0",
   "recipe_sha256": "458898a2cea6434480a664aa8a399b13b23b61f8caef60baeb9da686a4f4f178",
-  "release": "intel-50645255448-1-harfbuzz",
+  "release": "intel-52384069244-1-harfbuzz",
   "revision": 0,
-  "run_id": "50645255448",
+  "run_id": "52384069244",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -24,9 +24,9 @@
       "pkg_version": "1.18.6"
     },
     {
-      "formula_sha256": "dd461c799fdc2b9c5986f0d369414c4047fbd21c0de483ebb5d1752adb1021e2",
+      "formula_sha256": "1ab33f9b0969ded32be028225f961fa6f7204162b06d10158004d087f3a02bee",
       "name": "fontconfig",
-      "pkg_version": "2.18.4"
+      "pkg_version": "2.19.0"
     },
     {
       "formula_sha256": "09345309904eb278754518b28c14fd9b20ca7e43e77f8cfeef0dbb30a56c05b0",
@@ -120,15 +120,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "ed279099336fa5b813268a89ec2dc96e1ed629f622fb9ba2c1be50b8e04d313f",
-  "size": 4933271,
+  "sha256": "d3cb435ddeae117cbde047c9c4818a725d04ff5233c10cc4912fdfa73ce06b81",
+  "size": 4933278,
   "source": {
     "filename": "harfbuzz--15.2.0.sources.tar.gz",
-    "sha256": "b8c753c98aa9f2c541f94a53957692cc196a90f8b907d4885fdd5ab7598ab600",
-    "size": 20780332
+    "sha256": "f5335da2d61f117436ecd908be0bb3d9b9383736a62cf35f5c50af4308b5078b",
+    "size": 20780321
   },
   "tag": "sequoia",
   "version": "15.2.0",
   "version_scheme": 0,
-  "workflow_commit": "302cb3a5e1d2b2a2d46cbbdea6b150055d027875"
+  "workflow_commit": "d70b684e37a6905b3fbca3236161d41d93f24293"
 }
