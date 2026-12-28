@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "7b69e9a0f4a13f3dbf03e3174e532f2415bc285a",
+  "brew_commit": "7b471715a836291509a14df87a24020d0685f352",
   "cellar": "any",
-  "core_commit": "cd48aced257a14dcfba6edeace0dad33bd9c8773",
+  "core_commit": "fe5c0348899a65ee71b36b35a20e21a9d1b0833a",
   "filename": "jpeg-xl--0.13.0.sequoia.bottle.tar.gz",
   "formula_sha256": "e775f88241aecd936f6f046a2335488ad3c599bc23c502f2dd20129b1a70be40",
   "license": "BSD-3-Clause",
   "name": "jpeg-xl",
   "pkg_version": "0.13.0",
   "recipe_sha256": "9948bb4fab9e7ca54d8d763de518210cda37afbb44b1429b593ef50b692f6830",
-  "release": "intel-51935724583-1-jpeg-xl",
+  "release": "intel-52239216315-1-jpeg-xl",
   "revision": 0,
-  "run_id": "51935724583",
+  "run_id": "52239216315",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -59,9 +59,9 @@
       "pkg_version": "2.20"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "e4bda3b500b5205abd54ebd3cc39c67aed8023632a6f4718ddd9a998d2ed52a1",
@@ -90,15 +90,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "80b06bb7d20c7621c07a29e376af1032b9bd0e911394751972f2c1e587f91ee9",
-  "size": 18767386,
+  "sha256": "a929a49f9daa684d5067308d06295025146f5773ba4c679cc2a70061b20674b9",
+  "size": 18767396,
   "source": {
     "filename": "jpeg-xl--0.13.0.sources.tar.gz",
-    "sha256": "17c52fc5c0b6c2471bfea2c5931f2e69fa6c654b170299db8926cef6782277cd",
-    "size": 4255843
+    "sha256": "7e4186ab3c916c129f08355f629a3495140e0f934defdf80486b446231bff4d0",
+    "size": 4255853
   },
   "tag": "sequoia",
   "version": "0.13.0",
   "version_scheme": 0,
-  "workflow_commit": "a1476b4b9f9ffa652437805bf3921040c8d89407"
+  "workflow_commit": "ac52c9f7ebd6b17dfeac4019641ea43dc651db9d"
 }
