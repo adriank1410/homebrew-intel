@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
+  "brew_commit": "c73a9bb7bd5a078c59ec0797ee3017658dee28fa",
   "cellar": "any",
-  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
+  "core_commit": "f6d90612a7e9cd050ab0ca844aebab8df11f753b",
   "filename": "qtserialport--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "7891a557dcde35e901fd2e5fb7b1dce3ba9e27308e37472a9f216b4bd389ec6e",
   "license": {
@@ -20,9 +20,9 @@
   "name": "qtserialport",
   "pkg_version": "6.12.1",
   "recipe_sha256": "35beb4a9148fb849d99737b4796568fc75ffe28d17b57decc626d2cc8439df08",
-  "release": "intel-52061496964-1-qtserialport",
+  "release": "intel-52163027475-1-qtserialport",
   "revision": 0,
-  "run_id": "52061496964",
+  "run_id": "52163027475",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -140,9 +140,9 @@
       "pkg_version": "0.9.13"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "83f4698f2b3a644d6a87d5f9a6b59a6f4e2e7b7447c3b87a60cfc1f272d869d5",
@@ -191,15 +191,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "872934f45da50fbd894be83492d10db462eee5b982b69023f374e67fc8dab63b",
-  "size": 63903,
+  "sha256": "66292cc4057e7eda1b04525e2341aaeacee53376774bdfaa969136752986f5b5",
+  "size": 63907,
   "source": {
     "filename": "qtserialport--6.12.1.sources.tar.gz",
-    "sha256": "5e6b3c5cd9e065ab324aa4323c8c956be017549f4918bd2ab6746ce67e6c1c66",
-    "size": 299551
+    "sha256": "f36fff14734f6aa608135a1c585e6fda99d5cfa8015b06732ee0708c1ac252ac",
+    "size": 299561
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "01eb6e196703c3e833bd93bcb53b36d6fc34fa7a"
+  "workflow_commit": "54f53e41482fd6b2ac34487642b742b8da5e85d1"
 }
