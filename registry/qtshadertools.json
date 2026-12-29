@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "c73a9bb7bd5a078c59ec0797ee3017658dee28fa",
+  "brew_commit": "89c9d5c11080741e86132cc81a7e35da068697af",
   "cellar": "any",
-  "core_commit": "f6d90612a7e9cd050ab0ca844aebab8df11f753b",
+  "core_commit": "8d644d6d8903945be9f3d28efe1433010d8afa10",
   "filename": "qtshadertools--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "94960af2dbdf1a2266b28759c9e10436939b103a56e17adf71f657a00a0c9800",
   "license": {
@@ -44,9 +44,9 @@
   "name": "qtshadertools",
   "pkg_version": "6.12.1",
   "recipe_sha256": "17e5c78e2c9625ad416a22b6f03a46be98295e1e0b2db758f7811daefb3286dd",
-  "release": "intel-52212472248-1-qtshadertools",
+  "release": "intel-52607588853-1-qtshadertools",
   "revision": 0,
-  "run_id": "52212472248",
+  "run_id": "52607588853",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -74,9 +74,9 @@
       "pkg_version": "3.4.0"
     },
     {
-      "formula_sha256": "dd461c799fdc2b9c5986f0d369414c4047fbd21c0de483ebb5d1752adb1021e2",
+      "formula_sha256": "354247ef4df29b53ffa1e23c1f587f9fa2ace95862b77d8de610272c305cf1d1",
       "name": "fontconfig",
-      "pkg_version": "2.18.4"
+      "pkg_version": "2.19.0"
     },
     {
       "formula_sha256": "09345309904eb278754518b28c14fd9b20ca7e43e77f8cfeef0dbb30a56c05b0",
@@ -124,7 +124,7 @@
       "pkg_version": "0.98.1"
     },
     {
-      "formula_sha256": "d437cdaa42ced2e7bfcc899e0db5818d6c0392f472eb9c85b347bae2df116d20",
+      "formula_sha256": "259514a608401f6039e921c4061b268d1af82dee02d051845e4ad6922438cb90",
       "name": "libpng",
       "pkg_version": "1.6.59"
     },
@@ -194,7 +194,7 @@
       "pkg_version": "0.46.4"
     },
     {
-      "formula_sha256": "e5c555855facbd5cd9572eec6dcc4a6a59ed5a7b634c76c95552ec286be22404",
+      "formula_sha256": "3fc6b7dc083f259e56cca6bde80b6ffd73a9ef41db0983505593614eff042dc8",
       "name": "qtbase",
       "pkg_version": "6.12.1"
     },
@@ -215,15 +215,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "a41581cd95ca60589c101b11e22a13e4241054b4b71f60830fd90774702c1b07",
-  "size": 1810461,
+  "sha256": "d3c25dada1d9e29c7e10bba7a6b9010ca94b19f5687ded2f68c337d79323fce5",
+  "size": 1810480,
   "source": {
     "filename": "qtshadertools--6.12.1.sources.tar.gz",
-    "sha256": "b2ed51db144c12de2888f839c60252fb284835236c5d0fabce11ed547b2a37f8",
-    "size": 1310279
+    "sha256": "09484cde5447680a4e522b6633ae98cde21819cc8c537cd93b68c69bf8173455",
+    "size": 1310289
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "ae43d7f9fe6c860cf624e08f1bdeec10360a65c4"
+  "workflow_commit": "66a33f83dec3bf6a1f5348c85d26603ec2cab619"
 }
