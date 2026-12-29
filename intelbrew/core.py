@@ -77,6 +77,10 @@ def is_transient_error(exc: Exception | str) -> bool:
         # gh could not initialize any Sigstore verifier (trust root fetch
         # failed); nothing was verified, so trying again is fail-closed.
         "error creating sigstore verifier", "no valid sigstore verifiers could be initialized",
+        # macOS trust evaluation sporadically rejects GitHub's valid
+        # certificate with this message. The connection was refused, so trying
+        # again is fail-closed; other certificate errors stay final.
+        "certificate is not standards compliant",
         "network failure", "server offline", "error creating asset temp dir",
         "incomplete read", "incompleteread", "retrieval incomplete",
         "http 408", "http 429", "http 500", "http 502", "http 503", "http 504",
