@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "e6713d7a42fd22bcc85260a69b1cb77f6b415bdb",
+  "brew_commit": "c2f1faf31738e5add80c30857583b45fce8f8cdb",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "e713681bb09a4bd39d0aa6bbe2e7e049a2f125aa",
+  "core_commit": "5df645a36d697ef7afe15c3d79eb1e21a1068edb",
   "filename": "gobject-introspection--1.86.0_6.sequoia.bottle.tar.gz",
   "formula_sha256": "c484d952ddd73bcef94e04af6439d15e06821e0477b3ebafeac45ebafef07784",
   "license": {
@@ -15,9 +15,9 @@
   "name": "gobject-introspection",
   "pkg_version": "1.86.0_6",
   "recipe_sha256": "25fce5bde4b9cc00466453fd3d7c292492667ce4c8e4325151c30e6642e3e5fc",
-  "release": "intel-52318958012-1-gobject-introspection",
+  "release": "intel-52432789929-1-gobject-introspection",
   "revision": 6,
-  "run_id": "52318958012",
+  "run_id": "52432789929",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -35,7 +35,7 @@
       "pkg_version": "1.18.6"
     },
     {
-      "formula_sha256": "1ab33f9b0969ded32be028225f961fa6f7204162b06d10158004d087f3a02bee",
+      "formula_sha256": "354247ef4df29b53ffa1e23c1f587f9fa2ace95862b77d8de610272c305cf1d1",
       "name": "fontconfig",
       "pkg_version": "2.19.0"
     },
@@ -166,15 +166,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "03fc7a49cf791af92d6b9b733be4375ce9b8f24e5a31ab9d86d65f121ae3e7f8",
-  "size": 1372984,
+  "sha256": "0f3832076ec947105759b04d94535f85c480e395a1af76af17f3f2a3358a8545",
+  "size": 1372916,
   "source": {
     "filename": "gobject-introspection--1.86.0_6.sources.tar.gz",
-    "sha256": "121408a5214cde503ac5feaab33a20c299b579cd86580eeb59c9fa41d6b31969",
-    "size": 3405179
+    "sha256": "a6ca09e751b8fbba5eb55c8df478291145ca5d2b99d110d316dfba38066e58e0",
+    "size": 3405189
   },
   "tag": "sequoia",
   "version": "1.86.0",
   "version_scheme": 0,
-  "workflow_commit": "3fcfc6b7d1cc02579df33e6d99582c2c56936f48"
+  "workflow_commit": "2585c394c0dbc823a51e8a6a06ba9dc4a82275c8"
 }
