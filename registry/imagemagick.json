@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "c73a9bb7bd5a078c59ec0797ee3017658dee28fa",
+  "brew_commit": "c2f1faf31738e5add80c30857583b45fce8f8cdb",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "f6d90612a7e9cd050ab0ca844aebab8df11f753b",
+  "core_commit": "f197c4e3038e5e27fcd39f316eb40f0d284d50a8",
   "filename": "imagemagick--7.1.2-39.sequoia.bottle.tar.gz",
   "formula_sha256": "81843cf954aadd9545cee377216b864b80e9a3668c484d4803fd2754ad10633a",
   "license": "ImageMagick",
   "name": "imagemagick",
   "pkg_version": "7.1.2-39",
   "recipe_sha256": "22d79c345612f2d6eb95b1f30ac97139a01393503ddb6830f0edea9521a835c3",
-  "release": "intel-52212472248-1-imagemagick",
+  "release": "intel-52491391409-1-imagemagick",
   "revision": 0,
-  "run_id": "52212472248",
+  "run_id": "52491391409",
   "runtime_dependencies": [
     {
       "formula_sha256": "7e8cab4ee52f9731282d51a697c91b548d37c9f58b61d2eed53a69b8391d6c60",
@@ -49,7 +49,7 @@
       "pkg_version": "1.23.7_1"
     },
     {
-      "formula_sha256": "d437cdaa42ced2e7bfcc899e0db5818d6c0392f472eb9c85b347bae2df116d20",
+      "formula_sha256": "259514a608401f6039e921c4061b268d1af82dee02d051845e4ad6922438cb90",
       "name": "libpng",
       "pkg_version": "1.6.59"
     },
@@ -105,15 +105,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "69aa5a56561bbc9219a6b20c4d859de21ca091e3b836b32e077bfa97dd8c39a8",
-  "size": 11551772,
+  "sha256": "1f1adf5bee47774a7c7d7428a7aada3f89014cbd68008643e39f3e901bd1b664",
+  "size": 11551845,
   "source": {
     "filename": "imagemagick--7.1.2-39.sources.tar.gz",
-    "sha256": "0f104d511ee456ea797ccb1063f9d39e537bb1ca16f105567ea69e78e8d3fd18",
-    "size": 10524353
+    "sha256": "187a1543a133b04ce8b005e2c8205e0ef1ebb322ad86af28bc618e1022fe870c",
+    "size": 10524339
   },
   "tag": "sequoia",
   "version": "7.1.2-39",
   "version_scheme": 0,
-  "workflow_commit": "ae43d7f9fe6c860cf624e08f1bdeec10360a65c4"
+  "workflow_commit": "993a6769e8a8e87ddf6f63970a390017370c2502"
 }
