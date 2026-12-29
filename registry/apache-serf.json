@@ -1,20 +1,20 @@
 {
   "arch": "x86_64",
-  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
+  "brew_commit": "c2f1faf31738e5add80c30857583b45fce8f8cdb",
   "cellar": "any",
-  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
+  "core_commit": "f197c4e3038e5e27fcd39f316eb40f0d284d50a8",
   "filename": "apache-serf--1.3.10_1.sequoia.bottle.tar.gz",
   "formula_sha256": "b8fbf934096a177dd8a38ba075ea6f9779e4bff65401f7b85bcf1f415ec3191c",
   "license": "Apache-2.0",
   "name": "apache-serf",
   "pkg_version": "1.3.10_1",
   "recipe_sha256": "6d026f6faf703f28a9df784e7f6580e712b483516a93ba93244419293e2fe10c",
-  "release": "intel-52061496964-1-apache-serf",
+  "release": "intel-52484257747-1-apache-serf",
   "revision": 1,
-  "run_id": "52061496964",
+  "run_id": "52484257747",
   "runtime_dependencies": [
     {
-      "formula_sha256": "aa0c6c1ebb29dbfc6ef7a02b82fe528ddf65f084c2ae3cb13fc18989846b6793",
+      "formula_sha256": "d057e8843bef339d8ca370b3a7dcf6c50ccb89d70f849b76ad4a01fd7ce5eefa",
       "name": "apr",
       "pkg_version": "1.7.6"
     },
@@ -35,15 +35,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "9992163ac6a0e3c945819c663f819af67163533e825e8d3066770f43c0f1bc72",
-  "size": 320864,
+  "sha256": "7ebfdd94dc83cb8438d3c77268f730de13326baacb090c66b6c5ada25e4cc7cc",
+  "size": 320853,
   "source": {
     "filename": "apache-serf--1.3.10_1.sources.tar.gz",
-    "sha256": "46a567fea91cccad6c042385d9c71e76caa319d24cf226df355f87ded82c4ac3",
-    "size": 158721
+    "sha256": "7f9c20436fabca0222788ea7f596911553403c25ced893a375220227f42d3df8",
+    "size": 158719
   },
   "tag": "sequoia",
   "version": "1.3.10",
   "version_scheme": 0,
-  "workflow_commit": "01eb6e196703c3e833bd93bcb53b36d6fc34fa7a"
+  "workflow_commit": "1f2b739f118e9624b9762a8fc24e623b890a9088"
 }
