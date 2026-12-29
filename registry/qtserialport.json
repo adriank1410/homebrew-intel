@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "c73a9bb7bd5a078c59ec0797ee3017658dee28fa",
+  "brew_commit": "89c9d5c11080741e86132cc81a7e35da068697af",
   "cellar": "any",
-  "core_commit": "f6d90612a7e9cd050ab0ca844aebab8df11f753b",
+  "core_commit": "8d644d6d8903945be9f3d28efe1433010d8afa10",
   "filename": "qtserialport--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "7891a557dcde35e901fd2e5fb7b1dce3ba9e27308e37472a9f216b4bd389ec6e",
   "license": {
@@ -20,9 +20,9 @@
   "name": "qtserialport",
   "pkg_version": "6.12.1",
   "recipe_sha256": "35beb4a9148fb849d99737b4796568fc75ffe28d17b57decc626d2cc8439df08",
-  "release": "intel-52163027475-1-qtserialport",
+  "release": "intel-52607588853-1-qtserialport",
   "revision": 0,
-  "run_id": "52163027475",
+  "run_id": "52607588853",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -50,9 +50,9 @@
       "pkg_version": "3.4.0"
     },
     {
-      "formula_sha256": "dd461c799fdc2b9c5986f0d369414c4047fbd21c0de483ebb5d1752adb1021e2",
+      "formula_sha256": "354247ef4df29b53ffa1e23c1f587f9fa2ace95862b77d8de610272c305cf1d1",
       "name": "fontconfig",
-      "pkg_version": "2.18.4"
+      "pkg_version": "2.19.0"
     },
     {
       "formula_sha256": "09345309904eb278754518b28c14fd9b20ca7e43e77f8cfeef0dbb30a56c05b0",
@@ -100,7 +100,7 @@
       "pkg_version": "0.98.1"
     },
     {
-      "formula_sha256": "d437cdaa42ced2e7bfcc899e0db5818d6c0392f472eb9c85b347bae2df116d20",
+      "formula_sha256": "259514a608401f6039e921c4061b268d1af82dee02d051845e4ad6922438cb90",
       "name": "libpng",
       "pkg_version": "1.6.59"
     },
@@ -170,7 +170,7 @@
       "pkg_version": "0.46.4"
     },
     {
-      "formula_sha256": "e5c555855facbd5cd9572eec6dcc4a6a59ed5a7b634c76c95552ec286be22404",
+      "formula_sha256": "3fc6b7dc083f259e56cca6bde80b6ffd73a9ef41db0983505593614eff042dc8",
       "name": "qtbase",
       "pkg_version": "6.12.1"
     },
@@ -191,15 +191,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "66292cc4057e7eda1b04525e2341aaeacee53376774bdfaa969136752986f5b5",
-  "size": 63907,
+  "sha256": "40a4e0b171d241df24530bd1dc7647e4f957acec8ad523e3c37230e517225d5a",
+  "size": 63912,
   "source": {
     "filename": "qtserialport--6.12.1.sources.tar.gz",
-    "sha256": "f36fff14734f6aa608135a1c585e6fda99d5cfa8015b06732ee0708c1ac252ac",
-    "size": 299561
+    "sha256": "a38ebddbb43606f72c64ac03c681ec02736ed889491910a00f929775a2e8e896",
+    "size": 299544
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "54f53e41482fd6b2ac34487642b742b8da5e85d1"
+  "workflow_commit": "66a33f83dec3bf6a1f5348c85d26603ec2cab619"
 }
