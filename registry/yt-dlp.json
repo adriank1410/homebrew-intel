@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "e6713d7a42fd22bcc85260a69b1cb77f6b415bdb",
+  "brew_commit": "c2f1faf31738e5add80c30857583b45fce8f8cdb",
   "cellar": "any",
-  "core_commit": "e713681bb09a4bd39d0aa6bbe2e7e049a2f125aa",
+  "core_commit": "f197c4e3038e5e27fcd39f316eb40f0d284d50a8",
   "filename": "yt-dlp--2026.12.12.sequoia.bottle.tar.gz",
   "formula_sha256": "717ee6b643eff852f88675a6aa145d9caeb89c9d7df1f644fc811df424e15b6c",
   "license": "Unlicense",
   "name": "yt-dlp",
   "pkg_version": "2026.12.12",
   "recipe_sha256": "586d82953e43d4fbbbba442154339b480c49e284bb95d86f71cea6f6f3112ad5",
-  "release": "intel-52318958012-1-yt-dlp",
+  "release": "intel-52515209231-1-yt-dlp",
   "revision": 0,
-  "run_id": "52318958012",
+  "run_id": "52515209231",
   "runtime_dependencies": [
     {
       "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
@@ -49,7 +49,7 @@
       "pkg_version": "3.2.2"
     },
     {
-      "formula_sha256": "d437cdaa42ced2e7bfcc899e0db5818d6c0392f472eb9c85b347bae2df116d20",
+      "formula_sha256": "259514a608401f6039e921c4061b268d1af82dee02d051845e4ad6922438cb90",
       "name": "libpng",
       "pkg_version": "1.6.59"
     },
@@ -115,15 +115,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "aac0089ab1ee7a6bda518115e47e5c1dd95da57e769b90b978115f6bdfc238bf",
-  "size": 5591769,
+  "sha256": "94151aebc8502c12402e4ca8faef704311bccb07399d2191eeefa1197fa30987",
+  "size": 5592175,
   "source": {
     "filename": "yt-dlp--2026.12.12.sources.tar.gz",
-    "sha256": "b94dbcc93db6298a26b67629f791cbc2ff4cac0e8f0204f2a95e444854be035b",
-    "size": 18216751
+    "sha256": "ebdc6b591a7349d3f404d7f6d4d07912eb91e8dcc7631c9b4af31c624fb64841",
+    "size": 18216753
   },
   "tag": "sequoia",
   "version": "2026.12.12",
   "version_scheme": 0,
-  "workflow_commit": "3fcfc6b7d1cc02579df33e6d99582c2c56936f48"
+  "workflow_commit": "ddcb0c57e676c544720624e32697485eec6f32c0"
 }
