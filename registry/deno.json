@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "7b471715a836291509a14df87a24020d0685f352",
+  "brew_commit": "c2f1faf31738e5add80c30857583b45fce8f8cdb",
   "cellar": "any",
-  "core_commit": "fe5c0348899a65ee71b36b35a20e21a9d1b0833a",
+  "core_commit": "f197c4e3038e5e27fcd39f316eb40f0d284d50a8",
   "filename": "deno--2.9.10.sequoia.bottle.tar.gz",
   "formula_sha256": "a25643a8b3bf98e4ecea58cebefdb35cf7e517689cc4b021d4ded8f661e0c34c",
   "license": "MIT",
   "name": "deno",
   "pkg_version": "2.9.10",
   "recipe_sha256": "e2c5f307ec733688d0ecd7a4fa736b77d5f66c848e033a988ebcb5381aa17d8f",
-  "release": "intel-52265043306-1-deno",
+  "release": "intel-52491391409-1-deno",
   "revision": 0,
-  "run_id": "52265043306",
+  "run_id": "52491391409",
   "runtime_dependencies": [
     {
       "formula_sha256": "0e3e874abe5a4b0f40df94bb416e338fbe13b6f1bcad4f6b417723178df10358",
@@ -24,7 +24,7 @@
       "pkg_version": "3.2.2"
     },
     {
-      "formula_sha256": "d437cdaa42ced2e7bfcc899e0db5818d6c0392f472eb9c85b347bae2df116d20",
+      "formula_sha256": "259514a608401f6039e921c4061b268d1af82dee02d051845e4ad6922438cb90",
       "name": "libpng",
       "pkg_version": "1.6.59"
     },
@@ -70,15 +70,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "79f6dac20d1a6d57f9914a09768a9be2ca54d29db0ede55eaf79097cceab3345",
-  "size": 49345295,
+  "sha256": "a4b402ce8ac01aea9bd8c5f4dbfab5f84c34ff6581a79ac19c27e7890e1be871",
+  "size": 49345243,
   "source": {
     "filename": "deno--2.9.10.sources.tar.gz",
-    "sha256": "477a422246ce2cdabef4126fed7d5cda42460bea8ea04ec0a0cc66fb40370389",
-    "size": 187977009
+    "sha256": "64de9333ddeb8509b60bbe52a68fb2ecc58f775e017cae43d1ef2bcb0b186494",
+    "size": 187977388
   },
   "tag": "sequoia",
   "version": "2.9.10",
   "version_scheme": 0,
-  "workflow_commit": "f3c4994fa63a0a02943d1ac99088df122d8ec380"
+  "workflow_commit": "993a6769e8a8e87ddf6f63970a390017370c2502"
 }
