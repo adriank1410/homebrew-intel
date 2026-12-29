@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "b74f232ffbc1de8dba913e44e5b8c33e5dff5b9a",
+  "brew_commit": "c2f1faf31738e5add80c30857583b45fce8f8cdb",
   "cellar": "any",
-  "core_commit": "67d901f11c790db1f581f4af66dbed795869e8d3",
+  "core_commit": "5df645a36d697ef7afe15c3d79eb1e21a1068edb",
   "filename": "gpgme--2.3.1.sequoia.bottle.tar.gz",
   "formula_sha256": "e3bc98b58841a9444e40de25cfa65c2a4071121606a28f0f63a9369c07430113",
   "license": "LGPL-2.1-or-later",
   "name": "gpgme",
   "pkg_version": "2.3.1",
   "recipe_sha256": "d70271192b0104cf29f7e09a478da3cb2f66d9622a06b8423bdefe190fca6ebb",
-  "release": "intel-52135911208-1-gpgme",
+  "release": "intel-52432789929-1-gpgme",
   "revision": 0,
-  "run_id": "52135911208",
+  "run_id": "52432789929",
   "runtime_dependencies": [
     {
       "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
@@ -64,9 +64,9 @@
       "pkg_version": "2.3.8"
     },
     {
-      "formula_sha256": "2cd01c65cf4c1739dfeb9b24bfc2b0d50994da58e539ede0e84d1d7d2c2bc586",
+      "formula_sha256": "ada6efffc081547a62f6b6657269344358c0139ffe194bf5aed04c779599eb0d",
       "name": "libksba",
-      "pkg_version": "1.9.2"
+      "pkg_version": "1.9.3"
     },
     {
       "formula_sha256": "1c85fa0f4e6301ef7a1f6b6b45b0e5bf27ad5efd82c83c508203c7d4a53e7925",
@@ -110,15 +110,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "14edd4affb6a0436e710fcb8187ff4f1e28872a4967587dc3f9756d476c05459",
-  "size": 787644,
+  "sha256": "124f139720b389c0ec23664af2c37d4769d7bc736e5be7fa8b455962e9238443",
+  "size": 787633,
   "source": {
     "filename": "gpgme--2.3.1.sources.tar.gz",
-    "sha256": "ffc48a79aad6526e8d65813161efb00edeb49b87c44cae52e20af88a63bf1cb8",
-    "size": 1444350
+    "sha256": "2e3c8ba2d8fbd4b9fdfccef5ecd08de668d0ca3e63ea4f9ae90d083938a12d5e",
+    "size": 1444340
   },
   "tag": "sequoia",
   "version": "2.3.1",
   "version_scheme": 0,
-  "workflow_commit": "3cca8458214622ec5ebd41322bd9008223cb7c78"
+  "workflow_commit": "2585c394c0dbc823a51e8a6a06ba9dc4a82275c8"
 }
