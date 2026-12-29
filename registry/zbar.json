@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "7b471715a836291509a14df87a24020d0685f352",
+  "brew_commit": "c2f1faf31738e5add80c30857583b45fce8f8cdb",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "fe5c0348899a65ee71b36b35a20e21a9d1b0833a",
+  "core_commit": "5df645a36d697ef7afe15c3d79eb1e21a1068edb",
   "filename": "zbar--0.23.95.sequoia.bottle.tar.gz",
   "formula_sha256": "9c1e5baa0b29316a9accdfc48acc9c753073c8fb39242ee1a77842c6c1f6d763",
   "license": "LGPL-2.1-only",
   "name": "zbar",
   "pkg_version": "0.23.95",
   "recipe_sha256": "2f6e7840c3b1485ecc7431fd30a32b998407a13e45d87f8a2fd3613b67513b07",
-  "release": "intel-52265043306-1-zbar",
+  "release": "intel-52428215808-1-zbar",
   "revision": 0,
-  "run_id": "52265043306",
+  "run_id": "52428215808",
   "runtime_dependencies": [
     {
       "formula_sha256": "7e8cab4ee52f9731282d51a697c91b548d37c9f58b61d2eed53a69b8391d6c60",
@@ -24,7 +24,7 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "1ab33f9b0969ded32be028225f961fa6f7204162b06d10158004d087f3a02bee",
+      "formula_sha256": "354247ef4df29b53ffa1e23c1f587f9fa2ace95862b77d8de610272c305cf1d1",
       "name": "fontconfig",
       "pkg_version": "2.19.0"
     },
@@ -150,15 +150,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "0ab5b6ae012594e882e284581fb568ae2de24ec987f33c73c2bdf655a230781c",
-  "size": 324360,
+  "sha256": "2898960b8df25ef0103ee2298911fcbcfca6d02b0b558d65dfbe5690638f65c8",
+  "size": 324358,
   "source": {
     "filename": "zbar--0.23.95.sources.tar.gz",
-    "sha256": "2e0fdef4284c8c9d614b1994dfb98d49f3209dd68a5611a83fb1f1383a130b01",
-    "size": 1031916
+    "sha256": "64cd2261dbfda5ae6acd52c2797b98c0802f04c0fb1ca0267476ac621d0c023c",
+    "size": 1031918
   },
   "tag": "sequoia",
   "version": "0.23.95",
   "version_scheme": 0,
-  "workflow_commit": "f3c4994fa63a0a02943d1ac99088df122d8ec380"
+  "workflow_commit": "3941f74c11866f059363bb8f30e3095eddd0791f"
 }
