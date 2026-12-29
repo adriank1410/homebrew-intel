@@ -232,6 +232,33 @@ class OperationTests(unittest.TestCase):
             self.assertEqual(run.call_count, 2)
             self.assertIn('bottle-root.yml', ' '.join(run.call_args_list[1].args[0]))
 
+    def test_attestation_retries_sporadic_macos_certificate_rejection(self):
+        # Sequoia Intel bottles run 52440188851: macOS rejected the
+        # api.github.com certificate for the first signer only.
+        tls = Error('gh failed (1): Error: Get "https://api.github.com/repos/x/y/attestations/sha256:abc": '
+                    'tls: failed to verify certificate: x509: “*.github.com” certificate is not standards compliant')
+        with patch('intelbrew.cli.shutil.which', return_value='/bin/gh'), \
+             patch('intelbrew.cli.run', side_effect=[tls, None]) as run, \
+             patch.dict(os.environ, {"INTELBREW_RETRY_DELAY": "1"}), \
+             patch('intelbrew.core.time.sleep') as sleep:
+            attest(Path('/file'), 'adriank1410/homebrew-intel', G)
+            self.assertEqual(run.call_count, 2)
+            self.assertIn('bottle-root.yml', ' '.join(run.call_args_list[1].args[0]))
+            self.assertEqual([c.args for c in sleep.call_args_list], [(1,)])
+
+    def test_attestation_does_not_retry_other_certificate_failures(self):
+        for cause in ('certificate signed by unknown authority', 'certificate has expired or is not yet valid',
+                      '“*.github.com” certificate is not trusted'):
+            failure = Error(f'gh failed (1): tls: failed to verify certificate: x509: {cause}')
+            with self.subTest(cause=cause), \
+                 patch('intelbrew.cli.shutil.which', return_value='/bin/gh'), \
+                 patch('intelbrew.cli.run', side_effect=failure) as run, \
+                 patch('intelbrew.core.time.sleep') as sleep:
+                with self.assertRaisesRegex(Error, 'failed to verify certificate'):
+                    attest(Path('/file'), 'adriank1410/homebrew-intel', G)
+                self.assertEqual(run.call_count, 2)
+                sleep.assert_not_called()
+
     def test_attestation_retries_transient_network_failure(self):
         transient = Error('gh failed (1): HTTP 503: Service Unavailable')
         with patch('intelbrew.cli.shutil.which', return_value='/bin/gh'), \
