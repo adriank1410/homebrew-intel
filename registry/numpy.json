@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "c73a9bb7bd5a078c59ec0797ee3017658dee28fa",
+  "brew_commit": "e6713d7a42fd22bcc85260a69b1cb77f6b415bdb",
   "cellar": "any",
-  "core_commit": "f6d90612a7e9cd050ab0ca844aebab8df11f753b",
+  "core_commit": "e713681bb09a4bd39d0aa6bbe2e7e049a2f125aa",
   "filename": "numpy--2.5.5.sequoia.bottle.tar.gz",
   "formula_sha256": "2d8546339dda024af24aefa067ae12692f7e7a15a7ef0603657d8a18c875145e",
   "license": {
@@ -17,9 +17,9 @@
   "name": "numpy",
   "pkg_version": "2.5.5",
   "recipe_sha256": "bd996e2f07dec2452ce31a0a5a9794a797bea03c101162f907841c4a58d2d87c",
-  "release": "intel-52163027475-1-numpy",
+  "release": "intel-52318958012-1-numpy",
   "revision": 0,
-  "run_id": "52163027475",
+  "run_id": "52318958012",
   "runtime_dependencies": [
     {
       "formula_sha256": "474a0d7f998346a17dd52bfea45c9c0fdde872c1112ddc2364ee7e8a0f4bde6b",
@@ -57,7 +57,7 @@
       "pkg_version": "4.2.2"
     },
     {
-      "formula_sha256": "5ede3e1c9ba19a7fd07f55aa154565b60aad1b6e8b9cf6e7fdb7eb1689d31785",
+      "formula_sha256": "900a859d62e48caa0fae5e2be934922ae0838d3b028dcf7311a5d81f5b6953ff",
       "name": "openblas",
       "pkg_version": "0.3.34"
     },
@@ -73,15 +73,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "1b514313571c81433eea10880670c37a8b10d5a38f7bf3b77daa9e144f32bb02",
-  "size": 11188539,
+  "sha256": "f9ab9565de13d0051d7b70645497f1ad355b0c522479fbdb0fcf715d7d242188",
+  "size": 11188599,
   "source": {
     "filename": "numpy--2.5.5.sources.tar.gz",
-    "sha256": "949f7b0b9374ab11d3758650066d75013e3b26c08945185a9ec412863e5ceaf9",
-    "size": 20859069
+    "sha256": "4c0dcc21734859ab659113114c6ede7e444ef95bb77bdba7954caf592d3fd072",
+    "size": 20859076
   },
   "tag": "sequoia",
   "version": "2.5.5",
   "version_scheme": 0,
-  "workflow_commit": "54f53e41482fd6b2ac34487642b742b8da5e85d1"
+  "workflow_commit": "3fcfc6b7d1cc02579df33e6d99582c2c56936f48"
 }

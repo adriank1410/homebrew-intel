@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "c73a9bb7bd5a078c59ec0797ee3017658dee28fa",
+  "brew_commit": "c2f1faf31738e5add80c30857583b45fce8f8cdb",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "f6d90612a7e9cd050ab0ca844aebab8df11f753b",
-  "filename": "netpbm--10.86.51.sequoia.bottle.tar.gz",
-  "formula_sha256": "8cce22ab87070d4088474ab20a16bb57aa14a08d1f9e21d94433f206abc7ffaa",
+  "core_commit": "f197c4e3038e5e27fcd39f316eb40f0d284d50a8",
+  "filename": "netpbm--10.86.52.sequoia.bottle.tar.gz",
+  "formula_sha256": "d2744c12a06edadb209326749841e9277c4c281bcb6c59b60be4a34d91904861",
   "license": "GPL-3.0-or-later",
   "name": "netpbm",
-  "pkg_version": "10.86.51",
-  "recipe_sha256": "a04dc2b87ac10c01166ada1aa8c43287c864ad852fb509cb85239c642e037618",
-  "release": "intel-52163027475-1-netpbm",
+  "pkg_version": "10.86.52",
+  "recipe_sha256": "10ae0cdff9bb23475fe6575fcb0553a696509d39e264a76a613deecef211ac7c",
+  "release": "intel-52487797404-1-netpbm",
   "revision": 0,
-  "run_id": "52163027475",
+  "run_id": "52487797404",
   "runtime_dependencies": [
     {
       "formula_sha256": "0e3e874abe5a4b0f40df94bb416e338fbe13b6f1bcad4f6b417723178df10358",
@@ -19,9 +19,9 @@
       "pkg_version": "6.1.3"
     },
     {
-      "formula_sha256": "0c8404eaa409c9037a97c593ec80a52dddec1fffb5e24584e8105c739821a97a",
+      "formula_sha256": "b4160970e870d4c53b77cd75a965ed021d727cf81d25d6b21526d9e22c768637",
       "name": "jasper",
-      "pkg_version": "4.2.9"
+      "pkg_version": "4.3.0"
     },
     {
       "formula_sha256": "520268b719bb3888d31c7a723ea6307e1c05379ec4fff32c9485016489b32828",
@@ -29,7 +29,7 @@
       "pkg_version": "3.2.2"
     },
     {
-      "formula_sha256": "d437cdaa42ced2e7bfcc899e0db5818d6c0392f472eb9c85b347bae2df116d20",
+      "formula_sha256": "259514a608401f6039e921c4061b268d1af82dee02d051845e4ad6922438cb90",
       "name": "libpng",
       "pkg_version": "1.6.59"
     },
@@ -60,15 +60,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "5b0e532850ced9bfcc35de439f493d0b7eb145e8cd00ad7e76ab5afdda7d5e40",
-  "size": 1449696,
+  "sha256": "f9c91f9bf3a6c6b917649900d841776af5820df51a4cb847218924d52ec44f38",
+  "size": 1452078,
   "source": {
-    "filename": "netpbm--10.86.51.sources.tar.gz",
-    "sha256": "329a6c993c5f2a6b5fdc1c6a931399120f3ff0ebc7ef478d243b9ccfefa67a9b",
-    "size": 2926134
+    "filename": "netpbm--10.86.52.sources.tar.gz",
+    "sha256": "be90116064101d701a72e73af21d7ee624d24348c5f57d6bbf326466fc2cec07",
+    "size": 2930273
   },
   "tag": "sequoia",
-  "version": "10.86.51",
+  "version": "10.86.52",
   "version_scheme": 2,
-  "workflow_commit": "54f53e41482fd6b2ac34487642b742b8da5e85d1"
+  "workflow_commit": "214e6df16e6f128dd7c55adede5fd13e36d699a3"
 }

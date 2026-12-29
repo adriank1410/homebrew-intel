@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "c73a9bb7bd5a078c59ec0797ee3017658dee28fa",
+  "brew_commit": "c2f1faf31738e5add80c30857583b45fce8f8cdb",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "f6d90612a7e9cd050ab0ca844aebab8df11f753b",
+  "core_commit": "f197c4e3038e5e27fcd39f316eb40f0d284d50a8",
   "filename": "gobject-introspection--1.86.0_6.sequoia.bottle.tar.gz",
   "formula_sha256": "c484d952ddd73bcef94e04af6439d15e06821e0477b3ebafeac45ebafef07784",
   "license": {
@@ -15,9 +15,9 @@
   "name": "gobject-introspection",
   "pkg_version": "1.86.0_6",
   "recipe_sha256": "25fce5bde4b9cc00466453fd3d7c292492667ce4c8e4325151c30e6642e3e5fc",
-  "release": "intel-52163027475-1-gobject-introspection",
+  "release": "intel-52491391409-1-gobject-introspection",
   "revision": 6,
-  "run_id": "52163027475",
+  "run_id": "52491391409",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -35,9 +35,9 @@
       "pkg_version": "1.18.6"
     },
     {
-      "formula_sha256": "dd461c799fdc2b9c5986f0d369414c4047fbd21c0de483ebb5d1752adb1021e2",
+      "formula_sha256": "354247ef4df29b53ffa1e23c1f587f9fa2ace95862b77d8de610272c305cf1d1",
       "name": "fontconfig",
-      "pkg_version": "2.18.4"
+      "pkg_version": "2.19.0"
     },
     {
       "formula_sha256": "09345309904eb278754518b28c14fd9b20ca7e43e77f8cfeef0dbb30a56c05b0",
@@ -60,7 +60,7 @@
       "pkg_version": "0.19"
     },
     {
-      "formula_sha256": "d437cdaa42ced2e7bfcc899e0db5818d6c0392f472eb9c85b347bae2df116d20",
+      "formula_sha256": "259514a608401f6039e921c4061b268d1af82dee02d051845e4ad6922438cb90",
       "name": "libpng",
       "pkg_version": "1.6.59"
     },
@@ -166,15 +166,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "b81c87a2be8c7053571887150bb2ec091e0d5ffb0203d6e343b7078aff55f745",
-  "size": 1372905,
+  "sha256": "7fc95fbf0414c1920611cb8ab31fcb466b92d898a744ca3ea5530a59b78cd099",
+  "size": 1372982,
   "source": {
     "filename": "gobject-introspection--1.86.0_6.sources.tar.gz",
-    "sha256": "4df64c3ceac270af9fad6d44c11fd46c10b5507d81057337f24a9100d922135c",
-    "size": 3405194
+    "sha256": "dfcf198a6625ed680e4cb8d3b0054dd478ab456045dc68093f5e20270decd923",
+    "size": 3405201
   },
   "tag": "sequoia",
   "version": "1.86.0",
   "version_scheme": 0,
-  "workflow_commit": "54f53e41482fd6b2ac34487642b742b8da5e85d1"
+  "workflow_commit": "993a6769e8a8e87ddf6f63970a390017370c2502"
 }

@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
+  "brew_commit": "c2f1faf31738e5add80c30857583b45fce8f8cdb",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "91ffc444d2637c87c95f07d2e4aa8f4f9b975f8e",
+  "core_commit": "5df645a36d697ef7afe15c3d79eb1e21a1068edb",
   "filename": "gnupg--2.5.24_2.sequoia.bottle.tar.gz",
   "formula_sha256": "878e74f460f94c5938e164042135952250720f53219918ff56e481633cb16fe2",
   "license": "GPL-3.0-or-later",
   "name": "gnupg",
   "pkg_version": "2.5.24_2",
   "recipe_sha256": "2a904b9a97c95381ccb867f3ea4a68e9c418b645fa0a7559e403c3c6ae53b3b7",
-  "release": "intel-52096264838-1-gnupg",
+  "release": "intel-52428215808-1-gnupg",
   "revision": 2,
-  "run_id": "52096264838",
+  "run_id": "52428215808",
   "runtime_dependencies": [
     {
       "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
@@ -59,9 +59,9 @@
       "pkg_version": "2.3.8"
     },
     {
-      "formula_sha256": "2cd01c65cf4c1739dfeb9b24bfc2b0d50994da58e539ede0e84d1d7d2c2bc586",
+      "formula_sha256": "ada6efffc081547a62f6b6657269344358c0139ffe194bf5aed04c779599eb0d",
       "name": "libksba",
-      "pkg_version": "1.9.2"
+      "pkg_version": "1.9.3"
     },
     {
       "formula_sha256": "1c85fa0f4e6301ef7a1f6b6b45b0e5bf27ad5efd82c83c508203c7d4a53e7925",
@@ -105,15 +105,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "9172591b9fff9a2ff15835b16e53fd6f2dc5f2175269b26060623d76bc5481d9",
-  "size": 5773602,
+  "sha256": "f08f8379f79b6338d75c537b1b33bb80434abacb61bb64512d1e1eacd39a876a",
+  "size": 5773599,
   "source": {
     "filename": "gnupg--2.5.24_2.sources.tar.gz",
-    "sha256": "cba171bf3d654b45ce7dc159df67e6146a942be09d4b244f620a9f469f33acb2",
-    "size": 8459250
+    "sha256": "b7873492252237a30a8a30526a1b18ccfbcbc29caf55dcc60ad7633d323605f6",
+    "size": 8459229
   },
   "tag": "sequoia",
   "version": "2.5.24",
   "version_scheme": 0,
-  "workflow_commit": "e82ae3d452200264c3352b86fa704aa5fbeddf25"
+  "workflow_commit": "3941f74c11866f059363bb8f30e3095eddd0791f"
 }

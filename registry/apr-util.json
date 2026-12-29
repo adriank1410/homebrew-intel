@@ -1,20 +1,20 @@
 {
   "arch": "x86_64",
-  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
+  "brew_commit": "c2f1faf31738e5add80c30857583b45fce8f8cdb",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
+  "core_commit": "f197c4e3038e5e27fcd39f316eb40f0d284d50a8",
   "filename": "apr-util--1.6.6.sequoia.bottle.tar.gz",
   "formula_sha256": "5e54c8a9f5b33637b18d3ea2eea77b232879870de50e53bb45feb6df7db897e7",
   "license": "Apache-2.0",
   "name": "apr-util",
   "pkg_version": "1.6.6",
   "recipe_sha256": "61347625f78040b6cd25b98fecaf445e595fca9fa3e40a6cda9cb1c666c1e182",
-  "release": "intel-52036891082-1-apr-util",
+  "release": "intel-52480073520-1-apr-util",
   "revision": 0,
-  "run_id": "52036891082",
+  "run_id": "52480073520",
   "runtime_dependencies": [
     {
-      "formula_sha256": "aa0c6c1ebb29dbfc6ef7a02b82fe528ddf65f084c2ae3cb13fc18989846b6793",
+      "formula_sha256": "d057e8843bef339d8ca370b3a7dcf6c50ccb89d70f849b76ad4a01fd7ce5eefa",
       "name": "apr",
       "pkg_version": "1.7.6"
     },
@@ -30,15 +30,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "207f5eea710e2b2ead4c392bfd5f3423ca53269d2f3c021894c9301556f6ff40",
-  "size": 247440,
+  "sha256": "eef9b78d40f30d0c152102aec2040f335362041abf7bc9dc3ecd131c2a7f2b1f",
+  "size": 247463,
   "source": {
     "filename": "apr-util--1.6.6.sources.tar.gz",
-    "sha256": "733da8644652bcad0fb6bdaa44d373e27bff3dba1e9cb11ccc37ae87025d8f76",
-    "size": 452816
+    "sha256": "a313062c77f7c76051e844dbaef071de58a10288acfaef057b5588113de3c679",
+    "size": 452804
   },
   "tag": "sequoia",
   "version": "1.6.6",
   "version_scheme": 0,
-  "workflow_commit": "cf8afd6a25708c0760ea5518f023256bfbbdecc8"
+  "workflow_commit": "47367a5021508691dbca5a634d6fa04172c7bd0c"
 }

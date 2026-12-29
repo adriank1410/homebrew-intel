@@ -1,20 +1,20 @@
 {
   "arch": "x86_64",
-  "brew_commit": "9e3fd9862107e439bf3ea5d6e41f461fb2aa81c4",
+  "brew_commit": "e6713d7a42fd22bcc85260a69b1cb77f6b415bdb",
   "cellar": "any",
-  "core_commit": "47931290a8a63ac12024b1f46b48e2d239a825ff",
+  "core_commit": "e713681bb09a4bd39d0aa6bbe2e7e049a2f125aa",
   "filename": "recon-ng--5.1.2_4.sequoia.bottle.tar.gz",
   "formula_sha256": "8fe7b98908514236a665d6e7c4741840162b2b4fde161d2dd58e20b88529426f",
   "license": "GPL-3.0-only",
   "name": "recon-ng",
   "pkg_version": "5.1.2_4",
   "recipe_sha256": "01ec93fefdb45150e434c20145eca99306d67675237ca90851df46764633dca4",
-  "release": "intel-49085754169-1-recon-ng",
+  "release": "intel-52318958012-1-recon-ng",
   "revision": 4,
-  "run_id": "49085754169",
+  "run_id": "52318958012",
   "runtime_dependencies": [
     {
-      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
+      "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -29,9 +29,9 @@
       "pkg_version": "0.2.7"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "1cd4d8e1c2961504b43468530b4ec7afc258fc7cf5d6eb84fd424304e1d23536",
@@ -54,9 +54,9 @@
       "pkg_version": "8.3.6"
     },
     {
-      "formula_sha256": "6b5b1e26c3fa2c6b932e946344d2f7a51900bdcd06434bcdec4f60007214a56a",
+      "formula_sha256": "8a550077e02728f750b6ae22d37e3683b0d063335a94555d3c907043a43b5fba",
       "name": "rpds-py",
-      "pkg_version": "2026.9.1_1"
+      "pkg_version": "2026.12.2"
     },
     {
       "formula_sha256": "b63ab8a1baec3db7da45b1854b017f2aec37ba9735200815ad423cae7a3846b7",
@@ -75,15 +75,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "2a95f3142e4132b2dc28a14a82fb7f655364cd859db7d276e8f8b6dda45d4106",
-  "size": 8729562,
+  "sha256": "5f98765a1c243add8241de8b1a2b613f17b7dc2bd37fe44c386a6eeb1708083b",
+  "size": 8729572,
   "source": {
     "filename": "recon-ng--5.1.2_4.sources.tar.gz",
-    "sha256": "03bcb58ea56548b06a8dbd4eb519dbb2b2c86a2a942af09b8e892571bcae9f93",
-    "size": 89619626
+    "sha256": "dbfae7bf52d2cfd22dc26a545d2b574cfd5897676e7a1c5e3a5e61b370c3ba95",
+    "size": 100958567
   },
   "tag": "sequoia",
   "version": "5.1.2",
   "version_scheme": 0,
-  "workflow_commit": "faf656a4805206e999bede2d00a2c7df0c259f8f"
+  "workflow_commit": "3fcfc6b7d1cc02579df33e6d99582c2c56936f48"
 }

@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "c73a9bb7bd5a078c59ec0797ee3017658dee28fa",
+  "brew_commit": "c2f1faf31738e5add80c30857583b45fce8f8cdb",
   "cellar": "any",
-  "core_commit": "f6d90612a7e9cd050ab0ca844aebab8df11f753b",
+  "core_commit": "f197c4e3038e5e27fcd39f316eb40f0d284d50a8",
   "filename": "libimobiledevice--1.4.0_3.sequoia.bottle.tar.gz",
   "formula_sha256": "f46bde1447466e52f7021731e81d52442607f4020c8b18f9c1da3ec57d9a74d2",
   "license": "LGPL-2.1-or-later",
   "name": "libimobiledevice",
   "pkg_version": "1.4.0_3",
   "recipe_sha256": "6691add95282eb08c79dc13780d867a2f4f0e4a9e01add5b7c2f25993bf5e9f8",
-  "release": "intel-52163027475-1-libimobiledevice",
+  "release": "intel-52484257747-1-libimobiledevice",
   "revision": 3,
-  "run_id": "52163027475",
+  "run_id": "52484257747",
   "runtime_dependencies": [
     {
       "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
@@ -19,9 +19,9 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "dbe0d95f9ec5b726fbb866f264a6f0cbc746bfc4dfc7b187415be5cd54784f46",
+      "formula_sha256": "4c67d91d5e0565b6d563cea98b886eb539b0291206b2a34a14bcb8543492c25c",
       "name": "libimobiledevice-glue",
-      "pkg_version": "1.3.3"
+      "pkg_version": "1.4.0"
     },
     {
       "formula_sha256": "52ec86fa3b52c3b4574ec429ac30a3880503ee3c75079517d27c1ccdbdc69257",
@@ -50,15 +50,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "1a6ce212796f0210ca50036906dbbd78a10844035fb5037c1a05c737a3321211",
-  "size": 496827,
+  "sha256": "b57955acf7b09cadb1fedb939321e19a84bcb22c3ee511d57ca1ceaddc27d5a7",
+  "size": 496848,
   "source": {
     "filename": "libimobiledevice--1.4.0_3.sources.tar.gz",
-    "sha256": "dddcd5e46cb91568cef86f34f4f52928426307d175ab8d4d6f5fca21980659b8",
+    "sha256": "18b1236a267b0e12ffb117a46632f8a39866233e9b2337acb391c610706a63eb",
     "size": 732180
   },
   "tag": "sequoia",
   "version": "1.4.0",
   "version_scheme": 0,
-  "workflow_commit": "54f53e41482fd6b2ac34487642b742b8da5e85d1"
+  "workflow_commit": "1f2b739f118e9624b9762a8fc24e623b890a9088"
 }
