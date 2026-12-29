@@ -1,0 +1,84 @@
+{
+  "arch": "x86_64",
+  "brew_commit": "c2f1faf31738e5add80c30857583b45fce8f8cdb",
+  "cellar": "any",
+  "core_commit": "f197c4e3038e5e27fcd39f316eb40f0d284d50a8",
+  "filename": "jbig2enc--0.33.sequoia.bottle.tar.gz",
+  "formula_sha256": "e8867a2e704db50d8e06d95dd635227e167bb0ea900d1259fcd1ccd95d267710",
+  "license": "Apache-2.0",
+  "name": "jbig2enc",
+  "pkg_version": "0.33",
+  "recipe_sha256": "5bc0ca62c25d542de17a22b176098dd5239ef98f203330a6c3e0b94b1cf87ea7",
+  "release": "intel-52515209231-1-jbig2enc",
+  "revision": 0,
+  "run_id": "52515209231",
+  "runtime_dependencies": [
+    {
+      "formula_sha256": "0e3e874abe5a4b0f40df94bb416e338fbe13b6f1bcad4f6b417723178df10358",
+      "name": "giflib",
+      "pkg_version": "6.1.3"
+    },
+    {
+      "formula_sha256": "520268b719bb3888d31c7a723ea6307e1c05379ec4fff32c9485016489b32828",
+      "name": "jpeg-turbo",
+      "pkg_version": "3.2.2"
+    },
+    {
+      "formula_sha256": "3d961979a80779d8244055a8dc778829f384626fc343160dd3f9f8584608e784",
+      "name": "leptonica",
+      "pkg_version": "1.87.0"
+    },
+    {
+      "formula_sha256": "259514a608401f6039e921c4061b268d1af82dee02d051845e4ad6922438cb90",
+      "name": "libpng",
+      "pkg_version": "1.6.59"
+    },
+    {
+      "formula_sha256": "1d61267e646624d54eab3c9159265fb7941e0aea55b5efa2902d98c07f90a864",
+      "name": "libtiff",
+      "pkg_version": "4.7.2"
+    },
+    {
+      "formula_sha256": "ed678ca6d193638f8a95213b6d98b7b33b0a13c8bc278bcfa4f8e7bcd704c202",
+      "name": "little-cms2",
+      "pkg_version": "2.20"
+    },
+    {
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
+      "name": "lz4",
+      "pkg_version": "1.12.0"
+    },
+    {
+      "formula_sha256": "527fe79a2cfe5c912ca259ff61613f9954b44d69cb31cdc4e5e9743cc4a003fb",
+      "name": "openjpeg",
+      "pkg_version": "2.5.4_1"
+    },
+    {
+      "formula_sha256": "19092e75788a76655e42a277fb6547975a000221c13768b5eab4e250eeb1b671",
+      "name": "webp",
+      "pkg_version": "1.6.0"
+    },
+    {
+      "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
+      "name": "xz",
+      "pkg_version": "5.8.5"
+    },
+    {
+      "formula_sha256": "251b593100be783a35c73a2dadc2d95cc70353e0eaa3c06bb58cc2069a59291a",
+      "name": "zstd",
+      "pkg_version": "1.6.0"
+    }
+  ],
+  "schema": 1,
+  "sha256": "0a1ac99ea4b344df46ed16682fca6e08f7a26c1805b193ee77aafc265a475dd4",
+  "size": 119952,
+  "source": {
+    "filename": "jbig2enc--0.33.sources.tar.gz",
+    "sha256": "fc6e73ced85bb08988849e98ecb826dc693ede397e8411773749677a67b97aeb",
+    "size": 2052780
+  },
+  "tag": "sequoia",
+  "version": "0.33",
+  "version_scheme": 0,
+  "workflow_commit": "ddcb0c57e676c544720624e32697485eec6f32c0"
+}

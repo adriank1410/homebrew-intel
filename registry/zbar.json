@@ -2,16 +2,16 @@
   "arch": "x86_64",
   "brew_commit": "c2f1faf31738e5add80c30857583b45fce8f8cdb",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "5df645a36d697ef7afe15c3d79eb1e21a1068edb",
+  "core_commit": "f197c4e3038e5e27fcd39f316eb40f0d284d50a8",
   "filename": "zbar--0.23.95.sequoia.bottle.tar.gz",
   "formula_sha256": "9c1e5baa0b29316a9accdfc48acc9c753073c8fb39242ee1a77842c6c1f6d763",
   "license": "LGPL-2.1-only",
   "name": "zbar",
   "pkg_version": "0.23.95",
   "recipe_sha256": "2f6e7840c3b1485ecc7431fd30a32b998407a13e45d87f8a2fd3613b67513b07",
-  "release": "intel-52428215808-1-zbar",
+  "release": "intel-52515209231-1-zbar",
   "revision": 0,
-  "run_id": "52428215808",
+  "run_id": "52515209231",
   "runtime_dependencies": [
     {
       "formula_sha256": "7e8cab4ee52f9731282d51a697c91b548d37c9f58b61d2eed53a69b8391d6c60",
@@ -84,7 +84,7 @@
       "pkg_version": "23.1.8"
     },
     {
-      "formula_sha256": "d437cdaa42ced2e7bfcc899e0db5818d6c0392f472eb9c85b347bae2df116d20",
+      "formula_sha256": "259514a608401f6039e921c4061b268d1af82dee02d051845e4ad6922438cb90",
       "name": "libpng",
       "pkg_version": "1.6.59"
     },
@@ -150,15 +150,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "2898960b8df25ef0103ee2298911fcbcfca6d02b0b558d65dfbe5690638f65c8",
-  "size": 324358,
+  "sha256": "e86a5e47bfe4c917c672471ebd568f37e6c6255c36ae78c5d4fad54a42c6ed69",
+  "size": 324365,
   "source": {
     "filename": "zbar--0.23.95.sources.tar.gz",
-    "sha256": "64cd2261dbfda5ae6acd52c2797b98c0802f04c0fb1ca0267476ac621d0c023c",
-    "size": 1031918
+    "sha256": "d6ad3b94726c80fc0132d135ea1c0e6f11b9ac181c26c6e78733b4e393941799",
+    "size": 1031925
   },
   "tag": "sequoia",
   "version": "0.23.95",
   "version_scheme": 0,
-  "workflow_commit": "3941f74c11866f059363bb8f30e3095eddd0791f"
+  "workflow_commit": "ddcb0c57e676c544720624e32697485eec6f32c0"
 }
