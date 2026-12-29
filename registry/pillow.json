@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
+  "brew_commit": "89c9d5c11080741e86132cc81a7e35da068697af",
   "cellar": "any",
-  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
+  "core_commit": "8d644d6d8903945be9f3d28efe1433010d8afa10",
   "filename": "pillow--13.0.0.sequoia.bottle.tar.gz",
   "formula_sha256": "86ebd8e5f838d7bdb3d2866e8d6418180e3632e8afdf4e101de6e6a760811237",
   "license": "MIT-CMU",
   "name": "pillow",
   "pkg_version": "13.0.0",
   "recipe_sha256": "27a90cac9604a1e0010c9b87b1e2a00473af92914432a6ae1af86bc49abc3458",
-  "release": "intel-52074715872-1-pillow",
+  "release": "intel-52583917196-1-pillow",
   "revision": 0,
-  "run_id": "52074715872",
+  "run_id": "52583917196",
   "runtime_dependencies": [
     {
       "formula_sha256": "7e8cab4ee52f9731282d51a697c91b548d37c9f58b61d2eed53a69b8391d6c60",
@@ -34,9 +34,9 @@
       "pkg_version": "1.6.0"
     },
     {
-      "formula_sha256": "dd461c799fdc2b9c5986f0d369414c4047fbd21c0de483ebb5d1752adb1021e2",
+      "formula_sha256": "354247ef4df29b53ffa1e23c1f587f9fa2ace95862b77d8de610272c305cf1d1",
       "name": "fontconfig",
-      "pkg_version": "2.18.4"
+      "pkg_version": "2.19.0"
     },
     {
       "formula_sha256": "09345309904eb278754518b28c14fd9b20ca7e43e77f8cfeef0dbb30a56c05b0",
@@ -99,7 +99,7 @@
       "pkg_version": "4.4.1"
     },
     {
-      "formula_sha256": "d437cdaa42ced2e7bfcc899e0db5818d6c0392f472eb9c85b347bae2df116d20",
+      "formula_sha256": "259514a608401f6039e921c4061b268d1af82dee02d051845e4ad6922438cb90",
       "name": "libpng",
       "pkg_version": "1.6.59"
     },
@@ -159,9 +159,9 @@
       "pkg_version": "2.20"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "83f4698f2b3a644d6a87d5f9a6b59a6f4e2e7b7447c3b87a60cfc1f272d869d5",
@@ -205,15 +205,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "d7b84ceae3af737ebfd4e26fad9f82c3d1f38159268c3df7ced4f72d1600737a",
-  "size": 1410683,
+  "sha256": "858aa09b8c1c4c33888514ad4fa360ee59564bace58c1a0c370e93af4f07df8b",
+  "size": 1410690,
   "source": {
     "filename": "pillow--13.0.0.sources.tar.gz",
-    "sha256": "9e9799c0080c78b2c99f5af3f4ed7da1d61da25b0ba92bf57cb9154697b3b8fc",
-    "size": 46981396
+    "sha256": "65f15c0ba02dac59cd44ef3cdfcf8d57cf48e252a60832896300c6a86d7e80cc",
+    "size": 46981386
   },
   "tag": "sequoia",
   "version": "13.0.0",
   "version_scheme": 0,
-  "workflow_commit": "16e64ba9675641db1185509dbf84a5c93c7e1f4e"
+  "workflow_commit": "4d807f39542cccc8835858150bc89d79d741e754"
 }
