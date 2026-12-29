@@ -1,0 +1,52 @@
+{
+  "arch": "x86_64",
+  "brew_commit": "c2f1faf31738e5add80c30857583b45fce8f8cdb",
+  "cellar": "/usr/local/Cellar",
+  "core_commit": "f197c4e3038e5e27fcd39f316eb40f0d284d50a8",
+  "filename": "e2fsprogs--1.47.4.sequoia.bottle.tar.gz",
+  "formula_sha256": "c312986c25244c7a901dd5d14658cc3f3fa1f9c036a7f71e51242450c4bc675e",
+  "license": {
+    "all_of": [
+      "GPL-2.0-or-later",
+      "LGPL-2.0-or-later",
+      "LGPL-2.0-only",
+      "BSD-3-Clause",
+      "MIT"
+    ]
+  },
+  "name": "e2fsprogs",
+  "pkg_version": "1.47.4",
+  "recipe_sha256": "3dcfcbf08746428e85631563fae8d3f8b58a3e6d38b0423bd328f62bb92bcc85",
+  "release": "intel-52473024821-1-e2fsprogs",
+  "revision": 0,
+  "run_id": "52473024821",
+  "runtime_dependencies": [
+    {
+      "formula_sha256": "986b3428f770ba24979581b182aa391504faa86ac8830317fb725faef6b1a05a",
+      "name": "gettext",
+      "pkg_version": "1.0"
+    },
+    {
+      "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
+      "name": "json-c",
+      "pkg_version": "0.19"
+    },
+    {
+      "formula_sha256": "25282125c2d26985c8021a48b44710911842fc5084e521a303c84126750324a6",
+      "name": "libunistring",
+      "pkg_version": "1.5"
+    }
+  ],
+  "schema": 1,
+  "sha256": "8127d1f572e9dd3d1fe8b6d1c98cfc96beaa1af6fd079a320dc1a8032370ac6e",
+  "size": 2243314,
+  "source": {
+    "filename": "e2fsprogs--1.47.4.sources.tar.gz",
+    "sha256": "980cefb07ccc6724a457e9869e4866b0c3b5a656adadcb5adaca78f18e152f0d",
+    "size": 10113861
+  },
+  "tag": "sequoia",
+  "version": "1.47.4",
+  "version_scheme": 0,
+  "workflow_commit": "3eb82bc076a63fcc623643318082532761a40e65"
+}
