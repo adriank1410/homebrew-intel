@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "f629e4d96a56b10d8e2f77ddf1095d03bec35b9f",
+  "brew_commit": "89c9d5c11080741e86132cc81a7e35da068697af",
   "cellar": "any",
-  "core_commit": "5207da47a03b07959b6acd2e3667e69ba2b9429e",
+  "core_commit": "8d644d6d8903945be9f3d28efe1433010d8afa10",
   "filename": "librsvg--2.63.5.sequoia.bottle.tar.gz",
   "formula_sha256": "fa0fefc2cb0cfeeafe454cf9a4b23352cb89092b4ae23d49ab19dbcab601bf74",
   "license": "LGPL-2.1-or-later",
   "name": "librsvg",
   "pkg_version": "2.63.5",
   "recipe_sha256": "c03e8f8e365f8d6eecf40b18ff11031f509c0bae95478f83b255244b02bbf627",
-  "release": "intel-50655589389-1-librsvg",
+  "release": "intel-52607588853-1-librsvg",
   "revision": 0,
-  "run_id": "50655589389",
+  "run_id": "52607588853",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -24,9 +24,9 @@
       "pkg_version": "1.18.6"
     },
     {
-      "formula_sha256": "dd461c799fdc2b9c5986f0d369414c4047fbd21c0de483ebb5d1752adb1021e2",
+      "formula_sha256": "354247ef4df29b53ffa1e23c1f587f9fa2ace95862b77d8de610272c305cf1d1",
       "name": "fontconfig",
-      "pkg_version": "2.18.4"
+      "pkg_version": "2.19.0"
     },
     {
       "formula_sha256": "09345309904eb278754518b28c14fd9b20ca7e43e77f8cfeef0dbb30a56c05b0",
@@ -89,7 +89,7 @@
       "pkg_version": "0.2.14"
     },
     {
-      "formula_sha256": "d437cdaa42ced2e7bfcc899e0db5818d6c0392f472eb9c85b347bae2df116d20",
+      "formula_sha256": "259514a608401f6039e921c4061b268d1af82dee02d051845e4ad6922438cb90",
       "name": "libpng",
       "pkg_version": "1.6.59"
     },
@@ -139,9 +139,9 @@
       "pkg_version": "0.9.13"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "83f4698f2b3a644d6a87d5f9a6b59a6f4e2e7b7447c3b87a60cfc1f272d869d5",
@@ -185,15 +185,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "72c0992ac56f9b36dd267814470fa2fa651869fdeeaef1d3adf3a34bea458769",
-  "size": 5048190,
+  "sha256": "06ac54c0113ec8333ded514f9c8175e533146fa28dd05f12bd2f4f0dd73840ad",
+  "size": 5042927,
   "source": {
     "filename": "librsvg--2.63.5.sources.tar.gz",
-    "sha256": "eb960022420ebe5c468c2f26c91a101b174cf660d48ee6d9b8bde4a810c22b7f",
-    "size": 32795624
+    "sha256": "f40ae95eea6cd907385e77393c8326fcdc23c0f452d49ce30b8fd9a6e177d1d4",
+    "size": 32806894
   },
   "tag": "sequoia",
   "version": "2.63.5",
   "version_scheme": 0,
-  "workflow_commit": "80f39b419fa38570357b782ba7d29ffa72a3dbc0"
+  "workflow_commit": "66a33f83dec3bf6a1f5348c85d26603ec2cab619"
 }
