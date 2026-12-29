@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "c73a9bb7bd5a078c59ec0797ee3017658dee28fa",
+  "brew_commit": "c2f1faf31738e5add80c30857583b45fce8f8cdb",
   "cellar": "any",
-  "core_commit": "f6d90612a7e9cd050ab0ca844aebab8df11f753b",
+  "core_commit": "f197c4e3038e5e27fcd39f316eb40f0d284d50a8",
   "filename": "openjpeg--2.5.4_1.sequoia.bottle.tar.gz",
   "formula_sha256": "527fe79a2cfe5c912ca259ff61613f9954b44d69cb31cdc4e5e9743cc4a003fb",
   "license": "BSD-2-Clause",
   "name": "openjpeg",
   "pkg_version": "2.5.4_1",
   "recipe_sha256": "915431603bad9e45dae28681590d4773f3f4b8576880b336b070e45a48f26594",
-  "release": "intel-52212472248-1-openjpeg",
+  "release": "intel-52491391409-1-openjpeg",
   "revision": 1,
-  "run_id": "52212472248",
+  "run_id": "52491391409",
   "runtime_dependencies": [
     {
       "formula_sha256": "0e3e874abe5a4b0f40df94bb416e338fbe13b6f1bcad4f6b417723178df10358",
@@ -24,7 +24,7 @@
       "pkg_version": "3.2.2"
     },
     {
-      "formula_sha256": "d437cdaa42ced2e7bfcc899e0db5818d6c0392f472eb9c85b347bae2df116d20",
+      "formula_sha256": "259514a608401f6039e921c4061b268d1af82dee02d051845e4ad6922438cb90",
       "name": "libpng",
       "pkg_version": "1.6.59"
     },
@@ -60,15 +60,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "1adf6cbdd72fcfcf1f5443984070d1716ea561bb1a7fbc0e5ca76813feff5492",
-  "size": 2395787,
+  "sha256": "27e366559fb6a7c9cf71289572e8671b6b69f785166562eeff8e9d740e062fea",
+  "size": 2394494,
   "source": {
     "filename": "openjpeg--2.5.4_1.sources.tar.gz",
-    "sha256": "da2a7335a32a2c182ab7ad66eba54f4c37e75fa7d6197cae0670d6a7117082d5",
-    "size": 2163280
+    "sha256": "7face4ebeddb39f77d3b049963ddcde6a432633ce3f24f3e6f08f748bd4ae0e1",
+    "size": 2163257
   },
   "tag": "sequoia",
   "version": "2.5.4",
   "version_scheme": 0,
-  "workflow_commit": "ae43d7f9fe6c860cf624e08f1bdeec10360a65c4"
+  "workflow_commit": "993a6769e8a8e87ddf6f63970a390017370c2502"
 }
