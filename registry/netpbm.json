@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "e6713d7a42fd22bcc85260a69b1cb77f6b415bdb",
+  "brew_commit": "c2f1faf31738e5add80c30857583b45fce8f8cdb",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "e713681bb09a4bd39d0aa6bbe2e7e049a2f125aa",
-  "filename": "netpbm--10.86.51_1.sequoia.bottle.tar.gz",
-  "formula_sha256": "7d0c008874ce83477a82b56194efad9eeb3de4ff5eae7397366d5d6d99fc1150",
+  "core_commit": "f197c4e3038e5e27fcd39f316eb40f0d284d50a8",
+  "filename": "netpbm--10.86.52.sequoia.bottle.tar.gz",
+  "formula_sha256": "d2744c12a06edadb209326749841e9277c4c281bcb6c59b60be4a34d91904861",
   "license": "GPL-3.0-or-later",
   "name": "netpbm",
-  "pkg_version": "10.86.51_1",
-  "recipe_sha256": "f75e25784bd4d2dbd7b4bae9ab39180d459ff36d8ba03e0303eeff4e830d743c",
-  "release": "intel-52340211832-1-netpbm",
-  "revision": 1,
-  "run_id": "52340211832",
+  "pkg_version": "10.86.52",
+  "recipe_sha256": "10ae0cdff9bb23475fe6575fcb0553a696509d39e264a76a613deecef211ac7c",
+  "release": "intel-52487797404-1-netpbm",
+  "revision": 0,
+  "run_id": "52487797404",
   "runtime_dependencies": [
     {
       "formula_sha256": "0e3e874abe5a4b0f40df94bb416e338fbe13b6f1bcad4f6b417723178df10358",
@@ -29,7 +29,7 @@
       "pkg_version": "3.2.2"
     },
     {
-      "formula_sha256": "d437cdaa42ced2e7bfcc899e0db5818d6c0392f472eb9c85b347bae2df116d20",
+      "formula_sha256": "259514a608401f6039e921c4061b268d1af82dee02d051845e4ad6922438cb90",
       "name": "libpng",
       "pkg_version": "1.6.59"
     },
@@ -60,15 +60,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "8c38c9df4789fb984611abd023ba6f47df0b080b23e7ebc4c5aa7d6571b9120e",
-  "size": 1449827,
+  "sha256": "f9c91f9bf3a6c6b917649900d841776af5820df51a4cb847218924d52ec44f38",
+  "size": 1452078,
   "source": {
-    "filename": "netpbm--10.86.51_1.sources.tar.gz",
-    "sha256": "7a70410e929e8f5e2cbde9150e98c7d779285ca293c993f8112f8aaecf410ea7",
-    "size": 2926144
+    "filename": "netpbm--10.86.52.sources.tar.gz",
+    "sha256": "be90116064101d701a72e73af21d7ee624d24348c5f57d6bbf326466fc2cec07",
+    "size": 2930273
   },
   "tag": "sequoia",
-  "version": "10.86.51",
+  "version": "10.86.52",
   "version_scheme": 2,
-  "workflow_commit": "1da5848203af17120615e6fe668cccb04b191a31"
+  "workflow_commit": "214e6df16e6f128dd7c55adede5fd13e36d699a3"
 }
