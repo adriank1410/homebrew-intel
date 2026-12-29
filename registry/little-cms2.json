@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "c73a9bb7bd5a078c59ec0797ee3017658dee28fa",
+  "brew_commit": "c2f1faf31738e5add80c30857583b45fce8f8cdb",
   "cellar": "any",
-  "core_commit": "f6d90612a7e9cd050ab0ca844aebab8df11f753b",
+  "core_commit": "f197c4e3038e5e27fcd39f316eb40f0d284d50a8",
   "filename": "little-cms2--2.20.sequoia.bottle.tar.gz",
   "formula_sha256": "ed678ca6d193638f8a95213b6d98b7b33b0a13c8bc278bcfa4f8e7bcd704c202",
   "license": "MIT",
   "name": "little-cms2",
   "pkg_version": "2.20",
   "recipe_sha256": "cae38ed90fbf0bb4eef129bc0ae28582f208fd5f094414ff07754a3c4dcaeb47",
-  "release": "intel-52163027475-1-little-cms2",
+  "release": "intel-52487797404-1-little-cms2",
   "revision": 0,
-  "run_id": "52163027475",
+  "run_id": "52487797404",
   "runtime_dependencies": [
     {
       "formula_sha256": "0e3e874abe5a4b0f40df94bb416e338fbe13b6f1bcad4f6b417723178df10358",
@@ -24,7 +24,7 @@
       "pkg_version": "3.2.2"
     },
     {
-      "formula_sha256": "d437cdaa42ced2e7bfcc899e0db5818d6c0392f472eb9c85b347bae2df116d20",
+      "formula_sha256": "259514a608401f6039e921c4061b268d1af82dee02d051845e4ad6922438cb90",
       "name": "libpng",
       "pkg_version": "1.6.59"
     },
@@ -55,15 +55,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "8645553ed96a6f00a7c5e93d1070f0861228a1b9c9fe7be369f64166a27f3879",
-  "size": 432536,
+  "sha256": "5d53a810ccd494f48a93803ea838b1b04a857a6cc96b1ee254aa7a779fdb202d",
+  "size": 432527,
   "source": {
     "filename": "little-cms2--2.20.sources.tar.gz",
-    "sha256": "b77cb81b8b3ba568604cc3b61ac100da3a823ae44db317dc8c84ca6bfb5b2cde",
-    "size": 5483100
+    "sha256": "13dc3d2adc560b5ed8d24102eb4b6fd05f460e963d30586c63956cf3ecf03e52",
+    "size": 5483088
   },
   "tag": "sequoia",
   "version": "2.20",
   "version_scheme": 1,
-  "workflow_commit": "54f53e41482fd6b2ac34487642b742b8da5e85d1"
+  "workflow_commit": "214e6df16e6f128dd7c55adede5fd13e36d699a3"
 }
