@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
+  "brew_commit": "89c9d5c11080741e86132cc81a7e35da068697af",
   "cellar": "any_skip_relocation",
-  "core_commit": "91ffc444d2637c87c95f07d2e4aa8f4f9b975f8e",
+  "core_commit": "8d644d6d8903945be9f3d28efe1433010d8afa10",
   "filename": "weasyprint--70.0_1.sequoia.bottle.tar.gz",
   "formula_sha256": "e11a2c7f617a653c46ac200cde4e7750adea8711a2784e88a6bd1b1a9df5f56f",
   "license": "BSD-3-Clause",
   "name": "weasyprint",
   "pkg_version": "70.0_1",
   "recipe_sha256": "6f960117ba91821d3f01c702233db569cb7b80ef7bccb9ac959b4849d1d54440",
-  "release": "intel-52096264838-1-weasyprint",
+  "release": "intel-52607588853-1-weasyprint",
   "revision": 1,
-  "run_id": "52096264838",
+  "run_id": "52607588853",
   "runtime_dependencies": [
     {
       "formula_sha256": "7e8cab4ee52f9731282d51a697c91b548d37c9f58b61d2eed53a69b8391d6c60",
@@ -44,9 +44,9 @@
       "pkg_version": "1.6.0"
     },
     {
-      "formula_sha256": "dd461c799fdc2b9c5986f0d369414c4047fbd21c0de483ebb5d1752adb1021e2",
+      "formula_sha256": "354247ef4df29b53ffa1e23c1f587f9fa2ace95862b77d8de610272c305cf1d1",
       "name": "fontconfig",
-      "pkg_version": "2.18.4"
+      "pkg_version": "2.19.0"
     },
     {
       "formula_sha256": "09345309904eb278754518b28c14fd9b20ca7e43e77f8cfeef0dbb30a56c05b0",
@@ -114,7 +114,7 @@
       "pkg_version": "4.4.1"
     },
     {
-      "formula_sha256": "d437cdaa42ced2e7bfcc899e0db5818d6c0392f472eb9c85b347bae2df116d20",
+      "formula_sha256": "259514a608401f6039e921c4061b268d1af82dee02d051845e4ad6922438cb90",
       "name": "libpng",
       "pkg_version": "1.6.59"
     },
@@ -179,9 +179,9 @@
       "pkg_version": "2.20"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "83f4698f2b3a644d6a87d5f9a6b59a6f4e2e7b7447c3b87a60cfc1f272d869d5",
@@ -265,15 +265,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "f8170ad5f1c35e203233d457d5a9366f5d93a706e8ff283d19e9841576d52105",
-  "size": 4076410,
+  "sha256": "48c5e8d0e4e4bd19cb60330e9ad87e8f8dbf925bef8769623ea801264661b531",
+  "size": 4076481,
   "source": {
     "filename": "weasyprint--70.0_1.sources.tar.gz",
-    "sha256": "5307e1fa798fa689b954f68969a1d557670384a22f48eace2e9b0cc158988348",
-    "size": 15279411
+    "sha256": "53915bc2af400c06a1aeef135ad3bd6404155231af7feab8e734f5e39bb2e1ae",
+    "size": 15279416
   },
   "tag": "sequoia",
   "version": "70.0",
   "version_scheme": 0,
-  "workflow_commit": "e82ae3d452200264c3352b86fa704aa5fbeddf25"
+  "workflow_commit": "66a33f83dec3bf6a1f5348c85d26603ec2cab619"
 }
