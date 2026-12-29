@@ -2,16 +2,16 @@
   "arch": "x86_64",
   "brew_commit": "c2f1faf31738e5add80c30857583b45fce8f8cdb",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "5df645a36d697ef7afe15c3d79eb1e21a1068edb",
-  "filename": "openssh--10.7p1.sequoia.bottle.tar.gz",
-  "formula_sha256": "421ba8b66bbb0f553991656c4d56026cb32157997d5c587296dc23f5bb3bab40",
+  "core_commit": "f197c4e3038e5e27fcd39f316eb40f0d284d50a8",
+  "filename": "openssh--10.7p2.sequoia.bottle.tar.gz",
+  "formula_sha256": "706c46737f780941d87c9408c3e313ae5eb4a38b69ae3733d43600a0504d0425",
   "license": "SSH-OpenSSH",
   "name": "openssh",
-  "pkg_version": "10.7p1",
-  "recipe_sha256": "5fc98cd4dfe8da1cee1cef336bb68f138adc1a315ce9087bff28b38ea4811cde",
-  "release": "intel-52398998700-1-openssh",
+  "pkg_version": "10.7p2",
+  "recipe_sha256": "f04d89006652049c6d1014c9d8824916539dfa573012ab2b89a9ada585812e41",
+  "release": "intel-52473024821-1-openssh",
   "revision": 0,
-  "run_id": "52398998700",
+  "run_id": "52473024821",
   "runtime_dependencies": [
     {
       "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
@@ -75,15 +75,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "c815e4dc9f05c1850da5e8a0c6ea19b3b5ae792aefc0a1e9c032390dd9d3f7f8",
-  "size": 3536761,
+  "sha256": "ddb5547b06301452909ade051ce682a43d4614ff3a471b236d2f57539bf0d11e",
+  "size": 3536767,
   "source": {
-    "filename": "openssh--10.7p1.sources.tar.gz",
-    "sha256": "c986c3403d917942488b8234a4294a504fb45ccd19ece51be9d3705e6af3ea6f",
-    "size": 2641925
+    "filename": "openssh--10.7p2.sources.tar.gz",
+    "sha256": "d6ee46371a6a2befa5a8da8cd00922d3d53579e6ec29eea9b75a22e89b13425c",
+    "size": 2641934
   },
   "tag": "sequoia",
-  "version": "10.7p1",
+  "version": "10.7p2",
   "version_scheme": 0,
-  "workflow_commit": "ac943b83e4102d33efb53e7468e341d65f98bf75"
+  "workflow_commit": "3eb82bc076a63fcc623643318082532761a40e65"
 }
