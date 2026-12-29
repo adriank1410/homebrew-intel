@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "a6973356e00e31d01d2937af9efd4de8ce4c1695",
+  "brew_commit": "89c9d5c11080741e86132cc81a7e35da068697af",
   "cellar": "any",
-  "core_commit": "1ed67ee222188bfdb8cb85f760d6440f61ed8268",
+  "core_commit": "8d644d6d8903945be9f3d28efe1433010d8afa10",
   "filename": "tesseract--5.5.6.sequoia.bottle.tar.gz",
   "formula_sha256": "b5f5058caf0afa10c0d4fb0757d98b1723f54dc160b6c0a09bc35a1fe102b2e2",
   "license": "Apache-2.0",
   "name": "tesseract",
   "pkg_version": "5.5.6",
   "recipe_sha256": "26e17f69b84bd9df1976dcbfca17204051b3b20e42f5e904a223aa90db6ec43e",
-  "release": "intel-51317375837-1-tesseract",
+  "release": "intel-52607588853-1-tesseract",
   "revision": 0,
-  "run_id": "51317375837",
+  "run_id": "52607588853",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -24,9 +24,9 @@
       "pkg_version": "1.18.6"
     },
     {
-      "formula_sha256": "dd461c799fdc2b9c5986f0d369414c4047fbd21c0de483ebb5d1752adb1021e2",
+      "formula_sha256": "354247ef4df29b53ffa1e23c1f587f9fa2ace95862b77d8de610272c305cf1d1",
       "name": "fontconfig",
-      "pkg_version": "2.18.4"
+      "pkg_version": "2.19.0"
     },
     {
       "formula_sha256": "09345309904eb278754518b28c14fd9b20ca7e43e77f8cfeef0dbb30a56c05b0",
@@ -99,7 +99,7 @@
       "pkg_version": "0.2.14"
     },
     {
-      "formula_sha256": "d437cdaa42ced2e7bfcc899e0db5818d6c0392f472eb9c85b347bae2df116d20",
+      "formula_sha256": "259514a608401f6039e921c4061b268d1af82dee02d051845e4ad6922438cb90",
       "name": "libpng",
       "pkg_version": "1.6.59"
     },
@@ -154,9 +154,9 @@
       "pkg_version": "2.20"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "83f4698f2b3a644d6a87d5f9a6b59a6f4e2e7b7447c3b87a60cfc1f272d869d5",
@@ -205,15 +205,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "e8e167c2899a84317773c21ce1b7b1882311d49acc8ee26dec42fe079fed7e8c",
-  "size": 10597363,
+  "sha256": "4e1c01b1d1f89a18b36faadc20a43ed2b3029fe4707c6b2470772c5a61d042d7",
+  "size": 10597399,
   "source": {
     "filename": "tesseract--5.5.6.sources.tar.gz",
-    "sha256": "91d88c76937455be5c5d58bb92142ca02bf209850d7705d770a5bbe2b11ba525",
-    "size": 8466034
+    "sha256": "c93fae545bc2be26ddc6c477c08e7013932240c3fe3ef2b54556a095e8b65dc1",
+    "size": 8466054
   },
   "tag": "sequoia",
   "version": "5.5.6",
   "version_scheme": 0,
-  "workflow_commit": "d891d45989bce802987c7944b776e23556eba3d9"
+  "workflow_commit": "66a33f83dec3bf6a1f5348c85d26603ec2cab619"
 }
