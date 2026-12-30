@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "89c9d5c11080741e86132cc81a7e35da068697af",
+  "brew_commit": "5bcb881de6dede98e51e3c3d7bb93d12661f8cd6",
   "cellar": "any",
-  "core_commit": "8d644d6d8903945be9f3d28efe1433010d8afa10",
+  "core_commit": "f282e54371bebd634f6cc31208da8fd1e5a96c2b",
   "filename": "openjdk@25--25.0.5.1.sequoia.bottle.tar.gz",
   "formula_sha256": "09bba52003bd4fd86d661b412f641002ee7f58cff2bd14dabbe9d563824174b6",
   "license": {
@@ -13,9 +13,9 @@
   "name": "openjdk@25",
   "pkg_version": "25.0.5.1",
   "recipe_sha256": "deb97fa10ce9352e514fc658b0fbf42a3ecf277be626e09678a8090ecbce4101",
-  "release": "intel-52583917196-1-openjdk-at-25",
+  "release": "intel-52697792422-1-openjdk-at-25",
   "revision": 0,
-  "run_id": "52583917196",
+  "run_id": "52697792422",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -48,7 +48,7 @@
       "pkg_version": "6.1.3"
     },
     {
-      "formula_sha256": "19673078757f0ea27b381bd0d5c548177dcacdb6e3e475909653de4b907036d0",
+      "formula_sha256": "c2e0ad2d13bc1082e3233541525743392a62546221d82fb668942bf398dc709b",
       "name": "glib",
       "pkg_version": "2.90.3"
     },
@@ -169,15 +169,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "28b126135d8518ac65733953f4f50b787e706ad96d81a073d07d781307670e7b",
-  "size": 220325300,
+  "sha256": "e342098ac41145b20e7552f086066eeb65c5f81d152cd5a07ff5c80e3f378790",
+  "size": 220325623,
   "source": {
     "filename": "openjdk@25--25.0.5.1.sources.tar.gz",
-    "sha256": "fb83be558aea780f4a4003bdf0bbaf47b94159916790a5c2167f47c0b1b2066f",
-    "size": 333519879
+    "sha256": "cb69f3391909b63a1e043e2d15d8092a09e05036eaee6fab1ef12238b2746ab7",
+    "size": 333519808
   },
   "tag": "sequoia",
   "version": "25.0.5.1",
   "version_scheme": 0,
-  "workflow_commit": "4d807f39542cccc8835858150bc89d79d741e754"
+  "workflow_commit": "6888edb681257ffb3331728534a144a95f57db70"
 }
