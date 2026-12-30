@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "7b471715a836291509a14df87a24020d0685f352",
+  "brew_commit": "068aabe9f9fdc30051b94645ad810c43b7a3212d",
   "cellar": "any",
-  "core_commit": "fe5c0348899a65ee71b36b35a20e21a9d1b0833a",
-  "filename": "rust--1.101.0.sequoia.bottle.tar.gz",
-  "formula_sha256": "c2c13e2cacc735dc866a68743b67b5581cfbee5fb91d7be55e40de04195045cb",
+  "core_commit": "5e36f5355f515f71c2630fdeead9a6e0be531f29",
+  "filename": "rust--1.101.0_1.sequoia.bottle.tar.gz",
+  "formula_sha256": "be0cdb63d372af886a3c184f5ff6d4b9383991caa33c638097030f6eef7dd247",
   "license": {
     "any_of": [
       "Apache-2.0",
@@ -12,11 +12,11 @@
     ]
   },
   "name": "rust",
-  "pkg_version": "1.101.0",
-  "recipe_sha256": "566c0a8eaef2993e81c4ab0ca19203524e1c031be1a07fd74ff59438f433e5d5",
-  "release": "intel-52239216315-1-rust",
-  "revision": 0,
-  "run_id": "52239216315",
+  "pkg_version": "1.101.0_1",
+  "recipe_sha256": "60cf7dabd146bc94de5b0fdf5f484b63fa648281eb35230234e3df91e0ae98e5",
+  "release": "intel-52807735189-1-rust",
+  "revision": 1,
+  "run_id": "52807735189",
   "runtime_dependencies": [
     {
       "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
@@ -24,8 +24,8 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "d4768659809b0cd1f29ee1031e5705ba42fd2895f2244d4d0ac996df98dfb4ff",
-      "name": "libgit2",
+      "formula_sha256": "ec05187b7bbe8865827a69bb18b60ae96bb9020e64ba9d91892dad214bc63ced",
+      "name": "libgit2@1.9",
       "pkg_version": "1.9.8"
     },
     {
@@ -85,15 +85,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "03fc041c49393218fe39e0a28b1b1fa995f5e0dab0e4b9f99874aa9bcccfb84e",
-  "size": 103852681,
+  "sha256": "98b88d05968dc44a91fcbb4a57e6793415cdda57482159006f457f430ee4de38",
+  "size": 103853316,
   "source": {
-    "filename": "rust--1.101.0.sources.tar.gz",
-    "sha256": "6389d5eb2f4574c5dc1daf57ee9e290cecb116929d203c399a4f2e53e243d382",
-    "size": 674332531
+    "filename": "rust--1.101.0_1.sources.tar.gz",
+    "sha256": "6708fc64f83406904124452ceba0af3f2addd0cbbdad910de2ae83092fc75b0e",
+    "size": 674332641
   },
   "tag": "sequoia",
   "version": "1.101.0",
   "version_scheme": 0,
-  "workflow_commit": "ac52c9f7ebd6b17dfeac4019641ea43dc651db9d"
+  "workflow_commit": "fa07530a6030d512fb3eb128d986d41535f42b19"
 }
