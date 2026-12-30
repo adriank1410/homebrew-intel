@@ -1,0 +1,127 @@
+{
+  "arch": "x86_64",
+  "brew_commit": "5bcb881de6dede98e51e3c3d7bb93d12661f8cd6",
+  "cellar": "any",
+  "core_commit": "7b0592574675b475915c21587feab829772d63b0",
+  "filename": "qt@5--5.15.19.sequoia.bottle.tar.gz",
+  "formula_sha256": "5dc70fbd3e0a2f42643a657d25ab7813cb5b79845c2044f6cc381b98adb56958",
+  "license": {
+    "all_of": [
+      "GFDL-1.3-only",
+      "GPL-2.0-only",
+      "GPL-3.0-only",
+      "LGPL-2.1-only",
+      "LGPL-3.0-only"
+    ]
+  },
+  "name": "qt@5",
+  "pkg_version": "5.15.19",
+  "recipe_sha256": "7ec522275c62cba5430ea252696768bcbc0db4732f9c98598f55b6ea612b65fe",
+  "release": "intel-52719635512-1-qt-at-5",
+  "revision": 0,
+  "run_id": "52719635512",
+  "runtime_dependencies": [
+    {
+      "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
+      "name": "brotli",
+      "pkg_version": "1.2.1"
+    },
+    {
+      "formula_sha256": "09345309904eb278754518b28c14fd9b20ca7e43e77f8cfeef0dbb30a56c05b0",
+      "name": "freetype",
+      "pkg_version": "2.15.0"
+    },
+    {
+      "formula_sha256": "986b3428f770ba24979581b182aa391504faa86ac8830317fb725faef6b1a05a",
+      "name": "gettext",
+      "pkg_version": "1.0"
+    },
+    {
+      "formula_sha256": "0e3e874abe5a4b0f40df94bb416e338fbe13b6f1bcad4f6b417723178df10358",
+      "name": "giflib",
+      "pkg_version": "6.1.3"
+    },
+    {
+      "formula_sha256": "fbe32b1bd643f3e684ebc7a3743792c35a2ae2fc4d25ec7e98fbfa3e72665558",
+      "name": "glib",
+      "pkg_version": "2.90.3"
+    },
+    {
+      "formula_sha256": "520268b719bb3888d31c7a723ea6307e1c05379ec4fff32c9485016489b32828",
+      "name": "jpeg-turbo",
+      "pkg_version": "3.2.2"
+    },
+    {
+      "formula_sha256": "0b850ed0a766db0f46fbadcd3c74c62446244437a876436c98ec132ff7178d80",
+      "name": "json-c",
+      "pkg_version": "0.19"
+    },
+    {
+      "formula_sha256": "259514a608401f6039e921c4061b268d1af82dee02d051845e4ad6922438cb90",
+      "name": "libpng",
+      "pkg_version": "1.6.59"
+    },
+    {
+      "formula_sha256": "1d61267e646624d54eab3c9159265fb7941e0aea55b5efa2902d98c07f90a864",
+      "name": "libtiff",
+      "pkg_version": "4.7.2"
+    },
+    {
+      "formula_sha256": "25282125c2d26985c8021a48b44710911842fc5084e521a303c84126750324a6",
+      "name": "libunistring",
+      "pkg_version": "1.5"
+    },
+    {
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
+      "name": "lz4",
+      "pkg_version": "1.12.0"
+    },
+    {
+      "formula_sha256": "1048c53e18baf72202c81539e91528e96142125d7a33a1742f754392aad28885",
+      "name": "md4c",
+      "pkg_version": "0.6.0"
+    },
+    {
+      "formula_sha256": "0a71c35a5d5edb6a619b37bcb8557d5f831ab76ded98fc871d3169d74bcedbbf",
+      "name": "pcre2",
+      "pkg_version": "10.50"
+    },
+    {
+      "formula_sha256": "acc766d0e99685a772b79a4400bf7d0021fb019720080635c111d57b4cbef47b",
+      "name": "readline",
+      "pkg_version": "8.3.6"
+    },
+    {
+      "formula_sha256": "b63ab8a1baec3db7da45b1854b017f2aec37ba9735200815ad423cae7a3846b7",
+      "name": "sqlite",
+      "pkg_version": "3.55.0"
+    },
+    {
+      "formula_sha256": "19092e75788a76655e42a277fb6547975a000221c13768b5eab4e250eeb1b671",
+      "name": "webp",
+      "pkg_version": "1.6.0"
+    },
+    {
+      "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
+      "name": "xz",
+      "pkg_version": "5.8.5"
+    },
+    {
+      "formula_sha256": "251b593100be783a35c73a2dadc2d95cc70353e0eaa3c06bb58cc2069a59291a",
+      "name": "zstd",
+      "pkg_version": "1.6.0"
+    }
+  ],
+  "schema": 1,
+  "sha256": "a6e9feb9c52a92df938247bdbb58c4db523c21c4e5e5ce1e7dc6e55772c8040b",
+  "size": 58667802,
+  "source": {
+    "filename": "qt@5--5.15.19.sources.tar.gz",
+    "sha256": "6176f551304c9277288fd8bbc1845099dc62a0c0cd04bcd2b21d22ce95256345",
+    "size": 665299647
+  },
+  "tag": "sequoia",
+  "version": "5.15.19",
+  "version_scheme": 0,
+  "workflow_commit": "e15b18a43d3eed69d156d8b97f1a5c52387a5c2a"
+}
