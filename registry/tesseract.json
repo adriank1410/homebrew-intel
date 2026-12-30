@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "89c9d5c11080741e86132cc81a7e35da068697af",
+  "brew_commit": "5bcb881de6dede98e51e3c3d7bb93d12661f8cd6",
   "cellar": "any",
-  "core_commit": "8d644d6d8903945be9f3d28efe1433010d8afa10",
+  "core_commit": "7b0592574675b475915c21587feab829772d63b0",
   "filename": "tesseract--5.5.6.sequoia.bottle.tar.gz",
   "formula_sha256": "b5f5058caf0afa10c0d4fb0757d98b1723f54dc160b6c0a09bc35a1fe102b2e2",
   "license": "Apache-2.0",
   "name": "tesseract",
   "pkg_version": "5.5.6",
   "recipe_sha256": "26e17f69b84bd9df1976dcbfca17204051b3b20e42f5e904a223aa90db6ec43e",
-  "release": "intel-52607588853-1-tesseract",
+  "release": "intel-52769555116-1-tesseract",
   "revision": 0,
-  "run_id": "52607588853",
+  "run_id": "52769555116",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -49,7 +49,7 @@
       "pkg_version": "6.1.3"
     },
     {
-      "formula_sha256": "19673078757f0ea27b381bd0d5c548177dcacdb6e3e475909653de4b907036d0",
+      "formula_sha256": "fbe32b1bd643f3e684ebc7a3743792c35a2ae2fc4d25ec7e98fbfa3e72665558",
       "name": "glib",
       "pkg_version": "2.90.3"
     },
@@ -205,15 +205,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "4e1c01b1d1f89a18b36faadc20a43ed2b3029fe4707c6b2470772c5a61d042d7",
-  "size": 10597399,
+  "sha256": "7d72c88c609c13f9beca7b6fbf45c64d8e55427e32683b09d6dff880852933f0",
+  "size": 10597353,
   "source": {
     "filename": "tesseract--5.5.6.sources.tar.gz",
-    "sha256": "c93fae545bc2be26ddc6c477c08e7013932240c3fe3ef2b54556a095e8b65dc1",
-    "size": 8466054
+    "sha256": "d43f6e12adf00d47e8771f3a865cd76f99c54fb375bbc2aa97990e3846979ee6",
+    "size": 8466039
   },
   "tag": "sequoia",
   "version": "5.5.6",
   "version_scheme": 0,
-  "workflow_commit": "66a33f83dec3bf6a1f5348c85d26603ec2cab619"
+  "workflow_commit": "6fbc78cb4572d539649d5eeed7257be278c9ecea"
 }
