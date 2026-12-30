@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "c2f1faf31738e5add80c30857583b45fce8f8cdb",
+  "brew_commit": "5bcb881de6dede98e51e3c3d7bb93d12661f8cd6",
   "cellar": "any",
-  "core_commit": "f197c4e3038e5e27fcd39f316eb40f0d284d50a8",
+  "core_commit": "f282e54371bebd634f6cc31208da8fd1e5a96c2b",
   "filename": "gts--0.7.6_4.sequoia.bottle.tar.gz",
   "formula_sha256": "cf19f9526997986cfe67b6e64765ee14e29c97f8ddcd903ac20b12d55595d342",
   "license": "LGPL-2.0-or-later",
   "name": "gts",
   "pkg_version": "0.7.6_4",
   "recipe_sha256": "018ef6238ed29972628b043e1b8db765b36921bc7b7b7358ed9a90de931a01b6",
-  "release": "intel-52491391409-1-gts",
+  "release": "intel-52651085079-1-gts",
   "revision": 4,
-  "run_id": "52491391409",
+  "run_id": "52651085079",
   "runtime_dependencies": [
     {
       "formula_sha256": "986b3428f770ba24979581b182aa391504faa86ac8830317fb725faef6b1a05a",
@@ -24,7 +24,7 @@
       "pkg_version": "6.1.3"
     },
     {
-      "formula_sha256": "19673078757f0ea27b381bd0d5c548177dcacdb6e3e475909653de4b907036d0",
+      "formula_sha256": "c2e0ad2d13bc1082e3233541525743392a62546221d82fb668942bf398dc709b",
       "name": "glib",
       "pkg_version": "2.90.3"
     },
@@ -90,15 +90,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "956d78fb2336b252c9e3f9538580236fc153eba418ed32c2d39ae342f3741df3",
-  "size": 431580,
+  "sha256": "0b198abf49aba0b3e24f7a9712727f12419adcc449f9ca2f48888d6f3a6de95d",
+  "size": 431588,
   "source": {
     "filename": "gts--0.7.6_4.sources.tar.gz",
-    "sha256": "0feadd9b32f7fdbad47ef5d17cd7c84cd4fbf9636dcc5d4054f36200cbdc3766",
-    "size": 959694
+    "sha256": "68f7909a060a59ed398942280c7b2f4981e484ec8ccfbfdeb601db6ecda641c2",
+    "size": 959684
   },
   "tag": "sequoia",
   "version": "0.7.6",
   "version_scheme": 0,
-  "workflow_commit": "993a6769e8a8e87ddf6f63970a390017370c2502"
+  "workflow_commit": "5895c4fb75427076a5247316ecf8575e4013bc48"
 }
