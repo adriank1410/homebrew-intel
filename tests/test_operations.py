@@ -1098,7 +1098,7 @@ class SourceBundleTests(unittest.TestCase):
     def test_readme_qt6_module_count_matches_registry(self):
         blocked = set(load_config()["blocked_source_builds"])
         modules = sorted(path.stem for path in (ROOT / "registry").glob("qt*.json")
-                         if path.stem not in blocked)
+                         if path.stem not in blocked and "@" not in path.stem)
         self.assertGreater(len(modules), 0)
         count = str(len(modules))
         self.assertRegex((ROOT / "README.md").read_text(),
