@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "89c9d5c11080741e86132cc81a7e35da068697af",
+  "brew_commit": "068aabe9f9fdc30051b94645ad810c43b7a3212d",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "8d644d6d8903945be9f3d28efe1433010d8afa10",
+  "core_commit": "5e36f5355f515f71c2630fdeead9a6e0be531f29",
   "filename": "ghostscript--10.08.1.sequoia.bottle.tar.gz",
   "formula_sha256": "0ce4da34193c3ca19300184444cf90216cdd7380244e8ff32c83c4e92490aa49",
   "license": "AGPL-3.0-or-later",
   "name": "ghostscript",
   "pkg_version": "10.08.1",
   "recipe_sha256": "1d368e6749687c8622227e2e7e2299393b5c04ddbb44e48734db81299f83c77c",
-  "release": "intel-52631402507-1-ghostscript",
+  "release": "intel-52807735189-1-ghostscript",
   "revision": 0,
-  "run_id": "52631402507",
+  "run_id": "52807735189",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -49,7 +49,7 @@
       "pkg_version": "6.1.3"
     },
     {
-      "formula_sha256": "19673078757f0ea27b381bd0d5c548177dcacdb6e3e475909653de4b907036d0",
+      "formula_sha256": "fbe32b1bd643f3e684ebc7a3743792c35a2ae2fc4d25ec7e98fbfa3e72665558",
       "name": "glib",
       "pkg_version": "2.90.3"
     },
@@ -220,15 +220,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "7b1f5b1a65e9b943b866b3f146571b77bbf9e6c8ff580fdd4d6e998d9e7e13cd",
-  "size": 35590102,
+  "sha256": "20015b839a8233a844ca6367b7b6650ff332366a47c8bf96a39f245af211ed3f",
+  "size": 35589909,
   "source": {
     "filename": "ghostscript--10.08.1.sources.tar.gz",
-    "sha256": "b4d75b816d880d281f1e2f474d226e8471b550357ca9394264e581cb42d50dc9",
-    "size": 79042575
+    "sha256": "f0f47bb22eba942533f099c8053be87a6b765cd9f85f8c969764a2382cd971c9",
+    "size": 79042574
   },
   "tag": "sequoia",
   "version": "10.08.1",
   "version_scheme": 0,
-  "workflow_commit": "384fe04e18949c2990b5390ee629a486410eb652"
+  "workflow_commit": "fa07530a6030d512fb3eb128d986d41535f42b19"
 }
