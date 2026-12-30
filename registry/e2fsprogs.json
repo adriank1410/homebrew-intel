@@ -1,25 +1,24 @@
 {
   "arch": "x86_64",
-  "brew_commit": "c2f1faf31738e5add80c30857583b45fce8f8cdb",
+  "brew_commit": "5bcb881de6dede98e51e3c3d7bb93d12661f8cd6",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "f197c4e3038e5e27fcd39f316eb40f0d284d50a8",
+  "core_commit": "7b0592574675b475915c21587feab829772d63b0",
   "filename": "e2fsprogs--1.47.4.sequoia.bottle.tar.gz",
-  "formula_sha256": "c312986c25244c7a901dd5d14658cc3f3fa1f9c036a7f71e51242450c4bc675e",
+  "formula_sha256": "d6bfa195a5d46a4603b1c1c903f1015bbe0ae9f268bedea08a66733de950381a",
   "license": {
     "all_of": [
       "GPL-2.0-or-later",
       "LGPL-2.0-or-later",
       "LGPL-2.0-only",
-      "BSD-3-Clause",
       "MIT"
     ]
   },
   "name": "e2fsprogs",
   "pkg_version": "1.47.4",
-  "recipe_sha256": "3dcfcbf08746428e85631563fae8d3f8b58a3e6d38b0423bd328f62bb92bcc85",
-  "release": "intel-52473024821-1-e2fsprogs",
+  "recipe_sha256": "5336488c2778e870fa247ec33c79d44fac7d9b028290e332d4bdc651cfda15fb",
+  "release": "intel-52713597703-1-e2fsprogs",
   "revision": 0,
-  "run_id": "52473024821",
+  "run_id": "52713597703",
   "runtime_dependencies": [
     {
       "formula_sha256": "986b3428f770ba24979581b182aa391504faa86ac8830317fb725faef6b1a05a",
@@ -32,21 +31,31 @@
       "pkg_version": "0.19"
     },
     {
+      "formula_sha256": "858df000284073d2dd42d2be6fd0010b07aabea8bdc8a76c3a0e245202ffea98",
+      "name": "libblkid",
+      "pkg_version": "2.42.4"
+    },
+    {
       "formula_sha256": "25282125c2d26985c8021a48b44710911842fc5084e521a303c84126750324a6",
       "name": "libunistring",
       "pkg_version": "1.5"
+    },
+    {
+      "formula_sha256": "2eecefd67bcaafb2b1e46de3c65a8eff899c43f3543dc936cecad89703fb91a7",
+      "name": "libuuid",
+      "pkg_version": "2.42.4"
     }
   ],
   "schema": 1,
-  "sha256": "8127d1f572e9dd3d1fe8b6d1c98cfc96beaa1af6fd079a320dc1a8032370ac6e",
-  "size": 2243314,
+  "sha256": "e41ae7d9e9b1747b1d556bf593f014e951486c568bbb7563d6247a6e6c0ac999",
+  "size": 2167234,
   "source": {
     "filename": "e2fsprogs--1.47.4.sources.tar.gz",
-    "sha256": "980cefb07ccc6724a457e9869e4866b0c3b5a656adadcb5adaca78f18e152f0d",
-    "size": 10113861
+    "sha256": "d37e00e308dd748bc83686f8633a67f3cfe7acb801cfdcfd8033eea5675851a6",
+    "size": 10113698
   },
   "tag": "sequoia",
   "version": "1.47.4",
   "version_scheme": 0,
-  "workflow_commit": "3eb82bc076a63fcc623643318082532761a40e65"
+  "workflow_commit": "e3b565d618fbc7ac38ed490e322ed4747c36fc87"
 }
