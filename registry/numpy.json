@@ -1,10 +1,10 @@
 {
   "arch": "x86_64",
-  "brew_commit": "e6713d7a42fd22bcc85260a69b1cb77f6b415bdb",
+  "brew_commit": "5bcb881de6dede98e51e3c3d7bb93d12661f8cd6",
   "cellar": "any",
-  "core_commit": "e713681bb09a4bd39d0aa6bbe2e7e049a2f125aa",
-  "filename": "numpy--2.5.5.sequoia.bottle.tar.gz",
-  "formula_sha256": "2d8546339dda024af24aefa067ae12692f7e7a15a7ef0603657d8a18c875145e",
+  "core_commit": "7b0592574675b475915c21587feab829772d63b0",
+  "filename": "numpy--2.6.0.sequoia.bottle.tar.gz",
+  "formula_sha256": "70b198e32757d098df8441b7a1a3adcbbc2c8fa4add69f35a9b7ec7dfabaa49c",
   "license": {
     "all_of": [
       "BSD-3-Clause",
@@ -15,11 +15,11 @@
     ]
   },
   "name": "numpy",
-  "pkg_version": "2.5.5",
-  "recipe_sha256": "bd996e2f07dec2452ce31a0a5a9794a797bea03c101162f907841c4a58d2d87c",
-  "release": "intel-52318958012-1-numpy",
+  "pkg_version": "2.6.0",
+  "recipe_sha256": "351105181cd3af1eb7e9f56b4894870883d353139438db1b9d06a21bb59c0dd1",
+  "release": "intel-52713597703-1-numpy",
   "revision": 0,
-  "run_id": "52318958012",
+  "run_id": "52713597703",
   "runtime_dependencies": [
     {
       "formula_sha256": "474a0d7f998346a17dd52bfea45c9c0fdde872c1112ddc2364ee7e8a0f4bde6b",
@@ -73,15 +73,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "f9ab9565de13d0051d7b70645497f1ad355b0c522479fbdb0fcf715d7d242188",
-  "size": 11188599,
+  "sha256": "76454ac8fbffd9c574556281d8b76b80afa0b21c870b8d6604f9646e65bf2e1a",
+  "size": 12177779,
   "source": {
-    "filename": "numpy--2.5.5.sources.tar.gz",
-    "sha256": "4c0dcc21734859ab659113114c6ede7e444ef95bb77bdba7954caf592d3fd072",
-    "size": 20859076
+    "filename": "numpy--2.6.0.sources.tar.gz",
+    "sha256": "b01e95414d11ba84b3fa7f8cbdd05adcbb751b4f08de8852f6339d95df6d4162",
+    "size": 14161664
   },
   "tag": "sequoia",
-  "version": "2.5.5",
+  "version": "2.6.0",
   "version_scheme": 0,
-  "workflow_commit": "3fcfc6b7d1cc02579df33e6d99582c2c56936f48"
+  "workflow_commit": "e3b565d618fbc7ac38ed490e322ed4747c36fc87"
 }
