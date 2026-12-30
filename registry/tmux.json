@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "cafa0301addd512319e8c43e56e1984464655d21",
+  "brew_commit": "068aabe9f9fdc30051b94645ad810c43b7a3212d",
   "cellar": "any",
-  "core_commit": "1020f2240862b700af575f2d8cb7570c86333765",
-  "filename": "tmux--3.8a.sequoia.bottle.tar.gz",
-  "formula_sha256": "a090e2a513311cd55ef278e4ebc7859054f53f038752b063a1cac4a63b4aa99a",
+  "core_commit": "5e36f5355f515f71c2630fdeead9a6e0be531f29",
+  "filename": "tmux--3.8b.sequoia.bottle.tar.gz",
+  "formula_sha256": "b5a67c8f9de0e16eceeb8ec7af9d2a30cdbfb75a317b86b4097f8b784d64c73f",
   "license": "ISC",
   "name": "tmux",
-  "pkg_version": "3.8a",
-  "recipe_sha256": "cbf1d2449f5bb17365d775a36c31b2661958230b6989a0d3881b1a15c0b7b271",
-  "release": "intel-52074715872-1-tmux",
+  "pkg_version": "3.8b",
+  "recipe_sha256": "a06ecb65f967b24cbe111ec62420ea7d27d21de5747798cfcf708c414d718889",
+  "release": "intel-52807735189-1-tmux",
   "revision": 0,
-  "run_id": "52074715872",
+  "run_id": "52807735189",
   "runtime_dependencies": [
     {
       "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
@@ -45,15 +45,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "37208a0292b9afbd0b23a02e5bf325a03ddd2b6ca1e83a6007d84be050085a3b",
-  "size": 649433,
+  "sha256": "c0bd41f41ad6b55a5ffddf5ef8ad9ca03536906d6ab159890b45c9ac3f033fd6",
+  "size": 649921,
   "source": {
-    "filename": "tmux--3.8a.sources.tar.gz",
-    "sha256": "390eb92637fe62142685353625a218034d5381e1944eae05517a0a936ade4754",
-    "size": 902863
+    "filename": "tmux--3.8b.sources.tar.gz",
+    "sha256": "d8b45de8d6132d131cc112d6f4a1067d07ffd2a985cc7a54c32fb55bfae51240",
+    "size": 903312
   },
   "tag": "sequoia",
-  "version": "3.8a",
+  "version": "3.8b",
   "version_scheme": 0,
-  "workflow_commit": "16e64ba9675641db1185509dbf84a5c93c7e1f4e"
+  "workflow_commit": "fa07530a6030d512fb3eb128d986d41535f42b19"
 }
