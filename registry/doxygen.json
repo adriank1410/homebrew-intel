@@ -1,0 +1,39 @@
+{
+  "arch": "x86_64",
+  "brew_commit": "5bcb881de6dede98e51e3c3d7bb93d12661f8cd6",
+  "cellar": "any",
+  "core_commit": "7b0592574675b475915c21587feab829772d63b0",
+  "filename": "doxygen--1.19.0.sequoia.bottle.tar.gz",
+  "formula_sha256": "236ec0629b989d6319d8ec3ddd511871b46323a90580b3d686d2cd1d2a526922",
+  "license": "GPL-2.0-only",
+  "name": "doxygen",
+  "pkg_version": "1.19.0",
+  "recipe_sha256": "98cf3708172ea386be4be8cd271731e5ec70700e48460b7f5c1f851919ae1c47",
+  "release": "intel-52713597703-1-doxygen",
+  "revision": 0,
+  "run_id": "52713597703",
+  "runtime_dependencies": [
+    {
+      "formula_sha256": "0c8fc47244c21ded906f4bc3b35bd6190fce94b25b9b787be892d9cf6a4848e6",
+      "name": "fmt",
+      "pkg_version": "12.2.1"
+    },
+    {
+      "formula_sha256": "5e4fb70c28902ff753abe3fb517cf2cadfd17cf4c9bffb09ce8d37b72a9bbb07",
+      "name": "spdlog",
+      "pkg_version": "1.17.0"
+    }
+  ],
+  "schema": 1,
+  "sha256": "fc2f310a4121cc86a66e0ca18585d47041776ad3db0dcf6e9f4ca899e8695398",
+  "size": 6310301,
+  "source": {
+    "filename": "doxygen--1.19.0.sources.tar.gz",
+    "sha256": "d6736dddb611853a3706800ff77f34ce55c6a9d4e31959825dbd95c3e6535e65",
+    "size": 10220325
+  },
+  "tag": "sequoia",
+  "version": "1.19.0",
+  "version_scheme": 0,
+  "workflow_commit": "e3b565d618fbc7ac38ed490e322ed4747c36fc87"
+}
