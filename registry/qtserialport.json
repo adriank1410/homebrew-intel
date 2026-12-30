@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "89c9d5c11080741e86132cc81a7e35da068697af",
+  "brew_commit": "068aabe9f9fdc30051b94645ad810c43b7a3212d",
   "cellar": "any",
-  "core_commit": "8d644d6d8903945be9f3d28efe1433010d8afa10",
+  "core_commit": "5e36f5355f515f71c2630fdeead9a6e0be531f29",
   "filename": "qtserialport--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "7891a557dcde35e901fd2e5fb7b1dce3ba9e27308e37472a9f216b4bd389ec6e",
   "license": {
@@ -20,9 +20,9 @@
   "name": "qtserialport",
   "pkg_version": "6.12.1",
   "recipe_sha256": "35beb4a9148fb849d99737b4796568fc75ffe28d17b57decc626d2cc8439df08",
-  "release": "intel-52607588853-1-qtserialport",
+  "release": "intel-52807735189-1-qtserialport",
   "revision": 0,
-  "run_id": "52607588853",
+  "run_id": "52807735189",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -65,7 +65,7 @@
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "19673078757f0ea27b381bd0d5c548177dcacdb6e3e475909653de4b907036d0",
+      "formula_sha256": "fbe32b1bd643f3e684ebc7a3743792c35a2ae2fc4d25ec7e98fbfa3e72665558",
       "name": "glib",
       "pkg_version": "2.90.3"
     },
@@ -191,15 +191,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "40a4e0b171d241df24530bd1dc7647e4f957acec8ad523e3c37230e517225d5a",
+  "sha256": "027a3729007d414deaa6d2f432e64b55d0a69bf62fdded1d734f02d66a039c2a",
   "size": 63912,
   "source": {
     "filename": "qtserialport--6.12.1.sources.tar.gz",
-    "sha256": "a38ebddbb43606f72c64ac03c681ec02736ed889491910a00f929775a2e8e896",
-    "size": 299544
+    "sha256": "ee1906a62201e904b22e5228e0c45f7af226e7078f694b547ca06f6783555dfe",
+    "size": 299557
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "66a33f83dec3bf6a1f5348c85d26603ec2cab619"
+  "workflow_commit": "fa07530a6030d512fb3eb128d986d41535f42b19"
 }
