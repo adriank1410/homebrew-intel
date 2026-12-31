@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "068aabe9f9fdc30051b94645ad810c43b7a3212d",
+  "brew_commit": "4a3ca20c3d4df4b8fb2f3741851f2f154ccef01d",
   "cellar": "any",
-  "core_commit": "5e36f5355f515f71c2630fdeead9a6e0be531f29",
+  "core_commit": "28b5e807fc755154ce1756551064f34afbd513ab",
   "filename": "qtcanvaspainter--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "e5f176f9ab194072ee63be3fd872a1cab75f1d752e59e1b164c1330bb853563e",
   "license": {
@@ -20,9 +20,9 @@
   "name": "qtcanvaspainter",
   "pkg_version": "6.12.1",
   "recipe_sha256": "b401a6c99da9c041f04dd39e8af9367d63e8735ef2bc97d590c7cca51676978d",
-  "release": "intel-52864522520-1-qtcanvaspainter",
+  "release": "intel-52953489878-1-qtcanvaspainter",
   "revision": 0,
-  "run_id": "52864522520",
+  "run_id": "52953489878",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -95,7 +95,7 @@
       "pkg_version": "0.19"
     },
     {
-      "formula_sha256": "fd781f1257ba49fd5729ffed6d95a6eee6e74ea1af57aed2ad8170b5f82505bd",
+      "formula_sha256": "2132f331838767bf96e9840c2137a832c9e42c26a3b5a9f1ec6b69b1d262c2a3",
       "name": "libb2",
       "pkg_version": "0.98.1"
     },
@@ -170,7 +170,7 @@
       "pkg_version": "0.46.4"
     },
     {
-      "formula_sha256": "3fc6b7dc083f259e56cca6bde80b6ffd73a9ef41db0983505593614eff042dc8",
+      "formula_sha256": "afca8ffa448d8af6c8b9e9d9e37637d533500c40f0bfe1d63e3b553cc82c772a",
       "name": "qtbase",
       "pkg_version": "6.12.1"
     },
@@ -201,15 +201,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "4215dd77b0a26b7297fd97e2271f58142371a9638acff12f5b3955921f5fd357",
-  "size": 581595,
+  "sha256": "3422d4d207c6d00228de73c4c6fe727ecbe084219f81b3f0c3306c2c812e2515",
+  "size": 581592,
   "source": {
     "filename": "qtcanvaspainter--6.12.1.sources.tar.gz",
-    "sha256": "4fabc31c927aeef76aa6470416dc25a14d0bab28fa92f9c9ff1a57ff0034e5a7",
-    "size": 1171534
+    "sha256": "54094f12add389bcd9ab5dbe11f982fb52b0d145be98a9b2ced578793146d7f8",
+    "size": 1171532
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "920cd11130a791de81d742bd5aba736998b4968e"
+  "workflow_commit": "2c0fa318e2fa60842c2b52df36544f0a39b51a78"
 }
