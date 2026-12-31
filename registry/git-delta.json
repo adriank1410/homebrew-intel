@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "068aabe9f9fdc30051b94645ad810c43b7a3212d",
+  "brew_commit": "4a3ca20c3d4df4b8fb2f3741851f2f154ccef01d",
   "cellar": "any",
-  "core_commit": "5e36f5355f515f71c2630fdeead9a6e0be531f29",
-  "filename": "git-delta--0.25.0_1.sequoia.bottle.tar.gz",
-  "formula_sha256": "cbade3add4b71f97644fd78fd33e7dda8592d102e5f0a5f7b429dfba82408a86",
+  "core_commit": "28b5e807fc755154ce1756551064f34afbd513ab",
+  "filename": "git-delta--0.26.3.sequoia.bottle.tar.gz",
+  "formula_sha256": "7c2dbfa8814ff010fade576cc1a9c8e822ad5da9c46aa84eca98b0e645fbb294",
   "license": "MIT",
   "name": "git-delta",
-  "pkg_version": "0.25.0_1",
-  "recipe_sha256": "4d522048a4178140818ed6c082382a22adbd938c2c69adf1dce141fea274c5e8",
-  "release": "intel-52846562254-1-git-delta",
-  "revision": 1,
-  "run_id": "52846562254",
+  "pkg_version": "0.26.3",
+  "recipe_sha256": "0e1ef8e3c1f1be98e3d0272db5aaea7c1947cab2ff92c111acac1a6e17ee2d44",
+  "release": "intel-52919242101-1-git-delta",
+  "revision": 0,
+  "run_id": "52919242101",
   "runtime_dependencies": [
     {
       "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
@@ -19,9 +19,9 @@
       "pkg_version": "2026-12-03"
     },
     {
-      "formula_sha256": "ec05187b7bbe8865827a69bb18b60ae96bb9020e64ba9d91892dad214bc63ced",
-      "name": "libgit2@1.9",
-      "pkg_version": "1.9.8"
+      "formula_sha256": "fbf27fae75a5f6d1c08f5f94e4e7eb838b36383d051e7520e70b96bea77b1431",
+      "name": "libgit2",
+      "pkg_version": "2.0.0"
     },
     {
       "formula_sha256": "9667372f6015a5138de4e8365c32d282961822d34fb0726b8e1afaaa0f4853c0",
@@ -45,15 +45,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "d5e5af9a53da8326f2405324df21027bf4823484670390c557c195132575bb39",
-  "size": 7690124,
+  "sha256": "7f2c387cb559ed0b5b25cd4e26a27c416d7a89d5c6c53920ea4cab67ff29a219",
+  "size": 8123897,
   "source": {
-    "filename": "git-delta--0.25.0_1.sources.tar.gz",
-    "sha256": "3f59d79ef070466373403a81f9c07a65f4d75811f6684af3761460742555c428",
-    "size": 37329483
+    "filename": "git-delta--0.26.3.sources.tar.gz",
+    "sha256": "2412e9f4842f6ec593fb18257518c09b6bbe0d6c13f95692063d231f2c7b91c8",
+    "size": 38660196
   },
   "tag": "sequoia",
-  "version": "0.25.0",
+  "version": "0.26.3",
   "version_scheme": 0,
-  "workflow_commit": "17d2a3d030ec4fd889b007ab244e2415733022d6"
+  "workflow_commit": "b0315c101335be20c2054846faf483c4a97e1c60"
 }
