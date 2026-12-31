@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "068aabe9f9fdc30051b94645ad810c43b7a3212d",
+  "brew_commit": "4a3ca20c3d4df4b8fb2f3741851f2f154ccef01d",
   "cellar": "any",
-  "core_commit": "5e36f5355f515f71c2630fdeead9a6e0be531f29",
+  "core_commit": "28b5e807fc755154ce1756551064f34afbd513ab",
   "filename": "qttools--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "10c1bdcd22dec228445857a23e32ddf75f7ba3eba7ab8cbd8f7e4537f1d25f42",
   "license": {
@@ -26,9 +26,9 @@
   "name": "qttools",
   "pkg_version": "6.12.1",
   "recipe_sha256": "ab72e2654babc759ff4a1251830e0732cceee92417fc9ce82ff3ffad68e8ff44",
-  "release": "intel-52864522520-1-qttools",
+  "release": "intel-52953489878-1-qttools",
   "revision": 0,
-  "run_id": "52864522520",
+  "run_id": "52953489878",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -106,7 +106,7 @@
       "pkg_version": "0.19"
     },
     {
-      "formula_sha256": "fd781f1257ba49fd5729ffed6d95a6eee6e74ea1af57aed2ad8170b5f82505bd",
+      "formula_sha256": "2132f331838767bf96e9840c2137a832c9e42c26a3b5a9f1ec6b69b1d262c2a3",
       "name": "libb2",
       "pkg_version": "0.98.1"
     },
@@ -186,7 +186,7 @@
       "pkg_version": "0.46.4"
     },
     {
-      "formula_sha256": "3fc6b7dc083f259e56cca6bde80b6ffd73a9ef41db0983505593614eff042dc8",
+      "formula_sha256": "afca8ffa448d8af6c8b9e9d9e37637d533500c40f0bfe1d63e3b553cc82c772a",
       "name": "qtbase",
       "pkg_version": "6.12.1"
     },
@@ -217,15 +217,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "684c36bed86068c6103d02923665183300f2ca3dbea0a3aba2678c9746fb4a50",
-  "size": 8100267,
+  "sha256": "2a13193cc80e82b47ecd2b87f7bbd3cf78b863611f440162b798415cb03b212d",
+  "size": 8100247,
   "source": {
     "filename": "qttools--6.12.1.sources.tar.gz",
-    "sha256": "c45ec01019ab025e5aa8bac4b1a2d9adb70254e4c33f8b204f2536cd70ea421f",
-    "size": 10999549
+    "sha256": "b3733f4c783ba0bb5469a7b607fd8c6bd8dff87bc168d36d103790ba5583e4da",
+    "size": 10999525
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "920cd11130a791de81d742bd5aba736998b4968e"
+  "workflow_commit": "2c0fa318e2fa60842c2b52df36544f0a39b51a78"
 }
