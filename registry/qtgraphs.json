@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "69cd2e80e7a9b187dfec70c404bb871d07d936de",
+  "brew_commit": "eff6d9cb86aa02f182efb92a49622eb89aa335fe",
   "cellar": "any",
-  "core_commit": "8dd98f88b93b979f35af1b5036e59e8e1146f5a3",
+  "core_commit": "795bf0a2da24fb6cab14ee2236bae9a8b12cac49",
   "filename": "qtgraphs--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "a84f8ee2bb99c97a563bee3b756352b66ae1acb95279499af1c3b499e1a984db",
   "license": {
@@ -14,9 +14,9 @@
   "name": "qtgraphs",
   "pkg_version": "6.12.1",
   "recipe_sha256": "24e666032f1df902438d023e35cd9f4c6e8ef7389b7d1a1930a07cf04161f5d9",
-  "release": "intel-50714048601-1-qtgraphs",
+  "release": "intel-52886225518-1-qtgraphs",
   "revision": 0,
-  "run_id": "50714048601",
+  "run_id": "52886225518",
   "runtime_dependencies": [
     {
       "formula_sha256": "694cf9a6a8a36b0244afce282d6309b3308d1d2abc876ebb0c7eec52c292ed4c",
@@ -29,7 +29,7 @@
       "pkg_version": "1.2.1"
     },
     {
-      "formula_sha256": "6b5650a4921f053ea7ed595a72ba5b51c3de3988f412086909e246db9535051e",
+      "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
       "name": "ca-certificates",
       "pkg_version": "2026-12-03"
     },
@@ -49,9 +49,9 @@
       "pkg_version": "3.4.0"
     },
     {
-      "formula_sha256": "dd461c799fdc2b9c5986f0d369414c4047fbd21c0de483ebb5d1752adb1021e2",
+      "formula_sha256": "354247ef4df29b53ffa1e23c1f587f9fa2ace95862b77d8de610272c305cf1d1",
       "name": "fontconfig",
-      "pkg_version": "2.18.4"
+      "pkg_version": "2.19.0"
     },
     {
       "formula_sha256": "09345309904eb278754518b28c14fd9b20ca7e43e77f8cfeef0dbb30a56c05b0",
@@ -64,7 +64,7 @@
       "pkg_version": "1.0"
     },
     {
-      "formula_sha256": "19673078757f0ea27b381bd0d5c548177dcacdb6e3e475909653de4b907036d0",
+      "formula_sha256": "fbe32b1bd643f3e684ebc7a3743792c35a2ae2fc4d25ec7e98fbfa3e72665558",
       "name": "glib",
       "pkg_version": "2.90.3"
     },
@@ -99,7 +99,7 @@
       "pkg_version": "0.98.1"
     },
     {
-      "formula_sha256": "d437cdaa42ced2e7bfcc899e0db5818d6c0392f472eb9c85b347bae2df116d20",
+      "formula_sha256": "259514a608401f6039e921c4061b268d1af82dee02d051845e4ad6922438cb90",
       "name": "libpng",
       "pkg_version": "1.6.59"
     },
@@ -139,9 +139,9 @@
       "pkg_version": "0.9.13"
     },
     {
-      "formula_sha256": "47970a36180a6608fd9a41eb4c04f93a8dc949be9ae88809d0db7a9cdbaad5d5",
+      "formula_sha256": "9b268ff9823c45f4492b8d5cc929fac46e63d737963321a0fbe74a95d79b83e3",
       "name": "lz4",
-      "pkg_version": "1.11.1"
+      "pkg_version": "1.12.0"
     },
     {
       "formula_sha256": "83f4698f2b3a644d6a87d5f9a6b59a6f4e2e7b7447c3b87a60cfc1f272d869d5",
@@ -169,7 +169,7 @@
       "pkg_version": "0.46.4"
     },
     {
-      "formula_sha256": "e5c555855facbd5cd9572eec6dcc4a6a59ed5a7b634c76c95552ec286be22404",
+      "formula_sha256": "3fc6b7dc083f259e56cca6bde80b6ffd73a9ef41db0983505593614eff042dc8",
       "name": "qtbase",
       "pkg_version": "6.12.1"
     },
@@ -179,7 +179,7 @@
       "pkg_version": "6.12.1"
     },
     {
-      "formula_sha256": "ab20118f528b2dccc67cf3538f192047674da8623a3076a2c409d829d44ae97b",
+      "formula_sha256": "6ef973a0c9be5a669e931e0ddb39049fcf33bcba543c9307122370c1d83f7a29",
       "name": "qtquick3d",
       "pkg_version": "6.12.1"
     },
@@ -215,15 +215,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "729fe9e9564fe8774f619e1c55875066d6ed2a33cb6caaf66fe4783bda530a23",
-  "size": 1324142,
+  "sha256": "49575562966987c590b9647f31bedc8b23282767f722e73bfb9c2caf26f850a7",
+  "size": 1324136,
   "source": {
     "filename": "qtgraphs--6.12.1.sources.tar.gz",
-    "sha256": "f8445183ea568b335b199d8afa2632c3247758667c4a8521811dc725564a9e45",
-    "size": 9352719
+    "sha256": "9dda7b4ea02bd8d71cf88f487e4f52b40454cc6f5637f9f61d70d590facf2d2f",
+    "size": 9352709
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "c1883c05ad2c206715cf644aac34947212aa42b8"
+  "workflow_commit": "ff7da8cc0b9a44ae36028b97df15f6e6cf026d2f"
 }
