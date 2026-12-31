@@ -1,20 +1,20 @@
 {
   "arch": "x86_64",
-  "brew_commit": "b74f232ffbc1de8dba913e44e5b8c33e5dff5b9a",
+  "brew_commit": "4a3ca20c3d4df4b8fb2f3741851f2f154ccef01d",
   "cellar": "any",
-  "core_commit": "67d901f11c790db1f581f4af66dbed795869e8d3",
+  "core_commit": "28b5e807fc755154ce1756551064f34afbd513ab",
   "filename": "libarchive--3.8.12.sequoia.bottle.tar.gz",
   "formula_sha256": "22cb5ad36ccbb193a40a52d59e5eb57808396e2fadda27f511fc233188a065c1",
   "license": "BSD-2-Clause",
   "name": "libarchive",
   "pkg_version": "3.8.12",
   "recipe_sha256": "02e7924d62cca44e5932a0d1428f209ca716e9a90c2bc744d2f602534a1fcedc",
-  "release": "intel-52141398309-1-libarchive",
+  "release": "intel-52919242101-1-libarchive",
   "revision": 0,
-  "run_id": "52141398309",
+  "run_id": "52919242101",
   "runtime_dependencies": [
     {
-      "formula_sha256": "fd781f1257ba49fd5729ffed6d95a6eee6e74ea1af57aed2ad8170b5f82505bd",
+      "formula_sha256": "2132f331838767bf96e9840c2137a832c9e42c26a3b5a9f1ec6b69b1d262c2a3",
       "name": "libb2",
       "pkg_version": "0.98.1"
     },
@@ -35,15 +35,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "ce1b6dbc78ed5bb3ec7b546d10442b50a10eff45a0fab826041862bce0abc397",
-  "size": 1668637,
+  "sha256": "70cbd04c8d0cd29acdea73093321d3b09858e997bea5a04c7eeba8e5d82ebe52",
+  "size": 1668636,
   "source": {
     "filename": "libarchive--3.8.12.sources.tar.gz",
-    "sha256": "237f531af4ea34aa19d21cadaa2fb03b164d8cf2d9913d3ee1b0d481fcb0b3da",
-    "size": 6842135
+    "sha256": "673c2f15a0705c8121bbd94006eebb0dab5aec416dd3bbe6b89d81e95ff9eadf",
+    "size": 6842134
   },
   "tag": "sequoia",
   "version": "3.8.12",
   "version_scheme": 0,
-  "workflow_commit": "948bf7435cf07d23026f824a5f3dc354adfac736"
+  "workflow_commit": "b0315c101335be20c2054846faf483c4a97e1c60"
 }
