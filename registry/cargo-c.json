@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "068aabe9f9fdc30051b94645ad810c43b7a3212d",
+  "brew_commit": "38bae9e7c7d0c31bded66710d3fc190933d87c81",
   "cellar": "any",
-  "core_commit": "5e36f5355f515f71c2630fdeead9a6e0be531f29",
-  "filename": "cargo-c--0.10.28_1.sequoia.bottle.tar.gz",
-  "formula_sha256": "7f3711f577c561442a030fbf4ebf7bbf85b64253231cc7c9360b96ac7544df75",
+  "core_commit": "675117fd2786fe47ec460dfe67d4d10ba5506ba9",
+  "filename": "cargo-c--0.10.29.sequoia.bottle.tar.gz",
+  "formula_sha256": "cd4292752d490973c696183f94e7875703a762c2d579caca052258bd849326e5",
   "license": "MIT",
   "name": "cargo-c",
-  "pkg_version": "0.10.28_1",
-  "recipe_sha256": "dfcdd8c36e4c2d4c49fb7bc5d76085c3042134a4d1e94b3cf58193c6d3102263",
-  "release": "intel-52846562254-1-cargo-c",
-  "revision": 1,
-  "run_id": "52846562254",
+  "pkg_version": "0.10.29",
+  "recipe_sha256": "c5943775e640ed6497eb18bb9d4b9492f39e34bafadde8b12c103e0369d97cb1",
+  "release": "intel-53008051709-1-cargo-c",
+  "revision": 0,
+  "run_id": "53008051709",
   "runtime_dependencies": [
     {
       "formula_sha256": "ef17f03e525312f11a8a4e141dad8f761d0f7a4a719b35e7b97b64630c9b5b07",
@@ -40,15 +40,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "147c4974522e01267811ec99649a58adf0eceb7464eef13ba71806c4a7bc39f9",
-  "size": 44784171,
+  "sha256": "cf276369fb813eb8638bf25c3ce3265c7966906fa084a321b502862220d1f896",
+  "size": 45493471,
   "source": {
-    "filename": "cargo-c--0.10.28_1.sources.tar.gz",
-    "sha256": "083307d2d423822670eb7c372ae9e6041fab0f6bc11b67d049053d253b80126b",
-    "size": 47766433
+    "filename": "cargo-c--0.10.29.sources.tar.gz",
+    "sha256": "f8b87bbda2dc50f756a12d902d35e7e9d7bcab08dd9afc4d8b17d67c705e085b",
+    "size": 47599402
   },
   "tag": "sequoia",
-  "version": "0.10.28",
+  "version": "0.10.29",
   "version_scheme": 0,
-  "workflow_commit": "17d2a3d030ec4fd889b007ab244e2415733022d6"
+  "workflow_commit": "921dc54b19ba9e9c5387771779e3db709d53c989"
 }
