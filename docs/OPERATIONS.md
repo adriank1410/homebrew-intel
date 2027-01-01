@@ -55,7 +55,8 @@ run on `main` also triggers it. A scheduled or sweep-triggered run proceeds only
 on `main` last changed at least six hours earlier; a manual dispatch always checks.
 It proposes current upstream main commits together on `automation/homebrew-pins`,
 refreshes an existing proposal from repository main, and opens or updates a PR
-using the scoped App token. Registry maintenance squash-merges that pull request after the required `tests` check
+using the scoped App token. If registry maintenance moves that branch during the update, the
+run prepares it again from the new tip. Registry maintenance squash-merges that pull request after the required `tests` check
 succeeds for that exact head. It does not queue GitHub auto-merge. A failed
 native check leaves the proposal open.
 After merging the exact tested head, maintenance dispatches a full bottle sweep
