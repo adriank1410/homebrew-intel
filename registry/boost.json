@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "b74f232ffbc1de8dba913e44e5b8c33e5dff5b9a",
+  "brew_commit": "ed320dd2497bcf9daad506ebff1547837c9be017",
   "cellar": "any",
-  "core_commit": "67d901f11c790db1f581f4af66dbed795869e8d3",
-  "filename": "boost--1.92.0_1.sequoia.bottle.tar.gz",
-  "formula_sha256": "12170b50f59aec0720dead6d027cf31ce2c871f85a20b73d292f717bb55441f9",
+  "core_commit": "e441fa6eea9f8796f6d54a9e8b7ebc7c7d1719da",
+  "filename": "boost--1.93.0.sequoia.bottle.tar.gz",
+  "formula_sha256": "b18ea6b649bfb0a3cbe5ce968b52904f6eeaf1e3bff4f6fa4dbea010f697c406",
   "license": "BSL-1.0",
   "name": "boost",
-  "pkg_version": "1.92.0_1",
-  "recipe_sha256": "2aa6533404be26245347f79918c925c716397623f167f16a0f7665be14f7f6ef",
-  "release": "intel-52141398309-1-boost",
-  "revision": 1,
-  "run_id": "52141398309",
+  "pkg_version": "1.93.0",
+  "recipe_sha256": "5e8b4680e3a0c7dc2533938c62fd625fb0640f828e6e711dbd45c5f049c70050",
+  "release": "intel-53106352364-1-boost",
+  "revision": 0,
+  "run_id": "53106352364",
   "runtime_dependencies": [
     {
       "formula_sha256": "00add91cbd5ebf8dd93081ed2be5c0d02e32b77af3da6a4c58c518bc4bb1b32b",
@@ -35,15 +35,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "885f352eb275bad27a96d0722397becb9b3fb0d9392af1e024be6a93633be6c2",
-  "size": 61980704,
+  "sha256": "2555319498cff5c31f92c3f7e89057c7db7dc5663ebecc1ad73d7a97d2106099",
+  "size": 62514746,
   "source": {
-    "filename": "boost--1.92.0_1.sources.tar.gz",
-    "sha256": "9c90a446050a183429f195b1f2688f5ccb221cf4ce3ce0123d869a4caf4978fb",
-    "size": 52664588
+    "filename": "boost--1.93.0.sources.tar.gz",
+    "sha256": "915043014968b40f21c01545cb014303420c781c8b8dc1d28bae3c0237a9fb55",
+    "size": 54765314
   },
   "tag": "sequoia",
-  "version": "1.92.0",
+  "version": "1.93.0",
   "version_scheme": 0,
-  "workflow_commit": "948bf7435cf07d23026f824a5f3dc354adfac736"
+  "workflow_commit": "6dcdc344a904ec68c77ceefa8ac73bbb1a17852d"
 }
