@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "85d1aa5caafd9b56e9432d99faf8862ab075d7fa",
+  "brew_commit": "5ca2793db53b1ba526c332a76e9d0220a09cfb75",
   "cellar": "any",
-  "core_commit": "f75891fad5fe86695a42c9b57bf788d3729dd77f",
+  "core_commit": "a24b1dba321fe5404145af4b30451cbfc39be930",
   "filename": "libxrender--0.9.13.sequoia.bottle.tar.gz",
   "formula_sha256": "5f6ee5a0a2bbdf430be188f8677b412c5be5e354b1c373ac55b7182f5eb108b9",
   "license": "MIT",
   "name": "libxrender",
   "pkg_version": "0.9.13",
   "recipe_sha256": "7df7cfc0c8dc5e1cdf75d908c8dff0e6f4df14083c725f5e9b6c9f03f8d13c4d",
-  "release": "intel-48941458044-1-libxrender",
+  "release": "intel-53092599168-1-libxrender",
   "revision": 0,
-  "run_id": "48941458044",
+  "run_id": "53092599168",
   "runtime_dependencies": [
     {
       "formula_sha256": "2cd00ae1abf3371a46be6f117b2df8157c909ca18b64c8e11041bdb2f7b8543a",
@@ -34,21 +34,21 @@
       "pkg_version": "1.1.5"
     },
     {
-      "formula_sha256": "edd017d90bee1de4b7e6462f0c6c3e6a8accf00d46704ba641f9a212af4d1c7e",
+      "formula_sha256": "f7778179f1b3ac2f45490f9b003f4dfa4746ff3bf0b2c8d6004a0e4c8441ca0f",
       "name": "xorgproto",
-      "pkg_version": "2026.1"
+      "pkg_version": "2026.2"
     }
   ],
   "schema": 1,
-  "sha256": "735abae797641776356044174d762a45c7afd274be01170ebc38f93e1263f463",
-  "size": 56308,
+  "sha256": "22a5704485dd90d0ed548c1ace471a2feca750fa0298235cee9e422e7f59f2e3",
+  "size": 56327,
   "source": {
     "filename": "libxrender--0.9.13.sources.tar.gz",
-    "sha256": "8336c312cdd83606287e14de4a66260bb2508104982f7b4012e00ca362507d79",
-    "size": 464494
+    "sha256": "4780ace7ec85fe5dd8147717d9f0d481e37ac72218ad25be66bcd0fd901b2f2b",
+    "size": 464492
   },
   "tag": "sequoia",
   "version": "0.9.13",
   "version_scheme": 0,
-  "workflow_commit": "eb6a46092a0dd43b021d6b6dc50f82f77d845b08"
+  "workflow_commit": "51619561284538048bd3150da9a7c0dee8eca6b4"
 }
