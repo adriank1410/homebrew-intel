@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "4a3ca20c3d4df4b8fb2f3741851f2f154ccef01d",
+  "brew_commit": "ed320dd2497bcf9daad506ebff1547837c9be017",
   "cellar": "any",
-  "core_commit": "28b5e807fc755154ce1756551064f34afbd513ab",
+  "core_commit": "e441fa6eea9f8796f6d54a9e8b7ebc7c7d1719da",
   "filename": "qtbase--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "afca8ffa448d8af6c8b9e9d9e37637d533500c40f0bfe1d63e3b553cc82c772a",
   "license": {
@@ -26,9 +26,9 @@
   "name": "qtbase",
   "pkg_version": "6.12.1",
   "recipe_sha256": "f609b4b1e5574de09cc0ca386190ff5d8bab60f3fbe07a24b97991a1d5222010",
-  "release": "intel-52919242101-1-qtbase",
+  "release": "intel-53111488700-1-qtbase",
   "revision": 0,
-  "run_id": "52919242101",
+  "run_id": "53111488700",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -176,9 +176,9 @@
       "pkg_version": "0.46.4"
     },
     {
-      "formula_sha256": "edd017d90bee1de4b7e6462f0c6c3e6a8accf00d46704ba641f9a212af4d1c7e",
+      "formula_sha256": "f7778179f1b3ac2f45490f9b003f4dfa4746ff3bf0b2c8d6004a0e4c8441ca0f",
       "name": "xorgproto",
-      "pkg_version": "2026.1"
+      "pkg_version": "2026.2"
     },
     {
       "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
@@ -192,15 +192,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "5ef2cbb3f49bb5be1fd2314bbd5d4384d2a0125dd79904472504c858a784af74",
-  "size": 17702675,
+  "sha256": "83eb31b471668ebb263ea41e8ce5313ab55f8aea312073cd4f27324eaaa1b7ed",
+  "size": 17702541,
   "source": {
     "filename": "qtbase--6.12.1.sources.tar.gz",
-    "sha256": "51ecb37db4b72da1555f495ff4d43c263e893b27c34853f42d25c3900f2de15e",
-    "size": 51660120
+    "sha256": "a8461f04bd25385ee12cd2d3bcc3ef20e81a40be72fbd1e115077284010ae1de",
+    "size": 51660130
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "b0315c101335be20c2054846faf483c4a97e1c60"
+  "workflow_commit": "5d3976ae3e449f1e2367e3a855ab46aea2561b7c"
 }
