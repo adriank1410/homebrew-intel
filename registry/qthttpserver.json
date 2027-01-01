@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "4a3ca20c3d4df4b8fb2f3741851f2f154ccef01d",
+  "brew_commit": "ed320dd2497bcf9daad506ebff1547837c9be017",
   "cellar": "any",
-  "core_commit": "28b5e807fc755154ce1756551064f34afbd513ab",
+  "core_commit": "e441fa6eea9f8796f6d54a9e8b7ebc7c7d1719da",
   "filename": "qthttpserver--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "e1e40d35e65b358de2e7f174efcea250d29e5de4df8a35fc7fe7d9fbe484e8ff",
   "license": {
@@ -14,9 +14,9 @@
   "name": "qthttpserver",
   "pkg_version": "6.12.1",
   "recipe_sha256": "e1227148b98c4b4739e1fff511dffc447939350a48a61bd4c327d968195b50df",
-  "release": "intel-52969883685-1-qthttpserver",
+  "release": "intel-53174790180-1-qthttpserver",
   "revision": 0,
-  "run_id": "52969883685",
+  "run_id": "53174790180",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -184,9 +184,9 @@
       "pkg_version": "6.12.1"
     },
     {
-      "formula_sha256": "edd017d90bee1de4b7e6462f0c6c3e6a8accf00d46704ba641f9a212af4d1c7e",
+      "formula_sha256": "f7778179f1b3ac2f45490f9b003f4dfa4746ff3bf0b2c8d6004a0e4c8441ca0f",
       "name": "xorgproto",
-      "pkg_version": "2026.1"
+      "pkg_version": "2026.2"
     },
     {
       "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
@@ -200,15 +200,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "1e16c9941e8fa1863fe5b5b2acf75cfc8b0ec141479da76388881eb92c8cfd7e",
-  "size": 128510,
+  "sha256": "1264be1ef425047e491c66c07303a8ca6c8ba4bc47efb60c0cb242937638d6d0",
+  "size": 128504,
   "source": {
     "filename": "qthttpserver--6.12.1.sources.tar.gz",
-    "sha256": "d81d2cf889c0a079e92426c3814837d24a7f94a5e29b750051999a7d6d78f651",
-    "size": 216556
+    "sha256": "4fba5aae9f50555ce7d216d9e647fd4ccc0a84930bf1f1116e70190ac65b6e48",
+    "size": 216554
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "fc06c1df923c6380a4185670daa4776f14ecc10a"
+  "workflow_commit": "14d07ecc543715726a5137cb487e64a5f62cbc1e"
 }
