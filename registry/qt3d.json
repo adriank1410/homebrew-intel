@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "4a3ca20c3d4df4b8fb2f3741851f2f154ccef01d",
+  "brew_commit": "ed320dd2497bcf9daad506ebff1547837c9be017",
   "cellar": "any",
-  "core_commit": "28b5e807fc755154ce1756551064f34afbd513ab",
+  "core_commit": "e441fa6eea9f8796f6d54a9e8b7ebc7c7d1719da",
   "filename": "qt3d--6.12.1.sequoia.bottle.tar.gz",
   "formula_sha256": "5ca22542cbd1388f5759eaf0d2eb61bd5e71bc5e87b64797cdbf30ad8e0b7181",
   "license": {
@@ -21,9 +21,9 @@
   "name": "qt3d",
   "pkg_version": "6.12.1",
   "recipe_sha256": "19c1dcb7e8e0f440507cfdade10a0454c321a022e37ec9cfffb37f336c76a4bc",
-  "release": "intel-52953489878-1-qt3d",
+  "release": "intel-53159036631-1-qt3d",
   "revision": 0,
-  "run_id": "52953489878",
+  "run_id": "53159036631",
   "runtime_dependencies": [
     {
       "formula_sha256": "694cf9a6a8a36b0244afce282d6309b3308d1d2abc876ebb0c7eec52c292ed4c",
@@ -196,9 +196,9 @@
       "pkg_version": "6.12.1"
     },
     {
-      "formula_sha256": "edd017d90bee1de4b7e6462f0c6c3e6a8accf00d46704ba641f9a212af4d1c7e",
+      "formula_sha256": "f7778179f1b3ac2f45490f9b003f4dfa4746ff3bf0b2c8d6004a0e4c8441ca0f",
       "name": "xorgproto",
-      "pkg_version": "2026.1"
+      "pkg_version": "2026.2"
     },
     {
       "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
@@ -212,15 +212,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "7643ec35919ba754c71f5f1789144fd56a8635f196143f09142b77c11096ed30",
-  "size": 3770371,
+  "sha256": "f01cf3862b2af2d161284f77e47e9c0fe4d48efdc5e365e7f6827b37c866c99a",
+  "size": 3770446,
   "source": {
     "filename": "qt3d--6.12.1.sources.tar.gz",
-    "sha256": "844c0686954971320d4ec42a7618069f27625bd44284c509237adb57895c1538",
-    "size": 141983987
+    "sha256": "ac377d74fde00105c075bdcba2b2d32bfd5ce9aad587ea238f8d04456992a369",
+    "size": 141984013
   },
   "tag": "sequoia",
   "version": "6.12.1",
   "version_scheme": 0,
-  "workflow_commit": "2c0fa318e2fa60842c2b52df36544f0a39b51a78"
+  "workflow_commit": "404eef22e279f455028609ad5ff373ce218b630a"
 }
