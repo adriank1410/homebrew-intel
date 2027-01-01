@@ -1,8 +1,8 @@
 {
   "arch": "x86_64",
-  "brew_commit": "5bcb881de6dede98e51e3c3d7bb93d12661f8cd6",
+  "brew_commit": "ed320dd2497bcf9daad506ebff1547837c9be017",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "7b0592574675b475915c21587feab829772d63b0",
+  "core_commit": "e441fa6eea9f8796f6d54a9e8b7ebc7c7d1719da",
   "filename": "poppler--26.12.0.sequoia.bottle.tar.gz",
   "formula_sha256": "b0f1605ef67f7af04d579f4df163f92360100272fbf936e01d6d7ff1ea9b44af",
   "license": {
@@ -14,9 +14,9 @@
   "name": "poppler",
   "pkg_version": "26.12.0",
   "recipe_sha256": "85e635566693837ed1c5959ec3bfe6d5c9148cf0923d8d6da89acc27721f84b8",
-  "release": "intel-52765610173-1-poppler",
+  "release": "intel-53130768436-1-poppler",
   "revision": 0,
-  "run_id": "52765610173",
+  "run_id": "53130768436",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -259,9 +259,9 @@
       "pkg_version": "1.6.0"
     },
     {
-      "formula_sha256": "edd017d90bee1de4b7e6462f0c6c3e6a8accf00d46704ba641f9a212af4d1c7e",
+      "formula_sha256": "f7778179f1b3ac2f45490f9b003f4dfa4746ff3bf0b2c8d6004a0e4c8441ca0f",
       "name": "xorgproto",
-      "pkg_version": "2026.1"
+      "pkg_version": "2026.2"
     },
     {
       "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
@@ -275,15 +275,15 @@
     }
   ],
   "schema": 1,
-  "sha256": "56e866d8d4bb116ffedb5929de9865d82c927b25675eb06e7eae59c2e36725d3",
-  "size": 10054944,
+  "sha256": "53f1d4744e0813d97e43d02a928393e8281179a07dd4304a1ef589987777cf66",
+  "size": 10054873,
   "source": {
     "filename": "poppler--26.12.0.sources.tar.gz",
-    "sha256": "e87bf9b7df6289896ca9ebe5633c31676f17da7c45c873a50738e3ce9238b7eb",
-    "size": 6511430
+    "sha256": "9b0f2b9e20f888580a2f8cf638bab1fe2dd14ae0459a9d30dd462d08f28f4ab0",
+    "size": 6511429
   },
   "tag": "sequoia",
   "version": "26.12.0",
   "version_scheme": 0,
-  "workflow_commit": "6fbc78cb4572d539649d5eeed7257be278c9ecea"
+  "workflow_commit": "b31b8bdfc4dd0955aaef24ebdc5695331443ba25"
 }
