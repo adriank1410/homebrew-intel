@@ -1,0 +1,39 @@
+{
+  "arch": "x86_64",
+  "brew_commit": "5ca2793db53b1ba526c332a76e9d0220a09cfb75",
+  "cellar": "any",
+  "core_commit": "a24b1dba321fe5404145af4b30451cbfc39be930",
+  "filename": "the_silver_searcher--3.0.0.sequoia.bottle.tar.gz",
+  "formula_sha256": "534168c81f1f4abb5bf12203d5335f7c0349d588245c526a0aea8cf4cbbc7292",
+  "license": "Apache-2.0",
+  "name": "the_silver_searcher",
+  "pkg_version": "3.0.0",
+  "recipe_sha256": "6a9763fe2aa75ef8c21bc9d10616cf334fd741eb1d7f3fbf7c8982351691b2fb",
+  "release": "intel-53057851064-1-the_silver_searcher",
+  "revision": 0,
+  "run_id": "53057851064",
+  "runtime_dependencies": [
+    {
+      "formula_sha256": "0a71c35a5d5edb6a619b37bcb8557d5f831ab76ded98fc871d3169d74bcedbbf",
+      "name": "pcre2",
+      "pkg_version": "10.50"
+    },
+    {
+      "formula_sha256": "42f5b21ff379f26510e455616f6aa362dc6b4cbf49ed67c5945534b6d6bf976d",
+      "name": "xz",
+      "pkg_version": "5.8.5"
+    }
+  ],
+  "schema": 1,
+  "sha256": "d23a2d8586c3831db1279b0ab2a7f4afaf029adde84bd8e264bad2c953c6ba9f",
+  "size": 50144,
+  "source": {
+    "filename": "the_silver_searcher--3.0.0.sources.tar.gz",
+    "sha256": "ac8a83234e98a40fd52bdeaac8f8472d91010385c7ea8c9631da4871b7d71093",
+    "size": 183581
+  },
+  "tag": "sequoia",
+  "version": "3.0.0",
+  "version_scheme": 0,
+  "workflow_commit": "d6ba65fdb68e3ace9f366a1a6f9db6edb9de5c4b"
+}
