@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "844d01722115dce24ae216a637b7820e33ba4be2",
+  "brew_commit": "5ca2793db53b1ba526c332a76e9d0220a09cfb75",
   "cellar": "/usr/local/Cellar",
-  "core_commit": "75d975ace1223a19fb79c36262ab891932387716",
+  "core_commit": "a24b1dba321fe5404145af4b30451cbfc39be930",
   "filename": "libx11--1.8.14.sequoia.bottle.tar.gz",
   "formula_sha256": "2cd00ae1abf3371a46be6f117b2df8157c909ca18b64c8e11041bdb2f7b8543a",
   "license": "MIT",
   "name": "libx11",
   "pkg_version": "1.8.14",
   "recipe_sha256": "981d2902e9761b397dcf6378f86a3afabc7c1fe89039fb71de93a42e5bd8c94e",
-  "release": "intel-48937522173-1-libx11",
+  "release": "intel-53070908499-1-libx11",
   "revision": 0,
-  "run_id": "48937522173",
+  "run_id": "53070908499",
   "runtime_dependencies": [
     {
       "formula_sha256": "0eecfba688c17413034d6182dc0a3ccf1a2e6ece98fe97cc8f75cb7597e6139d",
@@ -29,21 +29,21 @@
       "pkg_version": "1.1.5"
     },
     {
-      "formula_sha256": "edd017d90bee1de4b7e6462f0c6c3e6a8accf00d46704ba641f9a212af4d1c7e",
+      "formula_sha256": "f7778179f1b3ac2f45490f9b003f4dfa4746ff3bf0b2c8d6004a0e4c8441ca0f",
       "name": "xorgproto",
-      "pkg_version": "2026.1"
+      "pkg_version": "2026.2"
     }
   ],
   "schema": 1,
-  "sha256": "9ae5a42b88185e14f05fc8be5631446a189ecbd1ce03283c622f41ce6857ab29",
-  "size": 2344346,
+  "sha256": "54ac2f8178ea70e132d872114c188806d40b95a07e68def006b203c1191d44c1",
+  "size": 2344406,
   "source": {
     "filename": "libx11--1.8.14.sources.tar.gz",
-    "sha256": "4d45092f81af40012d77d6f62367fedcc15170af69b19901ef9f16da0b05e409",
-    "size": 3199867
+    "sha256": "31db7595427c03560a2e21bdab1696874d3d556d28a68969839fec7a1a732cd4",
+    "size": 3199869
   },
   "tag": "sequoia",
   "version": "1.8.14",
   "version_scheme": 0,
-  "workflow_commit": "39a29252721852e7ca18a74eef0bed7feeb62341"
+  "workflow_commit": "687ff6b64fdd8cc40c686848b22c0156ae9b5ba5"
 }
