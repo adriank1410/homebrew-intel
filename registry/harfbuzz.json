@@ -1,17 +1,17 @@
 {
   "arch": "x86_64",
-  "brew_commit": "5bcb881de6dede98e51e3c3d7bb93d12661f8cd6",
+  "brew_commit": "5ca2793db53b1ba526c332a76e9d0220a09cfb75",
   "cellar": "any",
-  "core_commit": "7b0592574675b475915c21587feab829772d63b0",
+  "core_commit": "a24b1dba321fe5404145af4b30451cbfc39be930",
   "filename": "harfbuzz--15.2.0.sequoia.bottle.tar.gz",
   "formula_sha256": "6041835b4231c3e0b952dae22a3508492651582d768e841dfc175c0f674edd39",
   "license": "MIT",
   "name": "harfbuzz",
   "pkg_version": "15.2.0",
   "recipe_sha256": "458898a2cea6434480a664aa8a399b13b23b61f8caef60baeb9da686a4f4f178",
-  "release": "intel-52760092945-1-harfbuzz",
+  "release": "intel-53103100073-1-harfbuzz",
   "revision": 0,
-  "run_id": "52760092945",
+  "run_id": "53103100073",
   "runtime_dependencies": [
     {
       "formula_sha256": "4c410c4787a00d18488129e203f41c69199cd5b4ea00b9b0958f535e3932147c",
@@ -114,21 +114,21 @@
       "pkg_version": "0.46.4"
     },
     {
-      "formula_sha256": "edd017d90bee1de4b7e6462f0c6c3e6a8accf00d46704ba641f9a212af4d1c7e",
+      "formula_sha256": "f7778179f1b3ac2f45490f9b003f4dfa4746ff3bf0b2c8d6004a0e4c8441ca0f",
       "name": "xorgproto",
-      "pkg_version": "2026.1"
+      "pkg_version": "2026.2"
     }
   ],
   "schema": 1,
-  "sha256": "64a9433f74b9709c86003aeb90daf13112ecb3bec815b6f37f6cfb9d820e9c78",
-  "size": 4933303,
+  "sha256": "9d8d8c9e350801945b61e40eda9004f718fecb6311172851c9e9a214ee76de63",
+  "size": 4933298,
   "source": {
     "filename": "harfbuzz--15.2.0.sources.tar.gz",
-    "sha256": "a3a64bcacf94725bb7b987cb53f17fd4b1de548328aa03b9851f42223fd689aa",
-    "size": 20780320
+    "sha256": "4d21d5656c65ec1dce8c0fdc071aecf2547bc528c6565c5ab7824ac63370c37b",
+    "size": 20780327
   },
   "tag": "sequoia",
   "version": "15.2.0",
   "version_scheme": 0,
-  "workflow_commit": "78ce855f06d2290988b509445156d2a4ed590956"
+  "workflow_commit": "56db5860194af0f7bf759dd5121d5d7abb2ec05f"
 }
