@@ -87,41 +87,64 @@ jobs:
           gh auth setup-git
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git fetch origin main
-          set +e
-          git ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1
-          branch_status=$?
-          set -e
-          if [[ "$branch_status" == 0 ]]; then
-            git fetch origin "$branch"
-            changed_files="$(git diff --name-only "origin/main...origin/$branch")"
-            if [[ -n "$changed_files" && "$changed_files" != policy/config.json ]]; then
-              echo 'Maintenance branch contains changes outside the paired pin policy; refusing to execute it.' >&2
-              exit 1
-            fi
-            git checkout -B "$branch" "origin/$branch"
-            git merge --no-edit origin/main
-          elif [[ "$branch_status" == 2 ]]; then
-            git checkout -b "$branch" origin/main
-          else
-            echo "Cannot inspect existing maintenance branch" >&2
-            exit "$branch_status"
+          max_attempts="${INTELBREW_RETRY_ATTEMPTS:-4}"
+          base_delay="${INTELBREW_RETRY_DELAY:-10}"
+          if ! [[ "$max_attempts" =~ ^[0-9]+$ && "$base_delay" =~ ^[0-9]+$ ]]; then
+            echo "Invalid INTELBREW_RETRY_ATTEMPTS or INTELBREW_RETRY_DELAY" >&2
+            exit 2
           fi
-          python3 scripts/update-homebrew-pins.py --write
-          if ! git diff --quiet -- policy/config.json; then
-            git add policy/config.json
-            git commit -m 'chore: update Homebrew pins'
-          fi
-          if git diff --quiet origin/main HEAD -- policy/config.json; then
+          max_attempts=$((10#$max_attempts)); base_delay=$((10#$base_delay))
+          (( max_attempts >= 1 )) || { echo "Invalid INTELBREW_RETRY_ATTEMPTS or INTELBREW_RETRY_DELAY" >&2; exit 2; }
+          # Registry maintenance brings this branch up to date through GitHub's
+          # update-branch API and can move it between the fetch and the push.
+          # A rejected push is therefore prepared again from the new tip, but
+          # only when the tip did move; any other push failure is final.
+          for (( attempt=1; attempt<=max_attempts; attempt++ )); do
+            git fetch origin main
+            set +e
+            git ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1
+            branch_status=$?
+            set -e
             if [[ "$branch_status" == 0 ]]; then
-              git push origin "$branch"
+              git fetch origin "$branch"
+              base_tip="$(git rev-parse "origin/$branch")"
+              changed_files="$(git diff --name-only "origin/main...origin/$branch")"
+              if [[ -n "$changed_files" && "$changed_files" != policy/config.json ]]; then
+                echo 'Maintenance branch contains changes outside the paired pin policy; refusing to execute it.' >&2
+                exit 1
+              fi
+              git checkout -B "$branch" "origin/$branch"
+              git merge --no-edit origin/main
+            elif [[ "$branch_status" == 2 ]]; then
+              base_tip=''
+              git checkout --no-track -B "$branch" origin/main
+            else
+              echo "Cannot inspect existing maintenance branch" >&2
+              exit "$branch_status"
             fi
+            python3 scripts/update-homebrew-pins.py --write
+            if ! git diff --quiet -- policy/config.json; then
+              git add policy/config.json
+              git commit -m 'chore: update Homebrew pins'
+            fi
+            pins_on_main=false
+            if git diff --quiet origin/main HEAD -- policy/config.json; then pins_on_main=true; fi
+            if [[ "$pins_on_main" == true && "$branch_status" == 2 ]]; then break; fi
+            # Push main refreshes even when the proposed pins did not change.
+            # Retry PR creation too if an earlier run pushed but then failed.
+            if git push --set-upstream origin "$branch"; then break; else push_status=$?; fi
+            remote_tip="$(git ls-remote origin "refs/heads/$branch" | cut -f1)" || exit "$push_status"
+            if [[ "$remote_tip" == "$base_tip" ]] || (( attempt >= max_attempts )); then
+              exit "$push_status"
+            fi
+            delay=$(( base_delay * (1 << (attempt - 1)) ))
+            echo "$branch moved during the update; preparing it again ($attempt/$max_attempts) in ${delay}s..." >&2
+            sleep "$delay"
+          done
+          if [[ "$pins_on_main" == true ]]; then
             echo 'Main already contains the current Homebrew pair.'
             exit 0
           fi
-          # Push main refreshes even when the proposed pins did not change.
-          # Retry PR creation too if an earlier run pushed but then failed.
-          git push --set-upstream origin "$branch"
           body_file="$RUNNER_TEMP/homebrew-pin-pr.md"
           cat > "$body_file" <<'EOF'
           This automated PR updates the reviewed Homebrew/brew and Homebrew/core
@@ -145,14 +168,6 @@ jobs:
                 --title 'chore: update Homebrew pins' --body-file "$body_file"
             fi
           }
-          max_attempts="${INTELBREW_RETRY_ATTEMPTS:-4}"
-          base_delay="${INTELBREW_RETRY_DELAY:-10}"
-          if ! [[ "$max_attempts" =~ ^[0-9]+$ && "$base_delay" =~ ^[0-9]+$ ]]; then
-            echo "Invalid INTELBREW_RETRY_ATTEMPTS or INTELBREW_RETRY_DELAY" >&2
-            exit 2
-          fi
-          max_attempts=$((10#$max_attempts)); base_delay=$((10#$base_delay))
-          (( max_attempts >= 1 )) || { echo "Invalid INTELBREW_RETRY_ATTEMPTS or INTELBREW_RETRY_DELAY" >&2; exit 2; }
           for (( attempt=1; attempt<=max_attempts; attempt++ )); do
             if open_or_update_pr; then break; else pr_status=$?; fi
             if (( attempt >= max_attempts )); then exit "$pr_status"; fi

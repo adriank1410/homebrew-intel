@@ -89,7 +89,7 @@ class PinMaintenanceLifecycleTests(unittest.TestCase):
         adapter = self.bin / "git"
         adapter.write_text(
             "#!%s\n"
-            "import os, sys\n"
+            "import os, subprocess, sys\n"
             "official = {\n"
             "    'https://github.com/Homebrew/brew.git': 'PIN_TEST_BREW_COMMIT',\n"
             "    'https://github.com/Homebrew/homebrew-core.git': 'PIN_TEST_CORE_COMMIT',\n"
@@ -99,6 +99,21 @@ class PinMaintenanceLifecycleTests(unittest.TestCase):
             "    key = official[args[1]]\n"
             "    print(os.environ[key] + '\\trefs/heads/main')\n"
             "    raise SystemExit(0)\n"
+            "if args[:1] == ['push'] and 'PIN_TEST_PUSH_LOG' in os.environ:\n"
+            "    with open(os.environ['PIN_TEST_PUSH_LOG'], 'a+') as handle:\n"
+            "        handle.write('push\\n')\n"
+            "        handle.seek(0)\n"
+            "        pushes = len(handle.readlines())\n"
+            "    if pushes <= int(os.environ['PIN_TEST_RACING_PUSHES']):\n"
+            "        # Move the branch as GitHub's update-branch does: merge main into it.\n"
+            "        def remote(*command):\n"
+            "            return subprocess.check_output([os.environ['PIN_TEST_REAL_GIT'],\n"
+            "                '-c', 'user.name=racer', '-c', 'user.email=racer@example.invalid',\n"
+            "                '--git-dir', os.environ['PIN_TEST_REMOTE'], *command], text=True).strip()\n"
+            "        branch = 'refs/heads/automation/homebrew-pins'\n"
+            "        tree = remote('merge-tree', '--write-tree', branch, 'refs/heads/main')\n"
+            "        remote('update-ref', branch, remote('commit-tree', tree, '-p', branch,\n"
+            "               '-p', 'refs/heads/main', '-m', 'update branch'))\n"
             "os.execv(os.environ['PIN_TEST_REAL_GIT'], [os.environ['PIN_TEST_REAL_GIT'], *args])\n"
             % sys.executable,
             encoding="utf-8",
@@ -274,6 +289,63 @@ class PinMaintenanceLifecycleTests(unittest.TestCase):
         )
         self.assertEqual(self._remote_config(f"refs/heads/{BRANCH}")["brew_commit"], NEXT_PINS["brew_commit"])
         self.assertEqual(self._remote_tip("refs/heads/main"), main_before_workflow)
+
+    def _advance_main(self, name):
+        main = self._fresh_clone(name)
+        (main / "README.md").write_text(name + "\n", encoding="utf-8")
+        self._git("add", "README.md", cwd=main)
+        self._git("commit", "-m", name, cwd=main)
+        self._git("push", "origin", "main", cwd=main)
+
+    def _run_with_push_log(self, name, racing_pushes):
+        log = self.root / (name + "-pushes")
+        _, result, calls = self._run_workflow(name, extra_env={
+            "PIN_TEST_PUSH_LOG": str(log),
+            "PIN_TEST_RACING_PUSHES": str(racing_pushes),
+            "PIN_TEST_REMOTE": str(self.remote),
+        })
+        return result, calls, len(log.read_text().splitlines())
+
+    def test_branch_moved_before_the_push_is_prepared_again(self):
+        self._run_workflow("first")
+        self._advance_main("main advanced")
+
+        result, calls, pushes = self._run_with_push_log("raced", 1)
+
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(pushes, 2)
+        self.assertIn("moved during the update", result.stderr)
+        self.assertEqual(self._git("--git-dir", str(self.remote), "log", "-1", "--format=%s",
+                                   BRANCH, cwd=self.root), "update branch")
+        self.assertEqual(self._remote_config(f"refs/heads/{BRANCH}")["core_commit"],
+                         NEXT_PINS["core_commit"])
+        self.assertTrue(any(call[:2] == ["pr", "edit"] for call in calls))
+
+    def test_branch_that_keeps_moving_fails_after_the_last_attempt(self):
+        self._run_workflow("first")
+        self._advance_main("main advanced")
+        self.env["PIN_TEST_CORE_COMMIT"] = "5" * 40
+
+        result, calls, pushes = self._run_with_push_log("always-raced", 99)
+
+        self.assertEqual(result.returncode, 1, result.stderr)
+        self.assertEqual(pushes, 4)
+        self.assertFalse(any(call[0] == "pr" for call in calls))
+
+    def test_push_refused_without_a_moved_branch_is_not_retried(self):
+        self._run_workflow("first")
+        self._advance_main("main advanced")
+        hook = self.remote / "hooks/pre-receive"
+        hook.parent.mkdir(exist_ok=True)
+        hook.write_text("#!/bin/sh\nexit 1\n", encoding="utf-8")
+        hook.chmod(0o755)
+
+        result, calls, pushes = self._run_with_push_log("refused", 0)
+
+        self.assertEqual(result.returncode, 1, result.stderr)
+        self.assertEqual(pushes, 1)
+        self.assertNotIn("moved during the update", result.stderr)
+        self.assertFalse(any(call[0] == "pr" for call in calls))
 
     def test_failed_pr_create_is_retried_after_successful_push(self):
         _, first, first_calls = self._run_workflow("failed-create", fail_pr_create=True)
